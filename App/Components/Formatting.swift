@@ -13,6 +13,13 @@ enum Fmt {
         return d.formatted(.units(allowed: [.days, .hours], width: .narrow, maximumUnitCount: 2))
     }
 
+    /// "1:02:03" / "4:05" for player clocks.
+    static func clock(_ t: TimeInterval) -> String {
+        guard t.isFinite, t >= 0 else { return "0:00" }
+        let s = Int(t), h = s / 3600, m = (s % 3600) / 60, sec = s % 60
+        return h > 0 ? String(format: "%d:%02d:%02d", h, m, sec) : String(format: "%d:%02d", m, sec)
+    }
+
     static func duration(_ seconds: Int) -> String {
         guard seconds > 0 else { return "—" }
         return Duration.seconds(seconds).formatted(.units(allowed: [.days, .hours, .minutes], width: .abbreviated, maximumUnitCount: 2))

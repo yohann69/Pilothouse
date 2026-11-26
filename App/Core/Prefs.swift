@@ -34,6 +34,7 @@ enum Prefs {
     static let torrentColumns = "torrentColumns"
     static let deleteFilesDefault = "deleteFilesDefault"
     static let searchDefaultType = "searchDefaultType"
+    static let playbackPreference = "playbackPreference"
 }
 
 enum PosterSize: String, CaseIterable, Identifiable {

@@ -35,6 +35,16 @@ struct PilothouseApp: App {
         .windowToolbarStyle(.unified)
         .commands { AppCommands(app: app) }
 
+        WindowGroup("Player", id: "player", for: PlaybackRequest.self) { $request in
+            if let request {
+                PlayerWindow(request: request)
+                    .environment(app)
+            }
+        }
+        .windowStyle(.hiddenTitleBar)
+        .defaultSize(width: 1280, height: 720)
+        .windowResizability(.contentMinSize)
+
         Settings {
             SettingsView()
                 .environment(app)

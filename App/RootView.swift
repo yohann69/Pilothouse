@@ -4,6 +4,7 @@ import PilothouseUI
 
 struct RootView: View {
     @Environment(AppModel.self) private var app
+    @Environment(\.openWindow) private var openWindow
     @AppStorage(Prefs.sidebarHidden) private var hidden = StoredList<Section>([])
     @AppStorage(Prefs.sidebarOrder) private var order = StoredList<Section>(Section.allCases)
     @State private var columnVisibility = NavigationSplitViewVisibility.all
@@ -78,6 +79,10 @@ struct RootView: View {
             }
         }
         .task {
+            PlaybackLauncher.handler = { item, server, fromStart, mediaIndex, audio, subtitle in
+                openWindow(id: "player", value: PlaybackRequest(server: server, itemID: item.id, fromStart: fromStart,
+                                                                mediaIndex: mediaIndex, audioStreamID: audio, subtitleStreamID: subtitle))
+            }
             if let seerr = app.seerr { await seerr.loadBasics() }
         }
         .onChange(of: visibleSections) { _, new in
