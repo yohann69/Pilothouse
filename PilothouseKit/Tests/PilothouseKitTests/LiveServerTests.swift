@@ -28,7 +28,7 @@ enum Live {
     }()
 
     /// Live suites only run when a backup with all five services is available.
-    static var available: Bool { configs.count == ServiceKind.allCases.count }
+    static var available: Bool { [ServiceKind.radarr, .sonarr, .seerr, .qbittorrent, .prowlarr].allSatisfy { configs[$0] != nil } }
 
     static var radarr: RadarrClient { RadarrClient(config: configs[.radarr]!) }
     static var sonarr: SonarrClient { SonarrClient(config: configs[.sonarr]!) }
