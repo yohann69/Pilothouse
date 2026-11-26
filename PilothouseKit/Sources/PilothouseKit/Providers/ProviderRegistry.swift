@@ -20,7 +20,7 @@ public struct ConnectionInfo: Sendable, Hashable {
 /// Central list of implemented providers and their connection tests.
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
-    public static let implemented: [ServiceKind] = [.jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]
+    public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]
 
     public static func isImplemented(_ kind: ServiceKind) -> Bool { implemented.contains(kind) }
 
@@ -44,8 +44,19 @@ public enum ProviderRegistry {
             let v = try await c.version()
             _ = try await c.sync()
             return ConnectionInfo(product: "qBittorrent", version: v)
+        case .plex:
+            let p = PlexProvider(config: config)
+            let info = try await p.serverInfo()
+            // `/` answers some unauthenticated clients; the library proves the token works.
+            let libs = try await p.libraries()
+            let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
+            return ConnectionInfo(product: info.product, version: info.version, detail: detail)
         case .jellyfin, .emby:
-            return try await JellyfinProvider(config: config).serverInfo()
+            let p = JellyfinProvider(config: config)
+            let info = try await p.serverInfo()
+            let libs = try await p.libraries()
+            let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
+            return ConnectionInfo(product: info.product, version: info.version, detail: detail)
         default:
             throw APIError.notConfigured("\(config.kind.displayName) support")
         }

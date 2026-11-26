@@ -77,3 +77,40 @@ extension ArrResourcesLiveTests {
         #expect(try await !p.providers(.indexer).contains { $0.id == id })
     }
 }
+
+extension ArrResourcesLiveTests {
+    @Test func arrSettingsReadAndCustomFormatRoundTrip() async throws {
+        for kind in [ServiceKind.radarr, .sonarr] {
+            let c: ArrClient = kind == .radarr ? RadarrClient(config: Live.configs[.radarr]!) : SonarrClient(config: Live.configs[.sonarr]!)
+            let profiles = try await c.qualityProfilesRaw()
+            #expect(!profiles.isEmpty)
+            let formats = try await c.customFormats()
+            let exclusions = try await c.importExclusions()
+            let naming = try await c.config("naming")
+            let mm = try await c.config("mediamanagement")
+            let host = try await c.config("host")
+            #expect(naming["id"] != nil && mm["id"] != nil && host["port"] != nil)
+            _ = try await c.namingExamples(naming)
+            for r in [ArrResource.indexer, .downloadClient, .importList, .notification, .metadata] {
+                _ = try await c.providers(r)
+            }
+            _ = try await c.blocklist(page: 1, pageSize: 5)
+            _ = try await c.backups()
+            print(kind, "profiles", profiles.count, "formats", formats.count, "exclusions", exclusions.count)
+
+            // Custom format round trip with a spec from the schema.
+            let schema = try await c.customFormatSchema()
+            var spec = try #require(schema.first { $0["implementation"]?.stringValue == "ReleaseTitleSpecification" })
+            spec["name"] = .string("pilothouse")
+            if case .array(var fields)? = spec["fields"], !fields.isEmpty { fields[0]["value"] = .string("pilothouse-test-never-matches"); spec["fields"] = .array(fields) }
+            let name = "pilothouse-test-\(Int.random(in: 1000...9999))"
+            let created = try await c.saveCustomFormat(.object(["name": .string(name), "includeCustomFormatWhenRenaming": .bool(false), "specifications": .array([spec])]))
+            let id = try #require(created["id"]?.intValue)
+            var renamed = created; renamed["name"] = .string(name + "-r")
+            try await c.saveCustomFormat(renamed)
+            #expect(try await c.customFormats().contains { $0["name"]?.stringValue == name + "-r" })
+            try await c.deleteCustomFormat(id: id)
+            #expect(try await !c.customFormats().contains { $0["id"]?.intValue == id })
+        }
+    }
+}
