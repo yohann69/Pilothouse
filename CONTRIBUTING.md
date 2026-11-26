@@ -161,11 +161,11 @@ We use **Swift Testing** (`import Testing`, `@Suite`, `@Test`, `#expect`).
 
 ### Fixtures
 
-Fixtures are recorded API responses replayed by a local mock server, so provider tests and screenshots are fast, deterministic and privacy-safe. The fixture tooling (a recorder and a replay server under `Tools/fixtures`) is part of milestone M0 and is being built; until it lands, keep fixtures as small JSON files next to the tests that use them. The workflow will be:
+Fixtures are recorded API responses replayed by a local mock server, so provider tests and screenshots are fast, deterministic and privacy-safe. They live in [`PilothouseKit/Fixtures`](PilothouseKit/Fixtures/README.md) (datasets `standard`, `empty`, `huge`, `errors`) and are handled by the `pilothouse-fixtures` tool (`swift run pilothouse-fixtures help`):
 
-1. Point the recorder at your own server for the product and version you want to cover.
-2. The recorder **anonymizes** responses: public titles and artwork only, no IPs, hostnames, user names, paths or keys. Review the output anyway.
-3. Commit the fixtures under the product and version, and write contract tests that decode them.
+1. `record` your own server for the product and version you want to cover (GET only; raw output stays outside the repository).
+2. `anonymize` the recording: titles become entries of a public synthetic catalog, and IPs, hostnames, user names, paths, torrent and indexer names and keys are replaced. Review the output anyway; `FixturePrivacyTests` must pass.
+3. `serve` a dataset locally, and add contract tests to `FixtureContractTests` that run the real client against it.
 
 Data sets to cover where relevant: empty, small, huge, long titles, RTL and CJK text, and errors (401, 404, timeouts, malformed JSON).
 
