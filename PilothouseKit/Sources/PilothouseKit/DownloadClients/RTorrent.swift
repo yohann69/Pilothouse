@@ -151,12 +151,14 @@ public struct RTorrentDownloadProvider: DownloadClientProvider {
             let dir = r[safe: 0]?.stringValue ?? "", name = r[safe: 1]?.stringValue ?? ""
             let path = r[safe: 2]?.intValue == 1 ? dir : dir + "/" + name
             try await client.multicall([("d.stop", [.string(id)]), ("d.close", [.string(id)]), ("d.erase", [.string(id)])])
-            guard !name.isEmpty, !name.contains("/"), Self.isSafeToDelete(path, defaultDirectory: defaultDir) else { continue }
+            guard !name.isEmpty, !name.contains("/"), Self.isSafeToDelete(path, name: name, defaultDirectory: defaultDir) else { continue }
             try await client.call("execute.throw", ["", "rm", "-rf", "--", .string(path)])
         }
     }
 
-    static func isSafeToDelete(_ path: String, defaultDirectory: String) -> Bool {
+    /// The path must end with the torrent's own name, so a multi-file torrent whose directory was pointed at a
+    /// shared folder (e.g. `/data/movies`) never deletes that folder.
+    static func isSafeToDelete(_ path: String, name: String, defaultDirectory: String) -> Bool {
         func norm(_ p: String) -> String {
             var s = p
             while s.count > 1, s.hasSuffix("/") { s.removeLast() }
@@ -167,6 +169,9 @@ public struct RTorrentDownloadProvider: DownloadClientProvider {
         guard p.hasPrefix("/"), parts.count >= 2, !parts.contains(where: { $0.isEmpty || $0 == ".." || $0 == "." }) else { return false }
         let d = norm(defaultDirectory)
         let parent = d.lastIndex(of: "/").map { String(d[..<$0]) } ?? ""
+        guard parts.last.map(String.init) == name else { return false }
+        // Never the default directory, nor any of its ancestors.
+        if !d.isEmpty, d == p || d.hasPrefix(p + "/") { return false }
         let protected = [d, parent].filter { !$0.isEmpty }
         return !protected.contains(p)
     }

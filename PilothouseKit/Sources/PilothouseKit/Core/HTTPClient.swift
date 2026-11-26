@@ -79,6 +79,9 @@ public final class HTTPClient: Sendable {
     private let activeIndex = Mutex<Int>(0)
     private let authHeaders: [String: String]
 
+    /// Test seam: URL protocols injected into every new client's session (stubs). Empty in the app.
+    nonisolated(unsafe) static var testProtocolClasses: [AnyClass] = []
+
     public init(config: ServiceConfig, authHeaders: [String: String] = [:], ephemeralCookies: Bool = false) {
         self.config = config
         self.authHeaders = authHeaders
@@ -97,6 +100,7 @@ public final class HTTPClient: Sendable {
         } else {
             cfg.httpShouldSetCookies = false
         }
+        if !Self.testProtocolClasses.isEmpty { cfg.protocolClasses = Self.testProtocolClasses + (cfg.protocolClasses ?? []) }
         if config.allowInvalidCertificates {
             session = URLSession(configuration: cfg, delegate: InsecureTrustDelegate(), delegateQueue: nil)
         } else {
@@ -170,6 +174,12 @@ public final class HTTPClient: Sendable {
                 if idx != start { activeIndex.withLock { $0 = idx } }
                 if acceptStatus(http.statusCode) { return (data, http) }
                 if http.statusCode == 401 || http.statusCode == 403 {
+                    // SABnzbd (and other servers with a host whitelist) reject unknown hostnames with 403:
+                    // say so instead of blaming the API key.
+                    let body = String(decoding: data.prefix(2048), as: UTF8.self)
+                    if body.localizedCaseInsensitiveContains("hostname verification") || body.localizedCaseInsensitiveContains("host_whitelist") {
+                        throw APIError.http(status: http.statusCode, message: "\(config.name) rejected the hostname \(req.url?.host() ?? "") — add it to the server's host whitelist (SABnzbd: Config → Special → host_whitelist) or connect by IP address.")
+                    }
                     throw APIError.unauthorized(config.name)
                 }
                 throw APIError.http(status: http.statusCode, message: Self.errorMessage(from: data))

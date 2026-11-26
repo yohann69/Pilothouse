@@ -140,14 +140,18 @@ struct DownloadClientMappingTests {
     }
 
     @Test func rtorrentDeleteGuard() {
-        let safe = RTorrentDownloadProvider.isSafeToDelete
-        #expect(safe("/downloads/complete/Some.Torrent", "/downloads/complete/"))
-        #expect(!safe("/downloads/complete", "/downloads/complete/"))
-        #expect(!safe("/downloads", "/downloads/complete"))
-        #expect(!safe("/downloads/complete/../etc", "/downloads/complete"))
-        #expect(!safe("/single", ""))
-        #expect(!safe("relative/path", ""))
-        #expect(!safe("/", ""))
+        func safe(_ p: String, _ name: String, _ d: String) -> Bool { RTorrentDownloadProvider.isSafeToDelete(p, name: name, defaultDirectory: d) }
+        #expect(safe("/downloads/complete/Some.Torrent", "Some.Torrent", "/downloads/complete/"))
+        #expect(!safe("/downloads/complete", "complete", "/downloads/complete/"))
+        #expect(!safe("/downloads", "downloads", "/downloads/complete"))
+        #expect(!safe("/downloads/complete/../etc", "etc", "/downloads/complete"))
+        #expect(!safe("/single", "single", ""))
+        #expect(!safe("relative/path", "path", ""))
+        #expect(!safe("/", "", ""))
+        // Multi-file torrent pointed at a shared folder: the folder isn't the torrent's own.
+        #expect(!safe("/data/movies", "Some.Movie.2024", "/downloads"))
+        // Ancestor of the default directory.
+        #expect(!safe("/srv/data", "data", "/srv/data/torrents/complete"))
     }
 
     // MARK: SABnzbd
