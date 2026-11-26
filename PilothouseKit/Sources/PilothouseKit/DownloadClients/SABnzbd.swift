@@ -237,7 +237,8 @@ public struct SABnzbdDownloadProvider: DownloadClientProvider {
     }
 
     public func moveInQueue(_ ids: [String], toTop: Bool) async throws {
-        let count = toTop ? 0 : (try await client.queue(limit: 1)["noofslots_total"]?.intValue ?? 0)
+        // `noofslots_total` isn't reliable across versions (0 on 5.1 with paused jobs); count the slots.
+        let count = toTop ? 0 : (try await client.queue()["slots"]?.arrayValue?.count ?? 0)
         // Moving to the top in reverse keeps the selection's relative order.
         for id in toTop ? ids.reversed() : ids {
             try await client.call("switch", [("value", id), ("value2", String(toTop ? 0 : max(0, count - 1)))])

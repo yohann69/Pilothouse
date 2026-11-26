@@ -236,11 +236,12 @@ struct ConnectionEditor: View {
                     }
                     if config.kind.usesLogin {
                         HStack(alignment: .top, spacing: 14) {
-                            field("Username") { TextField("", text: $config.username, prompt: Text("admin")) }
-                            field("Password") { SecureField("", text: $config.password) }
+                            if config.kind.usesUsername {
+                                field("Username") { TextField("", text: $config.username, prompt: Text("admin")) }
+                            }
+                            field(config.kind.usesUsername ? "Password" : "Web UI Password") { SecureField("", text: $config.password) }
                         }
-                        Text("Leave both empty if qBittorrent skips authentication for your local network.")
-                            .font(.caption).foregroundStyle(.secondary)
+                        Text(loginHint).font(.caption).foregroundStyle(.secondary)
                     }
                     DisclosureGroup("Advanced") {
                         VStack(alignment: .leading, spacing: 14) {
@@ -312,7 +313,20 @@ struct ConnectionEditor: View {
     }
 
     private var apiKeyHint: String {
-        config.kind == .seerr ? "Seerr › Settings › General › API Key" : "\(config.kind.displayName) › Settings › General › Security › API Key"
+        switch config.kind {
+        case .seerr: "Seerr › Settings › General › API Key"
+        case .sabnzbd: "SABnzbd › Config › General › Security › API Key"
+        default: "\(config.kind.displayName) › Settings › General › Security › API Key"
+        }
+    }
+
+    private var loginHint: String {
+        switch config.kind {
+        case .deluge: "The Deluge web UI password (default \"deluge\")."
+        case .nzbget: "NZBGet › Settings › Security › ControlUsername / ControlPassword."
+        case .transmission, .rtorrent: "Leave both empty if \(config.kind.displayName) has no authentication."
+        default: "Leave both empty if \(config.kind.displayName) skips authentication for your local network."
+        }
     }
 
     private func field<Content: View>(_ title: String, help: String? = nil, @ViewBuilder _ content: () -> Content) -> some View {

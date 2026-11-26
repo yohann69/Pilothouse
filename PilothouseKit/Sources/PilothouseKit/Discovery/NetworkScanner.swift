@@ -19,7 +19,7 @@ public struct DiscoveredService: Sendable, Hashable, Identifiable {
     public var id: String { kind.rawValue + "|" + url }
 }
 
-/// Finds Radarr, Sonarr, Prowlarr, Seerr and qBittorrent on the local network:
+/// Finds Servarr apps, Seerr and download clients on the local network:
 /// a fast TCP probe over likely hosts and ports, then an HTTP fingerprint of each open port.
 public enum NetworkScanner {
     /// Ports each service commonly listens on (defaults first).
@@ -186,8 +186,56 @@ public enum NetworkScanner {
                       let page = await get(base + "/").map({ String(decoding: $0.1, as: UTF8.self) }), page.contains("qBittorrent") {
                 out.append(DiscoveredService(kind: .qbittorrent, url: base, title: "qBittorrent", version: nil, apiKey: nil, needsLogin: true))
             }
+            if !out.isEmpty { return out }
         }
+
+        // Transmission RPC: 409 + session id without auth, 401 with a "Transmission" realm with auth.
+        if kinds.contains(.transmission), let (code, _, resp) = await getResponse(base + "/transmission/rpc") {
+            if code == 409, resp.value(forHTTPHeaderField: "X-Transmission-Session-Id") != nil {
+                out.append(DiscoveredService(kind: .transmission, url: base, title: "Transmission", version: nil, apiKey: nil, needsLogin: false))
+                return out
+            }
+            if code == 401, resp.value(forHTTPHeaderField: "WWW-Authenticate")?.contains("Transmission") == true {
+                out.append(DiscoveredService(kind: .transmission, url: base, title: "Transmission", version: nil, apiKey: nil, needsLogin: true))
+                return out
+            }
+        }
+
+        // SABnzbd: `mode=version` answers without the API key.
+        if kinds.contains(.sabnzbd), let (code, data) = await get(base + "/api?mode=version&output=json"), code == 200,
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let v = json["version"] as? String {
+            out.append(DiscoveredService(kind: .sabnzbd, url: base, title: "SABnzbd", version: v, apiKey: nil, needsLogin: false))
+            return out
+        }
+
+        // NZBGet JSON-RPC.
+        if kinds.contains(.nzbget), let (code, data, resp) = await getResponse(base + "/jsonrpc/version") {
+            if code == 200, let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let v = json["result"] as? String {
+                out.append(DiscoveredService(kind: .nzbget, url: base, title: "NZBGet", version: v, apiKey: nil, needsLogin: false))
+                return out
+            }
+            if code == 401, resp.value(forHTTPHeaderField: "WWW-Authenticate")?.contains("NZBGet") == true {
+                out.append(DiscoveredService(kind: .nzbget, url: base, title: "NZBGet", version: nil, apiKey: nil, needsLogin: true))
+                return out
+            }
+        }
+
+        // Deluge web UI (always password-protected).
+        if kinds.contains(.deluge), let (code, data) = await get(base + "/"), code == 200,
+           String(decoding: data.prefix(4096), as: UTF8.self).contains("Deluge") {
+            out.append(DiscoveredService(kind: .deluge, url: base, title: "Deluge", version: nil, apiKey: nil, needsLogin: true))
+            return out
+        }
+        // rTorrent has no unauthenticated GET fingerprint (XML-RPC is POST-only); add it by hand.
         return out
+    }
+
+    private static func getResponse(_ url: String) async -> (Int, Data, HTTPURLResponse)? {
+        guard let u = URL(string: url) else { return nil }
+        var req = URLRequest(url: u)
+        req.setValue("application/json, text/html", forHTTPHeaderField: "Accept")
+        guard let (data, resp) = try? await session.data(for: req), let http = resp as? HTTPURLResponse else { return nil }
+        return (http.statusCode, data, http)
     }
 }
 

@@ -76,7 +76,8 @@ enum XMLRPC {
         case .nil_: return "<value><string></string></value>"
         case .array(let a): return "<value><array><data>" + a.map(encode).joined() + "</data></array></value>"
         case .struct(let m):
-            return "<value><struct>" + m.map { "<member><name>\(escape($0.key))</name>\(encode($0.value))</member>" }.joined()
+            // Sorted: deterministic, and puts `methodName` before `params` (rTorrent's multicall requires it).
+            return "<value><struct>" + m.sorted(by: { $0.key < $1.key }).map { "<member><name>\(escape($0.key))</name>\(encode($0.value))</member>" }.joined()
                 + "</struct></value>"
         }
     }

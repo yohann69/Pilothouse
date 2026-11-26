@@ -318,6 +318,14 @@ bootstrap_nzbget() {
   fi
   [[ -n "$pass" ]] || die "nzbget: credentials unknown; recreate the container (stop, then start)"
   wait_until "nzbget JSON-RPC" http_is 200 "$url/jsonrpc/version" -u "$user:$pass"
+  # The stock config's Server1 is a placeholder (my.newsserver.com); turn it off so test jobs never
+  # try to reach the internet, then reload the config.
+  if file_has "$(container nzbget)" /config/nzbget.conf '^Server1.Active=yes'; then
+    docker exec "$(container nzbget)" sed -i 's/^Server1.Active=yes/Server1.Active=no/' /config/nzbget.conf
+    curl -s -o /dev/null --max-time 5 -u "$user:$pass" -d '{"method":"reload","params":[]}' "$url/jsonrpc" || true
+    sleep 2
+    wait_until "nzbget JSON-RPC after reload" http_is 200 "$url/jsonrpc/version" -u "$user:$pass"
+  fi
   export_var PILOTHOUSE_CI_NZBGET_URL "$url"
   export_var PILOTHOUSE_CI_NZBGET_USERNAME "$user"
   export_var PILOTHOUSE_CI_NZBGET_PASSWORD "$pass" secret
