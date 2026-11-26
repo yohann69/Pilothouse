@@ -237,6 +237,7 @@ final class AppModel {
         if let raw = UserDefaults.standard.dictionary(forKey: "activeInstances") as? [String: String] {
             for (k, v) in raw { if let kind = ServiceKind(rawValue: k), let id = UUID(uuidString: v) { activeIDs[kind] = id } }
         }
+        ProviderSetup.registerMediaServers()
         rebuildStores()
     }
 
