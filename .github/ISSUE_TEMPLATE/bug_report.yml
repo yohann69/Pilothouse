@@ -1,0 +1,124 @@
+name: Bug report
+description: Something doesn't work, looks wrong, or crashes.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        **Security issue?** Don't file it here: follow [SECURITY.md](../blob/main/SECURITY.md) instead.
+        **Before posting anything, redact** API keys, tokens, passwords, cookies, hostnames, IP addresses and private library titles.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Pilothouse version
+      description: Pilothouse › About Pilothouse (version and build), or the commit SHA if you built from source.
+      placeholder: "1.1 (1)"
+    validations:
+      required: true
+
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu › About This Mac.
+      placeholder: "macOS 26.1 (25B78)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: hardware
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+        - Not sure
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Library mode / media server
+        - Player
+        - Movies (Radarr)
+        - Shows (Sonarr)
+        - Music (Lidarr)
+        - Subtitles (Bazarr)
+        - Requests (Seerr / Ombi)
+        - Indexers (Prowlarr / Jackett)
+        - Download clients (qBittorrent, Transmission, Deluge, SABnzbd, NZBGet…)
+        - Maintenance (Maintainerr)
+        - Dashboard / Activity / Calendar / System
+        - Connections, discovery or import
+        - Menu bar, notifications, shortcuts
+        - Design, layout or motion
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: services
+    attributes:
+      label: Services and versions
+      description: |
+        Which services are involved, their versions (System › Status in each web UI), and how Pilothouse reaches them
+        (direct, reverse proxy, URL base, HTTPS / self-signed, VPN such as Tailscale). Do not include addresses.
+      placeholder: |
+        - Radarr 5.x, behind a reverse proxy with a URL base, HTTPS
+        - qBittorrent 5.x (WebAPI 2.x), direct on the LAN
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Screenshots or screen recordings help a lot, especially for layout and motion bugs. Blur anything private.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or support bundle
+      description: |
+        Paste relevant log lines or attach a support bundle exported from Pilothouse. For crashes, attach the crash report
+        from Console.app › Crash Reports. **Remove keys, tokens, hostnames, IPs and personal names before posting.**
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I removed API keys, tokens, passwords, hostnames, IP addresses and personal data from everything above.
+          required: true

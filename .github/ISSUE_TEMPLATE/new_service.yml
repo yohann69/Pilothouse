@@ -1,0 +1,95 @@
+name: New service request
+description: Ask for support of a product Pilothouse doesn't support yet (or offer to build the provider).
+title: "[Service]: "
+labels: ["new-service", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pilothouse is organised in **service families** (media server, movies, shows, music, subtitles, requests,
+        indexers, torrent client, usenet client, maintenance, statistics, host). A new product that fits a family
+        gets the family's UI for free once its provider exists. Check [docs/compatibility.md](../blob/main/docs/compatibility.md)
+        first: it may already be planned for a milestone.
+
+  - type: input
+    id: product
+    attributes:
+      label: Product name
+      placeholder: "Readarr"
+    validations:
+      required: true
+
+  - type: input
+    id: homepage
+    attributes:
+      label: Project homepage or repository
+      placeholder: "https://github.com/…"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: family
+    attributes:
+      label: Family
+      options:
+        - Media server
+        - Movies / Shows
+        - Music
+        - Books / audiobooks
+        - Subtitles
+        - Requests
+        - Indexer manager
+        - Torrent client
+        - Usenet client
+        - Library maintenance
+        - Statistics
+        - Helpers
+        - Host / containers
+        - None of these (explain below)
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Versions in use
+      description: Which version(s) you run, so we know what to test against.
+      placeholder: "2.4.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: api
+    attributes:
+      label: API and authentication
+      description: |
+        Link the API documentation (OpenAPI/Swagger, JSON-RPC…) and say how it authenticates:
+        API key header or query, Basic auth, form login with cookies, session token, sign-in flow.
+        Mention real-time options (WebSocket, SignalR, SSE) if any.
+    validations:
+      required: true
+
+  - type: input
+    id: docker
+    attributes:
+      label: Docker image
+      description: An official or linuxserver.io image lets us run it in CI.
+      placeholder: "lscr.io/linuxserver/…"
+    validations:
+      required: false
+
+  - type: textarea
+    id: features
+    attributes:
+      label: Most important features
+      description: What would you do with it in Pilothouse? List the top actions from its web UI.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to help build the provider (see "Adding a provider" in CONTRIBUTING.md).
+        - label: I can record anonymized API fixtures from my own install.

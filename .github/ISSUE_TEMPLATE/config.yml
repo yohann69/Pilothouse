@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://github.com/yohann69/Pilothouse/discussions/categories/q-a
+    about: Setup questions, reverse proxies, auth, troubleshooting. Ask in Discussions.
+  - name: Ideas and show-and-tell
+    url: https://github.com/yohann69/Pilothouse/discussions
+    about: Share your setup or brainstorm ideas before filing a feature request.
+  - name: Report a security vulnerability
+    url: https://github.com/yohann69/Pilothouse/security/advisories/new
+    about: Report security issues privately, never in a public issue.
