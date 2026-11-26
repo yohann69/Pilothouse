@@ -1,0 +1,103 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-27T20:31:00Z",
+    "edition" : "",
+    "id" : 35,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 4858471,
+      "audioChannels" : 7.1,
+      "audioCodec" : "DTS-HD MA",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "audioStreams" : [
+        {
+          "bitrate" : 4858471,
+          "channelPositions" : "7.1",
+          "channels" : 7.1,
+          "codec" : "DTS-HD MA",
+          "language" : "fre",
+          "profile" : "DTS-HD MA",
+          "title" : "VOF [DTS-HD MA 7.1 lossless 24-bit]"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "eng",
+          "title" : "VO Anglaise [E-AC-3 5.1] (stretch 23976/24000)"
+        }
+      ],
+      "resolution" : "3840x2160",
+      "runTime" : "1:28:19",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "VF SDH [PGS]"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "eng",
+          "title" : "VO Anglaise Full [SRT]"
+        }
+      ],
+      "subtitles" : "fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 9298427,
+      "videoCodec" : "x265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 24
+    },
+    "movieId" : 54,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Knives Out (2019)/Knives Out (2019) Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Knives Out (2019) Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Knives.Out.2019.MULTi.2160p.BluRay.4KLight.DV.HDR10.DTS-HD.MA.7.1-DEMO",
+    "size" : 9813694533
+  }
+]

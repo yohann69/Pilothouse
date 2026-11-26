@@ -1,0 +1,4436 @@
+{
+  "page" : 1,
+  "pageSize" : 200,
+  "records" : [
+    {
+      "added" : "2025-11-29T12:34:47Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+      "episode" : {
+        "absoluteEpisodeNumber" : 3,
+        "airDate" : "2025-11-25",
+        "airDateUtc" : "2025-11-26T01:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 3,
+        "hasFile" : false,
+        "id" : 536,
+        "lastSearchTime" : "2025-11-29T12:34:38Z",
+        "monitored" : false,
+        "overview" : "Season 1, episode 3 of Shōgun. Synthetic fixture entry.",
+        "runtime" : 52,
+        "seasonNumber" : 1,
+        "seriesId" : 6,
+        "title" : "Episode 3",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 536,
+      "id" : 446902603,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:44Z",
+        "airTime" : "21:00",
+        "certification" : "TV-14",
+        "cleanTitle" : "shogun",
+        "ended" : true,
+        "firstAired" : "2025-11-18T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "War & Politics"
+        ],
+        "id" : 6,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg"
+          }
+        ],
+        "imdbId" : "tt2788316",
+        "languageProfileId" : 1,
+        "lastAired" : "2025-12-16T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "FX",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Shōgun",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.7,
+          "votes" : 38905
+        },
+        "runtime" : 54,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "shogun",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Shōgun",
+        "titleSlug" : "shogun",
+        "tmdbId" : 126308,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 392573,
+        "useSceneNumbering" : false,
+        "year" : 2024
+      },
+      "seriesId" : 6,
+      "size" : 6625673480,
+      "sizeleft" : 6117851136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:34:59Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+      "episode" : {
+        "absoluteEpisodeNumber" : 4,
+        "airDate" : "2025-11-25",
+        "airDateUtc" : "2025-11-26T01:54:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 4,
+        "hasFile" : false,
+        "id" : 537,
+        "lastSearchTime" : "2025-11-29T12:34:38Z",
+        "monitored" : false,
+        "overview" : "Season 1, episode 4 of Shōgun. Synthetic fixture entry.",
+        "runtime" : 48,
+        "seasonNumber" : 1,
+        "seriesId" : 6,
+        "title" : "Episode 4",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 537,
+      "id" : 1327074104,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:44Z",
+        "airTime" : "21:00",
+        "certification" : "TV-14",
+        "cleanTitle" : "shogun",
+        "ended" : true,
+        "firstAired" : "2025-11-18T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "War & Politics"
+        ],
+        "id" : 6,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg"
+          }
+        ],
+        "imdbId" : "tt2788316",
+        "languageProfileId" : 1,
+        "lastAired" : "2025-12-16T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "FX",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Shōgun",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.7,
+          "votes" : 38905
+        },
+        "runtime" : 54,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "shogun",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Shōgun",
+        "titleSlug" : "shogun",
+        "tmdbId" : 126308,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 392573,
+        "useSceneNumbering" : false,
+        "year" : 2024
+      },
+      "seriesId" : 6,
+      "size" : 6091559484,
+      "sizeleft" : 5738774528,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 1,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 1,
+        "hasFile" : false,
+        "id" : 506,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 1 of Succession. Synthetic fixture entry.",
+        "runtime" : 63,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 1",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 506,
+      "id" : 809697462,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 2,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 2,
+        "hasFile" : false,
+        "id" : 507,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 2 of Succession. Synthetic fixture entry.",
+        "runtime" : 56,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 2",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 507,
+      "id" : 873038446,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 3,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 3,
+        "hasFile" : false,
+        "id" : 508,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 3 of Succession. Synthetic fixture entry.",
+        "runtime" : 55,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 3",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 508,
+      "id" : 768673100,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 4,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 4,
+        "hasFile" : false,
+        "id" : 509,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 4 of Succession. Synthetic fixture entry.",
+        "runtime" : 60,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 4",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 509,
+      "id" : 139505191,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 5,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 5,
+        "hasFile" : false,
+        "id" : 510,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 5 of Succession. Synthetic fixture entry.",
+        "runtime" : 49,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 5",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 510,
+      "id" : 1337253491,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 6,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 6,
+        "hasFile" : false,
+        "id" : 511,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 6 of Succession. Synthetic fixture entry.",
+        "runtime" : 65,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 6",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 511,
+      "id" : 297153301,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 7,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 7,
+        "hasFile" : false,
+        "id" : 512,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 7 of Succession. Synthetic fixture entry.",
+        "runtime" : 53,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 7",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 512,
+      "id" : 1572627794,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 8,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 8,
+        "hasFile" : false,
+        "id" : 513,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 8 of Succession. Synthetic fixture entry.",
+        "runtime" : 58,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 8",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 513,
+      "id" : 220780096,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 9,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 9,
+        "hasFile" : false,
+        "id" : 514,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 9 of Succession. Synthetic fixture entry.",
+        "runtime" : 48,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 9",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 514,
+      "id" : 664388628,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:33Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        },
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "episode" : {
+        "absoluteEpisodeNumber" : 10,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 10,
+        "finaleType" : "season",
+        "hasFile" : false,
+        "id" : 515,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 10 of Succession. Synthetic fixture entry.",
+        "runtime" : 51,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 10",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 515,
+      "id" : 1675001583,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 17,
+          "name" : "WEBRip-2160p",
+          "resolution" : 2160,
+          "source" : "webRip"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 12030677432,
+      "sizeleft" : 11893150136,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession 1080p WEB-DL x264-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 11,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 1,
+        "hasFile" : false,
+        "id" : 516,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 1 of Succession. Synthetic fixture entry.",
+        "runtime" : 50,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 1",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 516,
+      "id" : 1218674994,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 12,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 2,
+        "hasFile" : false,
+        "id" : 517,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 2 of Succession. Synthetic fixture entry.",
+        "runtime" : 40,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 2",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 517,
+      "id" : 1869070510,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 13,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 3,
+        "hasFile" : false,
+        "id" : 518,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 3 of Succession. Synthetic fixture entry.",
+        "runtime" : 46,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 3",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 518,
+      "id" : 614359362,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 14,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 4,
+        "hasFile" : false,
+        "id" : 519,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 4 of Succession. Synthetic fixture entry.",
+        "runtime" : 47,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 4",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 519,
+      "id" : 295141951,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 15,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 5,
+        "hasFile" : false,
+        "id" : 520,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 5 of Succession. Synthetic fixture entry.",
+        "runtime" : 45,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 5",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 520,
+      "id" : 655722086,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 16,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 6,
+        "hasFile" : false,
+        "id" : 521,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 6 of Succession. Synthetic fixture entry.",
+        "runtime" : 41,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 6",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 521,
+      "id" : 1838856656,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 17,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 7,
+        "hasFile" : false,
+        "id" : 522,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 7 of Succession. Synthetic fixture entry.",
+        "runtime" : 40,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 7",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 522,
+      "id" : 252403561,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 18,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 8,
+        "hasFile" : false,
+        "id" : 523,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 8 of Succession. Synthetic fixture entry.",
+        "runtime" : 42,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 8",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 523,
+      "id" : 809203941,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 19,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 9,
+        "hasFile" : false,
+        "id" : 524,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 9 of Succession. Synthetic fixture entry.",
+        "runtime" : 44,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 9",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 524,
+      "id" : 903616242,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:32Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "episode" : {
+        "absoluteEpisodeNumber" : 20,
+        "airDate" : "2019-01-29",
+        "airDateUtc" : "2019-01-29T08:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 10,
+        "finaleType" : "season",
+        "hasFile" : false,
+        "id" : 525,
+        "lastSearchTime" : "2025-11-29T12:34:09Z",
+        "monitored" : true,
+        "overview" : "Season 2, episode 10 of Succession. Synthetic fixture entry.",
+        "runtime" : 54,
+        "seasonNumber" : 2,
+        "seriesId" : 5,
+        "title" : "Episode 10",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 525,
+      "id" : 1806391823,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 2,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S02 2160p NF WEB-DL x265 10bit HDR Atmos-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 1,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 1,
+        "hasFile" : false,
+        "id" : 506,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 1 of Succession. Synthetic fixture entry.",
+        "runtime" : 63,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 1",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 506,
+      "id" : 2103854303,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 2,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 2,
+        "hasFile" : false,
+        "id" : 507,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 2 of Succession. Synthetic fixture entry.",
+        "runtime" : 56,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 2",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 507,
+      "id" : 1189430184,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 3,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 3,
+        "hasFile" : false,
+        "id" : 508,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 3 of Succession. Synthetic fixture entry.",
+        "runtime" : 55,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 3",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 508,
+      "id" : 888960874,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 4,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 4,
+        "hasFile" : false,
+        "id" : 509,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 4 of Succession. Synthetic fixture entry.",
+        "runtime" : 60,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 4",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 509,
+      "id" : 1421144294,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 5,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 5,
+        "hasFile" : false,
+        "id" : 510,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 5 of Succession. Synthetic fixture entry.",
+        "runtime" : 49,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 5",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 510,
+      "id" : 1459666753,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 6,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 6,
+        "hasFile" : false,
+        "id" : 511,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 6 of Succession. Synthetic fixture entry.",
+        "runtime" : 65,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 6",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 511,
+      "id" : 453974093,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 7,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 7,
+        "hasFile" : false,
+        "id" : 512,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 7 of Succession. Synthetic fixture entry.",
+        "runtime" : 53,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 7",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 512,
+      "id" : 56749172,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 8,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 8,
+        "hasFile" : false,
+        "id" : 513,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 8 of Succession. Synthetic fixture entry.",
+        "runtime" : 58,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 8",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 513,
+      "id" : 147921463,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 9,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 9,
+        "hasFile" : false,
+        "id" : 514,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 9 of Succession. Synthetic fixture entry.",
+        "runtime" : 48,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 9",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 514,
+      "id" : 1997232603,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:33:06Z",
+      "customFormatScore" : 150,
+      "customFormats" : [
+        {
+          "id" : 8,
+          "name" : "Season Pack"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "episode" : {
+        "absoluteEpisodeNumber" : 10,
+        "airDate" : "2017-05-19",
+        "airDateUtc" : "2017-05-19T07:00:00Z",
+        "episodeFileId" : 0,
+        "episodeNumber" : 10,
+        "finaleType" : "season",
+        "hasFile" : false,
+        "id" : 515,
+        "lastSearchTime" : "2025-11-29T12:33:17Z",
+        "monitored" : true,
+        "overview" : "Season 1, episode 10 of Succession. Synthetic fixture entry.",
+        "runtime" : 51,
+        "seasonNumber" : 1,
+        "seriesId" : 5,
+        "title" : "Episode 10",
+        "tvdbId" : 0,
+        "unverifiedSceneNumbering" : false
+      },
+      "episodeHasFile" : false,
+      "episodeId" : 515,
+      "id" : 1883877321,
+      "indexer" : "Tracker G (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "web"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "seasonNumber" : 1,
+      "series" : {
+        "added" : "2025-11-29T12:32:43Z",
+        "airTime" : "03:00",
+        "certification" : "TV-PG",
+        "cleanTitle" : "succession",
+        "ended" : true,
+        "firstAired" : "2017-05-19T00:00:00Z",
+        "genres" : [
+          "Drama",
+          "Comedy"
+        ],
+        "id" : 5,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg"
+          }
+        ],
+        "imdbId" : "tt7660850",
+        "languageProfileId" : 1,
+        "lastAired" : "2021-01-06T00:00:00Z",
+        "monitorNewItems" : "all",
+        "monitored" : true,
+        "network" : "HBO",
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+        "path" : "/data/media/tv/Succession",
+        "qualityProfileId" : 4,
+        "ratings" : {
+          "value" : 7.3,
+          "votes" : 115387
+        },
+        "runtime" : 49,
+        "seasonFolder" : true,
+        "seasons" : [
+          {
+            "monitored" : true,
+            "seasonNumber" : 1
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 2
+          },
+          {
+            "monitored" : true,
+            "seasonNumber" : 3
+          }
+        ],
+        "seriesType" : "standard",
+        "sortTitle" : "succession",
+        "status" : "ended",
+        "tags" : [
+
+        ],
+        "title" : "Succession",
+        "titleSlug" : "succession",
+        "tmdbId" : 76331,
+        "tvMazeId" : 0,
+        "tvRageId" : 0,
+        "tvdbId" : 338186,
+        "useSceneNumbering" : false,
+        "year" : 2018
+      },
+      "seriesId" : 5,
+      "size" : 0,
+      "sizeleft" : 0,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Succession S01 2160p NF WEB-DL x265 10bit HDR Atmos-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "timeleft",
+  "totalRecords" : 32
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Avengers.Endgame.2019.MULTI.1080p.WEB.x264-DEMO",
+      "fileId" : "34",
+      "importedPath" : "/data/media/Avengers.Endgame.2019.MULTI.1080p.WEB.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "5614413428"
+    },
+    "date" : "2025-12-27T20:18:00Z",
+    "downloadId" : "CED4BDDA240AAF0D193F0F5698FC3139B95923B4",
+    "eventType" : "downloadFolderImported",
+    "id" : 99,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 53,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Avengers.Endgame.2019.MULTI.1080p.WEB.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "190",
+      "ageHours" : "4580.486336237861",
+      "ageMinutes" : "274829.1801756017",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/77",
+      "guid" : "fixture-guid-78",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/77",
+      "protocol" : "2",
+      "publishedDate" : "2025-06-19T23:39:59Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "5614415601",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "CED4BDDA240AAF0D193F0F5698FC3139B95923B4"
+    },
+    "date" : "2025-12-27T20:09:09Z",
+    "downloadId" : "CED4BDDA240AAF0D193F0F5698FC3139B95923B4",
+    "eventType" : "grabbed",
+    "id" : 96,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 53,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Avengers: Endgame (2019) MULTI 1080p WEB x264-SAMPLE"
+  }
+]

@@ -1,0 +1,2986 @@
+[
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6477743566"
+    },
+    "date" : "2025-12-31T23:00:00Z",
+    "episodeId" : 541,
+    "eventType" : "episodeFileDeleted",
+    "id" : 879,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E08 MULTi HDR DV 2160p WEB H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5648348074"
+    },
+    "date" : "2025-12-24T23:00:04Z",
+    "episodeId" : 540,
+    "eventType" : "episodeFileDeleted",
+    "id" : 764,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E07 MULTi HDR DV 2160p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4842826253"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 534,
+    "eventType" : "episodeFileDeleted",
+    "id" : 611,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E01 MULTi HDR DV 2160p WEB H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4066622990"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 535,
+    "eventType" : "episodeFileDeleted",
+    "id" : 610,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E02 MULTi HDR DV 2160p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4643590133"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 536,
+    "eventType" : "episodeFileDeleted",
+    "id" : 609,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E03 MULTi HDR DV 2160p WEB H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4264513888"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 537,
+    "eventType" : "episodeFileDeleted",
+    "id" : 608,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E04 MULTi HDR DV 2160p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4036607110"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 538,
+    "eventType" : "episodeFileDeleted",
+    "id" : 607,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E05 MULTi HDR DV 2160p WEB H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5301127101"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 539,
+    "eventType" : "episodeFileDeleted",
+    "id" : 606,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E06 MULTi HDR DV 2160p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E08.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "136",
+      "importedPath" : "/data/media/Shogun.S01E08.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6477743566"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 541,
+    "eventType" : "downloadFolderImported",
+    "id" : 586,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E08.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "2713929628"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 541,
+    "eventType" : "episodeFileDeleted",
+    "id" : 585,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E08 MULTi 1080p DSNP WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E07.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "135",
+      "importedPath" : "/data/media/Shogun.S01E07.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5648348074"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 540,
+    "eventType" : "downloadFolderImported",
+    "id" : 584,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E07.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "6066534367"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 540,
+    "eventType" : "episodeFileDeleted",
+    "id" : 583,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E07 MULTi 2160p DSNP WEB DV HDR10Plus H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E06.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "134",
+      "importedPath" : "/data/media/Shogun.S01E06.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5301127101"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 539,
+    "eventType" : "downloadFolderImported",
+    "id" : 582,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E06.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "5803781440"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 539,
+    "eventType" : "episodeFileDeleted",
+    "id" : 581,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E06 MULTi 2160p DSNP WEB DV HDR10Plus H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E05.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "133",
+      "importedPath" : "/data/media/Shogun.S01E05.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4036607110"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 538,
+    "eventType" : "downloadFolderImported",
+    "id" : 580,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E05.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4482078457"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 538,
+    "eventType" : "episodeFileDeleted",
+    "id" : 579,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E05 MULTi 2160p DSNP WEB DV HDR10Plus H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E04.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "132",
+      "importedPath" : "/data/media/Shogun.S01E04.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4264513888"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 537,
+    "eventType" : "downloadFolderImported",
+    "id" : 578,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E04.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4313642239"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 537,
+    "eventType" : "episodeFileDeleted",
+    "id" : 577,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E04 MULTi 2160p DSNP WEB DV HDR10Plus H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E03.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "131",
+      "importedPath" : "/data/media/Shogun.S01E03.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4643590133"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 536,
+    "eventType" : "downloadFolderImported",
+    "id" : 576,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E03.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4696624653"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 536,
+    "eventType" : "episodeFileDeleted",
+    "id" : 575,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E03 MULTi 2160p DSNP WEB DV HDR10Plus H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "130",
+      "importedPath" : "/data/media/Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4066622990"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 535,
+    "eventType" : "downloadFolderImported",
+    "id" : 574,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4066622990"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 535,
+    "eventType" : "episodeFileDeleted",
+    "id" : 573,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E02 MULTi HDR DV 2160p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-SAMPLE",
+      "fileId" : "129",
+      "importedPath" : "/data/media/Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4842826253"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 534,
+    "eventType" : "downloadFolderImported",
+    "id" : 572,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4842826253"
+    },
+    "date" : "2025-12-17T03:13:00Z",
+    "episodeId" : 534,
+    "eventType" : "episodeFileDeleted",
+    "id" : 571,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shōgun S01E01 MULTi HDR DV 2160p WEB H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420755658333333",
+      "ageMinutes" : "3.2524534266666665",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/479",
+      "guid" : "fixture-guid-479",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/478",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 541,
+    "eventType" : "grabbed",
+    "id" : 570,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420731141666667",
+      "ageMinutes" : "3.2524387116666666",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/480",
+      "guid" : "fixture-guid-480",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/480",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 540,
+    "eventType" : "grabbed",
+    "id" : 569,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420710408333333",
+      "ageMinutes" : "3.252426258333333",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/481",
+      "guid" : "fixture-guid-481",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/481",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 539,
+    "eventType" : "grabbed",
+    "id" : 568,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420690475",
+      "ageMinutes" : "3.2524143016666667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/482",
+      "guid" : "fixture-guid-482",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/481",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 538,
+    "eventType" : "grabbed",
+    "id" : 567,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.054206735944444445",
+      "ageMinutes" : "3.2524041783333333",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/482",
+      "guid" : "fixture-guid-483",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/483",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 537,
+    "eventType" : "grabbed",
+    "id" : 566,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420653883333333",
+      "ageMinutes" : "3.252392346666667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/484",
+      "guid" : "fixture-guid-484",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/484",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 536,
+    "eventType" : "grabbed",
+    "id" : 565,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.05420625419444444",
+      "ageMinutes" : "3.2523752866666666",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/485",
+      "guid" : "fixture-guid-485",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/485",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 535,
+    "eventType" : "grabbed",
+    "id" : 564,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.054205822111111114",
+      "ageMinutes" : "3.252349395",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/486",
+      "guid" : "fixture-guid-486",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/486",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:32:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "39281415971",
+      "torrentInfoHash" : "A3423904E83B92DD620175800ACD11123BAAA148",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:35:25Z",
+    "downloadId" : "A3423904E83B92DD620175800ACD11123BAAA148",
+    "episodeId" : 534,
+    "eventType" : "grabbed",
+    "id" : 563,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01.MULTi.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E08.MULTi.1080p.DSNP.WEB.H265-DEMO",
+      "fileId" : "128",
+      "importedPath" : "/data/media/Shogun.S01E08.MULTi.1080p.DSNP.WEB.H265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "2713929628"
+    },
+    "date" : "2025-12-17T02:21:00Z",
+    "downloadId" : "40E3E934ED53BE5E49AE091C771B0C3E97491F07",
+    "episodeId" : 541,
+    "eventType" : "downloadFolderImported",
+    "id" : 562,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E08.MULTi.1080p.DSNP.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.30364374313888887",
+      "ageMinutes" : "18.218624785",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/486",
+      "guid" : "fixture-guid-487",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/486",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-17T02:01:42Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "2713929628",
+      "torrentInfoHash" : "40E3E934ED53BE5E49AE091C771B0C3E97491F07",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-17T02:19:55Z",
+    "downloadId" : "40E3E934ED53BE5E49AE091C771B0C3E97491F07",
+    "episodeId" : 541,
+    "eventType" : "grabbed",
+    "id" : 561,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E08.MULTi.1080p.WEB.EAC3.5.1.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E07.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-FIXTURE",
+      "fileId" : "107",
+      "importedPath" : "/data/media/Shogun.S01E07.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "6066534367"
+    },
+    "date" : "2025-12-10T02:26:00Z",
+    "downloadId" : "1D7262E07F946BE09279F887B514832A71A8DEE1",
+    "episodeId" : 540,
+    "eventType" : "downloadFolderImported",
+    "id" : 540,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E07.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.06555247069444445",
+      "ageMinutes" : "3.933148425",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/487",
+      "guid" : "fixture-guid-488",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/488",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-10T02:04:36Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "6066534367",
+      "torrentInfoHash" : "1D7262E07F946BE09279F887B514832A71A8DEE1",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-10T02:08:31Z",
+    "downloadId" : "1D7262E07F946BE09279F887B514832A71A8DEE1",
+    "episodeId" : 540,
+    "eventType" : "grabbed",
+    "id" : 539,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E07.MULTi.2160p.WEB.DV.HDR10Plus.EAC3.5.1.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E06.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SYNTH",
+      "fileId" : "96",
+      "importedPath" : "/data/media/Shogun.S01E06.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SYNTH",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "5803781440"
+    },
+    "date" : "2025-12-03T02:30:00Z",
+    "downloadId" : "A27B7FB2B0B7456FCD9986F24EE30CF4C8438EDB",
+    "episodeId" : 539,
+    "eventType" : "downloadFolderImported",
+    "id" : 528,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E06.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E05.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-DEMO",
+      "fileId" : "95",
+      "importedPath" : "/data/media/Shogun.S01E05.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-DEMO",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4482078457"
+    },
+    "date" : "2025-12-03T02:24:00Z",
+    "downloadId" : "C8089E3AEA7E131396E97DA1E4C51D11BFCA8ED6",
+    "episodeId" : 538,
+    "eventType" : "downloadFolderImported",
+    "id" : 527,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E05.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.07033557255555556",
+      "ageMinutes" : "4.220134473333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/488",
+      "guid" : "fixture-guid-489",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/488",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-03T02:08:54Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "5803781440",
+      "torrentInfoHash" : "A27B7FB2B0B7456FCD9986F24EE30CF4C8438EDB",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-03T02:13:07Z",
+    "downloadId" : "A27B7FB2B0B7456FCD9986F24EE30CF4C8438EDB",
+    "episodeId" : 539,
+    "eventType" : "grabbed",
+    "id" : 526,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E06.MULTi.2160p.WEB.DV.HDR10Plus.EAC3.5.1.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.1669725501388889",
+      "ageMinutes" : "10.018353076666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/489",
+      "guid" : "fixture-guid-490",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/489",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-03T02:03:04Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "4482078457",
+      "torrentInfoHash" : "C8089E3AEA7E131396E97DA1E4C51D11BFCA8ED6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-03T02:13:05Z",
+    "downloadId" : "C8089E3AEA7E131396E97DA1E4C51D11BFCA8ED6",
+    "episodeId" : 538,
+    "eventType" : "grabbed",
+    "id" : 525,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E05.MULTi.2160p.WEB.DV.HDR10Plus.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E04.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-DEMO",
+      "fileId" : "76",
+      "importedPath" : "/data/media/Shogun.S01E04.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4313642239"
+    },
+    "date" : "2025-11-29T12:42:00Z",
+    "downloadId" : "DD0E521105E264FFAB8E186EDC7C1D402C8AC1A6",
+    "episodeId" : 537,
+    "eventType" : "downloadFolderImported",
+    "id" : 496,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E04.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-SAMPLE",
+      "fileId" : "75",
+      "importedPath" : "/data/media/Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4842826253"
+    },
+    "date" : "2025-11-29T12:42:00Z",
+    "downloadId" : "E2770B75E965A0B29483666E1B00EA313BD1C8C7",
+    "episodeId" : 534,
+    "eventType" : "downloadFolderImported",
+    "id" : 495,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E01.MULTi.HDR.DV.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E03.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SYNTH",
+      "fileId" : "74",
+      "importedPath" : "/data/media/Shogun.S01E03.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4696624653"
+    },
+    "date" : "2025-11-29T12:41:00Z",
+    "downloadId" : "645D4EAF08346BDFB44951B3AE9329E6B6E151A5",
+    "episodeId" : 536,
+    "eventType" : "downloadFolderImported",
+    "id" : 494,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E03.MULTi.2160p.DSNP.WEB.DV.HDR10Plus.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "fileId" : "73",
+      "importedPath" : "/data/media/Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SingleEpisode",
+      "size" : "4066622990"
+    },
+    "date" : "2025-11-29T12:41:00Z",
+    "downloadId" : "084ACF3586B80F93FFD6D7529A63C6DF1A3064C2",
+    "episodeId" : 535,
+    "eventType" : "downloadFolderImported",
+    "id" : 493,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E02.MULTi.HDR.DV.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "3",
+      "ageHours" : "79.21854374136112",
+      "ageMinutes" : "4753.112624673333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/490",
+      "guid" : "fixture-guid-491",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/491",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-26T05:21:53Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "6091559484",
+      "torrentInfoHash" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:59Z",
+    "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+    "episodeId" : 537,
+    "eventType" : "grabbed",
+    "id" : 492,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E04.MULTi.2160p.WEB-DL.DV.EAC3.5.1.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "3",
+      "ageHours" : "79.22999715361111",
+      "ageMinutes" : "4753.799829255",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/492",
+      "guid" : "fixture-guid-492",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/492",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-26T05:21:00Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "6625673480",
+      "torrentInfoHash" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:47Z",
+    "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+    "episodeId" : 536,
+    "eventType" : "grabbed",
+    "id" : 491,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E03.MULTi.2160p.WEB-DL.DV.EAC3.5.1.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "3",
+      "ageHours" : "82.90331783336111",
+      "ageMinutes" : "4974.19907004",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/493",
+      "guid" : "fixture-guid-493",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/493",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-26T01:40:02Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "4313642239",
+      "torrentInfoHash" : "DD0E521105E264FFAB8E186EDC7C1D402C8AC1A6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:13Z",
+    "downloadId" : "DD0E521105E264FFAB8E186EDC7C1D402C8AC1A6",
+    "episodeId" : 537,
+    "eventType" : "grabbed",
+    "id" : 490,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E04.MULTi.2160p.WEB.DV.HDR10Plus.EAC3.5.1.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "3",
+      "ageHours" : "83.08745724716667",
+      "ageMinutes" : "4985.247434978333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/493",
+      "guid" : "fixture-guid-494",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/494",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-26T01:28:43Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "4696624653",
+      "torrentInfoHash" : "645D4EAF08346BDFB44951B3AE9329E6B6E151A5",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:57Z",
+    "downloadId" : "645D4EAF08346BDFB44951B3AE9329E6B6E151A5",
+    "episodeId" : 536,
+    "eventType" : "grabbed",
+    "id" : 481,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E03.MULTi.2160p.WEB.DV.HDR10Plus.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "10",
+      "ageHours" : "251.18440254283334",
+      "ageMinutes" : "15071.064152608333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/495",
+      "guid" : "fixture-guid-495",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/495",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-19T01:22:36Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "4066627597",
+      "torrentInfoHash" : "084ACF3586B80F93FFD6D7529A63C6DF1A3064C2",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:39Z",
+    "downloadId" : "084ACF3586B80F93FFD6D7529A63C6DF1A3064C2",
+    "episodeId" : 535,
+    "eventType" : "grabbed",
+    "id" : 480,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E02.MULTi.VFF.2160p.WEB.10bit.DV.HDR10.EAC3.5.1.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "10",
+      "ageHours" : "251.17632479355555",
+      "ageMinutes" : "15070.579487756666",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/495",
+      "guid" : "fixture-guid-496",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/495",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-19T01:22:53Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "4842830860",
+      "torrentInfoHash" : "E2770B75E965A0B29483666E1B00EA313BD1C8C7",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:27Z",
+    "downloadId" : "E2770B75E965A0B29483666E1B00EA313BD1C8C7",
+    "episodeId" : 534,
+    "eventType" : "grabbed",
+    "id" : 459,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 6,
+    "sourceTitle" : "Shogun.S01E01.MULTi.VFF.2160p.WEB.10bit.DV.HDR10.EAC3.5.1.H265-DEMO"
+  }
+]

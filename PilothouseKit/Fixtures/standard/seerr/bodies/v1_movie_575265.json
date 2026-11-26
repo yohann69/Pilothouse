@@ -1,0 +1,669 @@
+{
+  "adult" : false,
+  "backdropPath" : "/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+  "budget" : 400000000,
+  "collection" : {
+    "backdropPath" : "/mroWh717g0Ah2c0rrPGW6f3EWMM.jpg",
+    "id" : 87359,
+    "name" : "Mission: Impossible Collection",
+    "posterPath" : "/geEjCGfdmRAA1skBPwojcdvnZ8A.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Ethan Hunt",
+        "creditId" : "5c3d2b2a9251416b02acec9f",
+        "gender" : 2,
+        "id" : 500,
+        "name" : "Tom Cruise",
+        "order" : 0,
+        "profilePath" : "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
+      },
+      {
+        "castId" : 39,
+        "character" : "Grace",
+        "creditId" : "636ab473d4cc8e007e0299a4",
+        "gender" : 1,
+        "id" : 39459,
+        "name" : "Hayley Atwell",
+        "order" : 1,
+        "profilePath" : "/x57wXHexIjD2ywly9cRA4rov7cu.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Luther Stickell",
+        "creditId" : "62f5424d1d3143007a8fbb3c",
+        "gender" : 2,
+        "id" : 10182,
+        "name" : "Ving Rhames",
+        "order" : 2,
+        "profilePath" : "/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Benji Dunn",
+        "creditId" : "62f54236c3bffe0087767641",
+        "gender" : 2,
+        "id" : 11108,
+        "name" : "Simon Pegg",
+        "order" : 3,
+        "profilePath" : "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+      },
+      {
+        "castId" : 42,
+        "character" : "Gabriel",
+        "creditId" : "636ab4a2d363e50079b97539",
+        "gender" : 2,
+        "id" : 65344,
+        "name" : "Esai Morales",
+        "order" : 4,
+        "profilePath" : "/cNYciYzUzxraGlw0BPql1QePi5H.jpg"
+      },
+      {
+        "castId" : 40,
+        "character" : "Paris",
+        "creditId" : "636ab47d350398007ace0de2",
+        "gender" : 1,
+        "id" : 139820,
+        "name" : "Pom Klementieff",
+        "order" : 5,
+        "profilePath" : "/hfUKAI2kXTMMWjno0i4sLPJud5N.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Kittridge",
+        "creditId" : "62e85a14308131005d205189",
+        "gender" : 2,
+        "id" : 15319,
+        "name" : "Henry Czerny",
+        "order" : 6,
+        "profilePath" : "/zOWZzRmliKf9032IOOq0a3jXhVv.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Serling",
+        "creditId" : "62e2b904b234b900525660ff",
+        "gender" : 2,
+        "id" : 7497,
+        "name" : "Holt McCallany",
+        "order" : 7,
+        "profilePath" : "/b1FEXFQ8ZnvXhVrMqCv5mTJ8aW3.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Walters",
+        "creditId" : "62e81d671c09fb0060014400",
+        "gender" : 1,
+        "id" : 47627,
+        "name" : "Janet McTeer",
+        "order" : 8,
+        "profilePath" : "/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "General Sidney",
+        "creditId" : "62e81d571c635b0058c619c0",
+        "gender" : 2,
+        "id" : 17039,
+        "name" : "Nick Offerman",
+        "order" : 9,
+        "profilePath" : "/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+      },
+      {
+        "castId" : 54,
+        "character" : "Admiral Neely",
+        "creditId" : "640b600e18b751010bd2009b",
+        "gender" : 1,
+        "id" : 1278487,
+        "name" : "Hannah Waddingham",
+        "order" : 10,
+        "profilePath" : "/eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg"
+      },
+      {
+        "castId" : 61,
+        "character" : "Captain Bledsoe",
+        "creditId" : "6626c9c425882301319054b9",
+        "gender" : 2,
+        "id" : 2028037,
+        "name" : "Tramell Tillman",
+        "order" : 11,
+        "profilePath" : "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "663ba019399e50e9449abd36",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 9033,
+        "job" : "Producer",
+        "name" : "Christopher McQuarrie",
+        "profilePath" : "/xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg"
+      },
+      {
+        "creditId" : "663ba031cf6ba94a953f5a84",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 29608,
+        "job" : "Producer",
+        "name" : "Jake Myers",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "66458a6387eef200375cc55c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 9033,
+        "job" : "Writer",
+        "name" : "Christopher McQuarrie",
+        "profilePath" : "/xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg"
+      },
+      {
+        "creditId" : "66458a67cf73ef091f82ca4e",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 33312,
+        "job" : "Writer",
+        "name" : "Erik Jendresen",
+        "profilePath" : "/t22zGRpEKbRTaiKsJEsop4dqZ8t.jpg"
+      },
+      {
+        "creditId" : "5c3d2b05c3a36805733dbb50",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 9033,
+        "job" : "Director",
+        "name" : "Christopher McQuarrie",
+        "profilePath" : "/xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg"
+      },
+      {
+        "creditId" : "5c3d2b1b0e0a2655c48e53c4",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 500,
+        "job" : "Producer",
+        "name" : "Tom Cruise",
+        "profilePath" : "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
+      },
+      {
+        "creditId" : "6803ca5ae3fac2f90289a7e4",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1558985,
+        "job" : "Original Music Composer",
+        "name" : "Max Aruj",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6803ca6fe4753425efad7e8e",
+        "department" : "Sound",
+        "gender" : 0,
+        "id" : 3279842,
+        "job" : "Original Music Composer",
+        "name" : "Alfie Godfrey",
+        "profilePath" : null
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "MissionImpossible",
+    "imdbId" : "tt9603208",
+    "instagramId" : "missionimpossible",
+    "twitterId" : "MissionFilm"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.missionimpossible.com",
+  "id" : 575265,
+  "imdbId" : "tt9603208",
+  "keywords" : [
+    {
+      "id" : 2546,
+      "name" : "mask"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 269,
+      "name" : "diving"
+    },
+    {
+      "id" : 339,
+      "name" : "submarine"
+    },
+    {
+      "id" : 5265,
+      "name" : "espionage"
+    },
+    {
+      "id" : 470,
+      "name" : "spy"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-01T12:51:56.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8",
+        "estimatedCompletionTime" : null,
+        "externalId" : 21,
+        "mediaType" : "movie",
+        "size" : 24518275879,
+        "sizeLeft" : 24470041383,
+        "status" : "paused",
+        "title" : "Mission.Impossible.The.Final.Reckoning.2025.PROPER.MULTi.VF2.HDR.DV.2160p.WEB.H265-DEMO"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 21,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "575265",
+    "externalServiceSlug4k" : null,
+    "id" : 2,
+    "imdbId" : "tt9603208",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-01T12:51:56.000Z",
+    "mediaAddedAt" : "2025-11-01T12:51:56.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 56,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-01T12:51:56.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8",
+              "estimatedCompletionTime" : null,
+              "externalId" : 21,
+              "mediaType" : "movie",
+              "size" : 24518275879,
+              "sizeLeft" : 24470041383,
+              "status" : "paused",
+              "title" : "Mission.Impossible.The.Final.Reckoning.2025.PROPER.MULTi.VF2.HDR.DV.2160p.WEB.H265-DEMO"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 21,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "575265",
+          "externalServiceSlug4k" : null,
+          "id" : 2,
+          "imdbId" : "tt9603208",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-01T12:51:56.000Z",
+          "mediaAddedAt" : "2025-11-01T12:51:56.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/575265",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 575265,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-29T12:24:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-29T12:24:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/575265",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 575265,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-29T12:24:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Mission: Impossible - The Final Reckoning",
+  "overview" : "A action film released in 2025. Synthetic fixture entry.",
+  "popularity" : 20.7098,
+  "posterPath" : "/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 4,
+      "logoPath" : "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name" : "Paramount Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 82819,
+      "logoPath" : "/gXfFl9pRPaoaq14jybEn1pHeldr.png",
+      "name" : "Skydance Media",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 21777,
+      "logoPath" : null,
+      "name" : "TC Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "H0pe-7mB3gQ",
+      "name" : "Clip - Ethan Hunt Reunites with Grace",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=H0pe-7mB3gQ"
+    },
+    {
+      "key" : "Wd3fzHu1UlY",
+      "name" : "One Week Countdown",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=Wd3fzHu1UlY"
+    },
+    {
+      "key" : "K5PP7igejMU",
+      "name" : "Parachute",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=K5PP7igejMU"
+    }
+  ],
+  "releaseDate" : "2025-05-17",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2025-05-18T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-05-23T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-08-19T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Paramount+",
+            "release_date" : "2025-12-04T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / DVD",
+            "release_date" : "2025-10-14T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "MGM+",
+            "release_date" : "2026-02-07T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 598767057,
+  "runtime" : 170,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Inuktitut",
+      "iso_639_1" : "iu",
+      "name" : ""
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Mission: Impossible - The Final Reckoning",
+  "video" : false,
+  "voteAverage" : 7.166,
+  "voteCount" : 3357,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 19,
+          "id" : 583,
+          "logoPath" : "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "name" : "MGM+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 55,
+          "id" : 34,
+          "logoPath" : "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "name" : "MGM Plus"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/575265-mission-impossible-the-final-reckoning/watch?locale=US"
+    }
+  ]
+}

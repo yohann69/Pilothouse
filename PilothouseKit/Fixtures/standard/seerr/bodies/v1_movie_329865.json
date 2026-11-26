@@ -1,0 +1,616 @@
+{
+  "adult" : false,
+  "backdropPath" : "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+  "budget" : 47000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Louise Banks",
+        "creditId" : "55219ec8c3a3684dc900362d",
+        "gender" : 1,
+        "id" : 9273,
+        "name" : "Amy Adams",
+        "order" : 0,
+        "profilePath" : "/gn0K6c6d1L6qQrRc86iL8uyIqiF.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Ian Donnelly",
+        "creditId" : "55219ecfc3a36828d1001f01",
+        "gender" : 2,
+        "id" : 17604,
+        "name" : "Jeremy Renner",
+        "order" : 1,
+        "profilePath" : "/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Colonel Weber",
+        "creditId" : "55219ed692514171cb0018c7",
+        "gender" : 2,
+        "id" : 2178,
+        "name" : "Forest Whitaker",
+        "order" : 2,
+        "profilePath" : "/4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Agent Halpern",
+        "creditId" : "57591108925141090600187d",
+        "gender" : 2,
+        "id" : 72873,
+        "name" : "Michael Stuhlbarg",
+        "order" : 3,
+        "profilePath" : "/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Captain Marks",
+        "creditId" : "577ddc3f9251415d9e004fdd",
+        "gender" : 2,
+        "id" : 225411,
+        "name" : "Mark O'Brien",
+        "order" : 4,
+        "profilePath" : "/8ckgltvlife4BBJcBpHEQWXfQ9p.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "General Shang",
+        "creditId" : "577ddc31c3a36817f80050cd",
+        "gender" : 2,
+        "id" : 21629,
+        "name" : "Tzi Ma",
+        "order" : 5,
+        "profilePath" : "/x4fz0LCIiBNGdil3nBYO22W7QJ0.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "8-Year-Old Hannah",
+        "creditId" : "577ddced9251415d91004f6d",
+        "gender" : 1,
+        "id" : 1646444,
+        "name" : "Abigail Pniowsky",
+        "order" : 6,
+        "profilePath" : "/eFjFSNghr04PT6eBHzqLCvCUiXm.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "12-Year-Old Hannah",
+        "creditId" : "577ddd0dc3a36817fb004bb7",
+        "gender" : 1,
+        "id" : 1522166,
+        "name" : "Julia Scarlett Dan",
+        "order" : 7,
+        "profilePath" : "/5keIOToJhdil2uaTOXq5JX4e3OR.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "6-Year-Old Hannah",
+        "creditId" : "577dde519251415d98004cc7",
+        "gender" : 1,
+        "id" : 1646448,
+        "name" : "Jadyn Malone",
+        "order" : 8,
+        "profilePath" : "/pVcseEB0gNjmkGRbvmnV8XAsPae.jpg"
+      },
+      {
+        "castId" : 244,
+        "character" : "Dr. Kettler",
+        "creditId" : "5898a7229251417a8e00ba4f",
+        "gender" : 2,
+        "id" : 135993,
+        "name" : "Frank Schorpion",
+        "order" : 9,
+        "profilePath" : "/aYHpKplVgIeuN8VoJq5R1Im9QKi.jpg"
+      },
+      {
+        "castId" : 245,
+        "character" : "Private Lasky",
+        "creditId" : "5898a90bc3a368770900acfd",
+        "gender" : 2,
+        "id" : 1752147,
+        "name" : "Lucas Chartier-Dessert",
+        "order" : 10,
+        "profilePath" : "/fi3OjPClyiHFom5dmtWVEaByvRY.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Private Combs",
+        "creditId" : "577ddeb4c3a36817f400501a",
+        "gender" : 2,
+        "id" : 1646452,
+        "name" : "Christian Jadah",
+        "order" : 11,
+        "profilePath" : "/mIyyQ8maFwGv4s4can7c0mwN9UX.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "55219ea292514170960018df",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Director",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "577de160c3a36817e6005186",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 17825,
+        "job" : "Producer",
+        "name" : "Shawn Levy",
+        "profilePath" : "/x7dJcZeemLlgRB2eHlBG60WFc2Q.jpg"
+      },
+      {
+        "creditId" : "577de1719251415d8f004d4c",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 57175,
+        "job" : "Producer",
+        "name" : "Karen Lunder",
+        "profilePath" : "/nJjlibss3hVYOk3CB73vvh1IicO.jpg"
+      },
+      {
+        "creditId" : "577de0bec3a36817ea00569b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 115033,
+        "job" : "Screenplay",
+        "name" : "Eric Heisserer",
+        "profilePath" : "/pFG6KLu3yNiiz2sHVKjdSMaPso5.jpg"
+      },
+      {
+        "creditId" : "577de157c3a36817f80052f6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1188380,
+        "job" : "Producer",
+        "name" : "Dan Levine",
+        "profilePath" : "/cc7huBGVPJa7vPF764id5DjorGS.jpg"
+      },
+      {
+        "creditId" : "577de1699251415da4004ee8",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 39454,
+        "job" : "Producer",
+        "name" : "David Linde",
+        "profilePath" : "/rJDQIKdEbkshFOIHELgIzabfc8f.jpg"
+      },
+      {
+        "creditId" : "577de19ec3a36817f100543f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 554,
+        "job" : "Producer",
+        "name" : "Aaron Ryder",
+        "profilePath" : "/2ReBSLRRFjud0Qp3BfnvLheddBj.jpg"
+      },
+      {
+        "creditId" : "57c43180c3a3683e5a0014fa",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 117992,
+        "job" : "Original Music Composer",
+        "name" : "Jóhann Jóhannsson",
+        "profilePath" : "/6TWdYn3opC6l5FBGACpTVbJn3yC.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "ArrivalMovie",
+    "imdbId" : "tt2543164",
+    "instagramId" : "arrivalmovie",
+    "twitterId" : "arrivalmovie"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "http://www.arrivalmovie.com/",
+  "id" : 329865,
+  "imdbId" : "tt2543164",
+  "keywords" : [
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 1603,
+      "name" : "extraterrestrial technology"
+    },
+    {
+      "id" : 6203,
+      "name" : "loss"
+    },
+    {
+      "id" : 3667,
+      "name" : "time"
+    },
+    {
+      "id" : 9951,
+      "name" : "alien"
+    },
+    {
+      "id" : 5996,
+      "name" : "language"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T12:06:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 26,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "329865",
+    "externalServiceSlug4k" : null,
+    "id" : 22,
+    "imdbId" : "tt2543164",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T12:06:02.000Z",
+    "mediaAddedAt" : "2025-11-29T12:06:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:06:02.000Z",
+        "id" : 41,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T12:06:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 26,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "329865",
+          "externalServiceSlug4k" : null,
+          "id" : 22,
+          "imdbId" : "tt2543164",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T12:06:02.000Z",
+          "mediaAddedAt" : "2025-11-29T12:06:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/329865",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 329865,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-30T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-30T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/329865",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 329865,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-30T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Arrival",
+  "overview" : "A drama film released in 2016. Synthetic fixture entry.",
+  "popularity" : 21.843,
+  "posterPath" : "/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7493,
+      "logoPath" : "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "name" : "FilmNation Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 32300,
+      "logoPath" : null,
+      "name" : "Lava Bear Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2575,
+      "logoPath" : "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
+      "name" : "21 Laps Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "dyFa0tOwA1k",
+      "name" : "The First Five Minutes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=dyFa0tOwA1k"
+    },
+    {
+      "key" : "m8-H5j538oM",
+      "name" : "Dr. Banks Decodes Heptapod Language - Full Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=m8-H5j538oM"
+    },
+    {
+      "key" : "12BIfTgmSm4",
+      "name" : "First Contact with Aliens - Full Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=12BIfTgmSm4"
+    }
+  ],
+  "releaseDate" : "2016-11-10",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2016-09-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Fantastic Fest",
+            "release_date" : "2016-09-22T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Philadelphia International Film Festival",
+            "release_date" : "2016-10-28T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Chicago International Film Festival",
+            "release_date" : "2016-10-27T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2016-11-11T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2017-02-14T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 203388186,
+  "runtime" : 116,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Chinese",
+      "iso_639_1" : "zh",
+      "name" : "汉语"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Arrival",
+  "video" : false,
+  "voteAverage" : 7.638,
+  "voteCount" : 20242,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/329865-arrival/watch?locale=US"
+    }
+  ]
+}

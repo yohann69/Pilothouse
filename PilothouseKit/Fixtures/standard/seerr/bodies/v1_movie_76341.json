@@ -1,0 +1,579 @@
+{
+  "adult" : false,
+  "backdropPath" : "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+  "budget" : 150000000,
+  "collection" : {
+    "backdropPath" : "/zI0q2ENcQOLECbe0gAEGlncVh2j.jpg",
+    "id" : 8945,
+    "name" : "Mad Max Collection",
+    "posterPath" : "/tRxkZboyyXnFgCthoViWBwISZ0r.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Max Rockatansky",
+        "creditId" : "52fe4933c3a368484e11f773",
+        "gender" : 2,
+        "id" : 2524,
+        "name" : "Tom Hardy",
+        "order" : 0,
+        "profilePath" : "/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Imperator Furiosa",
+        "creditId" : "560e8a2bc3a368681f00b80c",
+        "gender" : 1,
+        "id" : 6885,
+        "name" : "Charlize Theron",
+        "order" : 1,
+        "profilePath" : "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Nux",
+        "creditId" : "52fe4933c3a368484e11f77b",
+        "gender" : 2,
+        "id" : 3292,
+        "name" : "Nicholas Hoult",
+        "order" : 2,
+        "profilePath" : "/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Immortan Joe",
+        "creditId" : "55549e64c3a3682086002b85",
+        "gender" : 2,
+        "id" : 26060,
+        "name" : "Hugh Keays-Byrne",
+        "order" : 3,
+        "profilePath" : "/7XSPjKNwmyEPMnmoVSQ42ykMz6M.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Slit",
+        "creditId" : "55549e84c3a36820800028e6",
+        "gender" : 2,
+        "id" : 1056053,
+        "name" : "Josh Helman",
+        "order" : 4,
+        "profilePath" : "/1thwLjrgvFv7ifjyVtTKQh23OCh.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Rictus Erectus",
+        "creditId" : "53d450f70e0a26283e002f36",
+        "gender" : 2,
+        "id" : 24898,
+        "name" : "Nathan Jones",
+        "order" : 5,
+        "profilePath" : "/hlu4qYy9JGPxGn0wT8Ea6mTWR8R.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Toast the Knowing",
+        "creditId" : "52fe4933c3a368484e11f787",
+        "gender" : 1,
+        "id" : 37153,
+        "name" : "Zoë Kravitz",
+        "order" : 6,
+        "profilePath" : "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "The Splendid Angharad",
+        "creditId" : "53d450c50e0a262841002dc1",
+        "gender" : 1,
+        "id" : 236048,
+        "name" : "Rosie Huntington-Whiteley",
+        "order" : 7,
+        "profilePath" : "/8CutB9jkotpcGfTy7qpD5rQHLwt.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Capable",
+        "creditId" : "53d450e00e0a26284d002ba5",
+        "gender" : 1,
+        "id" : 98522,
+        "name" : "Riley Keough",
+        "order" : 8,
+        "profilePath" : "/du1FYr5dTQL6gCMX6ISnQBOxz2F.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "The Dag",
+        "creditId" : "52fe4933c3a368484e11f791",
+        "gender" : 1,
+        "id" : 1036288,
+        "name" : "Abbey Lee",
+        "order" : 9,
+        "profilePath" : "/y4ZIuFjtglTjSLxhGTkzsCPFMQZ.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Cheedo the Fragile",
+        "creditId" : "55549eea9251416dd9002829",
+        "gender" : 1,
+        "id" : 1278500,
+        "name" : "Courtney Eaton",
+        "order" : 10,
+        "profilePath" : "/ArHBmmb1zF5AoXLUWcsoO3bxVfs.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "The People Eater",
+        "creditId" : "556531f4925141354300095f",
+        "gender" : 2,
+        "id" : 102603,
+        "name" : "John Howard",
+        "order" : 11,
+        "profilePath" : "/2XwZDmoeoSiLKDjmmXxQK4m5kHM.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4933c3a368484e11f76f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Director",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "52fe4933c3a368484e11f78d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 11651,
+        "job" : "Producer",
+        "name" : "Doug Mitchell",
+        "profilePath" : "/cb6TTZ76XNB7ay7MQfW3HMCYmwh.jpg"
+      },
+      {
+        "creditId" : "53d451210e0a262841002dd1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1027146,
+        "job" : "Writer",
+        "name" : "Nico Lathouris",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "53d451680e0a26283b002dbb",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Writer",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "555923f09251411177000389",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1468313,
+        "job" : "Writer",
+        "name" : "Brendan McCarthy",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "561236d99251416b56000748",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Producer",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "561236fb925141061500782c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1518756,
+        "job" : "Producer",
+        "name" : "P.J. Voeten",
+        "profilePath" : "/s4ogojiDYhloEWT8Aizu2hkxwXZ.jpg"
+      },
+      {
+        "creditId" : "66102a2c3f8ede017ce3d7d9",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 56827,
+        "job" : "Original Music Composer",
+        "name" : "Tom Holkenborg",
+        "profilePath" : "/oRxT9sySUewNqcfmLT8OC9ffytx.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "MadMaxMovie",
+    "imdbId" : "tt1392190",
+    "instagramId" : "madmaxmovie",
+    "twitterId" : "madmaxmovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/mad-max-fury-road",
+  "id" : 76341,
+  "imdbId" : "tt1392190",
+  "keywords" : [
+    {
+      "id" : 10084,
+      "name" : "rescue"
+    },
+    {
+      "id" : 5657,
+      "name" : "australia"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 1965,
+      "name" : "sandstorm"
+    },
+    {
+      "id" : 4458,
+      "name" : "post-apocalyptic future"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-06T12:51:42.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 36,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "76341",
+    "externalServiceSlug4k" : null,
+    "id" : 36,
+    "imdbId" : "tt1392190",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-06T12:51:42.000Z",
+    "mediaAddedAt" : "2025-12-06T12:51:42.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-06T12:51:42.000Z",
+        "id" : 68,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-06T12:51:42.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 36,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "76341",
+          "externalServiceSlug4k" : null,
+          "id" : 36,
+          "imdbId" : "tt1392190",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-06T12:51:42.000Z",
+          "mediaAddedAt" : "2025-12-06T12:51:42.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/76341",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 76341,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-07T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 1,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-12-07T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/76341",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 76341,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-07T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Mad Max: Fury Road",
+  "overview" : "A action film released in 2015. Synthetic fixture entry.",
+  "popularity" : 23.1165,
+  "posterPath" : "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 79,
+      "logoPath" : "/at4uYdwAAgNRKhZuuFX8ShKSybw.png",
+      "name" : "Village Roadshow Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 28382,
+      "logoPath" : "/eaQ9IuuaSNBeSdocdtGLvhXAHfg.png",
+      "name" : "Kennedy Miller Mitchell",
+      "originCountry" : "AU"
+    },
+    {
+      "id" : 306367,
+      "logoPath" : null,
+      "name" : "RatPac-Dune Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "AU",
+      "name" : "Australia"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ga8Sb9UnK4w",
+      "name" : "Black & Chrome Edition - Behind the Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=ga8Sb9UnK4w"
+    },
+    {
+      "key" : "hsFc76R7W6E",
+      "name" : "Maximum Fury: Filming Fury Road",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=hsFc76R7W6E"
+    },
+    {
+      "key" : "-FzcO3utFY0",
+      "name" : "Fury on Four Wheels",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=-FzcO3utFY0"
+    }
+  ],
+  "releaseDate" : "2015-05-13",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "2015-05-07T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "SpectreFest (Black & Chrome Edition)",
+            "release_date" : "2016-11-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IFC Center, New York City",
+            "release_date" : "2021-06-23T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2015-05-15T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2015-09-01T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 378858340,
+  "runtime" : 121,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Mad Max: Fury Road",
+  "video" : false,
+  "voteAverage" : 7.642,
+  "voteCount" : 25004,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/76341-mad-max-fury-road/watch?locale=US"
+    }
+  ]
+}

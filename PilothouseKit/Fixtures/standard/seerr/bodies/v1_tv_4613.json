@@ -1,0 +1,630 @@
+{
+  "backdropPath" : "/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "U"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "10"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "12AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "M"
+      }
+    ]
+  },
+  "createdBy" : [
+
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Denver (Bull) Randleman",
+        "creditId" : "5257765b760ee36aaa522617",
+        "gender" : 2,
+        "id" : 52415,
+        "name" : "Michael Cudlitz",
+        "order" : 0,
+        "profilePath" : "/1snLOta9L2DAhmOTvNIn7OSxzQC.jpg"
+      },
+      {
+        "character" : "George Luz",
+        "creditId" : "5257765b760ee36aaa522701",
+        "gender" : 2,
+        "id" : 123532,
+        "name" : "Rick Gomez",
+        "order" : 1,
+        "profilePath" : "/gmVYPHJgmRVIzhaVYMns4kgBVqm.jpg"
+      },
+      {
+        "character" : "Donald G. Malarkey",
+        "creditId" : "5257765a760ee36aaa5225d7",
+        "gender" : 2,
+        "id" : 35091,
+        "name" : "Scott Grimes",
+        "order" : 2,
+        "profilePath" : "/k5OCDhwZoFuNtN0o4EDkpBXQsFp.jpg"
+      },
+      {
+        "character" : "Richard D. Winters",
+        "creditId" : "5257765a760ee36aaa522583",
+        "gender" : 2,
+        "id" : 20186,
+        "name" : "Damian Lewis",
+        "order" : 3,
+        "profilePath" : "/puOXtVatFnAxoOmsFO8z7KTfyJW.jpg"
+      },
+      {
+        "character" : "Lewis Nixon",
+        "creditId" : "5257765a760ee36aaa522597",
+        "gender" : 2,
+        "id" : 17402,
+        "name" : "Ron Livingston",
+        "order" : 4,
+        "profilePath" : "/pr5CjWnkaf5WKTIYh8wtNufjmyb.jpg"
+      },
+      {
+        "character" : "Frank J. Perconte",
+        "creditId" : "5257765b760ee36aaa522695",
+        "gender" : 2,
+        "id" : 65395,
+        "name" : "James Madio",
+        "order" : 5,
+        "profilePath" : "/v17uyHhMLooVWKjMRS4NoGeTPyB.jpg"
+      },
+      {
+        "character" : "Lynn D. (Buck) Compton",
+        "creditId" : "68b737b3f3cce1a82415884b",
+        "gender" : 2,
+        "id" : 2203,
+        "name" : "Neal McDonough",
+        "order" : 6,
+        "profilePath" : "/3mI3i1CpjATSCta1Tb2qsyl1KCh.jpg"
+      },
+      {
+        "character" : "C. Carwood Lipton",
+        "creditId" : "5257765b760ee36aaa5226ad",
+        "gender" : 2,
+        "id" : 2680,
+        "name" : "Donnie Wahlberg",
+        "order" : 7,
+        "profilePath" : "/8OQTlgl7eGAFlKTF2o8rZZT0MoF.jpg"
+      },
+      {
+        "character" : "Joe Toye",
+        "creditId" : "6aedb767492f35ed209f7374",
+        "gender" : 2,
+        "id" : 55861,
+        "name" : "Kirk Acevedo",
+        "order" : 274,
+        "profilePath" : "/jFUHECwo7L3KOZ0HxCQytl90qed.jpg"
+      },
+      {
+        "character" : "William (Wild Bill) Guarnere",
+        "creditId" : "6aedb7d5492f35ed209f738b",
+        "gender" : 2,
+        "id" : 9275,
+        "name" : "Frank John Hughes",
+        "order" : 276,
+        "profilePath" : "/cPlPRD36uPNYMlPeoHjvmOc60iX.jpg"
+      },
+      {
+        "character" : "Ronald Speirs",
+        "creditId" : "6aedb814e2d0c46003a6a5f7",
+        "gender" : 2,
+        "id" : 33286,
+        "name" : "Matthew Settle",
+        "order" : 277,
+        "profilePath" : "/69D3JqJslcqJ1lqwcet2zGRAr7n.jpg"
+      },
+      {
+        "character" : "Harry F. Welsh",
+        "creditId" : "6821037ed29db99e9b7e7ad0",
+        "gender" : 2,
+        "id" : 83137,
+        "name" : "Rick Warden",
+        "order" : 280,
+        "profilePath" : "/gzsff1Ke6Epd1Av6nKJTtYxKwGM.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "68b717b58d2000d3573ce3cf",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 7714,
+        "job" : "Original Music Composer",
+        "name" : "Michael Kamen",
+        "profilePath" : "/18ArWChN8AczTKlCnRBJrRwMhkN.jpg"
+      },
+      {
+        "creditId" : "5257765d760ee36aaa5228da",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 70609,
+        "job" : "Producer",
+        "name" : "Mary Richards",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "bandofbrothers",
+    "freebaseId" : "/en/band_of_brothers",
+    "freebaseMid" : "/m/015g28",
+    "imdbId" : "tt0185906",
+    "instagramId" : null,
+    "tvdbId" : 74205,
+    "tvrageId" : 2708,
+    "twitterId" : null
+  },
+  "firstAirDate" : "2001-09-09",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10768,
+      "name" : "War & Politics"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/content/band-of-brothers",
+  "id" : 4613,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1956,
+      "name" : "world war ii"
+    },
+    {
+      "id" : 4595,
+      "name" : "us army"
+    },
+    {
+      "id" : 7113,
+      "name" : "paratroops"
+    },
+    {
+      "id" : 11162,
+      "name" : "miniseries"
+    },
+    {
+      "id" : 15126,
+      "name" : "historical"
+    }
+  ],
+  "languages" : [
+    "de",
+    "fr",
+    "lt",
+    "nl",
+    "en"
+  ],
+  "lastAirDate" : "2001-11-04",
+  "lastEpisodeToAir" : {
+    "airDate" : "2001-11-04",
+    "episodeNumber" : 10,
+    "id" : 334396,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "110",
+    "seasonNumber" : 1,
+    "showId" : 4613,
+    "stillPath" : "/oH2IJv5XolBjNy1PhOVXM1RlLl7.jpg",
+    "voteAverage" : 8.7,
+    "voteCount" : 106
+  },
+  "name" : "Band of Brothers",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 10,
+  "numberOfSeasons" : 1,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Band of Brothers",
+  "overview" : "A drama series that premiered in 2001 on HBO. Synthetic fixture entry.",
+  "popularity" : 36.1757,
+  "posterPath" : "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7,
+      "logoPath" : "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name" : "DreamWorks Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 4171,
+      "logoPath" : "/cdwjRVcXP9zws9gkiim0KkBNs9N.png",
+      "name" : "Playtone",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "KKRBAFlN5ww",
+      "name" : "Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=KKRBAFlN5ww"
+    },
+    {
+      "key" : "aH06LWZs-Ys",
+      "name" : "Official HBO UK Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=aH06LWZs-Ys"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2001-06-05",
+      "episodeCount" : 6,
+      "id" : 14071,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/h3QMxv1JYozrFQCbPNxnP7x7F6b.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2001-09-09",
+      "episodeCount" : 10,
+      "id" : 14070,
+      "name" : "Miniseries",
+      "overview" : "",
+      "posterPath" : "/1dTx3cRcSpaOCe0mXOVEBjz25z3.jpg",
+      "seasonNumber" : 1
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "englishName" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "englishName" : "Lithuanian",
+      "iso_639_1" : "lt",
+      "name" : "Lietuvių"
+    },
+    {
+      "englishName" : "Dutch; Flemish",
+      "iso_639_1" : "nl",
+      "name" : "Nederlands"
+    },
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Miniseries",
+  "voteAverage" : 8.615,
+  "voteCount" : 4501,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/4613-band-of-brothers/watch?locale=US"
+    }
+  ]
+}

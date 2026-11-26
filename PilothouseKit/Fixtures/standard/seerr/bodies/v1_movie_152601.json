@@ -1,0 +1,551 @@
+{
+  "adult" : false,
+  "backdropPath" : "/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+  "budget" : 23000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 5,
+        "character" : "Theodore",
+        "creditId" : "52fe4b259251416c910d1639",
+        "gender" : 2,
+        "id" : 73421,
+        "name" : "Joaquin Phoenix",
+        "order" : 0,
+        "profilePath" : "/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Samantha (voice)",
+        "creditId" : "52fe4b259251416c910d164f",
+        "gender" : 1,
+        "id" : 1245,
+        "name" : "Scarlett Johansson",
+        "order" : 1,
+        "profilePath" : "/TiJIJGNWk0r1Y4bYuB50clneUd.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Letter Writer #1",
+        "creditId" : "55f52fa19251416a7600093c",
+        "gender" : 1,
+        "id" : 549831,
+        "name" : "Lynn Adrianna",
+        "order" : 2,
+        "profilePath" : "/bcdoLlSCP5qfTGDSpnyvDPO7sQL.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Letter Writer #2",
+        "creditId" : "55f52fa19251415cf8000a4a",
+        "gender" : 1,
+        "id" : 154798,
+        "name" : "Lisa Renee Pitts",
+        "order" : 3,
+        "profilePath" : "/9b0yReVIaTkZpYetW4XIQyYfnl6.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Letter Writer #3",
+        "creditId" : "55f52fa29251415ca0000b0f",
+        "gender" : 2,
+        "id" : 1509453,
+        "name" : "Gabe Gomez",
+        "order" : 4,
+        "profilePath" : null
+      },
+      {
+        "castId" : 11,
+        "character" : "Paul",
+        "creditId" : "52fe4b259251416c910d1653",
+        "gender" : 2,
+        "id" : 73457,
+        "name" : "Chris Pratt",
+        "order" : 5,
+        "profilePath" : "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Text Voice (voice)",
+        "creditId" : "55f52fa2c3a3686cfd00534e",
+        "gender" : 2,
+        "id" : 1509454,
+        "name" : "Artt Butler",
+        "order" : 6,
+        "profilePath" : "/t2uZ5Nno4TcWdBCjM2AIfN3W7tu.jpg"
+      },
+      {
+        "castId" : 33,
+        "character" : "Sexy Pregnant TV Star",
+        "creditId" : "55f52fa2c3a36871ec00534f",
+        "gender" : 0,
+        "id" : 1509455,
+        "name" : "May Lindstrom",
+        "order" : 7,
+        "profilePath" : "/cVulvqw88fDwYTmt02MIiWwWtuH.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Catherine",
+        "creditId" : "52fe4b259251416c910d1635",
+        "gender" : 1,
+        "id" : 108916,
+        "name" : "Rooney Mara",
+        "order" : 8,
+        "profilePath" : "/zT6UyHFHEQ9RcKykplWCycKBnoS.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Chat Room Friend #2 (voice)",
+        "creditId" : "52fe4b269251416c910d1671",
+        "gender" : 2,
+        "id" : 19278,
+        "name" : "Bill Hader",
+        "order" : 9,
+        "profilePath" : "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "SexyKitten (voice)",
+        "creditId" : "52fe4b269251416c910d1675",
+        "gender" : 1,
+        "id" : 41091,
+        "name" : "Kristen Wiig",
+        "order" : 10,
+        "profilePath" : "/gEKYhc3HvNxWhxneVfeePu0rTm.jpg"
+      },
+      {
+        "castId" : 127,
+        "character" : "OS1 Commercial Lead",
+        "creditId" : "64c646b7cadb6b00ac660c50",
+        "gender" : 2,
+        "id" : 1179997,
+        "name" : "Brian D. Johnson",
+        "order" : 11,
+        "profilePath" : "/vOeNOPifCtrXHTWVDvL7yWBG8SP.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4b259251416c910d1629",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 5953,
+        "job" : "Director",
+        "name" : "Spike Jonze",
+        "profilePath" : "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg"
+      },
+      {
+        "creditId" : "52fe4b259251416c910d163f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5953,
+        "job" : "Writer",
+        "name" : "Spike Jonze",
+        "profilePath" : "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg"
+      },
+      {
+        "creditId" : "52fe4b259251416c910d1645",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1027025,
+        "job" : "Producer",
+        "name" : "Megan Ellison",
+        "profilePath" : "/sZwZJ6Ma9cO5K2VtpOofinbhwtE.jpg"
+      },
+      {
+        "creditId" : "52fe4b269251416c910d167b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5953,
+        "job" : "Producer",
+        "name" : "Spike Jonze",
+        "profilePath" : "/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg"
+      },
+      {
+        "creditId" : "52fe4b259251416c910d1659",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 6955,
+        "job" : "Producer",
+        "name" : "Vincent Landay",
+        "profilePath" : "/A4V2flnz8E8Uvuk9XM77PrR8mGE.jpg"
+      },
+      {
+        "creditId" : "6688b61637208713aa88fede",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1091340,
+        "job" : "Original Music Composer",
+        "name" : "Richard Reed Parry",
+        "profilePath" : "/uNcqYtbppmvxL3iOzhG63g6Owkj.jpg"
+      },
+      {
+        "creditId" : "6688b66968ac647a80fdd123",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1091342,
+        "job" : "Original Music Composer",
+        "name" : "Jeremy Gara",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6688b65a67e1b52c3c1d0232",
+        "department" : "Sound",
+        "gender" : 0,
+        "id" : 1091344,
+        "job" : "Original Music Composer",
+        "name" : "Tim Kingsbury",
+        "profilePath" : null
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "herthemovie",
+    "imdbId" : "tt1798709",
+    "instagramId" : null,
+    "twitterId" : "herthemovie"
+  },
+  "genres" : [
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/her",
+  "id" : 152601,
+  "imdbId" : "tt1798709",
+  "keywords" : [
+    {
+      "id" : 2964,
+      "name" : "future"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 6104,
+      "name" : "computer"
+    },
+    {
+      "id" : 8201,
+      "name" : "satire"
+    },
+    {
+      "id" : 9673,
+      "name" : "love"
+    },
+    {
+      "id" : 9957,
+      "name" : "loneliness"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-07T22:01:08.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 40,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "152601",
+    "externalServiceSlug4k" : null,
+    "id" : 41,
+    "imdbId" : "tt1798709",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-07T22:01:08.000Z",
+    "mediaAddedAt" : "2025-12-07T22:01:08.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-07T22:01:08.000Z",
+        "id" : 73,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-07T22:01:08.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 40,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "152601",
+          "externalServiceSlug4k" : null,
+          "id" : 41,
+          "imdbId" : "tt1798709",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-07T22:01:08.000Z",
+          "mediaAddedAt" : "2025-12-07T22:01:08.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/152601",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 152601,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-08T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 1,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-12-08T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/152601",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 152601,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-08T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Her",
+  "overview" : "A romance film released in 2013. Synthetic fixture entry.",
+  "popularity" : 15.3447,
+  "posterPath" : "/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 13184,
+      "logoPath" : "/pfUB1a62jSMIqp4Xmaq6z2cgW0B.png",
+      "name" : "Annapurna Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "5fJV-nyAxrA",
+      "name" : "Happy 10 Years to HER",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=5fJV-nyAxrA"
+    },
+    {
+      "key" : "OPLcKRMAwiA",
+      "name" : "Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=OPLcKRMAwiA"
+    },
+    {
+      "key" : "J5R_fmB9_uk",
+      "name" : "Her | \"What Do You Love About Samantha?\" Clip | Warner Bros. Entertainment",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=J5R_fmB9_uk"
+    }
+  ],
+  "releaseDate" : "2013-12-18",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "2013-10-12T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2013-12-18T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-01-10T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-05-13T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-05-13T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 47351251,
+  "runtime" : 126,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Her",
+  "video" : false,
+  "voteAverage" : 7.832,
+  "voteCount" : 15880,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/152601-her/watch?locale=US"
+    }
+  ]
+}

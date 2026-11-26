@@ -1,0 +1,598 @@
+{
+  "adult" : false,
+  "backdropPath" : "/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+  "budget" : 25000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Daniel Plainview",
+        "creditId" : "52fe447bc3a36847f8098a27",
+        "gender" : 2,
+        "id" : 11856,
+        "name" : "Daniel Day-Lewis",
+        "order" : 0,
+        "profilePath" : "/3kNA9VcmymoEwT0btQ4bvMYxzcP.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Paul Sunday / Eli Sunday",
+        "creditId" : "52fe447bc3a36847f8098a61",
+        "gender" : 2,
+        "id" : 17142,
+        "name" : "Paul Dano",
+        "order" : 1,
+        "profilePath" : "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Henry",
+        "creditId" : "52fe447bc3a36847f8098a65",
+        "gender" : 2,
+        "id" : 18916,
+        "name" : "Kevin J. O'Connor",
+        "order" : 2,
+        "profilePath" : "/9ZO0QYkxjhThd8IVqSJw7gHyQ68.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Fletcher Hamilton",
+        "creditId" : "52fe447bc3a36847f8098a69",
+        "gender" : 2,
+        "id" : 8785,
+        "name" : "Ciarán Hinds",
+        "order" : 3,
+        "profilePath" : "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Mary Sunday (young)",
+        "creditId" : "52fe447bc3a36847f8098a85",
+        "gender" : 1,
+        "id" : 53670,
+        "name" : "Sydney McCallister",
+        "order" : 4,
+        "profilePath" : null
+      },
+      {
+        "castId" : 15,
+        "character" : "H.W. Plainview",
+        "creditId" : "52fe447bc3a36847f8098a6d",
+        "gender" : 2,
+        "id" : 52564,
+        "name" : "Dillon Freasier",
+        "order" : 5,
+        "profilePath" : "/pTm23xcMB2oLu6Mc5LNXkrXVdla.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Elizabeth",
+        "creditId" : "52fe447bc3a36847f8098a71",
+        "gender" : 0,
+        "id" : 52565,
+        "name" : "Hope Elizabeth Reeves",
+        "order" : 6,
+        "profilePath" : "/bejWpYL6CZpahu1ZsPeu1gr60yE.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Mary Sunday",
+        "creditId" : "52fe447bc3a36847f8098a75",
+        "gender" : 1,
+        "id" : 52566,
+        "name" : "Colleen Foy",
+        "order" : 7,
+        "profilePath" : "/A1TBRUWcicNpbyJWUIof5b9JoYB.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "H. B. Ailman",
+        "creditId" : "52fe447bc3a36847f8098a79",
+        "gender" : 2,
+        "id" : 8214,
+        "name" : "Barry Del Sherman",
+        "order" : 8,
+        "profilePath" : "/zXLTW52g9BW9CCQ5fzxoGNLDe8P.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Abel Sunday",
+        "creditId" : "52fe447bc3a36847f8098a7d",
+        "gender" : 2,
+        "id" : 53668,
+        "name" : "David Willis",
+        "order" : 9,
+        "profilePath" : "/4OT7d0uTl1xU5fEDB4ogUYqhHKW.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Mr. Bandy",
+        "creditId" : "52fe447bc3a36847f8098a81",
+        "gender" : 2,
+        "id" : 53669,
+        "name" : "Hans Howes",
+        "order" : 10,
+        "profilePath" : null
+      },
+      {
+        "castId" : 23,
+        "character" : "Prescott",
+        "creditId" : "53353aeec3a3682a940044a7",
+        "gender" : 2,
+        "id" : 1219029,
+        "name" : "Paul F. Tompkins",
+        "order" : 11,
+        "profilePath" : "/pL9v2aubEAOSW0lgrWyP0vvGr34.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe447bc3a36847f8098a4b",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 4770,
+        "job" : "Producer",
+        "name" : "JoAnne Sellar",
+        "profilePath" : "/1Z3PwpavLD7aRtaYCGiExwJz1B5.jpg"
+      },
+      {
+        "creditId" : "52fe447bc3a36847f8098a51",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 4762,
+        "job" : "Producer",
+        "name" : "Paul Thomas Anderson",
+        "profilePath" : "/wKAs2LtLYSUzt3ZZ8pnxMwuEWuR.jpg"
+      },
+      {
+        "creditId" : "52fe447bc3a36847f8098a57",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 4769,
+        "job" : "Producer",
+        "name" : "Daniel Lupi",
+        "profilePath" : "/nKtIZ2mNskzFNglM6XrsGD6sK7R.jpg"
+      },
+      {
+        "creditId" : "52fe447bc3a36847f8098a5d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 4762,
+        "job" : "Director",
+        "name" : "Paul Thomas Anderson",
+        "profilePath" : "/wKAs2LtLYSUzt3ZZ8pnxMwuEWuR.jpg"
+      },
+      {
+        "creditId" : "59558c759251412b3105a8ee",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 74333,
+        "job" : "Original Music Composer",
+        "name" : "Jonny Greenwood",
+        "profilePath" : "/eUFJVx9TcEtmbdLOoFJUBjp5fUT.jpg"
+      },
+      {
+        "creditId" : "67fc966061b1c4bb32991ec1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 4762,
+        "job" : "Writer",
+        "name" : "Paul Thomas Anderson",
+        "profilePath" : "/wKAs2LtLYSUzt3ZZ8pnxMwuEWuR.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0469494",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.paramountmovies.com/movies/there-will-be-blood",
+  "id" : 7345,
+  "imdbId" : "tt0469494",
+  "keywords" : [
+    {
+      "id" : 387,
+      "name" : "california"
+    },
+    {
+      "id" : 5175,
+      "name" : "petrol"
+    },
+    {
+      "id" : 380,
+      "name" : "sibling relationship"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 592,
+      "name" : "capitalism"
+    },
+    {
+      "id" : 1499,
+      "name" : "pastor"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T12:06:03.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 25,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "7345",
+    "externalServiceSlug4k" : null,
+    "id" : 24,
+    "imdbId" : "tt0469494",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T12:06:03.000Z",
+    "mediaAddedAt" : "2025-11-29T12:06:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:06:03.000Z",
+        "id" : 43,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T12:06:03.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 25,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "7345",
+          "externalServiceSlug4k" : null,
+          "id" : 24,
+          "imdbId" : "tt0469494",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T12:06:03.000Z",
+          "mediaAddedAt" : "2025-11-29T12:06:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/7345",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 7345,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-30T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-30T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/7345",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 7345,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-30T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "There Will Be Blood",
+  "overview" : "A drama film released in 2007. Synthetic fixture entry.",
+  "popularity" : 12.8632,
+  "posterPath" : "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 838,
+      "logoPath" : "/tcW3UqV46Mdq6GyaS1ydEDocEDF.png",
+      "name" : "Paramount Vantage",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 14,
+      "logoPath" : "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+      "name" : "Miramax",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 211621,
+      "logoPath" : null,
+      "name" : "JoAnne Sellar Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 178,
+      "logoPath" : null,
+      "name" : "Ghoulardi Film Company",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "d1VGlpshNqY",
+      "name" : "First Five Minutes ft. Daniel Day-Lewis",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=d1VGlpshNqY"
+    },
+    {
+      "key" : "-bEwlq_7f4s",
+      "name" : "There Will Be Blood (2007) Original Trailer [FHD]",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=-bEwlq_7f4s"
+    },
+    {
+      "key" : "0FIm5ATyAY0",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=0FIm5ATyAY0"
+    }
+  ],
+  "releaseDate" : "2007-12-26",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Fantastic Fest",
+            "release_date" : "2007-09-27T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2007-12-10T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2007-12-26T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2008-01-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "2008-04-08T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2008-06-03T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 77208711,
+  "runtime" : 158,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "There Will Be Blood",
+  "video" : false,
+  "voteAverage" : 8.06,
+  "voteCount" : 7924,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 41,
+          "id" : 191,
+          "logoPath" : "/cltb8XKan9ierp23ItPmCOcVLRa.png",
+          "name" : "Kanopy"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/7345-there-will-be-blood/watch?locale=US"
+    }
+  ]
+}

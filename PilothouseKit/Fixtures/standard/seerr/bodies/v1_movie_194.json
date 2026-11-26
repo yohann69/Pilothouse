@@ -1,0 +1,425 @@
+{
+  "adult" : false,
+  "backdropPath" : "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+  "budget" : 10000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Amélie Poulain",
+        "creditId" : "52fe4225c3a36847f800779b",
+        "gender" : 1,
+        "id" : 2405,
+        "name" : "Audrey Tautou",
+        "order" : 0,
+        "profilePath" : "/d1HVrV8zXy1FJVptmOCkHWG8Jf2.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Nino Quincampoix",
+        "creditId" : "52fe4225c3a36847f8007805",
+        "gender" : 2,
+        "id" : 2406,
+        "name" : "Mathieu Kassovitz",
+        "order" : 1,
+        "profilePath" : "/3FRBEdKKlxhvPWPt0jzgmSjeHwn.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Raphaël Poulain",
+        "creditId" : "52fe4225c3a36847f800779f",
+        "gender" : 2,
+        "id" : 2407,
+        "name" : "Rufus",
+        "order" : 2,
+        "profilePath" : "/aC6rEJrBgCNjeG6vetJPBdgj5h3.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Raymond Dufayel",
+        "creditId" : "52fe4225c3a36847f80077ab",
+        "gender" : 2,
+        "id" : 2410,
+        "name" : "Serge Merlin",
+        "order" : 3,
+        "profilePath" : "/90Kwb8hfORDXcEeA1lzikAubcQe.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Lucien",
+        "creditId" : "52fe4225c3a36847f80077a3",
+        "gender" : 2,
+        "id" : 2408,
+        "name" : "Jamel Debbouze",
+        "order" : 4,
+        "profilePath" : "/aiqWSWbRJ6rrjxxVE6y2Xb3KdSp.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Gina",
+        "creditId" : "52fe4225c3a36847f80077af",
+        "gender" : 1,
+        "id" : 2411,
+        "name" : "Clotilde Mollet",
+        "order" : 5,
+        "profilePath" : "/pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Suzanne",
+        "creditId" : "52fe4225c3a36847f80077b3",
+        "gender" : 1,
+        "id" : 1654,
+        "name" : "Claire Maurier",
+        "order" : 6,
+        "profilePath" : "/rlMYKpiTIzZCw2ee3YGENJZQKPC.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Georgette",
+        "creditId" : "52fe4225c3a36847f80077b7",
+        "gender" : 1,
+        "id" : 2412,
+        "name" : "Isabelle Nanty",
+        "order" : 7,
+        "profilePath" : "/9EQOZfhnqTL8enSFGFHMVU99q2P.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Joseph",
+        "creditId" : "52fe4225c3a36847f80077bb",
+        "gender" : 2,
+        "id" : 2413,
+        "name" : "Dominique Pinon",
+        "order" : 8,
+        "profilePath" : "/rIPUhNwGSglgKLgMQWz0JNCqIzf.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Hipolito",
+        "creditId" : "52fe4225c3a36847f80077bf",
+        "gender" : 2,
+        "id" : 2414,
+        "name" : "Artus de Penguern",
+        "order" : 9,
+        "profilePath" : "/aSiprhwozCkCe4hHfQ34YVM6lIo.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Madeleine Wallace",
+        "creditId" : "52fe4225c3a36847f80077c3",
+        "gender" : 1,
+        "id" : 2415,
+        "name" : "Yolande Moreau",
+        "order" : 10,
+        "profilePath" : "/hh5gwfxXuvAqljjiJ3IsJlFO0QU.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Collignon",
+        "creditId" : "52fe4225c3a36847f80077c7",
+        "gender" : 2,
+        "id" : 2416,
+        "name" : "Urbain Cancelier",
+        "order" : 11,
+        "profilePath" : "/zN1V9NmbaX6uNTjSgu1ilURaN3b.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4225c3a36847f8007797",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2404,
+        "job" : "Producer",
+        "name" : "Arne Meerkamp van Embden",
+        "profilePath" : "/q6WKEsd6LhUMvwMrpIjIZsfl8A6.jpg"
+      },
+      {
+        "creditId" : "52fe4225c3a36847f8007791",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2402,
+        "job" : "Producer",
+        "name" : "Claudie Ossard",
+        "profilePath" : "/mP1eCTccTzqMWp7kCV1mr82i0iF.jpg"
+      },
+      {
+        "creditId" : "52fe4225c3a36847f8007801",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2419,
+        "job" : "Director",
+        "name" : "Jean-Pierre Jeunet",
+        "profilePath" : "/4DhPaNaxYnkgxVJHVLyL5gKmKpG.jpg"
+      },
+      {
+        "creditId" : "587341ee9251410e77007364",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2422,
+        "job" : "Original Music Composer",
+        "name" : "Yann Tiersen",
+        "profilePath" : "/karphtGY6TVRwiBZMAhCC3OqjNH.jpg"
+      },
+      {
+        "creditId" : "6986442252f819f56a6b5a55",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2420,
+        "job" : "Screenplay",
+        "name" : "Guillaume Laurant",
+        "profilePath" : "/4l92fKi1WuJmTlS8lrTVVSSK2XG.jpg"
+      },
+      {
+        "creditId" : "698644287ff989bd3d29a9ab",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2419,
+        "job" : "Screenplay",
+        "name" : "Jean-Pierre Jeunet",
+        "profilePath" : "/4DhPaNaxYnkgxVJHVLyL5gKmKpG.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0211915",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    }
+  ],
+  "homepage" : "https://www.miramax.com/movie/amelie/",
+  "id" : 194,
+  "imdbId" : "tt0211915",
+  "keywords" : [
+    {
+      "id" : 5600,
+      "name" : "daughter"
+    },
+    {
+      "id" : 90,
+      "name" : "paris, france"
+    },
+    {
+      "id" : 128,
+      "name" : "love triangle"
+    },
+    {
+      "id" : 6025,
+      "name" : "photography"
+    },
+    {
+      "id" : 365,
+      "name" : "ghost train"
+    },
+    {
+      "id" : 366,
+      "name" : "sex shop"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "fr",
+  "originalTitle" : "Le Fabuleux Destin d'Amélie Poulain",
+  "overview" : "A comedy film released in 2001. Synthetic fixture entry.",
+  "popularity" : 18.8122,
+  "posterPath" : "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 25020,
+      "logoPath" : null,
+      "name" : "Victoires Productions",
+      "originCountry" : "FR"
+    },
+    {
+      "id" : 12000,
+      "logoPath" : null,
+      "name" : "Tapioca Films",
+      "originCountry" : "FR"
+    },
+    {
+      "id" : 591,
+      "logoPath" : "/q5I5RDwMEiqoNmfaJgd2LraEOJY.png",
+      "name" : "France 3 Cinéma",
+      "originCountry" : "FR"
+    },
+    {
+      "id" : 4411,
+      "logoPath" : null,
+      "name" : "MMC Independent",
+      "originCountry" : "DE"
+    },
+    {
+      "id" : 581,
+      "logoPath" : "/pzJLNyKypqwAgLR4OjmaxA5WEjm.png",
+      "name" : "UGC",
+      "originCountry" : "FR"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "FR",
+      "name" : "France"
+    },
+    {
+      "iso_3166_1" : "DE",
+      "name" : "Germany"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "LqZ3eW33oRw",
+      "name" : "How 'Amélie' Convinced Eva Longoria She Was in Paris!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=LqZ3eW33oRw"
+    },
+    {
+      "key" : "I-WJ8Hwp7vU",
+      "name" : "Behind the scenes with Javi Aznarez, illustrator of the AMÉLIE 25th anniversary poster",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=I-WJ8Hwp7vU"
+    },
+    {
+      "key" : "KKroz2iyjUM",
+      "name" : "One-Word Reactions.",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=KKroz2iyjUM"
+    }
+  ],
+  "releaseDate" : "2001-04-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Aspen Film Festval",
+            "release_date" : "2001-10-03T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2001-11-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2001-11-16T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "2024-02-14T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2002-02-08T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 173921954,
+  "runtime" : 122,
+  "spokenLanguages" : [
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Amélie",
+  "video" : false,
+  "voteAverage" : 7.922,
+  "voteCount" : 12864,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/194-le-fabuleux-destin-d-amelie-poulain/watch?locale=US"
+    }
+  ]
+}

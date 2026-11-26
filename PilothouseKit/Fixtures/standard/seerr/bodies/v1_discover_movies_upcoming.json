@@ -1,0 +1,1145 @@
+{
+  "page" : 1,
+  "results" : [
+    {
+      "adult" : false,
+      "backdropPath" : "/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+      "genreIds" : [
+        27,
+        9648
+      ],
+      "id" : 1078605,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "A4729FB4598D00B78324DC056029FA3DC8F30EF8",
+            "estimatedCompletionTime" : null,
+            "externalId" : 24,
+            "mediaType" : "movie",
+            "size" : 14443185096,
+            "sizeLeft" : 14375470024,
+            "status" : "paused",
+            "title" : "Weapons.2025.MULTi.VF2.2160p.AMZN.WEB.HDR10Plus.H265-SAMPLE"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 24,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1078605",
+        "externalServiceSlug4k" : null,
+        "id" : 15,
+        "imdbId" : "tt26581740",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+        "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1078605",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 1078605,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-29T12:24:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Weapons",
+      "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+      "popularity" : 31.6452,
+      "posterPath" : "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "releaseDate" : "2025-08-04",
+      "title" : "Weapons",
+      "video" : false,
+      "voteAverage" : 7.253,
+      "voteCount" : 4350
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "genreIds" : [
+        878,
+        12,
+        28
+      ],
+      "id" : 1061474,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299",
+            "estimatedCompletionTime" : null,
+            "externalId" : 22,
+            "mediaType" : "movie",
+            "size" : 8625861401,
+            "sizeLeft" : 8519086873,
+            "status" : "paused",
+            "title" : "Superman.2025.MULTI.VFF.2160p.BluRay.4KLight.DV.HDR10.TrueHD.Atmos.7.1.x265-SYNTH"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 22,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1061474",
+        "externalServiceSlug4k" : null,
+        "id" : 17,
+        "imdbId" : "tt5950044",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+        "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1061474",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 1061474,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-29T12:24:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Superman",
+      "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+      "popularity" : 26.8826,
+      "posterPath" : "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+      "releaseDate" : "2025-07-09",
+      "title" : "Superman",
+      "video" : false,
+      "voteAverage" : 7.314,
+      "voteCount" : 5801
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+      "genreIds" : [
+        28,
+        18
+      ],
+      "id" : 911430,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB",
+            "estimatedCompletionTime" : null,
+            "externalId" : 23,
+            "mediaType" : "movie",
+            "size" : 28972254049,
+            "sizeLeft" : 28971844449,
+            "status" : "paused",
+            "title" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 23,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "911430",
+        "externalServiceSlug4k" : null,
+        "id" : 16,
+        "imdbId" : "tt16311594",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+        "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/911430",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 911430,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-29T12:24:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "F1",
+      "overview" : "A action film released in 2025. Synthetic fixture entry.",
+      "popularity" : 29.5054,
+      "posterPath" : "/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+      "releaseDate" : "2025-06-25",
+      "title" : "F1",
+      "video" : false,
+      "voteAverage" : 7.832,
+      "voteCount" : 5061
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+      "genreIds" : [
+        28,
+        53,
+        12
+      ],
+      "id" : 575265,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-01T12:51:56.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8",
+            "estimatedCompletionTime" : null,
+            "externalId" : 21,
+            "mediaType" : "movie",
+            "size" : 24518275879,
+            "sizeLeft" : 24470041383,
+            "status" : "paused",
+            "title" : "Mission.Impossible.The.Final.Reckoning.2025.PROPER.MULTi.VF2.HDR.DV.2160p.WEB.H265-DEMO"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 21,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "575265",
+        "externalServiceSlug4k" : null,
+        "id" : 2,
+        "imdbId" : "tt9603208",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-01T12:51:56.000Z",
+        "mediaAddedAt" : "2025-11-01T12:51:56.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/575265",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 575265,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-29T12:24:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Mission: Impossible - The Final Reckoning",
+      "overview" : "A action film released in 2025. Synthetic fixture entry.",
+      "popularity" : 20.7098,
+      "posterPath" : "/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+      "releaseDate" : "2025-05-17",
+      "title" : "Mission: Impossible - The Final Reckoning",
+      "video" : false,
+      "voteAverage" : 7.166,
+      "voteCount" : 3357
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/j7KqDRzjbvIjDv7cdHz9G3ZYEQy.jpg",
+      "genreIds" : [
+        27,
+        28,
+        53
+      ],
+      "id" : 1233413,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Sinners",
+      "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+      "popularity" : 26.0346,
+      "posterPath" : "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+      "releaseDate" : "2025-04-16",
+      "title" : "Sinners",
+      "video" : false,
+      "voteAverage" : 7.522,
+      "voteCount" : 5620
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+      "genreIds" : [
+        18,
+        10749,
+        14
+      ],
+      "id" : 402431,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 46,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "402431",
+        "externalServiceSlug4k" : null,
+        "id" : 46,
+        "imdbId" : "tt1262426",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+        "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/402431",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 402431,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Wicked",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "popularity" : 18.0791,
+      "posterPath" : "/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+      "releaseDate" : "2024-11-20",
+      "title" : "Wicked",
+      "video" : false,
+      "voteAverage" : 6.902,
+      "voteCount" : 3346
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
+      "genreIds" : [
+        28,
+        12,
+        18
+      ],
+      "id" : 558449,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 47,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "558449",
+        "externalServiceSlug4k" : null,
+        "id" : 49,
+        "imdbId" : "tt9218128",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+        "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/558449",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 558449,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Gladiator II",
+      "overview" : "A action film released in 2024. Synthetic fixture entry.",
+      "popularity" : 19.9211,
+      "posterPath" : "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+      "releaseDate" : "2024-11-13",
+      "title" : "Gladiator II",
+      "video" : false,
+      "voteAverage" : 6.578,
+      "voteCount" : 4923
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+      "genreIds" : [
+        18,
+        53
+      ],
+      "id" : 974576,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 45,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "974576",
+        "externalServiceSlug4k" : null,
+        "id" : 47,
+        "imdbId" : "tt20215234",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+        "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/974576",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 974576,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Conclave",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "popularity" : 10.0714,
+      "posterPath" : "/m5x8D0bZ3eKqIVWZ5y7TnZ2oTVg.jpg",
+      "releaseDate" : "2024-10-25",
+      "title" : "Conclave",
+      "video" : false,
+      "voteAverage" : 7.19,
+      "voteCount" : 3787
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+      "genreIds" : [
+        18,
+        35,
+        10749
+      ],
+      "id" : 1064213,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-16T20:33:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 43,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1064213",
+        "externalServiceSlug4k" : null,
+        "id" : 44,
+        "imdbId" : "tt28607951",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-16T20:33:01.000Z",
+        "mediaAddedAt" : "2025-12-16T20:33:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1064213",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 1064213,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-17T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Anora",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "popularity" : 15.4636,
+      "posterPath" : "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+      "releaseDate" : "2024-10-14",
+      "title" : "Anora",
+      "video" : false,
+      "voteAverage" : 7.076,
+      "voteCount" : 3683
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "genreIds" : [
+        10751,
+        16,
+        878,
+        12
+      ],
+      "id" : 1184918,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-17T18:45:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 44,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1184918",
+        "externalServiceSlug4k" : null,
+        "id" : 45,
+        "imdbId" : "tt29623480",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-17T18:45:02.000Z",
+        "mediaAddedAt" : "2025-12-17T18:45:02.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1184918",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 1184918,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-18T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Wild Robot",
+      "overview" : "A family film released in 2024. Synthetic fixture entry.",
+      "popularity" : 24.6428,
+      "posterPath" : "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "releaseDate" : "2024-09-12",
+      "title" : "The Wild Robot",
+      "video" : false,
+      "voteAverage" : 8.307,
+      "voteCount" : 6890
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "genreIds" : [
+        16,
+        12,
+        35,
+        10751
+      ],
+      "id" : 1022789,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T20:54:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 33,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1022789",
+        "externalServiceSlug4k" : null,
+        "id" : 30,
+        "imdbId" : "tt22022452",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T20:54:01.000Z",
+        "mediaAddedAt" : "2025-12-04T20:54:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1022789",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 1022789,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-05T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Inside Out 2",
+      "overview" : "A animation film released in 2024. Synthetic fixture entry.",
+      "popularity" : 22.5064,
+      "posterPath" : "/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+      "releaseDate" : "2024-06-11",
+      "title" : "Inside Out 2",
+      "video" : false,
+      "voteAverage" : 7.538,
+      "voteCount" : 7195
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+      "genreIds" : [
+        28,
+        878,
+        12
+      ],
+      "id" : 786892,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T20:57:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 34,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "786892",
+        "externalServiceSlug4k" : null,
+        "id" : 33,
+        "imdbId" : "tt12037194",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+        "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/786892",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 786892,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-06T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Furiosa: A Mad Max Saga",
+      "overview" : "A action film released in 2024. Synthetic fixture entry.",
+      "popularity" : 18.0858,
+      "posterPath" : "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+      "releaseDate" : "2024-05-22",
+      "title" : "Furiosa: A Mad Max Saga",
+      "video" : false,
+      "voteAverage" : 7.438,
+      "voteCount" : 5417
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg",
+      "genreIds" : [
+        10752,
+        28,
+        18
+      ],
+      "id" : 929590,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T21:00:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 35,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "929590",
+        "externalServiceSlug4k" : null,
+        "id" : 34,
+        "imdbId" : "tt17279496",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T21:00:01.000Z",
+        "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/929590",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 929590,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-04T21:00:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Civil War",
+      "overview" : "A war film released in 2024. Synthetic fixture entry.",
+      "popularity" : 10.8657,
+      "posterPath" : "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+      "releaseDate" : "2024-04-10",
+      "title" : "Civil War",
+      "video" : false,
+      "voteAverage" : 6.842,
+      "voteCount" : 4755
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "genreIds" : [
+        878,
+        12
+      ],
+      "id" : 693134,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T20:45:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 31,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "693134",
+        "externalServiceSlug4k" : null,
+        "id" : 28,
+        "imdbId" : "tt15239678",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T20:45:01.000Z",
+        "mediaAddedAt" : "2025-12-04T20:45:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/693134",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 693134,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-04T20:45:01.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Dune: Part Two",
+      "overview" : "A science fiction film released in 2024. Synthetic fixture entry.",
+      "popularity" : 52.2283,
+      "posterPath" : "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "releaseDate" : "2024-02-27",
+      "title" : "Dune: Part Two",
+      "video" : false,
+      "voteAverage" : 8.142,
+      "voteCount" : 9053
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "genreIds" : [
+        878,
+        10749,
+        35
+      ],
+      "id" : 792307,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-28T10:09:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 55,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "792307",
+        "externalServiceSlug4k" : null,
+        "id" : 58,
+        "imdbId" : "tt14230458",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-28T10:09:01.000Z",
+        "mediaAddedAt" : "2025-12-28T10:09:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/792307",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 792307,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-28T10:09:01.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Poor Things",
+      "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+      "popularity" : 14.4065,
+      "posterPath" : "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+      "releaseDate" : "2023-12-07",
+      "title" : "Poor Things",
+      "video" : false,
+      "voteAverage" : 7.622,
+      "voteCount" : 5956
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
+      "genreIds" : [
+        878,
+        27,
+        28
+      ],
+      "id" : 940721,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-28T10:12:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 56,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "940721",
+        "externalServiceSlug4k" : null,
+        "id" : 59,
+        "imdbId" : "tt23289160",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-28T10:12:02.000Z",
+        "mediaAddedAt" : "2025-12-28T10:12:02.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/940721",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 940721,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-29T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "ja",
+      "originalTitle" : "ゴジラ-1.0",
+      "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+      "popularity" : 55.8188,
+      "posterPath" : "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+      "releaseDate" : "2023-11-03",
+      "title" : "Godzilla Minus One",
+      "video" : false,
+      "voteAverage" : 7.6,
+      "voteCount" : 3752
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "genreIds" : [
+        18,
+        36,
+        10752
+      ],
+      "id" : 872585,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 48,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "872585",
+        "externalServiceSlug4k" : null,
+        "id" : 48,
+        "imdbId" : "tt15398776",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+        "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/872585",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 872585,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-29T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Oppenheimer",
+      "overview" : "A drama film released in 2023. Synthetic fixture entry.",
+      "popularity" : 35.6741,
+      "posterPath" : "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "releaseDate" : "2023-07-19",
+      "title" : "Oppenheimer",
+      "video" : false,
+      "voteAverage" : 8,
+      "voteCount" : 12976
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "genreIds" : [
+        35,
+        12,
+        14
+      ],
+      "id" : 346698,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-27T20:06:00.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 52,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "346698",
+        "externalServiceSlug4k" : null,
+        "id" : 53,
+        "imdbId" : "tt1517268",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-27T20:06:00.000Z",
+        "mediaAddedAt" : "2025-12-27T20:06:00.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/346698",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 346698,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-28T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Barbie",
+      "overview" : "A comedy film released in 2023. Synthetic fixture entry.",
+      "popularity" : 24.1236,
+      "posterPath" : "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "releaseDate" : "2023-07-19",
+      "title" : "Barbie",
+      "video" : false,
+      "voteAverage" : 6.902,
+      "voteCount" : 11860
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+      "genreIds" : [
+        16,
+        28,
+        12,
+        878
+      ],
+      "id" : 569094,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-28T10:18:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 57,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "569094",
+        "externalServiceSlug4k" : null,
+        "id" : 60,
+        "imdbId" : "tt9362722",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-28T10:18:01.000Z",
+        "mediaAddedAt" : "2025-12-28T10:18:01.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/569094",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 569094,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-28T10:18:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Spider-Man: Across the Spider-Verse",
+      "overview" : "A animation film released in 2023. Synthetic fixture entry.",
+      "popularity" : 29.1239,
+      "posterPath" : "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "releaseDate" : "2023-05-31",
+      "title" : "Spider-Man: Across the Spider-Verse",
+      "video" : false,
+      "voteAverage" : 8.3,
+      "voteCount" : 9595
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "genreIds" : [
+        28,
+        18
+      ],
+      "id" : 361743,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-10T17:49:03.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 11,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "361743",
+        "externalServiceSlug4k" : null,
+        "id" : 8,
+        "imdbId" : "tt1745960",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-10T17:49:03.000Z",
+        "mediaAddedAt" : "2025-11-10T17:49:03.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/361743",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 361743,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-15T02:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Top Gun: Maverick",
+      "overview" : "A action film released in 2022. Synthetic fixture entry.",
+      "popularity" : 28.4271,
+      "posterPath" : "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "releaseDate" : "2022-05-21",
+      "title" : "Top Gun: Maverick",
+      "video" : false,
+      "voteAverage" : 8.154,
+      "voteCount" : 11967
+    }
+  ],
+  "totalPages" : 1,
+  "totalResults" : 20
+}

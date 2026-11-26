@@ -1,0 +1,574 @@
+{
+  "adult" : false,
+  "backdropPath" : "/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+  "budget" : 878000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Rick Blaine",
+        "creditId" : "52fe4233c3a36847f800b83f",
+        "gender" : 2,
+        "id" : 4110,
+        "name" : "Humphrey Bogart",
+        "order" : 0,
+        "profilePath" : "/4pk2VbOb2td7iBZyir6Ji46HH4N.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Ilsa Lund",
+        "creditId" : "52fe4233c3a36847f800b843",
+        "gender" : 1,
+        "id" : 4111,
+        "name" : "Ingrid Bergman",
+        "order" : 1,
+        "profilePath" : "/jXEE0P6705JbMAJ2nwtHjmqkd5F.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Victor Laszlo",
+        "creditId" : "52fe4233c3a36847f800b847",
+        "gender" : 2,
+        "id" : 4112,
+        "name" : "Paul Henreid",
+        "order" : 2,
+        "profilePath" : "/kqlDSharpQjqeNVS5BZkqqJl3ZF.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Captain Louis Renault",
+        "creditId" : "52fe4233c3a36847f800b84b",
+        "gender" : 2,
+        "id" : 4113,
+        "name" : "Claude Rains",
+        "order" : 3,
+        "profilePath" : "/fcM7Xfs0lWBw8TDjcFSLosX2YAD.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Major Heinrich Strasser",
+        "creditId" : "52fe4233c3a36847f800b84f",
+        "gender" : 2,
+        "id" : 3001,
+        "name" : "Conrad Veidt",
+        "order" : 4,
+        "profilePath" : "/rmlK341dwK57BVWz1S96tpv7SSF.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Signor Ferrari",
+        "creditId" : "52fe4233c3a36847f800b853",
+        "gender" : 2,
+        "id" : 4114,
+        "name" : "Sydney Greenstreet",
+        "order" : 5,
+        "profilePath" : "/67bcDUjZEXrTpOTejsweP53KQGV.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Ugarte",
+        "creditId" : "52fe4233c3a36847f800b857",
+        "gender" : 2,
+        "id" : 2094,
+        "name" : "Peter Lorre",
+        "order" : 6,
+        "profilePath" : "/hgum7XGkYgiJ8jkFr4MC03PCnD4.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Carl",
+        "creditId" : "52fe4233c3a36847f800b8e5",
+        "gender" : 2,
+        "id" : 94110,
+        "name" : "S.Z. Sakall",
+        "order" : 7,
+        "profilePath" : "/AviTmjTn7MUezntky2YqBUh9Jiu.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Yvonne",
+        "creditId" : "52fe4233c3a36847f800b85b",
+        "gender" : 1,
+        "id" : 4116,
+        "name" : "Madeleine Lebeau",
+        "order" : 8,
+        "profilePath" : "/4Mx6Nj7sPwA8OWHgcWOTL6OXWWE.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Sam",
+        "creditId" : "52fe4233c3a36847f800b85f",
+        "gender" : 2,
+        "id" : 4117,
+        "name" : "Dooley Wilson",
+        "order" : 9,
+        "profilePath" : "/eLXMuPM0lBXvmikeT77alaNPcgX.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Annina Brandel",
+        "creditId" : "52fe4233c3a36847f800b863",
+        "gender" : 1,
+        "id" : 4118,
+        "name" : "Joy Page",
+        "order" : 10,
+        "profilePath" : "/bCwMkDrF0kUECkEoJ00fofLSXeo.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Berger",
+        "creditId" : "52fe4233c3a36847f800b867",
+        "gender" : 2,
+        "id" : 4119,
+        "name" : "John Qualen",
+        "order" : 11,
+        "profilePath" : "/aMuzXYaBmblQm95JxHZrmseeIYh.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4233c3a36847f800b83b",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 4109,
+        "job" : "Director",
+        "name" : "Michael Curtiz",
+        "profilePath" : "/AnxPuEsdjPTJ6uIaHY0KdgBeu7t.jpg"
+      },
+      {
+        "creditId" : "52fe4233c3a36847f800b8d1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2666,
+        "job" : "Screenplay",
+        "name" : "Philip G. Epstein",
+        "profilePath" : "/wJaW7s4cfsU0sZi43WBxbgmA6n9.jpg"
+      },
+      {
+        "creditId" : "52fe4233c3a36847f800b87d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 4123,
+        "job" : "Producer",
+        "name" : "Hal B. Wallis",
+        "profilePath" : "/lia6xtKaPDmQ68BArDkqxAFj9go.jpg"
+      },
+      {
+        "creditId" : "52fe4233c3a36847f800b8cb",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2665,
+        "job" : "Screenplay",
+        "name" : "Julius J. Epstein",
+        "profilePath" : "/lnnxEqUdrZPNxW9X8vklrUeVa9c.jpg"
+      },
+      {
+        "creditId" : "52fe4233c3a36847f800b8d7",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 4508,
+        "job" : "Screenplay",
+        "name" : "Howard E. Koch",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52fe4233c3a36847f800b889",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3249,
+        "job" : "Original Music Composer",
+        "name" : "Max Steiner",
+        "profilePath" : "/nkX8cT2PWAqbzvPGixUEYYZjF4J.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "CasablancaTheMovie",
+    "imdbId" : "tt0034583",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    }
+  ],
+  "homepage" : "",
+  "id" : 289,
+  "imdbId" : "tt0034583",
+  "keywords" : [
+    {
+      "id" : 417,
+      "name" : "corruption"
+    },
+    {
+      "id" : 2652,
+      "name" : "nazi"
+    },
+    {
+      "id" : 10685,
+      "name" : "escape"
+    },
+    {
+      "id" : 128,
+      "name" : "love triangle"
+    },
+    {
+      "id" : 836,
+      "name" : "resistance"
+    },
+    {
+      "id" : 470,
+      "name" : "spy"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Casablanca",
+  "overview" : "A drama film released in 1943. Synthetic fixture entry.",
+  "popularity" : 12.2914,
+  "posterPath" : "/lGCEKlJo2CnWydQj7aamY7s1S7Q.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hIYCqe_14bA",
+      "name" : "Humphrey Bogart Parts Ways With Ingrid Bergman | Casablanca | TCM",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=hIYCqe_14bA"
+    },
+    {
+      "key" : "-4liOY7Yx2o",
+      "name" : "We'll Always Have Paris | Full Ending",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=-4liOY7Yx2o"
+    },
+    {
+      "key" : "ED3l5fWzFio",
+      "name" : "An Unlikely Classic: Behind The Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=ED3l5fWzFio"
+    }
+  ],
+  "releaseDate" : "1943-01-15",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1942-11-26T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "TCM Classic Film Festival",
+            "release_date" : "2010-04-22T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Traverse City Film Festival",
+            "release_date" : "2014-07-31T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Palm Springs International Film Festival",
+            "release_date" : "2026-01-06T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1943-01-23T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "1949-06-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "1992-04-10T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "iTunes",
+            "release_date" : "2013-09-26T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "iTunes",
+            "release_date" : "2022-11-07T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2008-04-15T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2022-11-08T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / Blu-ray (70th anniversary)",
+            "release_date" : "2012-03-27T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2009-09-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / Blu-ray",
+            "release_date" : "2008-12-02T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "2003-08-05T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1998-11-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1989-01-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1991-01-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1992-01-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HD DVD",
+            "release_date" : "2006-11-14T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 10462500,
+  "runtime" : 102,
+  "spokenLanguages" : [
+    {
+      "english_name" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Italian",
+      "iso_639_1" : "it",
+      "name" : "Italiano"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Casablanca",
+  "video" : false,
+  "voteAverage" : 8.143,
+  "voteCount" : 6357,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/289-casablanca/watch?locale=US"
+    }
+  ]
+}

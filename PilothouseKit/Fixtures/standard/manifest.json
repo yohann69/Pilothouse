@@ -1,0 +1,32 @@
+{
+  "anchor" : "2026-01-01T00:00:00Z",
+  "description" : "Anonymized recording of a small real stack (Radarr, Sonarr, Prowlarr, Seerr, qBittorrent).",
+  "name" : "standard",
+  "services" : [
+    {
+      "dir" : "radarr",
+      "kind" : "radarr",
+      "port" : 17878
+    },
+    {
+      "dir" : "sonarr",
+      "kind" : "sonarr",
+      "port" : 18989
+    },
+    {
+      "dir" : "prowlarr",
+      "kind" : "prowlarr",
+      "port" : 19696
+    },
+    {
+      "dir" : "seerr",
+      "kind" : "seerr",
+      "port" : 15055
+    },
+    {
+      "dir" : "qbittorrent",
+      "kind" : "qbittorrent",
+      "port" : 18080
+    }
+  ]
+}

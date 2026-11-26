@@ -1,0 +1,687 @@
+{
+  "backdropPath" : "/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "6+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "P13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "7"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "12+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 13+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5256ca0119c2956ff605959e",
+      "gender" : 2,
+      "id" : 16377,
+      "name" : "Jerry Seinfeld",
+      "original_name" : "Jerry Seinfeld",
+      "profile_path" : "/9OSptNQPVCUKZs1J3tqKcwtaB2v.jpg"
+    },
+    {
+      "credit_id" : "5256ca0119c2956ff60595c6",
+      "gender" : 2,
+      "id" : 16376,
+      "name" : "Larry David",
+      "original_name" : "Larry David",
+      "profile_path" : "/ojPx93eaDcanOVi4AH14uAFwXhn.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Jerry Seinfeld",
+        "creditId" : "5256ca0019c2956ff605917c",
+        "gender" : 2,
+        "id" : 16377,
+        "name" : "Jerry Seinfeld",
+        "order" : 0,
+        "profilePath" : "/9OSptNQPVCUKZs1J3tqKcwtaB2v.jpg"
+      },
+      {
+        "character" : "George Costanza",
+        "creditId" : "5256ca0019c2956ff6059200",
+        "gender" : 2,
+        "id" : 1206,
+        "name" : "Jason Alexander",
+        "order" : 1,
+        "profilePath" : "/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg"
+      },
+      {
+        "character" : "Cosmo Kramer",
+        "creditId" : "5256ca0019c2956ff60592a2",
+        "gender" : 2,
+        "id" : 50807,
+        "name" : "Michael Richards",
+        "order" : 2,
+        "profilePath" : "/bAYwmBdPJAiFkossWq56pEDmUh4.jpg"
+      },
+      {
+        "character" : "Elaine Benes",
+        "creditId" : "5256ca0019c2956ff6059254",
+        "gender" : 1,
+        "id" : 15886,
+        "name" : "Julia Louis-Dreyfus",
+        "order" : 3,
+        "profilePath" : "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+      },
+      {
+        "character" : "Ruthie Cohen (uncredited)",
+        "creditId" : "616b14730021340090c22698",
+        "gender" : 1,
+        "id" : 1223836,
+        "name" : "Ruth Cohen",
+        "order" : 1964,
+        "profilePath" : null
+      },
+      {
+        "character" : "Newman",
+        "creditId" : "5256c92a19c2956ff604951a",
+        "gender" : 2,
+        "id" : 4201,
+        "name" : "Wayne Knight",
+        "order" : 1453,
+        "profilePath" : "/yS3k7HZ8gSWyXrvvsX7V7oEmdHY.jpg"
+      },
+      {
+        "character" : "Man on Beach (voice)",
+        "creditId" : "617e6684bc2cb30044f768e0",
+        "gender" : 2,
+        "id" : 16376,
+        "name" : "Larry David",
+        "order" : 1482,
+        "profilePath" : "/ojPx93eaDcanOVi4AH14uAFwXhn.jpg"
+      },
+      {
+        "character" : "Susan Ross",
+        "creditId" : "5256c94419c2956ff604b35f",
+        "gender" : 1,
+        "id" : 62551,
+        "name" : "Heidi Swedberg",
+        "order" : 1354,
+        "profilePath" : "/aDMeu2mOXgCYOXEr3U795BYpl7t.jpg"
+      },
+      {
+        "character" : "Estelle Costanza",
+        "creditId" : "5256c94e19c2956ff604be73",
+        "gender" : 1,
+        "id" : 61964,
+        "name" : "Estelle Harris",
+        "order" : 1400,
+        "profilePath" : "/8L9umRwdjVs9CysJW24hhm2wNZ2.jpg"
+      },
+      {
+        "character" : "Frank Costanza",
+        "creditId" : "5256c95919c2956ff604ca9e",
+        "gender" : 2,
+        "id" : 26042,
+        "name" : "Jerry Stiller",
+        "order" : 1401,
+        "profilePath" : "/eGymLHTpIyxKyBjACsNTpEof6y4.jpg"
+      },
+      {
+        "character" : "Man In Party",
+        "creditId" : "627dc228c92c5d0052dbbe9b",
+        "gender" : 2,
+        "id" : 3257316,
+        "name" : "Norman Brenner",
+        "order" : 1414,
+        "profilePath" : "/9ouH56thJietFVOGBRhM3KIMqFl.jpg"
+      },
+      {
+        "character" : "Helen Seinfeld",
+        "creditId" : "5256c92319c2956ff6048c7c",
+        "gender" : 1,
+        "id" : 1211997,
+        "name" : "Liz Sheridan",
+        "order" : 1352,
+        "profilePath" : "/evXwVdTnsT34xXmMl80lorwfCyk.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5256ca0219c2956ff60596f6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 57407,
+        "job" : "Producer",
+        "name" : "David Mandel",
+        "profilePath" : "/beom0HmSu1sP5YWo6JHETDFtTj0.jpg"
+      },
+      {
+        "creditId" : "5256ca0219c2956ff605973e",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 44115,
+        "job" : "Producer",
+        "name" : "Spike Feresten",
+        "profilePath" : "/zjJxawqXTzEJAxnAb1T0dc1IzbQ.jpg"
+      },
+      {
+        "creditId" : "5256ca0219c2956ff6059786",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1213790,
+        "job" : "Producer",
+        "name" : "Andy Ackerman",
+        "profilePath" : "/xwYjLYKSZJtOjFkrqEXBtRJNX1g.jpg"
+      },
+      {
+        "creditId" : "5256ca0219c2956ff60597ce",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1216357,
+        "job" : "Producer",
+        "name" : "Tim Kaiser",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5256ca0619c2956ff6059a6a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 44117,
+        "job" : "Producer",
+        "name" : "Andy Robin",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5256ca0619c2956ff6059ab0",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 161927,
+        "job" : "Producer",
+        "name" : "Carol Leifer",
+        "profilePath" : "/iOmKWQeGnjb1SzxrInmFENbagTO.jpg"
+      },
+      {
+        "creditId" : "5256ca0719c2956ff6059af6",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1213123,
+        "job" : "Producer",
+        "name" : "Jennifer Crittenden",
+        "profilePath" : "/2R4xEwa7AW4MxtJBBoPBYFp6W4C.jpg"
+      },
+      {
+        "creditId" : "5256ca0719c2956ff6059b3c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1216670,
+        "job" : "Producer",
+        "name" : "Tom Gammill",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "seinfeld",
+    "freebaseId" : "/en/seinfeld",
+    "freebaseMid" : "/m/072kp",
+    "imdbId" : "tt0098904",
+    "instagramId" : "seinfeldtv",
+    "tvdbId" : 79169,
+    "tvrageId" : 5145,
+    "twitterId" : "SeinfeldTV"
+  },
+  "firstAirDate" : "1989-07-05",
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://www.sonypictures.com/tv/seinfeld",
+  "id" : 1400,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 9841,
+      "name" : "observational comedy"
+    },
+    {
+      "id" : 168346,
+      "name" : "manhattan, new york city"
+    },
+    {
+      "id" : 193171,
+      "name" : "sitcom"
+    },
+    {
+      "id" : 203493,
+      "name" : "domineering"
+    },
+    {
+      "id" : 276162,
+      "name" : "stand-up comedian"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "1998-05-14",
+  "lastEpisodeToAir" : {
+    "airDate" : "1998-05-14",
+    "episodeNumber" : 24,
+    "id" : 63283,
+    "name" : "Episode 24",
+    "overview" : "",
+    "productionCode" : "924",
+    "seasonNumber" : 9,
+    "showId" : 1400,
+    "stillPath" : "/vQ2tMUhbtc9ii1tkNw48HbFGH24.jpg",
+    "voteAverage" : 7.3,
+    "voteCount" : 10
+  },
+  "name" : "Seinfeld",
+  "networks" : [
+    {
+      "id" : 6,
+      "logoPath" : "/cm111bsDVlYaC1foL0itvEI4yLG.png",
+      "name" : "NBC",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 180,
+  "numberOfSeasons" : 9,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Seinfeld",
+  "overview" : "A comedy series that premiered in 1989 on NBC. Synthetic fixture entry.",
+  "popularity" : 1303.7208,
+  "posterPath" : "/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 97,
+      "logoPath" : "/smyTD67uNsdaySnnjVDmh0kyotp.png",
+      "name" : "Castle Rock Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 65636,
+      "logoPath" : null,
+      "name" : "West/Shapiro Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 215131,
+      "logoPath" : null,
+      "name" : "Fred Barron Productions",
+      "originCountry" : ""
+    },
+    {
+      "id" : 215132,
+      "logoPath" : null,
+      "name" : "Giggling Goose Productions",
+      "originCountry" : ""
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hQXKyIG_NS4",
+      "name" : "Official Netflix Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=hQXKyIG_NS4"
+    },
+    {
+      "key" : "u_bArdgpin0",
+      "name" : "Official Netflix Teaser",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=u_bArdgpin0"
+    },
+    {
+      "key" : "SOsbYJ4CfTA",
+      "name" : "Trailer",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=SOsbYJ4CfTA"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2004-11-25",
+      "episodeCount" : 163,
+      "id" : 3638,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/b7K0P0l90Caecoyf9lkr2kXaCrl.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "1989-07-05",
+      "episodeCount" : 5,
+      "id" : 3629,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/8CcmmI4kdxI3tEzD8OOAXs0vz5.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "1991-01-23",
+      "episodeCount" : 12,
+      "id" : 3630,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/s69REAzzJd0G95s4PQZXmfJTAkX.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "1991-09-18",
+      "episodeCount" : 23,
+      "id" : 3631,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/g8yIsI4xVBk2eZHHQtOfG5jWF8b.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "1992-08-12",
+      "episodeCount" : 24,
+      "id" : 3632,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/3YWuAlmhmOGh1eIOu3ZZdsnMA1E.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "1993-09-16",
+      "episodeCount" : 22,
+      "id" : 3633,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/mamg6P0PslS495H8r72IQ3j63XJ.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "1994-09-22",
+      "episodeCount" : 24,
+      "id" : 3634,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/cdTAMv6JFM9IScpquCoO8LPQtX2.jpg",
+      "seasonNumber" : 6
+    },
+    {
+      "airDate" : "1995-09-21",
+      "episodeCount" : 24,
+      "id" : 3635,
+      "name" : "Season 7",
+      "overview" : "",
+      "posterPath" : "/u7eBxeqKg4B2V8BIT3sEuxN9JtE.jpg",
+      "seasonNumber" : 7
+    },
+    {
+      "airDate" : "1996-09-19",
+      "episodeCount" : 22,
+      "id" : 3636,
+      "name" : "Season 8",
+      "overview" : "",
+      "posterPath" : "/qI4dkI4YlCGqFMJX7y5knLRAQn5.jpg",
+      "seasonNumber" : 8
+    },
+    {
+      "airDate" : "1997-09-25",
+      "episodeCount" : 24,
+      "id" : 3637,
+      "name" : "Season 9",
+      "overview" : "",
+      "posterPath" : "/hMC8aWx5tM6PczhYebGi0yBWGB5.jpg",
+      "seasonNumber" : 9
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.245,
+  "voteCount" : 2541,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1400-seinfeld/watch?locale=US"
+    }
+  ]
+}

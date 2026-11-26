@@ -1,0 +1,51 @@
+[
+  {
+    "airDate" : "2025-12-18",
+    "airDateUtc" : "2025-12-18T22:00:00Z",
+    "episodeFileId" : 0,
+    "episodeNumber" : 1,
+    "hasFile" : false,
+    "id" : 582,
+    "monitored" : true,
+    "overview" : "Season 1, episode 1 of The Bear. Synthetic fixture entry.",
+    "runtime" : 30,
+    "seasonNumber" : 1,
+    "seriesId" : 11,
+    "title" : "Episode 1",
+    "tvdbId" : 0,
+    "unverifiedSceneNumbering" : false
+  },
+  {
+    "airDate" : "2025-12-25",
+    "airDateUtc" : "2025-12-25T22:00:00Z",
+    "episodeFileId" : 0,
+    "episodeNumber" : 2,
+    "hasFile" : false,
+    "id" : 583,
+    "monitored" : true,
+    "overview" : "Season 1, episode 2 of The Bear. Synthetic fixture entry.",
+    "runtime" : 30,
+    "seasonNumber" : 1,
+    "seriesId" : 11,
+    "title" : "Episode 2",
+    "tvdbId" : 0,
+    "unverifiedSceneNumbering" : false
+  },
+  {
+    "airDate" : "2026-01-01",
+    "airDateUtc" : "2026-01-01T22:00:00Z",
+    "episodeFileId" : 0,
+    "episodeNumber" : 3,
+    "finaleType" : "series",
+    "hasFile" : false,
+    "id" : 584,
+    "monitored" : true,
+    "overview" : "Season 1, episode 3 of The Bear. Synthetic fixture entry.",
+    "runtime" : 30,
+    "seasonNumber" : 1,
+    "seriesId" : 11,
+    "title" : "Episode 3",
+    "tvdbId" : 0,
+    "unverifiedSceneNumbering" : false
+  }
+]

@@ -1,0 +1,628 @@
+{
+  "adult" : false,
+  "backdropPath" : "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+  "budget" : 150000000,
+  "collection" : {
+    "backdropPath" : "/li3buIx57ph3RX5XlbpMzJPewZ0.jpg",
+    "id" : 422837,
+    "name" : "Blade Runner Collection",
+    "posterPath" : "/qTcATCpiFDcgY8snQIfS2j0bFP7.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 14,
+        "character" : "'K'",
+        "creditId" : "575d7fb69251414a82004702",
+        "gender" : 2,
+        "id" : 30614,
+        "name" : "Ryan Gosling",
+        "order" : 0,
+        "profilePath" : "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Rick Deckard",
+        "creditId" : "575d7fc7c3a36831a40043e6",
+        "gender" : 2,
+        "id" : 3,
+        "name" : "Harrison Ford",
+        "order" : 1,
+        "profilePath" : "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Joi",
+        "creditId" : "575d7fd6c3a368451600115b",
+        "gender" : 1,
+        "id" : 224513,
+        "name" : "Ana de Armas",
+        "order" : 2,
+        "profilePath" : "/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Sapper Morton",
+        "creditId" : "575d7fce925141189e001471",
+        "gender" : 2,
+        "id" : 543530,
+        "name" : "Dave Bautista",
+        "order" : 3,
+        "profilePath" : "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Lieutenant Joshi",
+        "creditId" : "575d7fbd92514103e800009f",
+        "gender" : 1,
+        "id" : 32,
+        "name" : "Robin Wright",
+        "order" : 4,
+        "profilePath" : "/d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Luv",
+        "creditId" : "575d7fdd925141540300091c",
+        "gender" : 1,
+        "id" : 104632,
+        "name" : "Sylvia Hoeks",
+        "order" : 5,
+        "profilePath" : "/wKC9LgqgJRCXuzs1kUKaK7Uicv.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Mariette",
+        "creditId" : "575d7fe592514104230000ae",
+        "gender" : 1,
+        "id" : 1110405,
+        "name" : "Mackenzie Davis",
+        "order" : 6,
+        "profilePath" : "/ekQbEIKh26jbz17P0wwLbo6uNs9.jpg"
+      },
+      {
+        "castId" : 104,
+        "character" : "Niander Wallace",
+        "creditId" : "57e76841925141414601061b",
+        "gender" : 2,
+        "id" : 7499,
+        "name" : "Jared Leto",
+        "order" : 7,
+        "profilePath" : "/ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Dr. Ana Stelline",
+        "creditId" : "575d7fecc3a36831a40043ee",
+        "gender" : 1,
+        "id" : 1013973,
+        "name" : "Carla Juri",
+        "order" : 8,
+        "profilePath" : "/7Tu9PCmTyLD1wWP8PGCzZpuImre.jpg"
+      },
+      {
+        "castId" : 58,
+        "character" : "Freysa",
+        "creditId" : "5790caebc3a36865eb00965a",
+        "gender" : 1,
+        "id" : 765,
+        "name" : "Hiam Abbass",
+        "order" : 9,
+        "profilePath" : "/2cz9mO3qhUQeGdVHzWkS2Pwx94l.jpg"
+      },
+      {
+        "castId" : 99,
+        "character" : "Mister Cotton",
+        "creditId" : "579a3f939251411328003a68",
+        "gender" : 2,
+        "id" : 1120,
+        "name" : "Lennie James",
+        "order" : 10,
+        "profilePath" : "/lUcouck90jXNzyJr5uBJJiYMHAN.jpg"
+      },
+      {
+        "castId" : 57,
+        "character" : "Coco",
+        "creditId" : "5790cae49251414b32004b2c",
+        "gender" : 2,
+        "id" : 83854,
+        "name" : "David Dastmalchian",
+        "order" : 11,
+        "profilePath" : "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "55311eedc3a36841250026a4",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 583,
+        "job" : "Screenplay",
+        "name" : "Hampton Fancher",
+        "profilePath" : "/qCvawbNUyrgLhaN2KqFqpy1IO2w.jpg"
+      },
+      {
+        "creditId" : "5725289bc3a368305a001789",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 191937,
+        "job" : "Screenplay",
+        "name" : "Michael Green",
+        "profilePath" : "/A7zyzx1U5Fc5Cq979WkbEVpSepy.jpg"
+      },
+      {
+        "creditId" : "575d808fc3a36836e5000110",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 47285,
+        "job" : "Producer",
+        "name" : "Broderick Johnson",
+        "profilePath" : "/lACnKu6Mxx5fGpWLt8qh0oevaQU.jpg"
+      },
+      {
+        "creditId" : "575d809ec3a36836e5000113",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 47286,
+        "job" : "Producer",
+        "name" : "Andrew A. Kosove",
+        "profilePath" : "/kkH3S2KsRd3XSH91GpeQmr7Raq0.jpg"
+      },
+      {
+        "creditId" : "575d80c692514103e80000c9",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 96765,
+        "job" : "Producer",
+        "name" : "Cynthia Sikes Yorkin",
+        "profilePath" : "/fMtvvTVsMEpuVOvP1LwoZcPzu2U.jpg"
+      },
+      {
+        "creditId" : "575d80da92514124430027c6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 69946,
+        "job" : "Producer",
+        "name" : "Bud Yorkin",
+        "profilePath" : "/m66f4nyjCb4Zeg4JUoYzpzt4zWL.jpg"
+      },
+      {
+        "creditId" : "59d5446d9251414b4501d233",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "59d544a7c3a368455001ef0b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 40825,
+        "job" : "Original Music Composer",
+        "name" : "Benjamin Wallfisch",
+        "profilePath" : "/dWcshjk0OUi3stGFFrwZIsYKZfQ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "bladerunner2049",
+    "imdbId" : "tt1856101",
+    "instagramId" : "bladerunnermovie",
+    "twitterId" : "bladerunner"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "http://bladerunnermovie.com/",
+  "id" : 335984,
+  "imdbId" : "tt1856101",
+  "keywords" : [
+    {
+      "id" : 2964,
+      "name" : "future"
+    },
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 801,
+      "name" : "bounty hunter"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-07T22:12:38.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 42,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "335984",
+    "externalServiceSlug4k" : null,
+    "id" : 43,
+    "imdbId" : "tt1856101",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-07T22:12:38.000Z",
+    "mediaAddedAt" : "2025-12-07T22:12:38.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-07T22:12:38.000Z",
+        "id" : 75,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-07T22:12:38.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 42,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "335984",
+          "externalServiceSlug4k" : null,
+          "id" : 43,
+          "imdbId" : "tt1856101",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-07T22:12:38.000Z",
+          "mediaAddedAt" : "2025-12-07T22:12:38.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/335984",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 335984,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-08T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 1,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-12-08T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/335984",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 335984,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-08T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Blade Runner 2049",
+  "overview" : "A science fiction film released in 2017. Synthetic fixture entry.",
+  "popularity" : 38.1697,
+  "posterPath" : "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1088,
+      "logoPath" : "/9WOE5AQUXbOtLU6GTwfjS8OMF0v.png",
+      "name" : "Alcon Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 5,
+      "logoPath" : "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name" : "Columbia Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1645,
+      "logoPath" : "/6Ry6uNBaa0IbbSs1XYIgX5DkA9r.png",
+      "name" : "Scott Free Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 57043,
+      "logoPath" : null,
+      "name" : "Bud Yorkin Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 79529,
+      "logoPath" : "/gVN3k8emmKy4iV4KREWcCtxusZK.png",
+      "name" : "Torridon Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 101829,
+      "logoPath" : "/8IOjCvgjq0zTrtP91cWD3kL2jMK.png",
+      "name" : "16:14 Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "CA",
+      "name" : "Canada"
+    },
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "geFtxCSz8xI",
+      "name" : "Official 4K Trailer",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=geFtxCSz8xI"
+    },
+    {
+      "key" : "xJstpxWEsSQ",
+      "name" : "Full Movie Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=xJstpxWEsSQ"
+    },
+    {
+      "key" : "UgsS3nhRRzQ",
+      "name" : "\"2036: Nexus Dawn\" Short",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=UgsS3nhRRzQ"
+    }
+  ],
+  "releaseDate" : "2017-10-04",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2017-10-03T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2017-10-06T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2017-12-26T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K UHD / Blu-ray / DVD",
+            "release_date" : "2018-01-16T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 259239658,
+  "runtime" : 164,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Finnish",
+      "iso_639_1" : "fi",
+      "name" : "suomi"
+    },
+    {
+      "english_name" : "Hungarian",
+      "iso_639_1" : "hu",
+      "name" : "magyar"
+    },
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    },
+    {
+      "english_name" : "Somali",
+      "iso_639_1" : "so",
+      "name" : "Somali"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Blade Runner 2049",
+  "video" : false,
+  "voteAverage" : 7.615,
+  "voteCount" : 16089,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=US"
+    }
+  ]
+}

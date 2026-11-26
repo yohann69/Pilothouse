@@ -1,0 +1,15 @@
+[
+  {
+    "availability" : 0,
+    "index" : 0,
+    "is_seed" : false,
+    "name" : "E.T. the Extra-Terrestrial (1982) MULTi VFI 2160p 10bit 4KLight DV HDR BluRay DDP 7.1 x265-DEMO.mkv",
+    "piece_range" : [
+      0,
+      1856
+    ],
+    "priority" : 1,
+    "progress" : 0.5049476555722966,
+    "size" : 7786177400
+  }
+]

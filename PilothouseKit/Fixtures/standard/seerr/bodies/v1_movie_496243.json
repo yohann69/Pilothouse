@@ -1,0 +1,589 @@
+{
+  "adult" : false,
+  "backdropPath" : "/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+  "budget" : 11363000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 0,
+        "character" : "Kim Ki-taek",
+        "creditId" : "5a4db31fc3a3683b82003a00",
+        "gender" : 2,
+        "id" : 20738,
+        "name" : "Song Kang-ho",
+        "order" : 0,
+        "profilePath" : "/kBM9UTPYXUA2RNk210DXhztLFns.jpg"
+      },
+      {
+        "castId" : 2,
+        "character" : "Park Dong-ik",
+        "creditId" : "5bcf34f9c3a3686637014df3",
+        "gender" : 2,
+        "id" : 115290,
+        "name" : "Lee Sun-kyun",
+        "order" : 1,
+        "profilePath" : "/nHFBbSFohzOUOvMxPVwe3Es2nJw.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Yeon-kyo",
+        "creditId" : "5bcf351f92514172df0118e1",
+        "gender" : 1,
+        "id" : 556435,
+        "name" : "Cho Yeo-jeong",
+        "order" : 2,
+        "profilePath" : "/5MgWM8pkUiYkj9MEaEpO0Ir1FD9.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Ki-woo",
+        "creditId" : "5bcf358dc3a368662f013901",
+        "gender" : 2,
+        "id" : 1255881,
+        "name" : "Choi Woo-shik",
+        "order" : 3,
+        "profilePath" : "/9mZ9DNopxpCLUjXd0rLd42TLamw.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Ki-jung",
+        "creditId" : "5bcf359b0e0a26624f012c00",
+        "gender" : 1,
+        "id" : 1442583,
+        "name" : "Park So-dam",
+        "order" : 4,
+        "profilePath" : "/fGVOikpvivopeATDy6ZzLdKYXDu.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Moon-gwang",
+        "creditId" : "5bcfb7620e0a266245022d44",
+        "gender" : 1,
+        "id" : 1572354,
+        "name" : "Lee Jung-eun",
+        "order" : 5,
+        "profilePath" : "/4r3K47UpSmzZ5t9cyTRRqRl9rdz.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Chung-sook",
+        "creditId" : "5bcfb74bc3a36866370257e5",
+        "gender" : 1,
+        "id" : 2158882,
+        "name" : "Jang Hye-jin",
+        "order" : 6,
+        "profilePath" : "/pZiQXSWwo9F4gncHfa1yw0CQjxk.jpg"
+      },
+      {
+        "castId" : 52,
+        "character" : "Geun-se",
+        "creditId" : "5cf0d6c70e0a264876ca0538",
+        "gender" : 2,
+        "id" : 1694435,
+        "name" : "Park Myung-hoon",
+        "order" : 7,
+        "profilePath" : "/5SucrxkigHss7UuJKrkfAZX5MXz.jpg"
+      },
+      {
+        "castId" : 50,
+        "character" : "Da-hye",
+        "creditId" : "5cf0d6a00e0a267cf0ca05d4",
+        "gender" : 1,
+        "id" : 1418762,
+        "name" : "Jung Zi-so",
+        "order" : 8,
+        "profilePath" : "/jsUPFmY1HlML92ubVtSE8L8ovz6.jpg"
+      },
+      {
+        "castId" : 51,
+        "character" : "Da-song",
+        "creditId" : "5cf0d6af9251411cdbb88c70",
+        "gender" : 2,
+        "id" : 2306987,
+        "name" : "Jung Hyeon-jun",
+        "order" : 9,
+        "profilePath" : "/vZadA6ip6V2kh0VZW9RwnLcYFgW.jpg"
+      },
+      {
+        "castId" : 53,
+        "character" : "Driver Yoon",
+        "creditId" : "5cf0d72ac3a368697a1e3562",
+        "gender" : 2,
+        "id" : 1709230,
+        "name" : "Park Keun-rok",
+        "order" : 10,
+        "profilePath" : "/j3AEOJskfSm7nhR8RnDm6njRN3W.jpg"
+      },
+      {
+        "castId" : 62,
+        "character" : "Pizza Manager",
+        "creditId" : "5cf24889c3a36827ab200476",
+        "gender" : 1,
+        "id" : 2326809,
+        "name" : "Jung Yi-seo",
+        "order" : 11,
+        "profilePath" : "/o6Nfe0BiZs6CCSm8BigPshbu0px.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5cc695860e0a2678a0ef4f83",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2127965,
+        "job" : "Original Music Composer",
+        "name" : "Jung Jae-il",
+        "profilePath" : "/a1q0hsgTTUJwaq0T3W02mi1b6Q6.jpg"
+      },
+      {
+        "creditId" : "5ce755800e0a265ac0d05cd1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2187821,
+        "job" : "Producer",
+        "name" : "Jang Young-hwan",
+        "profilePath" : "/9QBM78rW6E7DPHmnVFGLMgMHoyl.jpg"
+      },
+      {
+        "creditId" : "5ceb90afc3a3685a161e4e08",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2187912,
+        "job" : "Producer",
+        "name" : "Kwak Sin-ae",
+        "profilePath" : "/nYtE4abLF1cfaa6D1U37fw3mISC.jpg"
+      },
+      {
+        "creditId" : "5ceb90b9c3a368252020c5b2",
+        "department" : "Production",
+        "gender" : 0,
+        "id" : 1305523,
+        "job" : "Producer",
+        "name" : "Moon Yang-kwon",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e8623e25294e700134b2339",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2320121,
+        "job" : "Screenplay",
+        "name" : "Han Jin-won",
+        "profilePath" : "/j9qXEqOsZENCqni8WzGH6pXginJ.jpg"
+      },
+      {
+        "creditId" : "5e85d1bf5294e700114ad77f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 21684,
+        "job" : "Director",
+        "name" : "Bong Joon Ho",
+        "profilePath" : "/stwnTvZAoD8gEJEDHpDQyLCyDy5.jpg"
+      },
+      {
+        "creditId" : "5e85eab35aba320018e783f0",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 21684,
+        "job" : "Producer",
+        "name" : "Bong Joon Ho",
+        "profilePath" : "/stwnTvZAoD8gEJEDHpDQyLCyDy5.jpg"
+      },
+      {
+        "creditId" : "5e86239298f1f10016ab4889",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 21684,
+        "job" : "Screenplay",
+        "name" : "Bong Joon Ho",
+        "profilePath" : "/stwnTvZAoD8gEJEDHpDQyLCyDy5.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "ParasiteMovie",
+    "imdbId" : "tt6751668",
+    "instagramId" : "parasitemovie",
+    "twitterId" : "ParasiteMovie"
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.parasite-movie.com/",
+  "id" : 496243,
+  "imdbId" : "tt6751668",
+  "keywords" : [
+    {
+      "id" : 10123,
+      "name" : "dark comedy"
+    },
+    {
+      "id" : 10453,
+      "name" : "con artist"
+    },
+    {
+      "id" : 11479,
+      "name" : "social commentary"
+    },
+    {
+      "id" : 11935,
+      "name" : "working class"
+    },
+    {
+      "id" : 12347,
+      "name" : "infiltration"
+    },
+    {
+      "id" : 12565,
+      "name" : "psychological thriller"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-25T19:09:03.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 49,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "496243",
+    "externalServiceSlug4k" : null,
+    "id" : 51,
+    "imdbId" : "tt6751668",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-25T19:09:03.000Z",
+    "mediaAddedAt" : "2025-12-25T19:09:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-25T19:09:03.000Z",
+        "id" : 84,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-25T19:09:03.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 49,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "496243",
+          "externalServiceSlug4k" : null,
+          "id" : 51,
+          "imdbId" : "tt6751668",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-25T19:09:03.000Z",
+          "mediaAddedAt" : "2025-12-25T19:09:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/496243",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 496243,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-26T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/496243",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 496243,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-26T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "ko",
+  "originalTitle" : "기생충",
+  "overview" : "A comedy film released in 2019. Synthetic fixture entry.",
+  "popularity" : 42.2855,
+  "posterPath" : "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 4399,
+      "logoPath" : "/rk3kE5QX2dQtH0pPwCHV12qfebg.png",
+      "name" : "Barunson E&A",
+      "originCountry" : "KR"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "KR",
+      "name" : "South Korea"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "fLlosedYVlo",
+      "name" : "Mark Kermode reviews Parasite",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=fLlosedYVlo"
+    },
+    {
+      "key" : "vuGML5xMVHk",
+      "name" : "Bong Joon Ho Barely Has to Direct This 'Parasite' Star Anymore!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=vuGML5xMVHk"
+    },
+    {
+      "key" : "4ZBE-BbD7T8",
+      "name" : "Why Bong Joon Ho Never Strayed From His Storyboards in 'Parasite'",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=4ZBE-BbD7T8"
+    }
+  ],
+  "releaseDate" : "2019-05-30",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2019-08-30T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-10-11T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-02-07T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-11-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-01-14T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2020-06-02T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2020-01-28T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD (Criterion Collection)",
+            "release_date" : "2020-10-27T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 257591776,
+  "runtime" : 133,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "english_name" : "Korean",
+      "iso_639_1" : "ko",
+      "name" : "한국어"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Parasite",
+  "video" : false,
+  "voteAverage" : 8.489,
+  "voteCount" : 21790,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/496243-gisaengchung/watch?locale=US"
+    }
+  ]
+}

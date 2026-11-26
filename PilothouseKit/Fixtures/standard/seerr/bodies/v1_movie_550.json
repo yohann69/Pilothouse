@@ -1,0 +1,479 @@
+{
+  "adult" : false,
+  "backdropPath" : "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+  "budget" : 63000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Narrator",
+        "creditId" : "52fe4250c3a36847f80149f3",
+        "gender" : 2,
+        "id" : 819,
+        "name" : "Edward Norton",
+        "order" : 0,
+        "profilePath" : "/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Tyler Durden",
+        "creditId" : "52fe4250c3a36847f80149f7",
+        "gender" : 2,
+        "id" : 287,
+        "name" : "Brad Pitt",
+        "order" : 1,
+        "profilePath" : "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+      },
+      {
+        "castId" : 285,
+        "character" : "Marla Singer",
+        "creditId" : "631f0de8bd32090082733691",
+        "gender" : 1,
+        "id" : 1283,
+        "name" : "Helena Bonham Carter",
+        "order" : 2,
+        "profilePath" : "/hJMbNSPJ2PCahsP3rNEU39C8GWU.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Robert Paulson",
+        "creditId" : "52fe4250c3a36847f80149ff",
+        "gender" : 2,
+        "id" : 7470,
+        "name" : "Meat Loaf",
+        "order" : 3,
+        "profilePath" : "/1zkohpaG3my4qQAZGVgzgPuXwZ6.jpg"
+      },
+      {
+        "castId" : 286,
+        "character" : "Angel Face",
+        "creditId" : "631f0e29ce9e91007f757d86",
+        "gender" : 2,
+        "id" : 7499,
+        "name" : "Jared Leto",
+        "order" : 4,
+        "profilePath" : "/ca3x0OfIKbJppZh8S1Alx3GfUZO.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Richard Chesler (Regional Manager)",
+        "creditId" : "52fe4250c3a36847f8014a55",
+        "gender" : 2,
+        "id" : 7471,
+        "name" : "Zach Grenier",
+        "order" : 5,
+        "profilePath" : "/fSyQKZO39sUsqY283GXiScOg3Hi.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "The Mechanic",
+        "creditId" : "52fe4250c3a36847f8014a59",
+        "gender" : 2,
+        "id" : 7497,
+        "name" : "Holt McCallany",
+        "order" : 6,
+        "profilePath" : "/b1FEXFQ8ZnvXhVrMqCv5mTJ8aW3.jpg"
+      },
+      {
+        "castId" : 33,
+        "character" : "Ricky",
+        "creditId" : "52fe4250c3a36847f8014a5d",
+        "gender" : 2,
+        "id" : 7498,
+        "name" : "Eion Bailey",
+        "order" : 7,
+        "profilePath" : "/3DW13W47cKk4LQZwS4EvRaNBoVu.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Intern at Hospital",
+        "creditId" : "52fe4250c3a36847f8014a61",
+        "gender" : 2,
+        "id" : 7472,
+        "name" : "Richmond Arquette",
+        "order" : 8,
+        "profilePath" : "/7byGiVac0GjBSVD1h6ylZlVXZK6.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Thomas at Remaining Men Together",
+        "creditId" : "52fe4250c3a36847f8014a65",
+        "gender" : 2,
+        "id" : 7219,
+        "name" : "David Andrews",
+        "order" : 9,
+        "profilePath" : "/s5jEvhtGrYptw3Mmv7bejvcAKLv.jpg"
+      },
+      {
+        "castId" : 59,
+        "character" : "Group Leader at Remaining Men Together",
+        "creditId" : "581fce4c92514168ad00899d",
+        "gender" : 2,
+        "id" : 1129738,
+        "name" : "George Maguire",
+        "order" : 10,
+        "profilePath" : "/pyKzJNkpjCA96ItVq93x1Y2YfYx.jpg"
+      },
+      {
+        "castId" : 60,
+        "character" : "Weeping Woman - Onward and Upward",
+        "creditId" : "581fce7fc3a368555600847b",
+        "gender" : 1,
+        "id" : 1317693,
+        "name" : "Eugenie Bondurant",
+        "order" : 11,
+        "profilePath" : "/9ULAELEKNha7VCJhRWoer58NcJe.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4250c3a36847f8014a17",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 7477,
+        "job" : "Original Music Composer",
+        "name" : "John King",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52fe4250c3a36847f8014a1d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 7478,
+        "job" : "Original Music Composer",
+        "name" : "Michael Simpson",
+        "profilePath" : "/jdfYEuJZ3MX4cLvuERwMNmLS6el.jpg"
+      },
+      {
+        "creditId" : "52fe4250c3a36847f8014a11",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1254,
+        "job" : "Producer",
+        "name" : "Art Linson",
+        "profilePath" : "/p9JPMQt4RRHYdQgvnrmFNiZ4eW6.jpg"
+      },
+      {
+        "creditId" : "52fe4250c3a36847f8014a0b",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 7475,
+        "job" : "Producer",
+        "name" : "Ceán Chaffin",
+        "profilePath" : "/rk8DPo1CAMTWL0YjRsMFIy3gRmT.jpg"
+      },
+      {
+        "creditId" : "52fe4250c3a36847f8014a05",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 7474,
+        "job" : "Producer",
+        "name" : "Ross Grayson Bell",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "631f0289568463007bbe28a5",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 7467,
+        "job" : "Director",
+        "name" : "David Fincher",
+        "profilePath" : "/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
+      },
+      {
+        "creditId" : "56380f0cc3a3681b5c0200be",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7469,
+        "job" : "Screenplay",
+        "name" : "Jim Uhls",
+        "profilePath" : "/uNkXdgsIdJF1xyj4BUSgHOfqjyb.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "FightClub",
+    "imdbId" : "tt0137523",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    }
+  ],
+  "homepage" : "https://www.20thcenturystudios.com/movies/fight-club",
+  "id" : 550,
+  "imdbId" : "tt0137523",
+  "keywords" : [
+    {
+      "id" : 851,
+      "name" : "dual identity"
+    },
+    {
+      "id" : 3927,
+      "name" : "rage and hate"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1541,
+      "name" : "nihilism"
+    },
+    {
+      "id" : 1721,
+      "name" : "fight"
+    },
+    {
+      "id" : 825,
+      "name" : "support group"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Fight Club",
+  "overview" : "A drama film released in 1999. Synthetic fixture entry.",
+  "popularity" : 40.7425,
+  "posterPath" : "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 711,
+      "logoPath" : "/tEiIH5QesdheJmDAqQwvtN60727.png",
+      "name" : "Fox 2000 Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 508,
+      "logoPath" : "/4sGWXoboEkWPphI6es6rTmqkCBh.png",
+      "name" : "Regency Enterprises",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 4700,
+      "logoPath" : "/A32wmjrs9Psf4zw0uaixF0GXfxq.png",
+      "name" : "Linson Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 25,
+      "logoPath" : "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+      "name" : "20th Century Fox",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 20555,
+      "logoPath" : "/hD8yEGUBlHOcfHYbujp71vD8gZp.png",
+      "name" : "Taurus Film",
+      "originCountry" : "DE"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "DE",
+      "name" : "Germany"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "dfeUzm6KF4g",
+      "name" : "20th Anniversary Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=dfeUzm6KF4g"
+    },
+    {
+      "key" : "tiWCNtGDGEY",
+      "name" : "Mark Kermode introduces Fight Club | Film4 Interview",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=tiWCNtGDGEY"
+    },
+    {
+      "key" : "BdJKm16Co6M",
+      "name" : "#TBT Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=BdJKm16Co6M"
+    }
+  ],
+  "releaseDate" : "1999-10-15",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "CMJ Film Festival",
+            "release_date" : "1999-09-21T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Westwood, California",
+            "release_date" : "1999-10-06T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Remaster",
+            "release_date" : "2026-04-22T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1999-10-15T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Digital",
+            "release_date" : "2026-05-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "2000-04-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD SteelBook",
+            "release_date" : "2026-05-12T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2026-09-08T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "2000-06-06T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2009-11-17T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 100853753,
+  "runtime" : 139,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Fight Club",
+  "video" : false,
+  "voteAverage" : 8.437,
+  "voteCount" : 33439,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/550-fight-club/watch?locale=US"
+    }
+  ]
+}

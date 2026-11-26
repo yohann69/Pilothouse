@@ -1,0 +1,795 @@
+{
+  "backdropPath" : "/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LU",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "13+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "62d5e468c92c5d004f0d1201",
+      "gender" : 2,
+      "id" : 2000007,
+      "name" : "Christian Linke",
+      "original_name" : "Christian Linke",
+      "profile_path" : "/u1uCJkmVSeLQC1CwSB7UzXAVbqO.jpg"
+    },
+    {
+      "credit_id" : "62d5e46e72c13e062e7196aa",
+      "gender" : 2,
+      "id" : 3299121,
+      "name" : "Alex Yee",
+      "original_name" : "Alex Yee",
+      "profile_path" : "/kvRKbXZcCnM6d1vcND4917iQ4kp.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Vi (voice)",
+        "creditId" : "614fdc8c397561008c5d43a0",
+        "gender" : 1,
+        "id" : 130640,
+        "name" : "Hailee Steinfeld",
+        "order" : 0,
+        "profilePath" : "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+      },
+      {
+        "character" : "Jinx (voice)",
+        "creditId" : "614fdccb397561008c5d4422",
+        "gender" : 1,
+        "id" : 989325,
+        "name" : "Ella Purnell",
+        "order" : 1,
+        "profilePath" : "/jqrYg35GHuMGwGqEVUthqTLQnay.jpg"
+      },
+      {
+        "character" : "Jayce (voice)",
+        "creditId" : "614fdcaa158c850061b9d2ae",
+        "gender" : 2,
+        "id" : 116474,
+        "name" : "Kevin Alejandro",
+        "order" : 2,
+        "profilePath" : "/bh4aQqP7kJzL2Ls9tj5OmhsBlqi.jpg"
+      },
+      {
+        "character" : "Mel Medarda (voice)",
+        "creditId" : "64d37828d100b6011c7f5ff9",
+        "gender" : 1,
+        "id" : 1256258,
+        "name" : "Toks Olagundoye",
+        "order" : 521,
+        "profilePath" : "/2tKnfTA0gh6QnTcHb18hj8o70uG.jpg"
+      },
+      {
+        "character" : "Viktor (voice)",
+        "creditId" : "64d37ecfdb4ed600ad23a914",
+        "gender" : 2,
+        "id" : 205258,
+        "name" : "Harry Lloyd",
+        "order" : 523,
+        "profilePath" : "/qZSf6OzRpDaZdOCX6pynSRp6jVV.jpg"
+      },
+      {
+        "character" : "Caitlyn (voice)",
+        "creditId" : "64d49105db4ed600e2b570dd",
+        "gender" : 1,
+        "id" : 234933,
+        "name" : "Katie Leung",
+        "order" : 526,
+        "profilePath" : "/9gztOAk27dpZVspSJpb27ek7LlT.jpg"
+      },
+      {
+        "character" : "Silco (voice)",
+        "creditId" : "614fdcb7c3514c00436cb5d3",
+        "gender" : 2,
+        "id" : 216973,
+        "name" : "Jason Spisak",
+        "order" : 132,
+        "profilePath" : "/yWxJDXNcocccr1LkEuVXapVdcXS.jpg"
+      },
+      {
+        "character" : "Vander / Warwick (voice)",
+        "creditId" : "6738514aad278a8963f835cb",
+        "gender" : 2,
+        "id" : 136152,
+        "name" : "JB Blanc",
+        "order" : 533,
+        "profilePath" : "/fHLyXboPlBDo1aoAl085YqaPjO8.jpg"
+      },
+      {
+        "character" : "Singed / Sergeant Billingsworth (voice)",
+        "creditId" : "651d2a63c50ad2010b000a1d",
+        "gender" : 2,
+        "id" : 1224188,
+        "name" : "Brett Tucker",
+        "order" : 532,
+        "profilePath" : "/6IUQyy2pA8PRXX1MEx088JH6pcu.jpg"
+      },
+      {
+        "character" : "Sevika / Apothecary (voice)",
+        "creditId" : "61a14b2c3dc313002d20d39d",
+        "gender" : 1,
+        "id" : 1522168,
+        "name" : "Amirah Vann",
+        "order" : 502,
+        "profilePath" : "/fkPvdG6gA0ibs6V0DTGhcHx7sbV.jpg"
+      },
+      {
+        "character" : "Deckard / Salo (voice)",
+        "creditId" : "64d4a3b0dd926a01e8979599",
+        "gender" : 2,
+        "id" : 20903,
+        "name" : "Josh Keaton",
+        "order" : 549,
+        "profilePath" : "/9ss2EXbN0VarF1tM2Qotwxy6fJs.jpg"
+      },
+      {
+        "character" : "Powder (voice)",
+        "creditId" : "61a14b88ed28b90091ede526",
+        "gender" : 1,
+        "id" : 1664570,
+        "name" : "Mia Sinclair Jenness",
+        "order" : 504,
+        "profilePath" : "/3eCX6PqGf6a3j1kJy2KAPGj9nR2.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "6186bd9a1fd36f006283ef52",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3299500,
+        "job" : "Original Music Composer",
+        "name" : "Alex Seaver",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6186bda01fd36f008fb25828",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2000008,
+        "job" : "Original Music Composer",
+        "name" : "Alexander Temple",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "arcaneshow",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt11126994",
+    "instagramId" : "arcaneshow",
+    "tvdbId" : 371028,
+    "tvrageId" : null,
+    "twitterId" : "arcaneshow"
+  },
+  "firstAirDate" : "2021-11-06",
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    },
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    }
+  ],
+  "homepage" : "https://arcane.com",
+  "id" : 94605,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 2343,
+      "name" : "magic"
+    },
+    {
+      "id" : 7947,
+      "name" : "war of independence"
+    },
+    {
+      "id" : 10028,
+      "name" : "steampunk"
+    },
+    {
+      "id" : 14514,
+      "name" : "class differences"
+    },
+    {
+      "id" : 14643,
+      "name" : "battle"
+    },
+    {
+      "id" : 41645,
+      "name" : "based on video game"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2024-11-23",
+  "lastEpisodeToAir" : {
+    "airDate" : "2024-11-23",
+    "episodeNumber" : 9,
+    "id" : 5609651,
+    "name" : "Episode 9",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 2,
+    "showId" : 94605,
+    "stillPath" : "/7wYoQZAdbB6e3CFDDYvxQY1sM7.jpg",
+    "voteAverage" : 7.79,
+    "voteCount" : 100
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-12-27T20:09:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 13,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "arcane",
+    "externalServiceSlug4k" : null,
+    "id" : 56,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2026-01-01T04:00:00.258Z",
+    "mediaAddedAt" : "2025-12-27T20:09:02.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-27T20:09:02.000Z",
+        "id" : 89,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-27T20:09:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 13,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "arcane",
+          "externalServiceSlug4k" : null,
+          "id" : 56,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.258Z",
+          "mediaAddedAt" : "2025-12-27T20:09:02.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/arcane",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 94605,
+          "tvdbId" : 371028,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-27T20:09:02.000Z",
+            "id" : 65,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-12-30T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-30T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-28T03:30:00.000Z",
+        "id" : 25,
+        "seasonNumber" : 1,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-30T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/arcane",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 94605,
+    "tvdbId" : 371028,
+    "updatedAt" : "2026-01-01T04:00:00.000Z"
+  },
+  "name" : "Arcane",
+  "networks" : [
+    {
+      "id" : 213,
+      "logoPath" : "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name" : "Netflix",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 18,
+  "numberOfSeasons" : 2,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Arcane",
+  "overview" : "A animation series that premiered in 2021 on Netflix. Synthetic fixture entry.",
+  "popularity" : 60.8371,
+  "posterPath" : "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 99496,
+      "logoPath" : "/6WTCdsmIH6qR2zFVHlqjpIZhD5A.png",
+      "name" : "Fortiche Production",
+      "originCountry" : "FR"
+    },
+    {
+      "id" : 124172,
+      "logoPath" : "/sBlhznEktXKBqC87Bsfwpo1YbYR.png",
+      "name" : "Riot Games",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "FR",
+      "name" : "France"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "XbLemOwzdxk",
+      "name" : "Stromae, Pomme, Coldplay - “Ma Meilleure Ennemie ft. Coldplay” (from Arcane) [Official Lyric Video]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=XbLemOwzdxk"
+    },
+    {
+      "key" : "j-RpvIuazmc",
+      "name" : "Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2) [Official Music Video]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=j-RpvIuazmc"
+    },
+    {
+      "key" : "M41aWQvKSRg",
+      "name" : "Djerv - “Rebel Heart” (from Arcane Season 2) [Official Music Video]",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=M41aWQvKSRg"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2024-10-08",
+      "episodeCount" : 25,
+      "id" : 427899,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/4ZmnQwv6MZH9ahlfzbgcNJPXhuj.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2021-11-06",
+      "episodeCount" : 9,
+      "id" : 134187,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/6FMWx79iAtZx8WHtOrRj0VlM8Tp.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2024-11-09",
+      "episodeCount" : 9,
+      "id" : 351997,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/oTGEwkp1mPgWNMgVSM53TWfzgSc.jpg",
+      "seasonNumber" : 2
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.748,
+  "voteCount" : 6346,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/94605-arcane/watch?locale=US"
+    }
+  ]
+}

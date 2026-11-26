@@ -1,0 +1,611 @@
+{
+  "backdropPath" : "/aQTtua5pG490fMfeKgtYg5B853e.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "12AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5256f16e19c2956ff61156a5",
+      "gender" : 2,
+      "id" : 1218279,
+      "name" : "David Simon",
+      "original_name" : "David Simon",
+      "profile_path" : "/rby7VXKgmcQtkgTHCWW6dE3sWF4.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Jimmy McNulty",
+        "creditId" : "5256f15519c2956ff6114a41",
+        "gender" : 2,
+        "id" : 17287,
+        "name" : "Dominic West",
+        "order" : 0,
+        "profilePath" : "/6y2M3EWslBPwPlugEFg8XDHfSJ0.jpg"
+      },
+      {
+        "character" : "Cedric Daniels",
+        "creditId" : "5256f15519c2956ff6114a79",
+        "gender" : 2,
+        "id" : 129101,
+        "name" : "Lance Reddick",
+        "order" : 1,
+        "profilePath" : "/22mVtEXZbpt0J7S0LhIhdkfRrZV.jpg"
+      },
+      {
+        "character" : "Kima Greggs",
+        "creditId" : "5256f15519c2956ff6114aa5",
+        "gender" : 1,
+        "id" : 203683,
+        "name" : "Sonja Sohn",
+        "order" : 2,
+        "profilePath" : "/ywx9VUp66kr7vt3xiSKHRtYBjw1.jpg"
+      },
+      {
+        "character" : "Bunk Moreland",
+        "creditId" : "5256f15519c2956ff6114b89",
+        "gender" : 2,
+        "id" : 17859,
+        "name" : "Wendell Pierce",
+        "order" : 4,
+        "profilePath" : "/r6yKahL6Z8l9aUX5qvWxTmWl8Nm.jpg"
+      },
+      {
+        "character" : "Rhonda Pearlman",
+        "creditId" : "5256f15619c2956ff6114c43",
+        "gender" : 1,
+        "id" : 58966,
+        "name" : "Deirdre Lovejoy",
+        "order" : 6,
+        "profilePath" : "/8Iv7NcwLcxen5ql8PAkCy9VpsTf.jpg"
+      },
+      {
+        "character" : "William Rawls",
+        "creditId" : "5256f15919c2956ff6114f65",
+        "gender" : 2,
+        "id" : 4735,
+        "name" : "John Doman",
+        "order" : 10,
+        "profilePath" : "/2HQRXWb6QrUFHJtJrgY8zpLP8u8.jpg"
+      },
+      {
+        "character" : "Lester Freamon",
+        "creditId" : "5256f15619c2956ff6114bc5",
+        "gender" : 2,
+        "id" : 61011,
+        "name" : "Clarke Peters",
+        "order" : 11,
+        "profilePath" : "/ouDHDpocxXgXrosF3vShAEkOjHL.jpg"
+      },
+      {
+        "character" : "Herc Hauk",
+        "creditId" : "5256f15719c2956ff6114e0f",
+        "gender" : 2,
+        "id" : 17941,
+        "name" : "Domenick Lombardozzi",
+        "order" : 20,
+        "profilePath" : "/kLUR7XZRrINEqTFi8gUrzKpW74R.jpg"
+      },
+      {
+        "character" : "Ellis Carver",
+        "creditId" : "5256f15619c2956ff6114d67",
+        "gender" : 2,
+        "id" : 41688,
+        "name" : "Seth Gilliam",
+        "order" : 19,
+        "profilePath" : "/9CiWZNBysr4IiyERAYQFONqyTAQ.jpg"
+      },
+      {
+        "character" : "Bubbles",
+        "creditId" : "5256f15619c2956ff6114d35",
+        "gender" : 2,
+        "id" : 74957,
+        "name" : "Andre Royo",
+        "order" : 8,
+        "profilePath" : "/tJzftaUtVvZs2RkFt2iQlQ5QWEh.jpg"
+      },
+      {
+        "character" : "Omar Little",
+        "creditId" : "5256f15619c2956ff6114c11",
+        "gender" : 2,
+        "id" : 39390,
+        "name" : "Michael Kenneth Williams",
+        "order" : 5,
+        "profilePath" : "/mafEXtGlT1qYjGmZtbjo7Ep5qK3.jpg"
+      },
+      {
+        "character" : "Roland 'Prez' Pryzbylewski",
+        "creditId" : "5256f15819c2956ff6114e71",
+        "gender" : 2,
+        "id" : 108717,
+        "name" : "Jim True-Frost",
+        "order" : 32,
+        "profilePath" : "/6ta8BGWoQixf8oRZblnQLJyTVOV.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5256f17019c2956ff6115799",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 203725,
+        "job" : "Producer",
+        "name" : "George Pelecanos",
+        "profilePath" : "/vpr5BLJqGDVd7ASZs10OzXCLO9D.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheWire",
+    "freebaseId" : "/en/the_wire",
+    "freebaseMid" : "/m/0464pz",
+    "imdbId" : "tt0306414",
+    "instagramId" : "",
+    "tvdbId" : 79126,
+    "tvrageId" : 6296,
+    "twitterId" : ""
+  },
+  "firstAirDate" : "2002-06-02",
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "http://www.hbo.com/the-wire",
+  "id" : 1438,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 417,
+      "name" : "corruption"
+    },
+    {
+      "id" : 918,
+      "name" : "newspaper"
+    },
+    {
+      "id" : 2149,
+      "name" : "drug trafficking"
+    },
+    {
+      "id" : 2231,
+      "name" : "drug dealer"
+    },
+    {
+      "id" : 2672,
+      "name" : "baltimore, usa"
+    },
+    {
+      "id" : 3149,
+      "name" : "gangster"
+    }
+  ],
+  "languages" : [
+    "zh",
+    "en",
+    "el",
+    "es"
+  ],
+  "lastAirDate" : "2008-03-09",
+  "lastEpisodeToAir" : {
+    "airDate" : "2008-03-09",
+    "episodeNumber" : 10,
+    "id" : 66511,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "510",
+    "seasonNumber" : 5,
+    "showId" : 1438,
+    "stillPath" : "/9lEZHHr3r0i52nZ8WhVtsNIcZHb.jpg",
+    "voteAverage" : 8.9,
+    "voteCount" : 47
+  },
+  "name" : "The Wire",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 60,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Wire",
+  "overview" : "A crime series that premiered in 2002 on HBO. Synthetic fixture entry.",
+  "popularity" : 1849.0609,
+  "posterPath" : "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 78811,
+      "logoPath" : null,
+      "name" : "Blown Deadline Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hz401ifciSM",
+      "name" : "Behind The Scenes Series Featurette",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=hz401ifciSM"
+    },
+    {
+      "key" : "iNGQc6hDNvE",
+      "name" : "The Wire 20th Anniversary: ‘The King Stay the King’: In Conversation with Creator David Simon",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=iNGQc6hDNvE"
+    },
+    {
+      "key" : "CQAQYnu4k50",
+      "name" : "The Wire 20th Anniversary: ‘All the Pieces Matter’ Panel Discussion with Cast & Creatives",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=CQAQYnu4k50"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2006-08-20",
+      "episodeCount" : 7,
+      "id" : 3853,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/dXq8SkQuxzs7uNdLIWYec5l1JSG.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2002-06-02",
+      "episodeCount" : 13,
+      "id" : 3848,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/blgnd2APWtxsxGyctmZyaMPO4Ym.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2003-06-01",
+      "episodeCount" : 12,
+      "id" : 3849,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/scOZiOzUePpz7JnWRpjI8HcY1RU.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2004-09-19",
+      "episodeCount" : 12,
+      "id" : 3850,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/mWo4dHE0XXsKgZOQQCtkHl3IHrf.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2006-09-10",
+      "episodeCount" : 13,
+      "id" : 3851,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/jxSJdEX6jmODu3eglC8j4Kv2Gll.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2008-01-06",
+      "episodeCount" : 10,
+      "id" : 3852,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/x5BreFKv3Tbxm8Z7s2d9LKQiHVh.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "Chinese",
+      "iso_639_1" : "zh",
+      "name" : "汉语"
+    },
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "englishName" : "Greek",
+      "iso_639_1" : "el",
+      "name" : "Ελληνικά"
+    },
+    {
+      "englishName" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.6,
+  "voteCount" : 2926,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1438-the-wire/watch?locale=US"
+    }
+  ]
+}

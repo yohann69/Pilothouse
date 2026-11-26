@@ -1,0 +1,157 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-25T19:30:00Z",
+    "edition" : "",
+    "id" : 29,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 21,
+        "name" : "Korean"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 768000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "fre/fre/kor/kor",
+      "audioStreamCount" : 4,
+      "audioStreams" : [
+        {
+          "bitrate" : 768000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "VFF  DDP 5.1  768 kbps"
+        },
+        {
+          "bitrate" : 384000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "AC3",
+          "language" : "fre",
+          "title" : "VF"
+        },
+        {
+          "bitrate" : 768000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "kor",
+          "title" : "VO  DDP 5.1  768 kbps"
+        },
+        {
+          "bitrate" : 384000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "AC3",
+          "language" : "kor",
+          "title" : "VO"
+        }
+      ],
+      "resolution" : "3840x1600",
+      "runTime" : "2:02:21",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Forced [SRT]"
+        },
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Forcés"
+        },
+        {
+          "forced" : true,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Forced [PGS]"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR [PGS]"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR [SRT]"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "FR (SDH) [PGS]"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Complets"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre/fre/fre/fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 19973713,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 24
+    },
+    "movieId" : 46,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Wicked (2024)/Wicked (2024) WEBDL-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Wicked (2024) WEBDL-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Wicked.2024.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-SAMPLE",
+    "size" : 20467109834
+  }
+]

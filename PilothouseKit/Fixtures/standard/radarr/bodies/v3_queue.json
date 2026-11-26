@@ -1,0 +1,899 @@
+{
+  "page" : 1,
+  "pageSize" : 200,
+  "records" : [
+    {
+      "added" : "2025-12-06T21:12:03Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "6EE903C54E502BDF779EDF0F918B7D1A0D86830A",
+      "id" : 130646220,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-12-06T21:12:01Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "R",
+        "cleanTitle" : "ettheextraterrestrial",
+        "collection" : {
+          "title" : "E.T. the Extra-Terrestrial Collection",
+          "tmdbId" : 0
+        },
+        "folderName" : "/data/media/movies/E.T. the Extra-Terrestrial (1982)",
+        "genres" : [
+          "Adventure",
+          "Science Fiction",
+          "Family"
+        ],
+        "id" : 38,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg"
+          }
+        ],
+        "imdbId" : "tt0083866",
+        "inCinemas" : "1981-12-16T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-06T21:12:01Z",
+        "minimumAvailability" : "inCinemas",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "E.T. the Extra-Terrestrial",
+        "overview" : "A adventure film released in 1982. Synthetic fixture entry.",
+        "path" : "/data/media/movies/E.T. the Extra-Terrestrial (1982)",
+        "physicalRelease" : "1982-02-06T00:00:00Z",
+        "popularity" : 4.249,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 6.8,
+            "votes" : 59023
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 59,
+            "votes" : 0
+          },
+          "rottenTomatoes" : {
+            "type" : "user",
+            "value" : 66,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 6.9,
+            "votes" : 1219
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 6.88424,
+            "votes" : 1866
+          }
+        },
+        "releaseDate" : "1981-12-16T00:00:00Z",
+        "runtime" : 115,
+        "secondaryYear" : 1983,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "e t the extra terrestrial",
+        "status" : "released",
+        "studio" : "Universal Pictures",
+        "tags" : [
+
+        ],
+        "title" : "E.T. the Extra-Terrestrial",
+        "titleSlug" : "601",
+        "tmdbId" : 601,
+        "website" : "",
+        "year" : 1982,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 38,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 19,
+          "modifier" : "none",
+          "name" : "Bluray-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 7786177400,
+      "sizeleft" : 3842260992,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "E.T. the Extra-Terrestrial (1982) MULTi VFI 2160p 10bit 4KLight DV HDR BluRay DDP 7.1 x265-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-12-04T21:14:59Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299",
+      "id" : 1105976531,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "superman",
+        "digitalRelease" : "2025-06-03T00:00:00Z",
+        "folderName" : "/data/media/movies/Superman (2025)",
+        "genres" : [
+          "Science Fiction",
+          "Adventure",
+          "Action"
+        ],
+        "id" : 22,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/eGX66zonvc4bXg3rM08RUxdYSDx.jpg"
+          }
+        ],
+        "imdbId" : "tt5950044",
+        "inCinemas" : "2025-04-09T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:58Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Superman",
+        "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Superman (2025)",
+        "physicalRelease" : "2025-07-08T00:00:00Z",
+        "popularity" : 29.0988,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.2,
+            "votes" : 91259
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 73,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 8.1,
+            "votes" : 2549
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.94115,
+            "votes" : 9261
+          }
+        },
+        "releaseDate" : "2025-04-09T00:00:00Z",
+        "runtime" : 130,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "superman",
+        "status" : "released",
+        "studio" : "Troll Court Entertainment",
+        "tags" : [
+
+        ],
+        "title" : "Superman",
+        "titleSlug" : "1061474",
+        "tmdbId" : 1061474,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 22,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 19,
+          "modifier" : "none",
+          "name" : "Bluray-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 8625861401,
+      "sizeleft" : 8519086873,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Superman.2025.MULTI.VFF.2160p.BluRay.4KLight.DV.HDR10.TrueHD.Atmos.7.1.x265-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-12-04T21:14:44Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "DB96D96896350C3C26EB9F7199D039BD4AC93E2E",
+      "id" : 644719337,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-11-29T12:21:01Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "R",
+        "cleanTitle" : "savingprivateryan",
+        "collection" : {
+          "title" : "Saving Private Ryan Collection",
+          "tmdbId" : 0
+        },
+        "digitalRelease" : "1998-08-29T00:00:00Z",
+        "folderName" : "/data/media/movies/Saving Private Ryan (1998)",
+        "genres" : [
+          "War",
+          "Drama",
+          "History"
+        ],
+        "id" : 16,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg"
+          }
+        ],
+        "imdbId" : "tt0120815",
+        "inCinemas" : "1997-08-16T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:42Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Saving Private Ryan",
+        "overview" : "A war film released in 1998. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Saving Private Ryan (1998)",
+        "physicalRelease" : "2001-01-02T00:00:00Z",
+        "popularity" : 5.6623,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.1,
+            "votes" : 264906
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 61,
+            "votes" : 0
+          },
+          "rottenTomatoes" : {
+            "type" : "user",
+            "value" : 61,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 6.828,
+            "votes" : 5488
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.14093,
+            "votes" : 9097
+          }
+        },
+        "releaseDate" : "1997-08-16T00:00:00Z",
+        "runtime" : 169,
+        "secondaryYear" : 1997,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "saving private ryan",
+        "status" : "released",
+        "studio" : "DreamWorks Pictures",
+        "tags" : [
+
+        ],
+        "title" : "Saving Private Ryan",
+        "titleSlug" : "857",
+        "tmdbId" : 857,
+        "website" : "",
+        "year" : 1998,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 16,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 7,
+          "modifier" : "none",
+          "name" : "Bluray-1080p",
+          "resolution" : 1080,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 27321294993,
+      "sizeleft" : 27084284049,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Saving.Private.Ryan.1998.Bluray.1080p.x265-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-12-04T21:15:04Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "A4729FB4598D00B78324DC056029FA3DC8F30EF8",
+      "id" : 192485257,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "weapons",
+        "digitalRelease" : "2025-07-30T00:00:00Z",
+        "folderName" : "/data/media/movies/Weapons (2025)",
+        "genres" : [
+          "Horror",
+          "Mystery"
+        ],
+        "id" : 24,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg"
+          }
+        ],
+        "imdbId" : "tt26581740",
+        "inCinemas" : "2025-06-06T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:15:01Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Weapons",
+        "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Weapons (2025)",
+        "physicalRelease" : "2025-09-30T00:00:00Z",
+        "popularity" : 14.4475,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.3,
+            "votes" : 127906
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 72,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 7.87,
+            "votes" : 1953
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 8.05404,
+            "votes" : 7014
+          }
+        },
+        "releaseDate" : "2025-06-06T00:00:00Z",
+        "runtime" : 128,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "weapons",
+        "status" : "released",
+        "studio" : "Subconscious",
+        "tags" : [
+
+        ],
+        "title" : "Weapons",
+        "titleSlug" : "1078605",
+        "tmdbId" : 1078605,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 24,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 14443185096,
+      "sizeleft" : 14375470024,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Weapons.2025.MULTi.VF2.2160p.AMZN.WEB.HDR10Plus.H265-SAMPLE",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-12-04T21:14:56Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8",
+      "id" : 1259767157,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG-13",
+        "cleanTitle" : "missionimpossiblethefinalreckoning",
+        "collection" : {
+          "title" : "Mission: Impossible - The Final Reckoning Collection",
+          "tmdbId" : 0
+        },
+        "digitalRelease" : "2025-08-05T00:00:00Z",
+        "folderName" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+        "genres" : [
+          "Action",
+          "Thriller",
+          "Adventure"
+        ],
+        "id" : 21,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/iKPsC9EFUafRP9SrUznI61getVP.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg"
+          }
+        ],
+        "imdbId" : "tt9603208",
+        "inCinemas" : "2025-06-04T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:54Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Mission: Impossible - The Final Reckoning",
+        "overview" : "A action film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+        "physicalRelease" : "2025-09-02T00:00:00Z",
+        "popularity" : 20.0636,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 6.3,
+            "votes" : 124843
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 63,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 7,
+            "votes" : 2586
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.46903,
+            "votes" : 9219
+          }
+        },
+        "releaseDate" : "2025-06-04T00:00:00Z",
+        "runtime" : 170,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "mission impossible the final reckoning",
+        "status" : "released",
+        "studio" : "Paramount Pictures",
+        "tags" : [
+
+        ],
+        "title" : "Mission: Impossible - The Final Reckoning",
+        "titleSlug" : "575265",
+        "tmdbId" : 575265,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 21,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 2
+        }
+      },
+      "size" : 24518275879,
+      "sizeleft" : 24470041383,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "Mission.Impossible.The.Final.Reckoning.2025.PROPER.MULTi.VF2.HDR.DV.2160p.WEB.H265-DEMO",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "added" : "2025-11-29T12:36:52Z",
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB",
+      "id" : 1425371873,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG-13",
+        "cleanTitle" : "f1",
+        "collection" : {
+          "title" : "F1 Collection",
+          "tmdbId" : 0
+        },
+        "digitalRelease" : "2025-11-11T00:00:00Z",
+        "folderName" : "/data/media/movies/F1 (2025)",
+        "genres" : [
+          "Action",
+          "Drama"
+        ],
+        "id" : 23,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/9PXZIUsSDh4alB80jheWX4fhZmy.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/lkDYN0whyE82mcM20rwtwjbniKF.jpg"
+          }
+        ],
+        "imdbId" : "tt16311594",
+        "inCinemas" : "2025-09-03T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-11-29T12:36:45Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "F1",
+        "overview" : "A action film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/F1 (2025)",
+        "physicalRelease" : "2026-01-07T00:00:00Z",
+        "popularity" : 294.2906,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.9,
+            "votes" : 390560
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 66,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 8.5,
+            "votes" : 7118
+          }
+        },
+        "releaseDate" : "2025-09-03T00:00:00Z",
+        "runtime" : 156,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "f1",
+        "status" : "released",
+        "studio" : "Plan B Entertainment",
+        "tags" : [
+
+        ],
+        "title" : "F1",
+        "titleSlug" : "911430",
+        "tmdbId" : 911430,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 23,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 28972254049,
+      "sizeleft" : 28971844449,
+      "status" : "paused",
+      "statusMessages" : [
+
+      ],
+      "title" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH",
+      "trackedDownloadState" : "downloading",
+      "trackedDownloadStatus" : "ok"
+    },
+    {
+      "customFormatScore" : 0,
+      "customFormats" : [
+
+      ],
+      "downloadClient" : "qBittorrent",
+      "downloadClientHasPostImportCategory" : false,
+      "downloadId" : "36D5A95A16A1ABF269C69BF62C51F02DC9C5A3D5",
+      "estimatedCompletionTime" : "2026-01-01T18:06:00Z",
+      "id" : 822637627,
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "outputPath" : "/data/torrents/complete/1917.2019.MULTI.VFF.2160p.WEB.DV.HDR10.AAC.5.1.x265-FIXTURE",
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "size" : 4731395063,
+      "sizeleft" : 0,
+      "status" : "completed",
+      "statusMessages" : [
+        {
+          "messages" : [
+            "Movie title mismatch, automatic import is not possible. Manual Import required."
+          ],
+          "title" : "1917.2019.MULTI.VFF.2160p.WEB.DV.HDR10.AAC.5.1.x265-FIXTURE"
+        }
+      ],
+      "timeleft" : "00:00:00",
+      "title" : "1917.2019.MULTI.VFF.2160p.WEB.DV.HDR10.AAC.5.1.x265-FIXTURE",
+      "trackedDownloadState" : "importBlocked",
+      "trackedDownloadStatus" : "warning"
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "timeleft",
+  "totalRecords" : 7
+}

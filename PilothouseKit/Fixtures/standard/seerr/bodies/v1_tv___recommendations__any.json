@@ -1,0 +1,1106 @@
+{
+  "page" : 1,
+  "results" : [
+    {
+      "adult" : false,
+      "backdropPath" : "/te4VJNMipsFQofCkiytuyswGDlV.jpg",
+      "firstAirDate" : "2002-09-20",
+      "genreIds" : [
+        18,
+        10759,
+        10765
+      ],
+      "id" : 1437,
+      "mediaType" : "tv",
+      "name" : "Firefly",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Firefly",
+      "overview" : "A drama series that premiered in 2002 on FOX. Synthetic fixture entry.",
+      "popularity" : 25.4578,
+      "posterPath" : "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+      "voteAverage" : 8.352,
+      "voteCount" : 2575
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/sEjNaoENrqIZONKNn1iLFB0Us9k.jpg",
+      "firstAirDate" : "2004-10-18",
+      "genreIds" : [
+        10765,
+        10759,
+        18
+      ],
+      "id" : 1972,
+      "mediaType" : "tv",
+      "name" : "Battlestar Galactica",
+      "originCountry" : [
+        "CA",
+        "US",
+        "GB"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Battlestar Galactica",
+      "overview" : "A sci-fi & fantasy series that premiered in 2004 on Syfy. Synthetic fixture entry.",
+      "popularity" : 48.7148,
+      "posterPath" : "/99PJSbcO2LeM10uOGWeFihNp77j.jpg",
+      "voteAverage" : 8.208,
+      "voteCount" : 1910
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/qmliLoo6GVheM2FihatlAXxCKyF.jpg",
+      "firstAirDate" : "1987-09-28",
+      "genreIds" : [
+        10765,
+        10759,
+        18,
+        9648
+      ],
+      "id" : 655,
+      "mediaType" : "tv",
+      "name" : "Star Trek: The Next Generation",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Star Trek: The Next Generation",
+      "overview" : "A sci-fi & fantasy series that premiered in 1987 on Syndication. Synthetic fixture entry.",
+      "popularity" : 119.9138,
+      "posterPath" : "/vkLzXddgUKH5VcpnYiRzpJFrZhz.jpg",
+      "voteAverage" : 8.382,
+      "voteCount" : 1911
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+      "firstAirDate" : "2005-03-26",
+      "genreIds" : [
+        10759,
+        18,
+        10765
+      ],
+      "id" : 57243,
+      "mediaType" : "tv",
+      "name" : "Doctor Who",
+      "originCountry" : [
+        "GB"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Doctor Who",
+      "overview" : "A action & adventure series that premiered in 2005 on BBC One. Synthetic fixture entry.",
+      "popularity" : 1460.5356,
+      "posterPath" : "/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
+      "voteAverage" : 7.6,
+      "voteCount" : 3522
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/uJUe985oIuRiD3hmHQYskIMc2WU.jpg",
+      "firstAirDate" : "2015-06-24",
+      "genreIds" : [
+        80,
+        18
+      ],
+      "id" : 62560,
+      "mediaType" : "tv",
+      "name" : "Mr. Robot",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Mr. Robot",
+      "overview" : "A crime series that premiered in 2015 on USA Network. Synthetic fixture entry.",
+      "popularity" : 49.7825,
+      "posterPath" : "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+      "voteAverage" : 8.3,
+      "voteCount" : 5732
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "firstAirDate" : "2019-07-25",
+      "genreIds" : [
+        10765,
+        10759
+      ],
+      "id" : 76479,
+      "mediaType" : "tv",
+      "name" : "The Boys",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Boys",
+      "overview" : "A sci-fi & fantasy series that premiered in 2019 on Prime Video. Synthetic fixture entry.",
+      "popularity" : 102.4456,
+      "posterPath" : "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "voteAverage" : 8.422,
+      "voteCount" : 13710
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
+      "firstAirDate" : "2022-09-21",
+      "genreIds" : [
+        10765,
+        10759,
+        10768
+      ],
+      "id" : 83867,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:09:03.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 12,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "andor",
+        "externalServiceSlug4k" : null,
+        "id" : 50,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.235Z",
+        "mediaAddedAt" : "2025-12-25T19:09:03.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-26T03:30:00.000Z",
+            "id" : 23,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-26T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-12-26T03:30:00.000Z",
+            "id" : 24,
+            "seasonNumber" : 2,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-26T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/andor",
+        "status" : 4,
+        "status4k" : 1,
+        "tmdbId" : 83867,
+        "tvdbId" : 393189,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Andor",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Andor",
+      "overview" : "A sci-fi & fantasy series that premiered in 2022 on Disney+. Synthetic fixture entry.",
+      "popularity" : 39.1601,
+      "posterPath" : "/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+      "voteAverage" : 8.317,
+      "voteCount" : 2348
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+      "firstAirDate" : "2024-02-27",
+      "genreIds" : [
+        18,
+        10768
+      ],
+      "id" : 126308,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-29T12:03:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+            "episode" : {
+              "absoluteEpisodeNumber" : 3,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 3,
+              "hasFile" : false,
+              "id" : 536,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "Vision and Tommy Shepherd join forces in order to survive while a terrifying killer strikes again.",
+              "runtime" : 52,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Reboot",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6625673480,
+            "sizeLeft" : 6117851136,
+            "status" : "paused",
+            "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH"
+          },
+          {
+            "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+            "episode" : {
+              "absoluteEpisodeNumber" : 4,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:54:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 4,
+              "hasFile" : false,
+              "id" : 537,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "As Vision confronts a new enemy, Ultron and Tommy Shepherd come face to face.",
+              "runtime" : 48,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Malware",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6091559484,
+            "sizeLeft" : 5738774528,
+            "status" : "paused",
+            "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 6,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "shogun",
+        "externalServiceSlug4k" : null,
+        "id" : 21,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-31T23:00:07.481Z",
+        "mediaAddedAt" : "2025-11-29T12:03:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 14,
+            "seasonNumber" : 1,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-31T23:00:07.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/shogun",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 126308,
+        "tvdbId" : 392573,
+        "updatedAt" : "2026-01-01T03:30:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Shōgun",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Shōgun",
+      "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+      "popularity" : 45.0792,
+      "posterPath" : "/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+      "voteAverage" : 8.424,
+      "voteCount" : 2004
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg",
+      "firstAirDate" : "2016-11-04",
+      "genreIds" : [
+        18
+      ],
+      "id" : 65494,
+      "mediaType" : "tv",
+      "name" : "The Crown",
+      "originCountry" : [
+        "GB",
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Crown",
+      "overview" : "A drama series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+      "popularity" : 1156.2163,
+      "posterPath" : "/1M876KPjulVwppEpldhdc8V4o68.jpg",
+      "voteAverage" : 8.18,
+      "voteCount" : 2488
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
+      "firstAirDate" : "2001-09-09",
+      "genreIds" : [
+        18,
+        10768
+      ],
+      "id" : 4613,
+      "mediaType" : "tv",
+      "name" : "Band of Brothers",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Band of Brothers",
+      "overview" : "A drama series that premiered in 2001 on HBO. Synthetic fixture entry.",
+      "popularity" : 36.1757,
+      "posterPath" : "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+      "voteAverage" : 8.615,
+      "voteCount" : 4501
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
+      "firstAirDate" : "2017-12-01",
+      "genreIds" : [
+        80,
+        18,
+        10765,
+        9648
+      ],
+      "id" : 70523,
+      "mediaType" : "tv",
+      "name" : "Dark",
+      "originCountry" : [
+        "DE"
+      ],
+      "originalLanguage" : "de",
+      "originalName" : "Dark",
+      "overview" : "A crime series that premiered in 2017 on Netflix. Synthetic fixture entry.",
+      "popularity" : 43.9145,
+      "posterPath" : "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+      "voteAverage" : 8.428,
+      "voteCount" : 8019
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
+      "firstAirDate" : "2021-11-06",
+      "genreIds" : [
+        16,
+        10759,
+        10765
+      ],
+      "id" : 94605,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-27T20:09:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 13,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "arcane",
+        "externalServiceSlug4k" : null,
+        "id" : 56,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.258Z",
+        "mediaAddedAt" : "2025-12-27T20:09:02.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-28T03:30:00.000Z",
+            "id" : 25,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-30T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/arcane",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 94605,
+        "tvdbId" : 371028,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Arcane",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Arcane",
+      "overview" : "A animation series that premiered in 2021 on Netflix. Synthetic fixture entry.",
+      "popularity" : 60.8371,
+      "posterPath" : "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+      "voteAverage" : 8.748,
+      "voteCount" : 6346
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+      "firstAirDate" : "2022-08-21",
+      "genreIds" : [
+        10765,
+        18,
+        10759
+      ],
+      "id" : 94997,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 14,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "house-of-the-dragon",
+        "externalServiceSlug4k" : null,
+        "id" : 62,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.273Z",
+        "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-31T03:30:00.000Z",
+            "id" : 26,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-31T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/house-of-the-dragon",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 94997,
+        "tvdbId" : 371572,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "House of the Dragon",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "House of the Dragon",
+      "overview" : "A sci-fi & fantasy series that premiered in 2022 on HBO. Synthetic fixture entry.",
+      "popularity" : 87.4849,
+      "posterPath" : "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+      "voteAverage" : 8.4,
+      "voteCount" : 7351
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+      "firstAirDate" : "2022-06-23",
+      "genreIds" : [
+        18,
+        35
+      ],
+      "id" : 136315,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-07T17:21:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 11,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "the-bear",
+        "externalServiceSlug4k" : null,
+        "id" : 40,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-07T17:21:01.000Z",
+        "mediaAddedAt" : "2025-12-07T17:21:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-08T03:30:00.000Z",
+            "id" : 22,
+            "seasonNumber" : 1,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-08T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/the-bear",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 136315,
+        "tvdbId" : 403294,
+        "updatedAt" : "2025-12-07T17:21:01.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "The Bear",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Bear",
+      "overview" : "A drama series that premiered in 2022 on Hulu. Synthetic fixture entry.",
+      "popularity" : 51.8013,
+      "posterPath" : "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+      "voteAverage" : 8.152,
+      "voteCount" : 2063
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+      "firstAirDate" : "2022-02-17",
+      "genreIds" : [
+        18,
+        9648,
+        10765
+      ],
+      "id" : 95396,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T21:00:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 10,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "severance",
+        "externalServiceSlug4k" : null,
+        "id" : 35,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.192Z",
+        "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-05T03:30:00.000Z",
+            "id" : 20,
+            "seasonNumber" : 1,
+            "status" : 4,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-19T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/severance",
+        "status" : 4,
+        "status4k" : 1,
+        "tmdbId" : 95396,
+        "tvdbId" : 371980,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Severance",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Severance",
+      "overview" : "A drama series that premiered in 2022 on Apple TV. Synthetic fixture entry.",
+      "popularity" : 48.5625,
+      "posterPath" : "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+      "voteAverage" : 8.387,
+      "voteCount" : 3158
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+      "firstAirDate" : "2023-01-15",
+      "genreIds" : [
+        18
+      ],
+      "id" : 100088,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T20:57:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 8,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "the-last-of-us",
+        "externalServiceSlug4k" : null,
+        "id" : 32,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+        "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-05T03:30:00.000Z",
+            "id" : 19,
+            "seasonNumber" : 1,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-05T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/the-last-of-us",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 100088,
+        "tvdbId" : 392256,
+        "updatedAt" : "2025-12-04T20:57:02.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "The Last of Us",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Last of Us",
+      "overview" : "A drama series that premiered in 2023 on HBO. Synthetic fixture entry.",
+      "popularity" : 50.9651,
+      "posterPath" : "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+      "voteAverage" : 8.391,
+      "voteCount" : 7541
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
+      "firstAirDate" : "2020-08-14",
+      "genreIds" : [
+        18,
+        35
+      ],
+      "id" : 97546,
+      "mediaType" : "tv",
+      "name" : "Ted Lasso",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Ted Lasso",
+      "overview" : "A drama series that premiered in 2020 on Apple TV. Synthetic fixture entry.",
+      "popularity" : 110.902,
+      "posterPath" : "/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+      "voteAverage" : 8.369,
+      "voteCount" : 2890
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+      "firstAirDate" : "2018-06-03",
+      "genreIds" : [
+        18,
+        35
+      ],
+      "id" : 76331,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-29T12:12:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 1,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 1,
+              "hasFile" : false,
+              "id" : 506,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "On the way to a space Wicked, a crisis sends the Robinsons hurtling towards an unfamiliar planet, where they struggle to survive a harrowing night.",
+              "runtime" : 63,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Impact",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 2,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 2,
+              "hasFile" : false,
+              "id" : 507,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "Another crash brings more travelers to the planet as the Robinsons work to salvage their ship with help from their mysterious new companion.",
+              "runtime" : 56,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Diamonds in the Sky",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 3,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 3,
+              "hasFile" : false,
+              "id" : 508,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "Flashbacks reveal clues to Dr. Smith's past. The Robinsons contend with a new threat as the ship's fuel supply starts dropping -- fast.",
+              "runtime" : 55,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Infestation",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 4,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 4,
+              "hasFile" : false,
+              "id" : 509,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "The Robinsons make contact with another family of survivors, and Will races to protect his family after Judy learns what happened aboard the Resolute.",
+              "runtime" : 60,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "The Robinsons Were Here",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 5,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 5,
+              "hasFile" : false,
+              "id" : 510,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "As the team builds a tower to signal the Resolute, Maureen investigates a planetary anomaly, and Will braces for a tough conversation with his dad.",
+              "runtime" : 49,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Transmission",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 6,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 6,
+              "hasFile" : false,
+              "id" : 511,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "Maureen debates whether to share what she saw in the sky, Don leads a mission to find fuel, and the robot's presence stokes tensions within the group.",
+              "runtime" : 65,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Eulogy",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 7,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 7,
+              "hasFile" : false,
+              "id" : 512,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "While Dr. Smith moves ahead with her secret project, seismic activity wreaks havoc across the planet and leaves two teams facing impossible choices.",
+              "runtime" : 53,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Pressurized",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          },
+          {
+            "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+            "episode" : {
+              "absoluteEpisodeNumber" : 8,
+              "airDate" : "2017-05-19",
+              "airDateUtc" : "2017-05-19T07:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 8,
+              "hasFile" : false,
+              "id" : 513,
+              "lastSearchTime" : "2025-11-29T12:33:17Z",
+              "monitored" : true,
+              "overview" : "Maureen finds a solution to the fuel issue, but putting her plan into action proves trickier than expected. Dr. Smith realises her cover is blown.",
+              "runtime" : 58,
+              "seasonNumber" : 1,
+              "seriesId" : 5,
+              "title" : "Trajectory",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 5,
+            "mediaType" : "tv",
+            "size" : 12030677432,
+            "sizeLeft" : 11893150136,
+            "status" : "paused",
+            "title" : "Succession 1080p WEB-DL x264-DEMO"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 5,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "succession",
+        "externalServiceSlug4k" : null,
+        "id" : 25,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-20T23:00:16.702Z",
+        "mediaAddedAt" : "2025-11-29T12:12:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 1,
+            "seasonNumber" : 1,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 3,
+            "seasonNumber" : 2,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 6,
+            "seasonNumber" : 3,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-20T23:00:16.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/succession",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 76331,
+        "tvdbId" : 338186,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Succession",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Succession",
+      "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+      "popularity" : 1762.4372,
+      "posterPath" : "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+      "voteAverage" : 8.308,
+      "voteCount" : 1871
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+      "firstAirDate" : "2019-11-12",
+      "genreIds" : [
+        10765,
+        10759
+      ],
+      "id" : 82856,
+      "mediaType" : "tv",
+      "name" : "The Mandalorian",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Mandalorian",
+      "overview" : "A sci-fi & fantasy series that premiered in 2019 on Disney+. Synthetic fixture entry.",
+      "popularity" : 47.9219,
+      "posterPath" : "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+      "voteAverage" : 8.396,
+      "voteCount" : 11421
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+      "firstAirDate" : "2011-12-04",
+      "genreIds" : [
+        10765,
+        18,
+        9648
+      ],
+      "id" : 42009,
+      "mediaType" : "tv",
+      "name" : "Black Mirror",
+      "originCountry" : [
+        "GB"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Black Mirror",
+      "overview" : "A sci-fi & fantasy series that premiered in 2011 on Channel 4. Synthetic fixture entry.",
+      "popularity" : 2747.207,
+      "posterPath" : "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+      "voteAverage" : 8.294,
+      "voteCount" : 6739
+    }
+  ],
+  "totalPages" : 1,
+  "totalResults" : 20
+}

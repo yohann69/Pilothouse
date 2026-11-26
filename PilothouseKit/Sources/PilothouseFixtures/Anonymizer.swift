@@ -54,6 +54,15 @@ public final class Anonymizer {
     private var guid = 0
     /// Strings that must not appear in the output (checked by `leaks`).
     private var needles = Set<String>()
+    /// Torrent / release names, indexer names and tracker hosts of the recording (for the hashed denylist).
+    private var denyNames = Set<String>()
+
+    /// Names whose SHA-256 goes into `privacy-denylist.sha256`: release and torrent names, indexer names and
+    /// tracker hosts. Never user names, addresses or keys (short values like those could be brute-forced
+    /// from a hash; generic rules catch them instead).
+    public var denylistNames: [String] {
+        denyNames.filter { $0.count >= 4 && !Self.catalogTitles.contains($0) && !Self.publicWords.contains($0) }.sorted()
+    }
 
     public private(set) var warnings: [String] = []
 
@@ -143,7 +152,7 @@ public final class Anonymizer {
                 let name = "Tracker " + String(UnicodeScalar(UInt8(65 + i % 26)))
                 indexerNames[id] = name
                 for k in ["name", "definitionName", "sortName"] {
-                    if let n = ix[k]?.stringValue, n.count >= 3 { scrubber.add(n, name, minLength: 3); needles.insert(n.lowercased()) }
+                    if let n = ix[k]?.stringValue, n.count >= 3 { scrubber.add(n, name, minLength: 3); needles.insert(n.lowercased()); denyNames.insert(n.lowercased()) }
                 }
                 for u in ix["indexerUrls"]?.arrayValue ?? [] {
                     if let h = u.stringValue.flatMap({ URLComponents(string: $0)?.host }) { trackerHost(h) }
@@ -280,7 +289,7 @@ public final class Anonymizer {
         let new = "tracker-\(letter).example.invalid"
         trackerHosts[k] = new
         scrubber.setHost(k, new)
-        needles.insert(k)
+        needles.insert(k); denyNames.insert(k)
         // Bare domain labels ("c411") also appear in paths and names.
         if let label = k.split(separator: ".").dropLast().last, label.count >= 4 { scrubber.add(String(label), "tracker-\(letter)") }
         return new
@@ -330,7 +339,7 @@ public final class Anonymizer {
             if releaseNames[stem] == nil { releaseNames[stem] = r }
         }
         scrubber.add(original, r, minLength: 8)
-        if original.count >= 8 { needles.insert(original.lowercased()) }
+        if original.count >= 8 { needles.insert(original.lowercased()); denyNames.insert(original.lowercased()) }
         return r
     }
 
@@ -659,7 +668,7 @@ public final class Anonymizer {
         // An indexer Prowlarr no longer has: name it after its position.
         let n = "Tracker " + String(UnicodeScalar(UInt8(65 + (indexerNames.count + abs(original.hashValue % 7)) % 26)))
         scrubber.add(original, n, minLength: 3)
-        needles.insert(original.lowercased())
+        needles.insert(original.lowercased()); denyNames.insert(original.lowercased())
         return n
     }
 

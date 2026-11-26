@@ -1,0 +1,641 @@
+{
+  "backdropPath" : "/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "52595fb5760ee346619587b5",
+      "gender" : 2,
+      "id" : 211845,
+      "name" : "Charlie Brooker",
+      "original_name" : "Charlie Brooker",
+      "profile_path" : "/dmdLd5I4cnpCZzoITm26NOwu6Rn.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Robert Daly",
+        "creditId" : "5a4962d40e0a262dce00459a",
+        "gender" : 2,
+        "id" : 88124,
+        "name" : "Jesse Plemons",
+        "order" : 554,
+        "profilePath" : "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+      },
+      {
+        "character" : "Nanette Cole",
+        "creditId" : "5a4962f0c3a36805df004773",
+        "gender" : 1,
+        "id" : 204392,
+        "name" : "Cristin Milioti",
+        "order" : 556,
+        "profilePath" : "/aiOOWmej3qYSiR9cUs3lm5x5SkB.jpg"
+      },
+      {
+        "character" : "James Walton",
+        "creditId" : "5a49630b9251415c9b004514",
+        "gender" : 2,
+        "id" : 22125,
+        "name" : "Jimmi Simpson",
+        "order" : 558,
+        "profilePath" : "/gerE8VqXfFyAs3QhbUlwEuZllKq.jpg"
+      },
+      {
+        "character" : "Elena Tulaska",
+        "creditId" : "5a496402c3a368060500417e",
+        "gender" : 1,
+        "id" : 1579304,
+        "name" : "Milanka Brooks",
+        "order" : 568,
+        "profilePath" : "/4sDiOjNh2YITCKRWvNmtYVXSssN.jpg"
+      },
+      {
+        "character" : "Nate Packer",
+        "creditId" : "5a49641e0e0a262dcb004655",
+        "gender" : 2,
+        "id" : 1388917,
+        "name" : "Osy Ikhile",
+        "order" : 569,
+        "profilePath" : "/slg4iOhtcVmj2ekXIkkEGotitZS.jpg"
+      },
+      {
+        "character" : "Kabir Dudani",
+        "creditId" : "5c41ac9ac3a368694e433c4c",
+        "gender" : 2,
+        "id" : 1951011,
+        "name" : "Paul G. Raymond",
+        "order" : 595,
+        "profilePath" : "/28pPNcmHZuH4XM4eUHoFGZF6LGA.jpg"
+      },
+      {
+        "character" : "Janet McCardle",
+        "creditId" : "645d10466aa8e00139bd8d7d",
+        "gender" : 1,
+        "id" : 229606,
+        "name" : "Monica Dolan",
+        "order" : 615,
+        "profilePath" : "/lR61knP6P7ESFYUapWNhG22TA3s.jpg"
+      },
+      {
+        "character" : "Max",
+        "creditId" : "64fb93eadc1cb401028d09df",
+        "gender" : 2,
+        "id" : 3072,
+        "name" : "Daniel Lapaine",
+        "order" : 626,
+        "profilePath" : "/5usnxFLjVgrJjY9T3Pvpy51Foh.jpg"
+      },
+      {
+        "character" : "Chris Holligan",
+        "creditId" : "648afbbf076ce800ad7202ee",
+        "gender" : 2,
+        "id" : 1344715,
+        "name" : "Joshua James",
+        "order" : 626,
+        "profilePath" : "/jw1n2Pzi2LJvyu6OkXTHMXPV7Q4.jpg"
+      },
+      {
+        "character" : "Airline Stewardess",
+        "creditId" : "64fb99d9e0ca7f014f6e6b13",
+        "gender" : 1,
+        "id" : 1368012,
+        "name" : "Michaela Coel",
+        "order" : 645,
+        "profilePath" : "/rbN1F0R8DMUh6IYwl0owyD8LukN.jpg"
+      },
+      {
+        "character" : "Space Cop",
+        "creditId" : "64fb9a45efea7a0137d02a27",
+        "gender" : 1,
+        "id" : 1503076,
+        "name" : "Anjana Vasan",
+        "order" : 681,
+        "profilePath" : "/qLj1EERaN9lIDdPTenjBYYSNir6.jpg"
+      },
+      {
+        "character" : "Doctor Dmitri Babich",
+        "creditId" : "648af8a0c2ff3d00e2de87ce",
+        "gender" : 2,
+        "id" : 997569,
+        "name" : "Kenneth Collard",
+        "order" : 684,
+        "profilePath" : "/xUMUdN52gCIRjHzUc1uw1F0ZAfz.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "67f8ed37d4c444a1cc99b67f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1246625,
+        "job" : "Producer",
+        "name" : "Richard Webb",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "BlackMirrorNetflix",
+    "freebaseId" : "",
+    "freebaseMid" : "/m/0hhs506",
+    "imdbId" : "tt2085059",
+    "instagramId" : "",
+    "tvdbId" : 253463,
+    "tvrageId" : 30348,
+    "twitterId" : "blackmirror"
+  },
+  "firstAirDate" : "2011-12-04",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "https://www.netflix.com/title/70264888",
+  "id" : 42009,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 1576,
+      "name" : "technology"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 8201,
+      "name" : "satire"
+    },
+    {
+      "id" : 9706,
+      "name" : "anthology"
+    },
+    {
+      "id" : 10123,
+      "name" : "dark comedy"
+    },
+    {
+      "id" : 10886,
+      "name" : "punishment"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2025-04-10",
+  "lastEpisodeToAir" : {
+    "airDate" : "2025-04-10",
+    "episodeNumber" : 6,
+    "id" : 6085099,
+    "name" : "Episode 6",
+    "overview" : "",
+    "productionCode" : null,
+    "seasonNumber" : 7,
+    "showId" : 42009,
+    "stillPath" : "/6JxoU4B1VMYf2tt8VPpNl8juKwm.jpg",
+    "voteAverage" : 7.784,
+    "voteCount" : 134
+  },
+  "name" : "Black Mirror",
+  "networks" : [
+    {
+      "id" : 26,
+      "logoPath" : "/7Ai64ZDaVbGDtm7f0QSZAKohjk4.png",
+      "name" : "Channel 4",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 213,
+      "logoPath" : "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name" : "Netflix",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 33,
+  "numberOfSeasons" : 7,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "GB"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Black Mirror",
+  "overview" : "A sci-fi & fantasy series that premiered in 2011 on Channel 4. Synthetic fixture entry.",
+  "popularity" : 2747.207,
+  "posterPath" : "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 76757,
+      "logoPath" : "/TUzHXCcbax9pQYWtIkLJNpRFnJ.png",
+      "name" : "House of Tomorrow",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 18663,
+      "logoPath" : "/khiCshsZBdtUUYOr4VLoCtuqCEq.png",
+      "name" : "Zeppotron",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 133905,
+      "logoPath" : "/tEEIQIYHQgPyOBgvoAlqPXfpEPX.png",
+      "name" : "Broke & Bones",
+      "originCountry" : "GB"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Z8-t3wXwXuY",
+      "name" : "Paul Giamatti & Charlie Brooker Dive Deep into Black Mirror's \"Eulogy\" | Netflix",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=Z8-t3wXwXuY"
+    },
+    {
+      "key" : "z0kRL2yzUtI",
+      "name" : "Black Mirror: Season 7 | Behind the Scenes & Easter Eggs Revealed | Netflix",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=z0kRL2yzUtI"
+    },
+    {
+      "key" : "Lz-xX3KjrDs",
+      "name" : "Black Mirror: Season 7 | USS Callister: Into Infinity - Cast Set Tour | Netflix",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=Lz-xX3KjrDs"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2011-12-04",
+      "episodeCount" : 3,
+      "id" : 51964,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/ztdy1f1cAjwsO0GpVKzNuqZ0PMv.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2013-02-11",
+      "episodeCount" : 4,
+      "id" : 51965,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/y71DeJiAv0dV8H8hiFnuIuyc0Gx.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2016-10-21",
+      "episodeCount" : 6,
+      "id" : 63871,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/3mKYrlZpFbpFu7CaVxoleO68MFG.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2017-12-29",
+      "episodeCount" : 6,
+      "id" : 96276,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/zvLZvFU6RhdIPEH4afbUa4rmYtW.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2019-06-05",
+      "episodeCount" : 3,
+      "id" : 124320,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/5xjf5aLeooPYWqH66vB80jMJT9u.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "2023-06-15",
+      "episodeCount" : 5,
+      "id" : 331809,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/kwATNh8JC1IJclnVwk8x7wZb2b4.jpg",
+      "seasonNumber" : 6
+    },
+    {
+      "airDate" : "2025-04-10",
+      "episodeCount" : 6,
+      "id" : 383778,
+      "name" : "Season 7",
+      "overview" : "",
+      "posterPath" : "/aRN9LmPQHe8c1B2eR7MB3tiWFWk.jpg",
+      "seasonNumber" : 7
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.294,
+  "voteCount" : 6739,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/42009-black-mirror/watch?locale=US"
+    }
+  ]
+}

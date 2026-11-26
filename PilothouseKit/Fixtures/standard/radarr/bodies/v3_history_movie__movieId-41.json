@@ -1,0 +1,195 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2570.3946730475",
+      "ageMinutes" : "154223.68038389",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/63",
+      "guid" : "fixture-guid-64",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/63",
+      "protocol" : "2",
+      "publishedDate" : "2025-08-23T14:41:36Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "25612028082",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "20C93143D2C5210909FE9F9704C0C972EE869668"
+    },
+    "date" : "2025-12-08T17:05:16Z",
+    "downloadId" : "20C93143D2C5210909FE9F9704C0C972EE869668",
+    "eventType" : "grabbed",
+    "id" : 76,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 41,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Interstellar.2014.MULTi.VFF.2160p.WEB.DV.HDR.H265.Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Interstellar (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay x265 AAC 7.1-FIXTURE",
+      "fileId" : "22",
+      "importedPath" : "/data/media/Interstellar (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay x265 AAC 7.1-FIXTURE",
+      "indexerFlags" : "G_Freeleech",
+      "releaseGroup" : "SYNTH",
+      "size" : "2923537211"
+    },
+    "date" : "2025-12-07T22:22:00Z",
+    "downloadId" : "6C68E9B137767592B6BCDCB7A7806EC53B6DCDD2",
+    "eventType" : "downloadFolderImported",
+    "id" : 74,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 41,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Interstellar (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay x265 AAC 7.1-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "213",
+      "ageHours" : "5116.718500697111",
+      "ageMinutes" : "307003.1100421267",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/65",
+      "guid" : "fixture-guid-65",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/64",
+      "protocol" : "2",
+      "publishedDate" : "2025-05-08T17:18:14Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "2923537211",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "6C68E9B137767592B6BCDCB7A7806EC53B6DCDD2"
+    },
+    "date" : "2025-12-07T22:01:20Z",
+    "downloadId" : "6C68E9B137767592B6BCDCB7A7806EC53B6DCDD2",
+    "eventType" : "grabbed",
+    "id" : 71,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 41,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Interstellar.2014.MULTi.VFF.2160p.10bit.4KLight.HDR.BluRay.x265.AAC.7.1-DEMO"
+  }
+]

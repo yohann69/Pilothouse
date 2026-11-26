@@ -1,0 +1,489 @@
+{
+  "adult" : false,
+  "backdropPath" : "/j7KqDRzjbvIjDv7cdHz9G3ZYEQy.jpg",
+  "budget" : 95000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Smoke / Stack",
+        "creditId" : "65aa9ede68afd6013350dfab",
+        "gender" : 2,
+        "id" : 135651,
+        "name" : "Michael B. Jordan",
+        "order" : 0,
+        "profilePath" : "/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Mary",
+        "creditId" : "661594bd3d7454018509b4ea",
+        "gender" : 1,
+        "id" : 130640,
+        "name" : "Hailee Steinfeld",
+        "order" : 1,
+        "profilePath" : "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Sammie Moore",
+        "creditId" : "6632b141af4324012853c133",
+        "gender" : 2,
+        "id" : 4688032,
+        "name" : "Miles Caton",
+        "order" : 2,
+        "profilePath" : "/yff2DK1Sc2baRGHbSfcmwMwX8HW.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Remmick",
+        "creditId" : "660da16ea88587017ce899be",
+        "gender" : 2,
+        "id" : 85065,
+        "name" : "Jack O'Connell",
+        "order" : 3,
+        "profilePath" : "/nctU4J8TwlX6vrPuxnL8epmDjWW.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Annie",
+        "creditId" : "6614583d9408ec01632ad54c",
+        "gender" : 1,
+        "id" : 134774,
+        "name" : "Wunmi Mosaku",
+        "order" : 4,
+        "profilePath" : "/vp7qDA7cYZj0MDYk1k4wysmznnN.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Pearline",
+        "creditId" : "66144f7f3d74540162076667",
+        "gender" : 1,
+        "id" : 2455272,
+        "name" : "Jayme Lawson",
+        "order" : 5,
+        "profilePath" : "/1PQmquJ3LRnTnUnut0UZBLZuBuO.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Cornbread",
+        "creditId" : "66157b870bb076018532a914",
+        "gender" : 2,
+        "id" : 334,
+        "name" : "Omar Benson Miller",
+        "order" : 6,
+        "profilePath" : "/adlrkEpxDIcpxF7bpzMGErLxeHP.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Delta Slim",
+        "creditId" : "660da17735818f017c3c6979",
+        "gender" : 2,
+        "id" : 18792,
+        "name" : "Delroy Lindo",
+        "order" : 7,
+        "profilePath" : "/fmnE0pLaQPrWFlRHsHWehq2L8fq.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Grace Chow",
+        "creditId" : "6626933e197de4014a2a2dd6",
+        "gender" : 1,
+        "id" : 1321015,
+        "name" : "Li Jun Li",
+        "order" : 8,
+        "profilePath" : "/9glGNxymt1vHxyMPesTreJTpD7n.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Bo Chow",
+        "creditId" : "66f2e45bc237258e4c2703b4",
+        "gender" : 2,
+        "id" : 3495960,
+        "name" : "Yao",
+        "order" : 9,
+        "profilePath" : "/hRMKy14F6zvDnwM3nRGOCVMTDmQ.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Joan",
+        "creditId" : "662bee504a2226012b58c4b4",
+        "gender" : 1,
+        "id" : 1345418,
+        "name" : "Lola Kirke",
+        "order" : 10,
+        "profilePath" : "/xXEBb9OoET7SgtkSmh1XtMs5YKC.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Bert",
+        "creditId" : "6632b155d55c3d0126f2a222",
+        "gender" : 2,
+        "id" : 1805225,
+        "name" : "Peter Dreimanis",
+        "order" : 11,
+        "profilePath" : "/lMqeuP0G9Gqvei6eJ65xabNkz5Y.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "65aa9ed66af8f8012fbe7c90",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1056121,
+        "job" : "Writer",
+        "name" : "Ryan Coogler",
+        "profilePath" : "/dux4DCDaL6c639DTXGiV7nm1wcN.jpg"
+      },
+      {
+        "creditId" : "65aa9ecfd9542000c3215df6",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1056121,
+        "job" : "Director",
+        "name" : "Ryan Coogler",
+        "profilePath" : "/dux4DCDaL6c639DTXGiV7nm1wcN.jpg"
+      },
+      {
+        "creditId" : "65fac048d40d4c017c7029b1",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2246303,
+        "job" : "Producer",
+        "name" : "Zinzi Coogler",
+        "profilePath" : "/iRqdMOiuGy7vDJV5HcSW48jl8rr.jpg"
+      },
+      {
+        "creditId" : "65fac062d40d4c01636fbc39",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1639084,
+        "job" : "Producer",
+        "name" : "Sev Ohanian",
+        "profilePath" : "/ziIu96t59hQRX26wdCB1b1Sdj5F.jpg"
+      },
+      {
+        "creditId" : "65fac00c770700014905db66",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1056121,
+        "job" : "Producer",
+        "name" : "Ryan Coogler",
+        "profilePath" : "/dux4DCDaL6c639DTXGiV7nm1wcN.jpg"
+      },
+      {
+        "creditId" : "66ed6f552dcb758bbfadc887",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 928158,
+        "job" : "Original Music Composer",
+        "name" : "Ludwig Göransson",
+        "profilePath" : "/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt31193180",
+    "instagramId" : "sinnersmovie",
+    "twitterId" : "SinnersMovie"
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    }
+  ],
+  "homepage" : "https://www.sinnersmovie.com",
+  "id" : 1233413,
+  "imdbId" : "tt31193180",
+  "keywords" : [
+    {
+      "id" : 520,
+      "name" : "chicago, illinois"
+    },
+    {
+      "id" : 592,
+      "name" : "capitalism"
+    },
+    {
+      "id" : 529,
+      "name" : "ku klux klan"
+    },
+    {
+      "id" : 4048,
+      "name" : "musician"
+    },
+    {
+      "id" : 4978,
+      "name" : "immortality"
+    },
+    {
+      "id" : 3133,
+      "name" : "vampire"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Sinners",
+  "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+  "popularity" : 26.0346,
+  "posterPath" : "/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 148495,
+      "logoPath" : "/2fQRDickgp9vuDIxJTlDLEs7j0y.png",
+      "name" : "Proximity Media",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 216687,
+      "logoPath" : "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name" : "Domain Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "HX5YNXtp3mo",
+      "name" : "Sammy Sings The Devil's Song",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=HX5YNXtp3mo"
+    },
+    {
+      "key" : "EI5Rf6Vjogo",
+      "name" : "Q&A with Delroy Lindo | Wrap Up video",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=EI5Rf6Vjogo"
+    },
+    {
+      "key" : "O4gSRZb2_oI",
+      "name" : "Making the Music - Behind the Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=O4gSRZb2_oI"
+    }
+  ],
+  "releaseDate" : "2025-04-16",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2025-04-03T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "SCAD Savannah Film Festival",
+            "release_date" : "2025-10-27T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Denver Film Festival",
+            "release_date" : "2025-11-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "70mm IMAX Re-Release",
+            "release_date" : "2025-10-30T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2026-01-23T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-04-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-06-19T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-06-03T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Max",
+            "release_date" : "2025-07-04T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2025-07-08T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2025-07-05T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 379749100,
+  "runtime" : 138,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Chinese",
+      "iso_639_1" : "zh",
+      "name" : "汉语"
+    },
+    {
+      "english_name" : "Yoruba",
+      "iso_639_1" : "yo",
+      "name" : "Èdè Yorùbá"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Sinners",
+  "video" : false,
+  "voteAverage" : 7.522,
+  "voteCount" : 5620,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1233413-sinners/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "adult" : false,
+  "backdropPath" : "/jK65srQczOKTpW62wPxwwKztGgE.jpg",
+  "budget" : 30000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "M. Gustave",
+        "creditId" : "52fe4a47c3a368484e14a76d",
+        "gender" : 2,
+        "id" : 5469,
+        "name" : "Ralph Fiennes",
+        "order" : 0,
+        "profilePath" : "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Mr. Moustafa",
+        "creditId" : "52fe4a47c3a368484e14a79d",
+        "gender" : 2,
+        "id" : 1164,
+        "name" : "F. Murray Abraham",
+        "order" : 1,
+        "profilePath" : "/p2RYVGdrcP0m70BkkiKcwyrDeim.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Zero",
+        "creditId" : "5319c2e0c3a3685c43002ea6",
+        "gender" : 2,
+        "id" : 1291350,
+        "name" : "Tony Revolori",
+        "order" : 2,
+        "profilePath" : "/tSF6XmXDikrKZbFUeoDnafXxKjT.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Dmitri",
+        "creditId" : "52fe4a47c3a368484e14a789",
+        "gender" : 2,
+        "id" : 3490,
+        "name" : "Adrien Brody",
+        "order" : 3,
+        "profilePath" : "/qBc7ahQrpVpcllaZ5hkivsOEb3C.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Jopling",
+        "creditId" : "52fe4a47c3a368484e14a785",
+        "gender" : 2,
+        "id" : 5293,
+        "name" : "Willem Dafoe",
+        "order" : 4,
+        "profilePath" : "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Serge X.",
+        "creditId" : "52fe4a47c3a368484e14a7a1",
+        "gender" : 2,
+        "id" : 8789,
+        "name" : "Mathieu Amalric",
+        "order" : 5,
+        "profilePath" : "/fMhfoTbjlXQy2Iojp7oYx49hLQl.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Deputy Kovacs",
+        "creditId" : "52fe4a47c3a368484e14a791",
+        "gender" : 2,
+        "id" : 4785,
+        "name" : "Jeff Goldblum",
+        "order" : 6,
+        "profilePath" : "/kcyEPgYtBP5Pm6LLeLGfXKjYovL.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Ludwig",
+        "creditId" : "52fe4a47c3a368484e14a795",
+        "gender" : 2,
+        "id" : 1037,
+        "name" : "Harvey Keitel",
+        "order" : 7,
+        "profilePath" : "/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Young Author",
+        "creditId" : "52fe4a47c3a368484e14a779",
+        "gender" : 2,
+        "id" : 9642,
+        "name" : "Jude Law",
+        "order" : 8,
+        "profilePath" : "/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "M. Ivan",
+        "creditId" : "52fe4a47c3a368484e14a775",
+        "gender" : 2,
+        "id" : 1532,
+        "name" : "Bill Murray",
+        "order" : 9,
+        "profilePath" : "/nnCsJc9x3ZiG3AFyiyc3FPehppy.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Henckels",
+        "creditId" : "52fe4a47c3a368484e14a77d",
+        "gender" : 2,
+        "id" : 819,
+        "name" : "Edward Norton",
+        "order" : 10,
+        "profilePath" : "/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Agatha",
+        "creditId" : "52fe4a47c3a368484e14a771",
+        "gender" : 1,
+        "id" : 36592,
+        "name" : "Saoirse Ronan",
+        "order" : 11,
+        "profilePath" : "/9buDPdqKN9vbnQLLkHEinDtMrCG.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4a47c3a368484e14a769",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 5655,
+        "job" : "Director",
+        "name" : "Wes Anderson",
+        "profilePath" : "/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+      },
+      {
+        "creditId" : "52fe4a47c3a368484e14a7cd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5655,
+        "job" : "Producer",
+        "name" : "Wes Anderson",
+        "profilePath" : "/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+      },
+      {
+        "creditId" : "52fe4a47c3a368484e14a7b9",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2949,
+        "job" : "Original Music Composer",
+        "name" : "Alexandre Desplat",
+        "profilePath" : "/vPsv5UYNLrQkzjOvng1OAAYCTIz.jpg"
+      },
+      {
+        "creditId" : "52fe4a47c3a368484e14a7b3",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5655,
+        "job" : "Screenplay",
+        "name" : "Wes Anderson",
+        "profilePath" : "/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+      },
+      {
+        "creditId" : "52fe4a48c3a368484e14a7d9",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1004836,
+        "job" : "Producer",
+        "name" : "Steven M. Rales",
+        "profilePath" : "/60vVTltrIeNWjjzrqlxf8Lz9Udr.jpg"
+      },
+      {
+        "creditId" : "52fe4a48c3a368484e14a7df",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2997,
+        "job" : "Producer",
+        "name" : "Scott Rudin",
+        "profilePath" : "/sSaFhz7Fiq6T969nqQfvgeu7fyl.jpg"
+      },
+      {
+        "creditId" : "52fe4a48c3a368484e14a7d3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1004835,
+        "job" : "Producer",
+        "name" : "Jeremy Dawson",
+        "profilePath" : "/o1e41QQ7fFFlUmi54tYK9PbKzzg.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "TheGrandBudapestHotel",
+    "imdbId" : "tt2278388",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "",
+  "id" : 120467,
+  "imdbId" : "tt2278388",
+  "keywords" : [
+    {
+      "id" : 612,
+      "name" : "hotel"
+    },
+    {
+      "id" : 5918,
+      "name" : "painting"
+    },
+    {
+      "id" : 11159,
+      "name" : "wartime"
+    },
+    {
+      "id" : 3023,
+      "name" : "eastern europe"
+    },
+    {
+      "id" : 10818,
+      "name" : "author"
+    },
+    {
+      "id" : 12371,
+      "name" : "gunfight"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T11:54:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 28,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "120467",
+    "externalServiceSlug4k" : null,
+    "id" : 19,
+    "imdbId" : "tt2278388",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T11:54:01.000Z",
+    "mediaAddedAt" : "2025-11-29T11:54:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T11:54:01.000Z",
+        "id" : 38,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T11:54:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 28,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "120467",
+          "externalServiceSlug4k" : null,
+          "id" : 19,
+          "imdbId" : "tt2278388",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T11:54:01.000Z",
+          "mediaAddedAt" : "2025-11-29T11:54:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/120467",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 120467,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-30T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-30T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/120467",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 120467,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-30T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Grand Budapest Hotel",
+  "overview" : "A comedy film released in 2014. Synthetic fixture entry.",
+  "popularity" : 18.5905,
+  "posterPath" : "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 43,
+      "logoPath" : "/4RgIPr55kBakgupWkzdDxqXJEqr.png",
+      "name" : "Fox Searchlight Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 264,
+      "logoPath" : "/fA90qwUKgPhMONqtwY60GaHRyrW.png",
+      "name" : "Studio Babelsberg",
+      "originCountry" : "DE"
+    },
+    {
+      "id" : 9350,
+      "logoPath" : "/xz60JVoUHpOeg1cJbxzMJiwbuL7.png",
+      "name" : "Indian Paintbrush",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 22213,
+      "logoPath" : "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+      "name" : "TSG Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 23449,
+      "logoPath" : "/tPjESdmiEqfErAlDwFUoh0ldUQM.png",
+      "name" : "American Empirical Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    },
+    {
+      "iso_3166_1" : "DE",
+      "name" : "Germany"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "oWTbraYkvus",
+      "name" : "How They Pulled Off Wes Anderson's Hardest Shot!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=oWTbraYkvus"
+    },
+    {
+      "key" : "KP8tHd4l4IU",
+      "name" : "Alexandre Desplat | Best Original Score for 'The Grand Budapest Hotel' | Behind the Oscars Speech",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=KP8tHd4l4IU"
+    },
+    {
+      "key" : "Oz4_mpTr93c",
+      "name" : "Alexandre Desplat winning Best Original Score for \"The Grand Budapest Hotel\"",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=Oz4_mpTr93c"
+    }
+  ],
+  "releaseDate" : "2014-02-08",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-03-07T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-06-17T00:00:00.000Z",
+            "type" : 4
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 174600318,
+  "runtime" : 100,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Grand Budapest Hotel",
+  "video" : false,
+  "voteAverage" : 8.026,
+  "voteCount" : 16799,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel/watch?locale=US"
+    }
+  ]
+}

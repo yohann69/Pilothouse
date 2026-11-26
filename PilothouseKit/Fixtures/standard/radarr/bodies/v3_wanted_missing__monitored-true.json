@@ -1,0 +1,1225 @@
+{
+  "page" : 1,
+  "pageSize" : 50,
+  "records" : [
+    {
+      "added" : "2025-12-04T20:45:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "duneparttwo",
+      "collection" : {
+        "title" : "Dune: Part Two Collection",
+        "tmdbId" : 0
+      },
+      "folderName" : "/data/media/movies/Dune - Part Two (2024)",
+      "genres" : [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "hasFile" : false,
+      "id" : 31,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+          "url" : "/MediaCover/31/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+          "url" : "/MediaCover/31/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt15239678",
+      "inCinemas" : "2026-01-21T00:00:00Z",
+      "isAvailable" : false,
+      "keywords" : [
+
+      ],
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Dune: Part Two",
+      "overview" : "A science fiction film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Dune - Part Two (2024)",
+      "popularity" : 261.3654,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "tmdb" : {
+          "type" : "user",
+          "value" : 0,
+          "votes" : 0
+        }
+      },
+      "releaseDate" : "2026-01-21T00:00:00Z",
+      "runtime" : 167,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "dune part two",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "announced",
+      "studio" : "Legendary Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Dune: Part Two",
+      "titleSlug" : "693134",
+      "tmdbId" : 693134,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-28T10:09:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "poorthings",
+      "digitalRelease" : "2026-01-16T00:00:00Z",
+      "folderName" : "/data/media/movies/Poor Things (2023)",
+      "genres" : [
+        "Science Fiction",
+        "Romance",
+        "Comedy"
+      ],
+      "hasFile" : false,
+      "id" : 55,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+          "url" : "/MediaCover/55/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+          "url" : "/MediaCover/55/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt14230458",
+      "isAvailable" : false,
+      "keywords" : [
+
+      ],
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Poor Things",
+      "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Poor Things (2023)",
+      "popularity" : 2.029,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "tmdb" : {
+          "type" : "user",
+          "value" : 0,
+          "votes" : 0
+        }
+      },
+      "releaseDate" : "2026-01-16T00:00:00Z",
+      "runtime" : 141,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "poor things",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "announced",
+      "studio" : "Searchlight Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Poor Things",
+      "titleSlug" : "792307",
+      "tmdbId" : 792307,
+      "website" : "",
+      "year" : 2023,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-06T21:12:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "ettheextraterrestrial",
+      "collection" : {
+        "title" : "E.T. the Extra-Terrestrial Collection",
+        "tmdbId" : 0
+      },
+      "folderName" : "/data/media/movies/E.T. the Extra-Terrestrial (1982)",
+      "genres" : [
+        "Adventure",
+        "Science Fiction",
+        "Family"
+      ],
+      "hasFile" : false,
+      "id" : 38,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+          "url" : "/MediaCover/38/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+          "url" : "/MediaCover/38/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0083866",
+      "inCinemas" : "1981-12-16T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-06T21:12:01Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "E.T. the Extra-Terrestrial",
+      "overview" : "A adventure film released in 1982. Synthetic fixture entry.",
+      "path" : "/data/media/movies/E.T. the Extra-Terrestrial (1982)",
+      "physicalRelease" : "1982-02-06T00:00:00Z",
+      "popularity" : 4.249,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.8,
+          "votes" : 59023
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 59,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 66,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.9,
+          "votes" : 1219
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.88424,
+          "votes" : 1866
+        }
+      },
+      "releaseDate" : "1981-12-16T00:00:00Z",
+      "runtime" : 115,
+      "secondaryYear" : 1983,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "e t the extra terrestrial",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Universal Pictures",
+      "tags" : [
+
+      ],
+      "title" : "E.T. the Extra-Terrestrial",
+      "titleSlug" : "601",
+      "tmdbId" : 601,
+      "website" : "",
+      "year" : 1982,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:21:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "savingprivateryan",
+      "collection" : {
+        "title" : "Saving Private Ryan Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "1998-08-29T00:00:00Z",
+      "folderName" : "/data/media/movies/Saving Private Ryan (1998)",
+      "genres" : [
+        "War",
+        "Drama",
+        "History"
+      ],
+      "hasFile" : false,
+      "id" : 16,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+          "url" : "/MediaCover/16/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+          "url" : "/MediaCover/16/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0120815",
+      "inCinemas" : "1997-08-16T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-04T21:14:42Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Saving Private Ryan",
+      "overview" : "A war film released in 1998. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Saving Private Ryan (1998)",
+      "physicalRelease" : "2001-01-02T00:00:00Z",
+      "popularity" : 5.6623,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.1,
+          "votes" : 264906
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 61,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 61,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.828,
+          "votes" : 5488
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.14093,
+          "votes" : 9097
+        }
+      },
+      "releaseDate" : "1997-08-16T00:00:00Z",
+      "runtime" : 169,
+      "secondaryYear" : 1997,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "saving private ryan",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "DreamWorks Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Saving Private Ryan",
+      "titleSlug" : "857",
+      "tmdbId" : 857,
+      "website" : "",
+      "year" : 1998,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:24:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "missionimpossiblethefinalreckoning",
+      "collection" : {
+        "title" : "Mission: Impossible - The Final Reckoning Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2025-08-05T00:00:00Z",
+      "folderName" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+      "genres" : [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
+      "hasFile" : false,
+      "id" : 21,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+          "url" : "/MediaCover/21/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+          "url" : "/MediaCover/21/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt9603208",
+      "inCinemas" : "2025-06-04T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-04T21:14:54Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Mission: Impossible - The Final Reckoning",
+      "overview" : "A action film released in 2025. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+      "physicalRelease" : "2025-09-02T00:00:00Z",
+      "popularity" : 20.0636,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.3,
+          "votes" : 124843
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 63,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7,
+          "votes" : 2586
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.46903,
+          "votes" : 9219
+        }
+      },
+      "releaseDate" : "2025-06-04T00:00:00Z",
+      "runtime" : 170,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "mission impossible the final reckoning",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Paramount Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Mission: Impossible - The Final Reckoning",
+      "titleSlug" : "575265",
+      "tmdbId" : 575265,
+      "website" : "",
+      "year" : 2025,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:24:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "superman",
+      "digitalRelease" : "2025-06-03T00:00:00Z",
+      "folderName" : "/data/media/movies/Superman (2025)",
+      "genres" : [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "hasFile" : false,
+      "id" : 22,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+          "url" : "/MediaCover/22/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+          "url" : "/MediaCover/22/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt5950044",
+      "inCinemas" : "2025-04-09T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-04T21:14:58Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Superman",
+      "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Superman (2025)",
+      "physicalRelease" : "2025-07-08T00:00:00Z",
+      "popularity" : 29.0988,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.2,
+          "votes" : 91259
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 73,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 8.1,
+          "votes" : 2549
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.94115,
+          "votes" : 9261
+        }
+      },
+      "releaseDate" : "2025-04-09T00:00:00Z",
+      "runtime" : 130,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "superman",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Troll Court Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Superman",
+      "titleSlug" : "1061474",
+      "tmdbId" : 1061474,
+      "website" : "",
+      "year" : 2025,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-04T21:00:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "civilwar",
+      "collection" : {
+        "title" : "Civil War Collection",
+        "tmdbId" : 0
+      },
+      "folderName" : "/data/media/movies/Civil War (2024)",
+      "genres" : [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "hasFile" : false,
+      "id" : 35,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+          "url" : "/MediaCover/35/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg",
+          "url" : "/MediaCover/35/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt17279496",
+      "inCinemas" : "2025-12-24T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Civil War",
+      "overview" : "A war film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Civil War (2024)",
+      "popularity" : 373.411,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.7,
+          "votes" : 3518
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 56,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.8,
+          "votes" : 364
+        }
+      },
+      "releaseDate" : "2025-12-24T00:00:00Z",
+      "runtime" : 109,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "civil war",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "inCinemas",
+      "studio" : "DNA Films",
+      "tags" : [
+
+      ],
+      "title" : "Civil War",
+      "titleSlug" : "929590",
+      "tmdbId" : 929590,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-02T09:07:38Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "sinners",
+      "collection" : {
+        "title" : "Sinners Collection",
+        "tmdbId" : 0
+      },
+      "folderName" : "/data/media/movies/Sinners (2025)",
+      "genres" : [
+        "Horror",
+        "Action",
+        "Thriller"
+      ],
+      "hasFile" : false,
+      "id" : 3,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+          "url" : "/MediaCover/3/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/j7KqDRzjbvIjDv7cdHz9G3ZYEQy.jpg",
+          "url" : "/MediaCover/3/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt31193180",
+      "inCinemas" : "2026-01-28T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-31T20:27:49Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Sinners",
+      "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Sinners (2025)",
+      "popularity" : 12.41,
+      "qualityProfileId" : 7,
+      "ratings" : {
+        "tmdb" : {
+          "type" : "user",
+          "value" : 0,
+          "votes" : 0
+        }
+      },
+      "releaseDate" : "2026-01-28T00:00:00Z",
+      "runtime" : 138,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "sinners",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "announced",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Sinners",
+      "titleSlug" : "1233413",
+      "tmdbId" : 1233413,
+      "website" : "",
+      "year" : 2025,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:36:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "1917",
+      "digitalRelease" : "2024-11-07T00:00:00Z",
+      "folderName" : "/data/media/movies/1917 (2019)",
+      "genres" : [
+        "War",
+        "Drama",
+        "History"
+      ],
+      "hasFile" : false,
+      "id" : 59,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+          "url" : "/MediaCover/59/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+          "url" : "/MediaCover/59/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt8579674",
+      "inCinemas" : "2024-10-25T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:36:10Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "1917",
+      "overview" : "A war film released in 2019. Synthetic fixture entry.",
+      "path" : "/data/media/movies/1917 (2019)",
+      "popularity" : 3.5958,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.8,
+          "votes" : 58951
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 64,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 87,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7,
+          "votes" : 879
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.13497,
+          "votes" : 4801
+        }
+      },
+      "releaseDate" : "2024-10-25T00:00:00Z",
+      "runtime" : 119,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "1917",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "DreamWorks Pictures",
+      "tags" : [
+
+      ],
+      "title" : "1917",
+      "titleSlug" : "530915",
+      "tmdbId" : 530915,
+      "website" : "",
+      "year" : 2019,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-28T10:18:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "spidermanacrossthespiderverse",
+      "digitalRelease" : "2026-01-07T00:00:00Z",
+      "folderName" : "/data/media/movies/Spider-Man - Across the Spider-Verse (2023)",
+      "genres" : [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "hasFile" : false,
+      "id" : 57,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+          "url" : "/MediaCover/57/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+          "url" : "/MediaCover/57/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt9362722",
+      "isAvailable" : false,
+      "keywords" : [
+
+      ],
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Spider-Man: Across the Spider-Verse",
+      "overview" : "A animation film released in 2023. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Spider-Man - Across the Spider-Verse (2023)",
+      "popularity" : 9.8129,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "tmdb" : {
+          "type" : "user",
+          "value" : 0,
+          "votes" : 0
+        }
+      },
+      "releaseDate" : "2026-01-07T00:00:00Z",
+      "runtime" : 140,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "spider man across the spider verse",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "announced",
+      "studio" : "Columbia Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Spider-Man: Across the Spider-Verse",
+      "titleSlug" : "569094",
+      "tmdbId" : 569094,
+      "website" : "",
+      "year" : 2023,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:24:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "weapons",
+      "digitalRelease" : "2025-07-30T00:00:00Z",
+      "folderName" : "/data/media/movies/Weapons (2025)",
+      "genres" : [
+        "Horror",
+        "Mystery"
+      ],
+      "hasFile" : false,
+      "id" : 24,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+          "url" : "/MediaCover/24/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+          "url" : "/MediaCover/24/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt26581740",
+      "inCinemas" : "2025-06-06T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-04T21:15:01Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Weapons",
+      "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Weapons (2025)",
+      "physicalRelease" : "2025-09-30T00:00:00Z",
+      "popularity" : 14.4475,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.3,
+          "votes" : 127906
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 72,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.87,
+          "votes" : 1953
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 8.05404,
+          "votes" : 7014
+        }
+      },
+      "releaseDate" : "2025-06-06T00:00:00Z",
+      "runtime" : 128,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "weapons",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Subconscious",
+      "tags" : [
+
+      ],
+      "title" : "Weapons",
+      "titleSlug" : "1078605",
+      "tmdbId" : 1078605,
+      "website" : "",
+      "year" : 2025,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:36:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "thedarkknight",
+      "digitalRelease" : "2015-11-13T00:00:00Z",
+      "folderName" : "/data/media/movies/The Dark Knight (2008)",
+      "genres" : [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "hasFile" : false,
+      "id" : 60,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+          "url" : "/MediaCover/60/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+          "url" : "/MediaCover/60/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0468569",
+      "inCinemas" : "2015-10-26T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:36:18Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Dark Knight",
+      "overview" : "A action film released in 2008. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Dark Knight (2008)",
+      "popularity" : 5.2667,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.2,
+          "votes" : 49017
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 64,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.1,
+          "votes" : 986
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.48108,
+          "votes" : 2220
+        }
+      },
+      "releaseDate" : "2015-10-26T00:00:00Z",
+      "runtime" : 152,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "dark knight",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "The Dark Knight",
+      "titleSlug" : "155",
+      "tmdbId" : 155,
+      "website" : "",
+      "year" : 2008,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:24:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "f1",
+      "collection" : {
+        "title" : "F1 Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2025-11-11T00:00:00Z",
+      "folderName" : "/data/media/movies/F1 (2025)",
+      "genres" : [
+        "Action",
+        "Drama"
+      ],
+      "hasFile" : false,
+      "id" : 23,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+          "url" : "/MediaCover/23/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+          "url" : "/MediaCover/23/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt16311594",
+      "inCinemas" : "2025-09-03T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-29T12:36:45Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 0,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "F1",
+      "overview" : "A action film released in 2025. Synthetic fixture entry.",
+      "path" : "/data/media/movies/F1 (2025)",
+      "physicalRelease" : "2026-01-07T00:00:00Z",
+      "popularity" : 294.2906,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.9,
+          "votes" : 390560
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 66,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 8.5,
+          "votes" : 7118
+        }
+      },
+      "releaseDate" : "2025-09-03T00:00:00Z",
+      "runtime" : 156,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 0,
+      "sortTitle" : "f1",
+      "statistics" : {
+        "movieFileCount" : 0,
+        "movieFileQualities" : [
+
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 0
+      },
+      "status" : "released",
+      "studio" : "Plan B Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "F1",
+      "titleSlug" : "911430",
+      "tmdbId" : 911430,
+      "website" : "",
+      "year" : 2025,
+      "youTubeTrailerId" : ""
+    }
+  ],
+  "sortDirection" : "ascending",
+  "sortKey" : "movieMetadata.sortTitle",
+  "totalRecords" : 13
+}

@@ -1,0 +1,449 @@
+{
+  "adult" : false,
+  "backdropPath" : "/ruF3Lmd4A8MHbnEBE6lxPMbsHGL.jpg",
+  "budget" : 839727,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 5,
+        "character" : "Charles Foster Kane",
+        "creditId" : "52fe420ec3a36847f8000893",
+        "gender" : 2,
+        "id" : 40,
+        "name" : "Orson Welles",
+        "order" : 0,
+        "profilePath" : "/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Jedediah Leland",
+        "creditId" : "52fe420ec3a36847f800088f",
+        "gender" : 2,
+        "id" : 7664,
+        "name" : "Joseph Cotten",
+        "order" : 1,
+        "profilePath" : "/djfCB0jPOgmq3w7RD3BMLzWsAu8.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Susan Alexander Kane",
+        "creditId" : "52fe420ec3a36847f80008a7",
+        "gender" : 1,
+        "id" : 11029,
+        "name" : "Dorothy Comingore",
+        "order" : 2,
+        "profilePath" : "/x8RBK7T3HgWMWVniWkapAfPULDU.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Jim W. Gettys",
+        "creditId" : "52fe420ec3a36847f800090d",
+        "gender" : 2,
+        "id" : 14518,
+        "name" : "Ray Collins",
+        "order" : 3,
+        "profilePath" : "/usQN1n6UMPwYrTuTKdiSxUj8Qwa.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Walter Parks Thatcher",
+        "creditId" : "52fe420ec3a36847f80008a3",
+        "gender" : 2,
+        "id" : 11028,
+        "name" : "George Coulouris",
+        "order" : 4,
+        "profilePath" : "/cB87rJWOsstpwhBXk6nqqZ9SEJg.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Mary Kane",
+        "creditId" : "52fe420ec3a36847f8000897",
+        "gender" : 1,
+        "id" : 11025,
+        "name" : "Agnes Moorehead",
+        "order" : 5,
+        "profilePath" : "/h9vMkb6cjd5J3i0GCQ0t73DlQl0.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Raymond",
+        "creditId" : "52fe420ec3a36847f80008b7",
+        "gender" : 2,
+        "id" : 11033,
+        "name" : "Paul Stewart",
+        "order" : 6,
+        "profilePath" : "/8dsAzDIErQFdPAZOJaaVGrohdnf.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Emily Norton Kane",
+        "creditId" : "52fe420ec3a36847f800089b",
+        "gender" : 1,
+        "id" : 11026,
+        "name" : "Ruth Warrick",
+        "order" : 7,
+        "profilePath" : "/hNrwfbcvhjFHm6xJVQojSFfmfuR.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Herbert Carter",
+        "creditId" : "52fe420ec3a36847f8000911",
+        "gender" : 2,
+        "id" : 14364,
+        "name" : "Erskine Sanford",
+        "order" : 8,
+        "profilePath" : "/3785XaExkxo0yN337yN9808wtvJ.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Jerry Thompson/Narrator",
+        "creditId" : "52fe420ec3a36847f80008ab",
+        "gender" : 2,
+        "id" : 11030,
+        "name" : "William Alland",
+        "order" : 9,
+        "profilePath" : "/AYIhDKhP2TLVMNxT8BQ6EXKoMO.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Mr. Bernstein",
+        "creditId" : "52fe420ec3a36847f800089f",
+        "gender" : 2,
+        "id" : 11027,
+        "name" : "Everett Sloane",
+        "order" : 10,
+        "profilePath" : "/6A5zOAAPSsMHzwDflb99l4mfwMi.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Signor Matiste",
+        "creditId" : "52fe420ec3a36847f8000915",
+        "gender" : 2,
+        "id" : 14979,
+        "name" : "Fortunio Bonanova",
+        "order" : 11,
+        "profilePath" : "/39RJP5GMzaw1Bh6hBaYK6qsEDW1.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe420ec3a36847f80008c9",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1045,
+        "job" : "Original Music Composer",
+        "name" : "Bernard Herrmann",
+        "profilePath" : "/vpIPFhUpHBqDrbgbnaQnDCYekDI.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80008f1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 40,
+        "job" : "Screenplay",
+        "name" : "Orson Welles",
+        "profilePath" : "/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f800088b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 40,
+        "job" : "Producer",
+        "name" : "Orson Welles",
+        "profilePath" : "/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80008f7",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 30012,
+        "job" : "Screenplay",
+        "name" : "Herman J. Mankiewicz",
+        "profilePath" : "/1voWHXxlyoWPbHY03vMbH5WwvYr.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f8000885",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 40,
+        "job" : "Director",
+        "name" : "Orson Welles",
+        "profilePath" : "/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0033467",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "",
+  "id" : 15,
+  "imdbId" : "tt0033467",
+  "keywords" : [
+    {
+      "id" : 3587,
+      "name" : "media tycoon"
+    },
+    {
+      "id" : 1196,
+      "name" : "florida"
+    },
+    {
+      "id" : 3660,
+      "name" : "art collector"
+    },
+    {
+      "id" : 918,
+      "name" : "newspaper"
+    },
+    {
+      "id" : 2110,
+      "name" : "capitalist"
+    },
+    {
+      "id" : 736,
+      "name" : "journalist"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Citizen Kane",
+  "overview" : "A mystery film released in 1941. Synthetic fixture entry.",
+  "popularity" : 9.7529,
+  "posterPath" : "/sav0jxhqiH0bPr2vZFU0Kjt2nZL.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 11447,
+      "logoPath" : null,
+      "name" : "Mercury Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 6,
+      "logoPath" : "/n53F7K9scQWFXYbrCablqLKqJdp.png",
+      "name" : "RKO Radio Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "x35XFybEUmo",
+      "name" : "Jason Sudeikis Picks CITIZEN KANE | Criterion Closet Picks",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=x35XFybEUmo"
+    },
+    {
+      "key" : "vO0X6fh2BTI",
+      "name" : "Hear American film’s finest share what makes CITIZEN KANE an enduring classic.",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=vO0X6fh2BTI"
+    },
+    {
+      "key" : "HvZRZoF4Ld0",
+      "name" : "Fathom Events Spot",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=HvZRZoF4Ld0"
+    }
+  ],
+  "releaseDate" : "1941-04-17",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1941-05-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Chicago, Illinois",
+            "release_date" : "1941-05-06T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1941-09-05T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1956-05-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1991-05-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1984-12-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1991-08-22T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1992-02-26T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS / DVD",
+            "release_date" : "2001-09-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / Blu-ray",
+            "release_date" : "2011-09-13T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4KUHD / Blu-ray",
+            "release_date" : "2021-11-23T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 23218000,
+  "runtime" : 119,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Citizen Kane",
+  "video" : false,
+  "voteAverage" : 7.961,
+  "voteCount" : 6364,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/15-citizen-kane/watch?locale=US"
+    }
+  ]
+}

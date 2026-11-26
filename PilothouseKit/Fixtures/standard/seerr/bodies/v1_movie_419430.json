@@ -1,0 +1,549 @@
+{
+  "adult" : false,
+  "backdropPath" : "/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+  "budget" : 4500000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Chris Washington",
+        "creditId" : "57f44d5c925141398a001da4",
+        "gender" : 2,
+        "id" : 206919,
+        "name" : "Daniel Kaluuya",
+        "order" : 0,
+        "profilePath" : "/jj2kZqJobjom36wlhlYhc38nTwN.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Rose Armitage",
+        "creditId" : "57f44d88c3a3680529001cb0",
+        "gender" : 1,
+        "id" : 1255540,
+        "name" : "Allison Williams",
+        "order" : 1,
+        "profilePath" : "/5Jy9HELKS1OYg7moRl8870OSfJq.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Missy Armitage",
+        "creditId" : "581e4d789251410a1100ec97",
+        "gender" : 1,
+        "id" : 2229,
+        "name" : "Catherine Keener",
+        "order" : 2,
+        "profilePath" : "/n4CTwGszs6cwS1wJRlDQ5Mlh7Ex.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Dean Armitage",
+        "creditId" : "57f4d7549251411c810039cc",
+        "gender" : 2,
+        "id" : 11367,
+        "name" : "Bradley Whitford",
+        "order" : 3,
+        "profilePath" : "/oeDv2qZWTxELLaNtOIoeG72leNY.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Jeremy Armitage",
+        "creditId" : "581e4d3b9251410a0400f221",
+        "gender" : 2,
+        "id" : 572541,
+        "name" : "Caleb Landry Jones",
+        "order" : 4,
+        "profilePath" : "/8M5lPHrERwAIfWK56RkH30FOjhV.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Walter",
+        "creditId" : "57f4d7d7c3a3684560000d7b",
+        "gender" : 2,
+        "id" : 1291961,
+        "name" : "Marcus Henderson",
+        "order" : 5,
+        "profilePath" : "/vTevIy7GKjhmpoAhoayifnwqgn2.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Georgina",
+        "creditId" : "57f4d76ac3a3680553003a5f",
+        "gender" : 1,
+        "id" : 1660452,
+        "name" : "Betty Gabriel",
+        "order" : 6,
+        "profilePath" : "/n67i3H3VM5quDQfcS591EbotPby.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Andre Logan King",
+        "creditId" : "581e4dccc3a36806f900f185",
+        "gender" : 2,
+        "id" : 1200864,
+        "name" : "LaKeith Stanfield",
+        "order" : 7,
+        "profilePath" : "/x3k0HCpMNqEtVf2VKQrSCol1ia2.jpg"
+      },
+      {
+        "castId" : 84,
+        "character" : "Jim Hudson",
+        "creditId" : "58ae5c98c3a368357a00086d",
+        "gender" : 2,
+        "id" : 17401,
+        "name" : "Stephen Root",
+        "order" : 8,
+        "profilePath" : "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Rod Williams",
+        "creditId" : "589cf441c3a368114f002ff9",
+        "gender" : 2,
+        "id" : 1488961,
+        "name" : "Lil Rel Howery",
+        "order" : 9,
+        "profilePath" : "/9MDi35Fy6ym7SYbO3B04vf1vBnm.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Lisa Deets",
+        "creditId" : "57f4d7a89251411c77003ada",
+        "gender" : 1,
+        "id" : 928307,
+        "name" : "Ashley LeConte Campbell",
+        "order" : 10,
+        "profilePath" : "/xbuqD60IPGKccPt0Rhj3r6rlmPF.jpg"
+      },
+      {
+        "castId" : 133,
+        "character" : "Gordon Greene",
+        "creditId" : "5e7177754f9a99001153ba24",
+        "gender" : 2,
+        "id" : 1273237,
+        "name" : "John Wilmot",
+        "order" : 11,
+        "profilePath" : "/8GJhwZoWZGGcxumtW12JITT1EEV.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "57f44d419251417fd700329a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 84348,
+        "job" : "Producer",
+        "name" : "Jason Blum",
+        "profilePath" : "/oOsdVzSXyj1L1mKN3d2QcF01hkc.jpg"
+      },
+      {
+        "creditId" : "57f44d209251417fd700328e",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 291263,
+        "job" : "Director",
+        "name" : "Jordan Peele",
+        "profilePath" : "/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
+      },
+      {
+        "creditId" : "58a97c1692514173ee00610d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1037124,
+        "job" : "Producer",
+        "name" : "Edward H. Hamm Jr.",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "58a97c3692514173ea006539",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1587,
+        "job" : "Producer",
+        "name" : "Sean McKittrick",
+        "profilePath" : "/sLifcdSzFAS6CaqjOEfXTJ55212.jpg"
+      },
+      {
+        "creditId" : "58f21cd4c3a3682e660098bf",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 291263,
+        "job" : "Writer",
+        "name" : "Jordan Peele",
+        "profilePath" : "/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
+      },
+      {
+        "creditId" : "58f21e299251412fdf009db4",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1761126,
+        "job" : "Original Music Composer",
+        "name" : "Michael Abels",
+        "profilePath" : "/ggugPV938TZrPS5lRe4qZPvrjZO.jpg"
+      },
+      {
+        "creditId" : "58f21cdec3a3682ece008d51",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 291263,
+        "job" : "Producer",
+        "name" : "Jordan Peele",
+        "profilePath" : "/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "GetOutMovie",
+    "imdbId" : "tt5052448",
+    "instagramId" : "getoutmovie",
+    "twitterId" : "GetOutMovie"
+  },
+  "genres" : [
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 27,
+      "name" : "Horror"
+    }
+  ],
+  "homepage" : "http://www.getoutfilm.com/",
+  "id" : 419430,
+  "imdbId" : "tt5052448",
+  "keywords" : [
+    {
+      "id" : 1930,
+      "name" : "kidnapping"
+    },
+    {
+      "id" : 2586,
+      "name" : "externally controlled action"
+    },
+    {
+      "id" : 2887,
+      "name" : "manipulation"
+    },
+    {
+      "id" : 10123,
+      "name" : "dark comedy"
+    },
+    {
+      "id" : 3363,
+      "name" : "hypnosis"
+    },
+    {
+      "id" : 3453,
+      "name" : "parents-in-law"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:45:03.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 64,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "419430",
+    "externalServiceSlug4k" : null,
+    "id" : 67,
+    "imdbId" : "tt5052448",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:45:03.000Z",
+    "mediaAddedAt" : "2025-12-30T17:45:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:45:03.000Z",
+        "id" : 100,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:45:03.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 64,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "419430",
+          "externalServiceSlug4k" : null,
+          "id" : 67,
+          "imdbId" : "tt5052448",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:45:03.000Z",
+          "mediaAddedAt" : "2025-12-30T17:45:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/419430",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 419430,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-31T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/419430",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 419430,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-31T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Get Out",
+  "overview" : "A mystery film released in 2017. Synthetic fixture entry.",
+  "popularity" : 23.1678,
+  "posterPath" : "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 88934,
+      "logoPath" : "/5Be96V9WXa7jJInSDPqDOqMBA0o.png",
+      "name" : "Monkeypaw Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3172,
+      "logoPath" : "/rzKluDcRkIwHZK2pHsiT667A2Kw.png",
+      "name" : "Blumhouse Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 72725,
+      "logoPath" : "/gflhJ4lNROXuYMeN4giNrVQvtDw.png",
+      "name" : "QC Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "eDoCI0WWJfU",
+      "name" : "Chris Finally Escapes The Sunken Place and Armitage Family",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=eDoCI0WWJfU"
+    },
+    {
+      "key" : "dopAVgCD534",
+      "name" : "Directors on Get Out",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=dopAVgCD534"
+    },
+    {
+      "key" : "vqnR6qyHOgo",
+      "name" : "A Nighttime Stroll - Extended Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=vqnR6qyHOgo"
+    }
+  ],
+  "releaseDate" : "2017-02-24",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Sundance Film Festival",
+            "release_date" : "2017-01-23T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2017-02-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4k Ultra HD / Blu-ray / DVD",
+            "release_date" : "2017-05-23T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 255407969,
+  "runtime" : 104,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Get Out",
+  "video" : false,
+  "voteAverage" : 7.624,
+  "voteCount" : 19699,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 48,
+          "id" : 123,
+          "logoPath" : "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png",
+          "name" : "FXNow"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/419430-get-out/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Godzilla Minus One (2023) MULTI VFF 2160p 10bit WEB EAC3 5.1-SYNTH",
+      "fileId" : "36",
+      "importedPath" : "/data/media/Godzilla Minus One (2023) MULTI VFF 2160p 10bit WEB EAC3 5.1-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "",
+      "size" : "5488596826"
+    },
+    "date" : "2025-12-28T10:14:00Z",
+    "downloadId" : "9210E297DCD9FDA8F30CEDEC4B52E4903DC7569D",
+    "eventType" : "downloadFolderImported",
+    "id" : 103,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 56,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Godzilla Minus One (2023) MULTI VFF 2160p 10bit WEB EAC3 5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "35",
+      "ageHours" : "862.4614782338612",
+      "ageMinutes" : "51747.68869474333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/79",
+      "guid" : "fixture-guid-80",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/79",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-22T11:44:23Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "5488596826",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "9210E297DCD9FDA8F30CEDEC4B52E4903DC7569D"
+    },
+    "date" : "2025-12-28T10:12:04Z",
+    "downloadId" : "9210E297DCD9FDA8F30CEDEC4B52E4903DC7569D",
+    "eventType" : "grabbed",
+    "id" : 102,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 56,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Godzilla.Minus.One.2023.MULTi.VFF.2160p.WEB.EAC3.5.1.H265-FIXTURE"
+  }
+]

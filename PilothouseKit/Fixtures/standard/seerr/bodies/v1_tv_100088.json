@@ -1,0 +1,799 @@
+{
+  "backdropPath" : "/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+          "Negative examples"
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "13+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5e84f03598f1f10016a985c0",
+      "gender" : 2,
+      "id" : 1295692,
+      "name" : "Neil Druckmann",
+      "original_name" : "Neil Druckmann",
+      "profile_path" : "/bVUsM4aYiHbeSYE1xAw2H5Z1ANU.jpg"
+    },
+    {
+      "credit_id" : "5e84f06a3344c600153f6a57",
+      "gender" : 2,
+      "id" : 35796,
+      "name" : "Craig Mazin",
+      "original_name" : "Craig Mazin",
+      "profile_path" : "/uEhna6qcMuyU5TP7irpTUZ2ZsZc.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Ellie Williams",
+        "creditId" : "60249992abf8e2003fa458b0",
+        "gender" : 3,
+        "id" : 1668004,
+        "name" : "Bella Ramsey",
+        "order" : 1,
+        "profilePath" : "/vDbgxc7RYawpB1wK7JDEj62j06H.jpg"
+      },
+      {
+        "character" : "Joel Miller",
+        "creditId" : "6024a814c0ae36003d59cc3c",
+        "gender" : 2,
+        "id" : 1253360,
+        "name" : "Pedro Pascal",
+        "order" : 164,
+        "profilePath" : "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      },
+      {
+        "character" : "Tommy Miller",
+        "creditId" : "6407840b158c85007c1ea4a9",
+        "gender" : 2,
+        "id" : 111016,
+        "name" : "Gabriel Luna",
+        "order" : 2,
+        "profilePath" : "/bIPORtYxTJPEUJIThbZrpqf4A11.jpg"
+      },
+      {
+        "character" : "Dina",
+        "creditId" : "67fc6f983110bd82dfad1aa8",
+        "gender" : 1,
+        "id" : 1428070,
+        "name" : "Isabela Merced",
+        "order" : 3,
+        "profilePath" : "/7O5GWIH8IHwU4kGZIhC3JkGDiZr.jpg"
+      },
+      {
+        "character" : "Jesse",
+        "creditId" : "67fc6fa4aacf7cfb26996a94",
+        "gender" : 2,
+        "id" : 2569691,
+        "name" : "Young Mazino",
+        "order" : 4,
+        "profilePath" : "/cRuVRx1DMe2hBkz5pssVqdpCtaQ.jpg"
+      },
+      {
+        "character" : "Maria",
+        "creditId" : "640784d16ee3d700a24c66fc",
+        "gender" : 1,
+        "id" : 210773,
+        "name" : "Rutina Wesley",
+        "order" : 567,
+        "profilePath" : "/ujpdNAKxlv6TRI2mm0k3eSSZJkB.jpg"
+      },
+      {
+        "character" : "Museum Clicker",
+        "creditId" : "6862083fd2bef443ba8e0e3b",
+        "gender" : 2,
+        "id" : 1151408,
+        "name" : "Samuel Hoeksema",
+        "order" : 571,
+        "profilePath" : "/6TEscmA3aFBkdWX2DuozcUhHkBK.jpg"
+      },
+      {
+        "character" : "Manny Alvarez",
+        "creditId" : "67fc73bb61b1c4bb32991779",
+        "gender" : 2,
+        "id" : 1773397,
+        "name" : "Danny Ramirez",
+        "order" : 577,
+        "profilePath" : "/7ZvcfWA5O5ULiupbHZtGGEPwnpI.jpg"
+      },
+      {
+        "character" : "Seth",
+        "creditId" : "67fc84bd3110bd82dfad1c75",
+        "gender" : 2,
+        "id" : 31512,
+        "name" : "Robert John Burke",
+        "order" : 580,
+        "profilePath" : "/uWEaY5gypb6cp1bdUYG4uCKw4sK.jpg"
+      },
+      {
+        "character" : "Tess",
+        "creditId" : "63c6f3414e6742008924609e",
+        "gender" : 1,
+        "id" : 30084,
+        "name" : "Anna Torv",
+        "order" : 523,
+        "profilePath" : "/iZqO7oMqMeCFUcC5LgpIT3LTNPx.jpg"
+      },
+      {
+        "character" : "Henry Burrell",
+        "creditId" : "640784a36ee3d7007c595535",
+        "gender" : 2,
+        "id" : 1397605,
+        "name" : "Lamar Johnson",
+        "order" : 565,
+        "profilePath" : "/4IEsKiSsyckleKsPsiIVtAh6QDy.jpg"
+      },
+      {
+        "character" : "Abby Anderson",
+        "creditId" : "67fc73af437f0b80eeace9fd",
+        "gender" : 1,
+        "id" : 481337,
+        "name" : "Kaitlyn Dever",
+        "order" : 576,
+        "profilePath" : "/np5rBCFRdeS1sXePL8uY09ktoC4.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "67fc719baacf7cfb26996b52",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1654071,
+        "job" : "Producer",
+        "name" : "Allen Marshall Palmer",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "607b474f2b8a430029c8a7ad",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 278,
+        "job" : "Original Music Composer",
+        "name" : "Gustavo Santaolalla",
+        "profilePath" : "/v0mUhWXq7BFsqysFO9lJ1yDbi1o.jpg"
+      },
+      {
+        "creditId" : "63cdf4fb6d97e600b74e0ee2",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1639821,
+        "job" : "Original Music Composer",
+        "name" : "David Fleming",
+        "profilePath" : "/dsWDTd4TOTY3vyCiDrsLwg3PZXj.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheLastOfUsHBO",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt3581920",
+    "instagramId" : "thelastofus",
+    "tvdbId" : 392256,
+    "tvrageId" : null,
+    "twitterId" : "TheLastofUsHBO"
+  },
+  "firstAirDate" : "2023-01-15",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/the-last-of-us",
+  "id" : 100088,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 2288,
+      "name" : "people smuggling"
+    },
+    {
+      "id" : 4458,
+      "name" : "post-apocalyptic future"
+    },
+    {
+      "id" : 4884,
+      "name" : "infection"
+    },
+    {
+      "id" : 10349,
+      "name" : "survival"
+    },
+    {
+      "id" : 17995,
+      "name" : "epidemic"
+    },
+    {
+      "id" : 41645,
+      "name" : "based on video game"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2025-05-25",
+  "lastEpisodeToAir" : {
+    "airDate" : "2025-05-25",
+    "episodeNumber" : 7,
+    "id" : 5994273,
+    "name" : "Episode 7",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 2,
+    "showId" : 100088,
+    "stillPath" : "/5xCYzdb4ASjn6wZQr5esz5aRf5U.jpg",
+    "voteAverage" : 6.2,
+    "voteCount" : 114
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T20:57:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 8,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "the-last-of-us",
+    "externalServiceSlug4k" : null,
+    "id" : 32,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+    "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T20:57:01.000Z",
+        "id" : 64,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T20:57:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 8,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "the-last-of-us",
+          "externalServiceSlug4k" : null,
+          "id" : 32,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+          "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/the-last-of-us",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 100088,
+          "tvdbId" : 392256,
+          "updatedAt" : "2025-12-04T20:57:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-04T20:57:01.000Z",
+            "id" : 56,
+            "seasonNumber" : 1,
+            "status" : 2,
+            "updatedAt" : "2025-12-04T20:57:01.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-04T20:57:01.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-05T03:30:00.000Z",
+        "id" : 19,
+        "seasonNumber" : 1,
+        "status" : 3,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-05T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/the-last-of-us",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 100088,
+    "tvdbId" : 392256,
+    "updatedAt" : "2025-12-04T20:57:02.000Z"
+  },
+  "name" : "The Last of Us",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 16,
+  "numberOfSeasons" : 2,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Last of Us",
+  "overview" : "A drama series that premiered in 2023 on HBO. Synthetic fixture entry.",
+  "popularity" : 50.9651,
+  "posterPath" : "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 125281,
+      "logoPath" : "/3hV8pyxzAJgEjiSYVv1WZ0ZYayp.png",
+      "name" : "PlayStation Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11073,
+      "logoPath" : "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name" : "Sony Pictures Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 23217,
+      "logoPath" : "/kXBZdQigEf6QiTLzo6TFLAa7jKD.png",
+      "name" : "Naughty Dog",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 119645,
+      "logoPath" : null,
+      "name" : "Word Games",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 115241,
+      "logoPath" : null,
+      "name" : "The Mighty Mint",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "8SWhBsbxmpk",
+      "name" : "Opening Credits",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=8SWhBsbxmpk"
+    },
+    {
+      "key" : "2Ity_VBjTGo",
+      "name" : "Invitation To Set Featurette",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=2Ity_VBjTGo"
+    },
+    {
+      "key" : "uLtkt8BonwM",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=uLtkt8BonwM"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2023-01-15",
+      "episodeCount" : 9,
+      "id" : 144593,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/aUQKIpZZ31KWbpdHMCmaV76u78T.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2025-04-13",
+      "episodeCount" : 7,
+      "id" : 405376,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+      "seasonNumber" : 2
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.391,
+  "voteCount" : 7541,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 125,
+          "id" : 486,
+          "logoPath" : "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "name" : "Spectrum On Demand"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/100088-the-last-of-us/watch?locale=US"
+    }
+  ]
+}

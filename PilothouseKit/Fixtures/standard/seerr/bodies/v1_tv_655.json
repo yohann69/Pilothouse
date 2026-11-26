@@ -1,0 +1,672 @@
+{
+  "backdropPath" : "/qmliLoo6GVheM2FihatlAXxCKyF.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "TP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "6"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "T"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "6"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "L"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "AA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "12"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "52538dc119c295794026909e",
+      "gender" : 2,
+      "id" : 1745,
+      "name" : "Gene Roddenberry",
+      "original_name" : "Gene Roddenberry",
+      "profile_path" : "/qY3gWqAMDrrvNVUrwZ8lSa4IKtS.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Jean-Luc Picard",
+        "creditId" : "52538dc019c2957940268e14",
+        "gender" : 2,
+        "id" : 2387,
+        "name" : "Patrick Stewart",
+        "order" : 0,
+        "profilePath" : "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg"
+      },
+      {
+        "character" : "William T. Riker",
+        "creditId" : "52538dc019c2957940268e42",
+        "gender" : 2,
+        "id" : 2388,
+        "name" : "Jonathan Frakes",
+        "order" : 1,
+        "profilePath" : "/b1C2FQzQPp4GsY0mGMxfvZCsKam.jpg"
+      },
+      {
+        "character" : "Data",
+        "creditId" : "52538dc019c2957940268e7a",
+        "gender" : 2,
+        "id" : 1213786,
+        "name" : "Brent Spiner",
+        "order" : 3,
+        "profilePath" : "/wHaOTfxOEKOPssDYaSSB5zenml4.jpg"
+      },
+      {
+        "character" : "Geordi La Forge",
+        "creditId" : "52538dc119c2957940268f32",
+        "gender" : 2,
+        "id" : 2390,
+        "name" : "LeVar Burton",
+        "order" : 4,
+        "profilePath" : "/tC74tISKpFGmJkrw24MMLix5nNa.jpg"
+      },
+      {
+        "character" : "Worf",
+        "creditId" : "55ec8e8cc3a3682c5d012071",
+        "gender" : 2,
+        "id" : 2391,
+        "name" : "Michael Dorn",
+        "order" : 5,
+        "profilePath" : "/6mVjb0YsidC0gW9P8mXMkQirfcK.jpg"
+      },
+      {
+        "character" : "Deanna Troi",
+        "creditId" : "52538dc119c2957940268ed6",
+        "gender" : 1,
+        "id" : 2393,
+        "name" : "Marina Sirtis",
+        "order" : 6,
+        "profilePath" : "/pSUhuPgmIqitiUazxyWAbS6mix6.jpg"
+      },
+      {
+        "character" : "Beverly Crusher",
+        "creditId" : "52538dc119c2957940268f04",
+        "gender" : 1,
+        "id" : 2392,
+        "name" : "Gates McFadden",
+        "order" : 7,
+        "profilePath" : "/wlI6dlvncTFZMJWmz8hRIYyci3J.jpg"
+      },
+      {
+        "character" : "Wesley Crusher",
+        "creditId" : "52538dc119c2957940268fd2",
+        "gender" : 2,
+        "id" : 3033,
+        "name" : "Wil Wheaton",
+        "order" : 14,
+        "profilePath" : "/3Jn3uSa79TwsK4D5fFyFzKag6ST.jpg"
+      },
+      {
+        "character" : "Jae (uncredited)",
+        "creditId" : "691d7f3952b5e8b5fd2c9cc2",
+        "gender" : 1,
+        "id" : 2083475,
+        "name" : "Tracee Cocco",
+        "order" : 1337,
+        "profilePath" : "/5cndd9NUUQhdbkizGUJZZ1Z5UXY.jpg"
+      },
+      {
+        "character" : "Miles O'Brien",
+        "creditId" : "52538d0819c29579402612c4",
+        "gender" : 2,
+        "id" : 17782,
+        "name" : "Colm Meaney",
+        "order" : 588,
+        "profilePath" : "/guL6RJdlRMtOJN3LoaY3G8hG4Rd.jpg"
+      },
+      {
+        "character" : "Enterprise Computer (voice) / Lwaxana Troi",
+        "creditId" : "52538d1d19c2957940261af7",
+        "gender" : 1,
+        "id" : 1755,
+        "name" : "Majel Barrett",
+        "order" : 677,
+        "profilePath" : "/uTnxd737sEFgc6hVrFgUC5TwzfW.jpg"
+      },
+      {
+        "character" : "Sela",
+        "creditId" : "5aead2d692514167e1001bcb",
+        "gender" : 1,
+        "id" : 1743,
+        "name" : "Denise Crosby",
+        "order" : 574,
+        "profilePath" : "/1Eoo8o3xRGflJ9kHxg1eFVwAwQa.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52538dc119c29579402690ea",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1214884,
+        "job" : "Producer",
+        "name" : "Robert H. Justman",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52538dc219c295794026918c",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1214886,
+        "job" : "Producer",
+        "name" : "D.C. Fontana",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52538dc219c29579402691d8",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2383,
+        "job" : "Producer",
+        "name" : "Peter Lauritson",
+        "profilePath" : "/5qs1o4JVtHoHSusbXBOtuRYV71e.jpg"
+      },
+      {
+        "creditId" : "52538dc219c2957940269202",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2385,
+        "job" : "Producer",
+        "name" : "Ronald D. Moore",
+        "profilePath" : "/6A086Blwpv0nuckrzPgvETlkfo1.jpg"
+      },
+      {
+        "creditId" : "52538dc219c2957940269284",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1215367,
+        "job" : "Producer",
+        "name" : "David Livingston",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52538dc319c29579402692b0",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1219417,
+        "job" : "Producer",
+        "name" : "Wendy Neuss",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52538dc319c29579402692ea",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1219351,
+        "job" : "Producer",
+        "name" : "Joe Menosky",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52538dc419c295794026932e",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1215421,
+        "job" : "Producer",
+        "name" : "Merri D. Howard",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+    45
+  ],
+  "externalIds" : {
+    "facebookId" : null,
+    "freebaseId" : "/en/star_trek_the_next_generation",
+    "freebaseMid" : "/m/06qv_",
+    "imdbId" : "tt0092455",
+    "instagramId" : null,
+    "tvdbId" : 71470,
+    "tvrageId" : 5337,
+    "twitterId" : null
+  },
+  "firstAirDate" : "1987-09-28",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "https://www.startrek.com/shows/star-trek-the-next-generation",
+  "id" : 655,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 3801,
+      "name" : "space travel"
+    },
+    {
+      "id" : 4759,
+      "name" : "exploration"
+    },
+    {
+      "id" : 9882,
+      "name" : "space"
+    },
+    {
+      "id" : 9951,
+      "name" : "alien"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "1994-05-23",
+  "lastEpisodeToAir" : {
+    "airDate" : "1994-05-23",
+    "episodeNumber" : 25,
+    "id" : 37208,
+    "name" : "Episode 25",
+    "overview" : "",
+    "productionCode" : "40277-747",
+    "seasonNumber" : 7,
+    "showId" : 655,
+    "stillPath" : "/yBS5Zba5poZ8xzgGZqeLNoelXR2.jpg",
+    "voteAverage" : 8.492,
+    "voteCount" : 65
+  },
+  "name" : "Star Trek: The Next Generation",
+  "networks" : [
+    {
+      "id" : 184,
+      "logoPath" : null,
+      "name" : "Syndication",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 176,
+  "numberOfSeasons" : 7,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Star Trek: The Next Generation",
+  "overview" : "A sci-fi & fantasy series that premiered in 1987 on Syndication. Synthetic fixture entry.",
+  "popularity" : 119.9138,
+  "posterPath" : "/vkLzXddgUKH5VcpnYiRzpJFrZhz.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 9223,
+      "logoPath" : "/40qzTBM38vokoWhLKurficZ5syV.png",
+      "name" : "Paramount Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 57121,
+      "logoPath" : null,
+      "name" : "Norway Corporation",
+      "originCountry" : ""
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "0L2zwdjveaI",
+      "name" : "The Hollywood Masters: Patrick Stewart on Star Trek: The Next Generation",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=0L2zwdjveaI"
+    },
+    {
+      "key" : "VKjwh9N5O4Q",
+      "name" : "Star Trek - The Next Generation - Season 1 Opening (HD)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=VKjwh9N5O4Q"
+    },
+    {
+      "key" : "HnDtvZXYHgE",
+      "name" : "Star Trek: The Next Generation Intro HD",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=HnDtvZXYHgE"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2012-07-23",
+      "episodeCount" : 138,
+      "id" : 1996,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/eg2cYEp74IyWM6gDC6y7g3dDbu.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "1987-09-28",
+      "episodeCount" : 25,
+      "id" : 1989,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/t1g6GLBQj8pfAla4qA0r5TnLw0R.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "1988-11-21",
+      "episodeCount" : 22,
+      "id" : 1990,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/3recmOpquLOM31YOvVNQlR6U94H.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "1989-09-25",
+      "episodeCount" : 26,
+      "id" : 1995,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/odNdFj4dblGPRfwdDo7U0599fWI.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "1990-09-24",
+      "episodeCount" : 26,
+      "id" : 1991,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/x56cmiHHvKIDRBHSTUohNYxtDHS.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "1991-09-23",
+      "episodeCount" : 26,
+      "id" : 1992,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/eVlZ16kGyaHMHKc6YwzvoGBmZ1e.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "1992-09-21",
+      "episodeCount" : 26,
+      "id" : 1993,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/l6POnlAk5vQgmru2dxm1Yns9kYl.jpg",
+      "seasonNumber" : 6
+    },
+    {
+      "airDate" : "1993-09-20",
+      "episodeCount" : 25,
+      "id" : 1994,
+      "name" : "Season 7",
+      "overview" : "",
+      "posterPath" : "/8l5YMZo4KwvE9dQMvrr53nXkR28.jpg",
+      "seasonNumber" : 7
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.382,
+  "voteCount" : 1911,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 29,
+          "id" : 1853,
+          "logoPath" : "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name" : "Paramount Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/655-star-trek-the-next-generation/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "msg" : "",
+    "num_downloaded" : 0,
+    "num_leeches" : 0,
+    "num_peers" : 0,
+    "num_seeds" : 0,
+    "status" : 0,
+    "tier" : -1,
+    "url" : "** [DHT] **"
+  },
+  {
+    "msg" : "",
+    "num_downloaded" : 0,
+    "num_leeches" : 0,
+    "num_peers" : 0,
+    "num_seeds" : 0,
+    "status" : 0,
+    "tier" : -1,
+    "url" : "** [PeX] **"
+  },
+  {
+    "msg" : "",
+    "num_downloaded" : 0,
+    "num_leeches" : 0,
+    "num_peers" : 0,
+    "num_seeds" : 0,
+    "status" : 0,
+    "tier" : -1,
+    "url" : "** [LSD] **"
+  },
+  {
+    "endpoints" : [
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795716617,
+        "msg" : "",
+        "name" : "10.0.0.94:49318",
+        "next_announce" : 1795717639,
+        "num_downloaded" : -1,
+        "num_leeches" : 0,
+        "num_peers" : 0,
+        "num_seeds" : 108,
+        "status" : 2,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795716116,
+        "msg" : "skipping tracker-t announce (unreachable)",
+        "name" : "127.0.0.1:49318",
+        "next_announce" : 1795719716,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 6,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795716116,
+        "msg" : "skipping tracker-t announce (unreachable)",
+        "name" : "[::1]:49318",
+        "next_announce" : 1795719716,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 6,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795715901,
+        "msg" : "",
+        "name" : "10.0.0.95:49318",
+        "next_announce" : 1795716784,
+        "num_downloaded" : -1,
+        "num_leeches" : 0,
+        "num_peers" : 0,
+        "num_seeds" : 109,
+        "status" : 2,
+        "updating" : false
+      }
+    ],
+    "min_announce" : 1795715901,
+    "msg" : "",
+    "next_announce" : 1795716784,
+    "num_downloaded" : -1,
+    "num_leeches" : 0,
+    "num_peers" : 0,
+    "num_seeds" : 109,
+    "status" : 2,
+    "tier" : 0,
+    "updating" : false,
+    "url" : "https://tracker-t-q.example.invalid/announce"
+  },
+  {
+    "endpoints" : [
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795589529,
+        "msg" : "",
+        "name" : "10.0.0.94:49318",
+        "next_announce" : 1795589529,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 1,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795716116,
+        "msg" : "skipping tracker-t announce (unreachable)",
+        "name" : "127.0.0.1:49318",
+        "next_announce" : 1795719716,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 6,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795716116,
+        "msg" : "skipping tracker-t announce (unreachable)",
+        "name" : "[::1]:49318",
+        "next_announce" : 1795719716,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 6,
+        "updating" : false
+      },
+      {
+        "bt_version" : 1,
+        "min_announce" : 1795589529,
+        "msg" : "",
+        "name" : "10.0.0.95:49318",
+        "next_announce" : 1795589529,
+        "num_downloaded" : -1,
+        "num_leeches" : -1,
+        "num_peers" : -1,
+        "num_seeds" : -1,
+        "status" : 1,
+        "updating" : false
+      }
+    ],
+    "min_announce" : 1795589529,
+    "msg" : "",
+    "next_announce" : 1795589529,
+    "num_downloaded" : -1,
+    "num_leeches" : -1,
+    "num_peers" : -1,
+    "num_seeds" : -1,
+    "status" : 1,
+    "tier" : 0,
+    "updating" : false,
+    "url" : "https://tracker-t-a.example.invalid/announce"
+  }
+]

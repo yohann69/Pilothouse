@@ -1,0 +1,124 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-05T10:19:00Z",
+    "edition" : "",
+    "id" : 17,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "spa/fre/fre",
+      "audioStreamCount" : 3,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "spa",
+          "title" : "VO"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "VFF"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "VFQ"
+        }
+      ],
+      "resolution" : "3840x1600",
+      "runTime" : "1:38:05",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Forcés"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Complets"
+        },
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Forcés VFQ"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Complets VFQ"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 14384725,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10Plus",
+      "videoFps" : 24
+    },
+    "movieId" : 34,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)/Furiosa - A Mad Max Saga (2024) WEBDL-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Furiosa - A Mad Max Saga (2024) WEBDL-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.AMZN.WEB-DL.DV.H.265-DEMO",
+    "size" : 11997154346
+  }
+]

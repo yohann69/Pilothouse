@@ -1,0 +1,137 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-30T17:42:00Z",
+    "edition" : "",
+    "id" : 41,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 4,
+        "name" : "German"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "ger/fre",
+      "audioStreamCount" : 2,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "ger",
+          "title" : "VO"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "VF"
+        }
+      ],
+      "resolution" : "1920x1080",
+      "runTime" : "1:58:34",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Forcés"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Complets"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Doublage"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "SDH"
+        },
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "ger",
+          "title" : "Forcés"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "ger",
+          "title" : "Complets"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : true,
+          "language" : "ger",
+          "title" : "SDH"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre/ger/ger/ger",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 1468418,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 24
+    },
+    "movieId" : 62,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Spider-Man - Into the Spider-Verse (2018)/Spider-Man - Into the Spider-Verse (2018) WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Spider-Man - Into the Spider-Verse (2018) WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Spider.Man.Into.the.Spider.Verse.2018.MULTi.1080p.WEB.H265-SYNTH",
+    "size" : 2446425076
+  }
+]

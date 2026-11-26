@@ -1,0 +1,143 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-11-14T19:44:00Z",
+    "edition" : "",
+    "id" : 4,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "fre/eng/eng",
+      "audioStreamCount" : 3,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "FR VFF : DDP 5.1"
+        },
+        {
+          "bitrate" : 768000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3 Atmos",
+          "language" : "eng",
+          "profile" : "Dolby Digital Plus + Dolby Atmos",
+          "title" : "ENG VO : DDP 5.1 Atmos (Remix)"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "eng",
+          "title" : "ENG VO : DDP 5.1 (Mix 5.1 Original)"
+        }
+      ],
+      "resolution" : "3840x1608",
+      "runTime" : "1:56:06",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Forced : SRT"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Full : SRT"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "eng",
+          "title" : "ENG Full : SRT"
+        },
+        {
+          "forced" : true,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Forced : PGS"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FR Full : PGS"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "eng",
+          "title" : "ENG Full : PGS"
+        }
+      ],
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 7114921,
+      "videoCodec" : "x265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "movieId" : 12,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/The Social Network (2010)/The Social Network (2010) Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "The Social Network (2010) Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "The Social Network (2010) MULTi VFF 2160p 10bit 4KLight DV HDR BluRay DDP 5.1 Atmos x265-DEMO",
+    "size" : 8005315283
+  }
+]

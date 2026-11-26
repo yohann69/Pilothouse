@@ -1,0 +1,270 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Top.Gun.Maverick.2022.1080p.bluray.dd5.1.hevc.x265-SYNTH",
+      "fileId" : "2",
+      "importedPath" : "/data/media/Top Gun: Maverick (2022) 1080p BluRay DD5.1 HEVC x265-DEMO",
+      "indexerFlags" : "G_Freeleech",
+      "releaseGroup" : "SYNTH",
+      "size" : "934918676"
+    },
+    "date" : "2025-11-14T17:24:00Z",
+    "downloadId" : "780B8AEAEE4242B15E562C0D99855F92C64B8E8D",
+    "eventType" : "downloadFolderImported",
+    "id" : 14,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 11,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Top Gun: Maverick (2022) 1080p BluRay DD5.1 HEVC x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "439",
+      "ageHours" : "10555.138124372334",
+      "ageMinutes" : "633308.28746253",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/25",
+      "guid" : "fixture-guid-26",
+      "imdbId" : "",
+      "indexer" : "Tracker F (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/25",
+      "protocol" : "2",
+      "publishedDate" : "2024-08-31T22:00:00Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "934920847",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "780B8AEAEE4242B15E562C0D99855F92C64B8E8D"
+    },
+    "date" : "2025-11-14T17:08:17Z",
+    "downloadId" : "780B8AEAEE4242B15E562C0D99855F92C64B8E8D",
+    "eventType" : "grabbed",
+    "id" : 12,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 11,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Top Gun: Maverick (2022) 1080p BluRay DD5.1 HEVC x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "439",
+      "ageHours" : "10556.188815080417",
+      "ageMinutes" : "633371.3289065633",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/26",
+      "guid" : "fixture-guid-27",
+      "imdbId" : "",
+      "indexer" : "Tracker F (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/26",
+      "protocol" : "2",
+      "publishedDate" : "2024-08-31T20:56:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "1943472701",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "895FEF121082B9CC8BF47C7629596C58B8801D60"
+    },
+    "date" : "2025-11-14T17:08:15Z",
+    "downloadId" : "895FEF121082B9CC8BF47C7629596C58B8801D60",
+    "eventType" : "grabbed",
+    "id" : 11,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 11,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Top Gun: Maverick (2022) 1080p BRRip 5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "397",
+      "ageHours" : "9538.079254139084",
+      "ageMinutes" : "572284.7552496117",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/27",
+      "guid" : "fixture-guid-28",
+      "imdbId" : "",
+      "indexer" : "Tracker K (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/27",
+      "protocol" : "2",
+      "publishedDate" : "2024-10-13T07:02:55Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "4558424641",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "539933295A66770E39ECCEAB2A57890AFE1EFA08"
+    },
+    "date" : "2025-11-14T17:07:40Z",
+    "downloadId" : "539933295A66770E39ECCEAB2A57890AFE1EFA08",
+    "eventType" : "grabbed",
+    "id" : 10,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 11,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Top Gun: Maverick (2022) 1080p BluRay x264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "556",
+      "ageHours" : "13352.737045606056",
+      "ageMinutes" : "801164.222738585",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/28",
+      "guid" : "fixture-guid-29",
+      "imdbId" : "",
+      "indexer" : "Tracker K (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/28",
+      "protocol" : "2",
+      "publishedDate" : "2024-05-07T07:25:50Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "4396564676",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "2A73161D0BFC95AA56801509FC57E1F84C22E06C"
+    },
+    "date" : "2025-11-14T16:10:03Z",
+    "downloadId" : "2A73161D0BFC95AA56801509FC57E1F84C22E06C",
+    "eventType" : "grabbed",
+    "id" : 5,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 11,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Top Gun: Maverick (2022) 1080p AMZN WEB-DL-FIXTURE"
+  }
+]

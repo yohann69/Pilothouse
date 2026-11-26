@@ -1,0 +1,826 @@
+{
+  "backdropPath" : "/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "6217f14d0e597b00412768f1",
+      "gender" : 2,
+      "id" : 3442409,
+      "name" : "Dan Erickson",
+      "original_name" : "Dan Erickson",
+      "profile_path" : "/qzQ30V43kbVoMjJXRw6ydkicXEP.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Mark Scout",
+        "creditId" : "5dcc356879a1c3001344f9ea",
+        "gender" : 2,
+        "id" : 36801,
+        "name" : "Adam Scott",
+        "order" : 0,
+        "profilePath" : "/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg"
+      },
+      {
+        "character" : "Helly Riggs",
+        "creditId" : "5e2784b7ed2ac200153a7948",
+        "gender" : 1,
+        "id" : 973497,
+        "name" : "Britt Lower",
+        "order" : 1,
+        "profilePath" : "/5XIcTMDSyj7hRICQAcnY9U83ujF.jpg"
+      },
+      {
+        "character" : "Seth Milchick",
+        "creditId" : "5f9c52d69ee0ef00397decc0",
+        "gender" : 2,
+        "id" : 2028037,
+        "name" : "Tramell Tillman",
+        "order" : 2,
+        "profilePath" : "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
+      },
+      {
+        "character" : "Dylan George",
+        "creditId" : "5f9c515efdfc9f003738bfb7",
+        "gender" : 2,
+        "id" : 1838225,
+        "name" : "Zach Cherry",
+        "order" : 3,
+        "profilePath" : "/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
+      },
+      {
+        "character" : "Harmony Cobel",
+        "creditId" : "5e13ef619020120018b978e0",
+        "gender" : 1,
+        "id" : 4687,
+        "name" : "Patricia Arquette",
+        "order" : 4,
+        "profilePath" : "/jeThSouMatiuRiLkjDvSBLHpmq0.jpg"
+      },
+      {
+        "character" : "Devon Scout-Hale",
+        "creditId" : "5f9c513ffdfc9f0035387b69",
+        "gender" : 1,
+        "id" : 1569165,
+        "name" : "Jen Tullock",
+        "order" : 5,
+        "profilePath" : "/91vck8hZ1VZGV6PTcwFWEEdzGE0.jpg"
+      },
+      {
+        "character" : "Ms. Casey",
+        "creditId" : "61bb755a13af5f001b3b055d",
+        "gender" : 1,
+        "id" : 94797,
+        "name" : "Dichen Lachman",
+        "order" : 7,
+        "profilePath" : "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
+      },
+      {
+        "character" : "Irving Bailiff",
+        "creditId" : "5f9c52f7f0317400378049ea",
+        "gender" : 2,
+        "id" : 1241,
+        "name" : "John Turturro",
+        "order" : 9,
+        "profilePath" : "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+      },
+      {
+        "character" : "Burt Goodman",
+        "creditId" : "5fa0bd160257640037ad21f4",
+        "gender" : 2,
+        "id" : 4690,
+        "name" : "Christopher Walken",
+        "order" : 10,
+        "profilePath" : "/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+      },
+      {
+        "character" : "Ricken Hale",
+        "creditId" : "6217fb720e597b0041278863",
+        "gender" : 2,
+        "id" : 87070,
+        "name" : "Michael Chernus",
+        "order" : 6,
+        "profilePath" : "/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
+      },
+      {
+        "character" : "Eustice Huang",
+        "creditId" : "668e7da34f0d30b9c8d48a67",
+        "gender" : 1,
+        "id" : 3905451,
+        "name" : "Sarah Bock",
+        "order" : 8,
+        "profilePath" : "/om83G0zwTPDnL3mdmqbGMZqWbO.jpg"
+      },
+      {
+        "character" : "Natalie Kalen",
+        "creditId" : "621879b07dfda60044e22a3b",
+        "gender" : 1,
+        "id" : 3442851,
+        "name" : "Sydney Cole Alexander",
+        "order" : 515,
+        "profilePath" : "/yenCGtAl6GsRD6ofelurkSvfmHS.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "67b4607fe5e1a7ed7ce12af2",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1550276,
+        "job" : "Producer",
+        "name" : "Jessica Lee Gagné",
+        "profilePath" : "/aMuGTRfcis7HiBz3fp3JSv30ToX.jpg"
+      },
+      {
+        "creditId" : "67b46085d44dcafe0f9fa2f2",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1729459,
+        "job" : "Producer",
+        "name" : "Sean Fogel",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "67b4625420acfec4ece0e034",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2591542,
+        "job" : "Producer",
+        "name" : "Wei-Ning Yu",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6217fd8e88bbe6001ee94535",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 10572,
+        "job" : "Original Music Composer",
+        "name" : "Theodore Shapiro",
+        "profilePath" : "/6tKiHkv6Mlc6yhh8gRN1koovdoI.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : null,
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt11280740",
+    "instagramId" : null,
+    "tvdbId" : 371980,
+    "tvrageId" : null,
+    "twitterId" : null
+  },
+  "firstAirDate" : "2022-02-17",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    }
+  ],
+  "homepage" : "https://tv.apple.com/show/umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
+  "id" : 95396,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 1438,
+      "name" : "office"
+    },
+    {
+      "id" : 6282,
+      "name" : "workplace"
+    },
+    {
+      "id" : 10937,
+      "name" : "memory"
+    },
+    {
+      "id" : 11923,
+      "name" : "office politics"
+    },
+    {
+      "id" : 189401,
+      "name" : "brain surgery"
+    },
+    {
+      "id" : 316362,
+      "name" : "thriller"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2025-03-20",
+  "lastEpisodeToAir" : {
+    "airDate" : "2025-03-20",
+    "episodeNumber" : 10,
+    "id" : 5469142,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "210",
+    "seasonNumber" : 2,
+    "showId" : 95396,
+    "stillPath" : "/gXUvGwpZxrpqMRouxM7yI28lgNa.jpg",
+    "voteAverage" : 8.636,
+    "voteCount" : 129
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T21:00:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 10,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "severance",
+    "externalServiceSlug4k" : null,
+    "id" : 35,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2026-01-01T04:00:00.192Z",
+    "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T21:00:01.000Z",
+        "id" : 67,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T21:00:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 10,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "severance",
+          "externalServiceSlug4k" : null,
+          "id" : 35,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.192Z",
+          "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/severance",
+          "status" : 4,
+          "status4k" : 1,
+          "tmdbId" : 95396,
+          "tvdbId" : 371980,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-04T21:00:01.000Z",
+            "id" : 57,
+            "seasonNumber" : 1,
+            "status" : 2,
+            "updatedAt" : "2025-12-04T21:00:01.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-04T21:00:01.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-05T03:30:00.000Z",
+        "id" : 20,
+        "seasonNumber" : 1,
+        "status" : 4,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-19T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/severance",
+    "status" : 4,
+    "status4k" : 1,
+    "tmdbId" : 95396,
+    "tvdbId" : 371980,
+    "updatedAt" : "2026-01-01T04:00:00.000Z"
+  },
+  "name" : "Severance",
+  "networks" : [
+    {
+      "id" : 2552,
+      "logoPath" : "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+      "name" : "Apple TV",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 19,
+  "numberOfSeasons" : 3,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Severance",
+  "overview" : "A drama series that premiered in 2022 on Apple TV. Synthetic fixture entry.",
+  "popularity" : 48.5625,
+  "posterPath" : "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 100640,
+      "logoPath" : "/5BR67T28TVm2UMH8GCRDftafsaJ.png",
+      "name" : "Endeavor Content",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2932,
+      "logoPath" : "/4uLKLjGivVg2YnAIhAn8k7ZuVFj.png",
+      "name" : "Red Hour",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 181874,
+      "logoPath" : "/crrgXvLhDO9c57HYrbO4H58Vxmb.png",
+      "name" : "Fifth Season",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 254490,
+      "logoPath" : null,
+      "name" : "Animals & People",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 166623,
+      "logoPath" : "/rvmwTPf8K4tMFCSqzS4rKs9K0Eo.png",
+      "name" : "Westward",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ufaAnhgiERE",
+      "name" : "Mark and Helly: A Love Story",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=ufaAnhgiERE"
+    },
+    {
+      "key" : "h61VI_62KYA",
+      "name" : "Britt Lower's Casting Tape",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=h61VI_62KYA"
+    },
+    {
+      "key" : "fgtlNQDP-XA",
+      "name" : "Dichen's Casting Tape",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=fgtlNQDP-XA"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2021-12-15",
+      "episodeCount" : 1,
+      "id" : 443382,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/f3E2o8DbW9QSzu31yY3Q1av5JO7.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2022-02-17",
+      "episodeCount" : 9,
+      "id" : 135726,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/lFf6LLrQjYldcZItzOkGmMMigP7.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2025-01-16",
+      "episodeCount" : 10,
+      "id" : 401674,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/Rb7sga832Cyqvafd7CqOzbwdK4.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : null,
+      "episodeCount" : 0,
+      "id" : 447475,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : null,
+      "seasonNumber" : 3
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.387,
+  "voteCount" : 3158,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/95396-severance/watch?locale=US"
+    }
+  ]
+}

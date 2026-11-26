@@ -1,0 +1,379 @@
+{
+  "adult" : false,
+  "backdropPath" : "/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+  "budget" : 4000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Roger Thornhill",
+        "creditId" : "52fe4227c3a36847f80081cb",
+        "gender" : 2,
+        "id" : 2638,
+        "name" : "Cary Grant",
+        "order" : 0,
+        "profilePath" : "/lcNAirMFcyM7WIiCmaabjbNZVOJ.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Eve Kendall",
+        "creditId" : "52fe4227c3a36847f80081cf",
+        "gender" : 1,
+        "id" : 2639,
+        "name" : "Eva Marie Saint",
+        "order" : 1,
+        "profilePath" : "/nJgTHDaCA3yl8vDu3nP8S6qjhIx.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Phillip Vandamm",
+        "creditId" : "52fe4227c3a36847f80081d3",
+        "gender" : 2,
+        "id" : 2091,
+        "name" : "James Mason",
+        "order" : 2,
+        "profilePath" : "/vCABivuMBCT78sh5G0q8jO5rkT.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Clara Thornhill",
+        "creditId" : "52fe4227c3a36847f80081d7",
+        "gender" : 1,
+        "id" : 2640,
+        "name" : "Jessie Royce Landis",
+        "order" : 3,
+        "profilePath" : "/9asCKCafalR0382PpkHZs5Lv8hK.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Professor",
+        "creditId" : "52fe4227c3a36847f80081df",
+        "gender" : 2,
+        "id" : 2642,
+        "name" : "Leo G. Carroll",
+        "order" : 4,
+        "profilePath" : "/56ND35pQZetw5xpagHDKFZjMeuE.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Mrs. Townsend",
+        "creditId" : "52fe4227c3a36847f80081e3",
+        "gender" : 1,
+        "id" : 2643,
+        "name" : "Josephine Hutchinson",
+        "order" : 5,
+        "profilePath" : "/pnmYpAfJOhwMlan3YQRo9FKb6ZS.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Lester Townsend",
+        "creditId" : "52fe4227c3a36847f80081e7",
+        "gender" : 2,
+        "id" : 2644,
+        "name" : "Philip Ober",
+        "order" : 6,
+        "profilePath" : "/aXZksHM7t7AzMxWCnGvRs05F0PK.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Leonard",
+        "creditId" : "52fe4227c3a36847f80081db",
+        "gender" : 2,
+        "id" : 2641,
+        "name" : "Martin Landau",
+        "order" : 7,
+        "profilePath" : "/dznOAZPpAyXu7PfCz5obbJ2YzsJ.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Valerian",
+        "creditId" : "52fe4227c3a36847f80081eb",
+        "gender" : 2,
+        "id" : 2645,
+        "name" : "Adam Williams",
+        "order" : 8,
+        "profilePath" : "/rZju92r8uMvLW31dFPgZ21nnT0N.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Victor Larrabee",
+        "creditId" : "52fe4227c3a36847f80081ef",
+        "gender" : 2,
+        "id" : 2646,
+        "name" : "Edward Platt",
+        "order" : 9,
+        "profilePath" : "/uVl1ZzKXkvJSTHVYyfNriMV8BNV.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Licht",
+        "creditId" : "52fe4227c3a36847f80081f3",
+        "gender" : 2,
+        "id" : 2647,
+        "name" : "Robert Ellenstein",
+        "order" : 10,
+        "profilePath" : "/9tA2Kq2prJ3PJpWpmf2EsIdpgAP.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Auctioneer",
+        "creditId" : "52fe4227c3a36847f80081f7",
+        "gender" : 2,
+        "id" : 2648,
+        "name" : "Les Tremayne",
+        "order" : 11,
+        "profilePath" : "/85FK5hDizjXArLjYMv6v1jEpnb0.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4227c3a36847f80081c1",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2636,
+        "job" : "Director",
+        "name" : "Alfred Hitchcock",
+        "profilePath" : "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
+      },
+      {
+        "creditId" : "52fe4227c3a36847f800820d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2636,
+        "job" : "Producer",
+        "name" : "Alfred Hitchcock",
+        "profilePath" : "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
+      },
+      {
+        "creditId" : "52fe4227c3a36847f8008219",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1045,
+        "job" : "Original Music Composer",
+        "name" : "Bernard Herrmann",
+        "profilePath" : "/vpIPFhUpHBqDrbgbnaQnDCYekDI.jpg"
+      },
+      {
+        "creditId" : "65a83f858eda870134858826",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2637,
+        "job" : "Writer",
+        "name" : "Ernest Lehman",
+        "profilePath" : "/qcuk9wYicbrMx431GL3hUZU7602.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0053125",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "",
+  "id" : 213,
+  "imdbId" : "tt0053125",
+  "keywords" : [
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 441,
+      "name" : "assassination"
+    },
+    {
+      "id" : 4654,
+      "name" : "undercover agent"
+    },
+    {
+      "id" : 5265,
+      "name" : "espionage"
+    },
+    {
+      "id" : 470,
+      "name" : "spy"
+    },
+    {
+      "id" : 2106,
+      "name" : "cold war"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "North by Northwest",
+  "overview" : "A thriller film released in 1959. Synthetic fixture entry.",
+  "popularity" : 8.9365,
+  "posterPath" : "/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 21,
+      "logoPath" : "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+      "name" : "Metro-Goldwyn-Mayer",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "HXusXh-hVz8",
+      "name" : "Cary Grant Outruns a Crop Duster | North by Northwest | TCM",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=HXusXh-hVz8"
+    },
+    {
+      "key" : "uEOuUIhCua4",
+      "name" : "Movie Clip - Do Away With You",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=uEOuUIhCua4"
+    },
+    {
+      "key" : "mlcwfg83QIw",
+      "name" : "Movie Clip - The Art of Survival",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=mlcwfg83QIw"
+    }
+  ],
+  "releaseDate" : "1959-08-06",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "1959-07-17T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Chicago, Illinois",
+            "release_date" : "1959-07-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1959-08-06T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1959-12-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "AMC Fan Faves",
+            "release_date" : "2026-10-08T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 13275000,
+  "runtime" : 137,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "North by Northwest",
+  "video" : false,
+  "voteAverage" : 7.96,
+  "voteCount" : 4754,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/213-north-by-northwest/watch?locale=US"
+    }
+  ]
+}

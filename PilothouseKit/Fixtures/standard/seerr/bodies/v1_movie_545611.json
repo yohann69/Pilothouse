@@ -1,0 +1,613 @@
+{
+  "adult" : false,
+  "backdropPath" : "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+  "budget" : 25000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Evelyn Wang",
+        "creditId" : "5b88a3dbc3a3682e5c0033be",
+        "gender" : 1,
+        "id" : 1620,
+        "name" : "Michelle Yeoh",
+        "order" : 0,
+        "profilePath" : "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Joy Wang / Jobu Tupaki",
+        "creditId" : "5e28fe934ca676001742aa3c",
+        "gender" : 1,
+        "id" : 1381186,
+        "name" : "Stephanie Hsu",
+        "order" : 1,
+        "profilePath" : "/8gb3lfIHKQAGOQyeC4ynQPsCiHr.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Waymond Wang",
+        "creditId" : "5e28fed81685da0017e21bae",
+        "gender" : 2,
+        "id" : 690,
+        "name" : "Ke Huy Quan",
+        "order" : 2,
+        "profilePath" : "/iestHyn7PLuVowj5Jaa1SGPboQ4.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Gong Gong",
+        "creditId" : "5e28feaf4ca676001241eedd",
+        "gender" : 2,
+        "id" : 20904,
+        "name" : "James Hong",
+        "order" : 3,
+        "profilePath" : "/v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Deirdre Beaubeirdre",
+        "creditId" : "5e28fee898f1f1000ff545cf",
+        "gender" : 1,
+        "id" : 8944,
+        "name" : "Jamie Lee Curtis",
+        "order" : 4,
+        "profilePath" : "/eWKubKAAssRzmFwCZKh1mdYqGCH.jpg"
+      },
+      {
+        "castId" : 123,
+        "character" : "Becky Sregor",
+        "creditId" : "621a628dafa1b0001e298c86",
+        "gender" : 3,
+        "id" : 1071151,
+        "name" : "Tallie Medel",
+        "order" : 5,
+        "profilePath" : "/uPpO4A56hRcJZRZYXrUxNdBZxUc.jpg"
+      },
+      {
+        "castId" : 114,
+        "character" : "Big Nose",
+        "creditId" : "61c4940319ab590096991521",
+        "gender" : 1,
+        "id" : 213001,
+        "name" : "Jenny Slate",
+        "order" : 6,
+        "profilePath" : "/mMxsNO6r966ut0sordYzj2iDOb6.jpg"
+      },
+      {
+        "castId" : 119,
+        "character" : "Chad",
+        "creditId" : "621a624389d97f0043962c89",
+        "gender" : 2,
+        "id" : 232499,
+        "name" : "Harry Shum Jr.",
+        "order" : 7,
+        "profilePath" : "/xFQsThmdyuOk9jt3zgZL08ixf2b.jpg"
+      },
+      {
+        "castId" : 120,
+        "character" : "Rick",
+        "creditId" : "621a625479a1c30043fed706",
+        "gender" : 2,
+        "id" : 1367122,
+        "name" : "Biff Wiff",
+        "order" : 8,
+        "profilePath" : "/hfXXxpwugRUHX4sxEP7njAnYXTy.jpg"
+      },
+      {
+        "castId" : 121,
+        "character" : "TV Musical - Queen",
+        "creditId" : "621a62667b7b4d001bd3f8c7",
+        "gender" : 1,
+        "id" : 1375002,
+        "name" : "Sunita Mani",
+        "order" : 9,
+        "profilePath" : "/xQo4rkMEphSAt8F9D1OyWv0GBLx.jpg"
+      },
+      {
+        "castId" : 122,
+        "character" : "TV Musical - Soldier",
+        "creditId" : "621a6274f1b5710042cc0399",
+        "gender" : 2,
+        "id" : 964421,
+        "name" : "Aaron Lazar",
+        "order" : 10,
+        "profilePath" : "/87xfF3QmQtYtlENybOvFL3bfMcr.jpg"
+      },
+      {
+        "castId" : 117,
+        "character" : "Alpha Jumper - Trophy",
+        "creditId" : "6212b5744813820043819d3a",
+        "gender" : 2,
+        "id" : 2410189,
+        "name" : "Brian Le",
+        "order" : 11,
+        "profilePath" : "/cdtKmPpmBrnVAiqFQVE4urxu0ko.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "629426b81e9225004f7300ba",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1317730,
+        "job" : "Writer",
+        "name" : "Daniel Scheinert",
+        "profilePath" : "/rb59IHeLhmyBgTeBH5LGXXIt3Y8.jpg"
+      },
+      {
+        "creditId" : "629426a991745b0052753d4a",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1383612,
+        "job" : "Writer",
+        "name" : "Daniel Kwan",
+        "profilePath" : "/rVAZLUZhuKCmdzhCsSiOf8j64IA.jpg"
+      },
+      {
+        "creditId" : "628673a6f10a1a0066be1aec",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3469777,
+        "job" : "Original Music Composer",
+        "name" : "Ryan Lott",
+        "profilePath" : "/aPOdQOrR7dUBbZ3Gw3Mp1o4xgU8.jpg"
+      },
+      {
+        "creditId" : "628673ae0d5d851db3b60aaa",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3555894,
+        "job" : "Original Music Composer",
+        "name" : "Ian Chang",
+        "profilePath" : "/mU50bXXsBNA59GsC1asJSMjG7e6.jpg"
+      },
+      {
+        "creditId" : "628673aae004a600a198b178",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3555893,
+        "job" : "Original Music Composer",
+        "name" : "Rafiq Bhatia",
+        "profilePath" : "/AaKZlRsSkXMzLmvXVHvSuE55uF4.jpg"
+      },
+      {
+        "creditId" : "61b13d06f056d5001c097a9a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1405917,
+        "job" : "Producer",
+        "name" : "Mike Larocca",
+        "profilePath" : "/rGM3x60aOk0jtl9XaTAbQaIGg4V.jpg"
+      },
+      {
+        "creditId" : "61b13d2eda9ef2001d35caa2",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1317730,
+        "job" : "Producer",
+        "name" : "Daniel Scheinert",
+        "profilePath" : "/rb59IHeLhmyBgTeBH5LGXXIt3Y8.jpg"
+      },
+      {
+        "creditId" : "61b13cf1e2ff32004323d438",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 114479,
+        "job" : "Producer",
+        "name" : "Tim Headington",
+        "profilePath" : "/ssDv6DGCSUrhIWhLajbFcvkCRa2.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "everythingeverywheremovie",
+    "imdbId" : "tt6710474",
+    "instagramId" : "everythingeverywheremovie",
+    "twitterId" : "allatoncemovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://a24films.com/films/everything-everywhere-all-at-once",
+  "id" : 545611,
+  "imdbId" : "tt6710474",
+  "keywords" : [
+    {
+      "id" : 456,
+      "name" : "mother"
+    },
+    {
+      "id" : 779,
+      "name" : "martial arts"
+    },
+    {
+      "id" : 780,
+      "name" : "kung fu"
+    },
+    {
+      "id" : 1541,
+      "name" : "nihilism"
+    },
+    {
+      "id" : 490,
+      "name" : "philosophy"
+    },
+    {
+      "id" : 2200,
+      "name" : "generations conflict"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:45:03.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 63,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "545611",
+    "externalServiceSlug4k" : null,
+    "id" : 68,
+    "imdbId" : "tt6710474",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:45:03.000Z",
+    "mediaAddedAt" : "2025-12-30T17:45:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:45:03.000Z",
+        "id" : 101,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:45:03.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 63,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "545611",
+          "externalServiceSlug4k" : null,
+          "id" : 68,
+          "imdbId" : "tt6710474",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:45:03.000Z",
+          "mediaAddedAt" : "2025-12-30T17:45:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/545611",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 545611,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-31T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/545611",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 545611,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-31T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Everything Everywhere All at Once",
+  "overview" : "A action film released in 2022. Synthetic fixture entry.",
+  "popularity" : 20.3033,
+  "posterPath" : "/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 93105,
+      "logoPath" : "/ryjDQ04FlVYVW30Eok3t5V5Gx8T.png",
+      "name" : "IAC Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 106544,
+      "logoPath" : "/psd84iF7PTGrKf4yFOStKj8JbAh.png",
+      "name" : "AGBO",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 114130,
+      "logoPath" : "/4qWbeq1VqAH1RSCBFvCNkkY5Qi8.png",
+      "name" : "Ley Line Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 161506,
+      "logoPath" : null,
+      "name" : "Year of the Rat",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 41077,
+      "logoPath" : "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+      "name" : "A24",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ebjjjpNkY4E",
+      "name" : "'Everything Everywhere All at Once' Wins Best Picture | 95th Oscars (2023)",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=ebjjjpNkY4E"
+    },
+    {
+      "key" : "DZldmL7zeSY",
+      "name" : "Michelle Yeoh Wins Best Actress for 'Everything Everywhere All at Once' | 95th Oscars (2023)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=DZldmL7zeSY"
+    },
+    {
+      "key" : "CprWYYueiw4",
+      "name" : "'Everything Everywhere All at Once' Wins Best Directing | 95th Oscars (2023)",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=CprWYYueiw4"
+    }
+  ],
+  "releaseDate" : "2022-03-24",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "South by Southwest Film Festival",
+            "release_date" : "2022-03-11T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-03-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "A24 x IMAX Presents",
+            "release_date" : "2024-08-28T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-04-08T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Extended Cut",
+            "release_date" : "2022-07-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-06-07T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "A24 Screening Room",
+            "release_date" : "2022-06-06T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-07-05T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 139200000,
+  "runtime" : 140,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Cantonese",
+      "iso_639_1" : "cn",
+      "name" : "广州话 / 廣州話"
+    },
+    {
+      "english_name" : "Chinese",
+      "iso_639_1" : "zh",
+      "name" : "汉语"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Everything Everywhere All at Once",
+  "video" : false,
+  "voteAverage" : 7.712,
+  "voteCount" : 8708,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/545611-everything-everywhere-all-at-once/watch?locale=US"
+    }
+  ]
+}

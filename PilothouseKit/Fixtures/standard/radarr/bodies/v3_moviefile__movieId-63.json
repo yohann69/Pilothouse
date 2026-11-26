@@ -1,0 +1,101 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "dateAdded" : "2025-12-30T17:55:00Z",
+    "edition" : "",
+    "id" : 43,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 3065762,
+      "audioChannels" : 5.1,
+      "audioCodec" : "DTS-HD MA",
+      "audioLanguages" : "fre/fre/fre",
+      "audioStreamCount" : 3,
+      "audioStreams" : [
+        {
+          "bitrate" : 3065762,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "DTS-HD MA",
+          "language" : "fre",
+          "profile" : "DTS-HD MA",
+          "title" : "VOF  DTS-HD MA 5.1  3066 kbps"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "AC3",
+          "language" : "fre",
+          "title" : "VOF  AC3 5.1  448 kbps"
+        },
+        {
+          "bitrate" : 1405795,
+          "channelPositions" : "stereo",
+          "channels" : 2,
+          "codec" : "DTS-HD MA",
+          "language" : "fre",
+          "profile" : "DTS-HD MA",
+          "title" : "AD  DTS-HD MA 2.0  1406 kbps"
+        }
+      ],
+      "resolution" : "1920x1080",
+      "runTime" : "1:25:06",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "FR (SDH)  [SRT]"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "FR (SDH)  [PGS]"
+        }
+      ],
+      "subtitles" : "fre/fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 28113017,
+      "videoCodec" : "AVC",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 24
+    },
+    "movieId" : 63,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Everything Everywhere All at Once (2022)/Everything Everywhere All at Once (2022) Remux-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 30,
+        "modifier" : "remux",
+        "name" : "Remux-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Everything Everywhere All at Once (2022) Remux-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Everything.Everywhere.All.at.Once.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-SAMPLE",
+    "size" : 21223029941
+  }
+]

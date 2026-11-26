@@ -1,0 +1,568 @@
+{
+  "adult" : false,
+  "backdropPath" : "/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+  "budget" : 40000000,
+  "collection" : {
+    "backdropPath" : "/G7qYINSq5xyDd0I0zn3DpAssA0.jpg",
+    "id" : 722971,
+    "name" : "Knives Out Collection",
+    "posterPath" : "/pkjW3K0UDnwYWDcUR83VzfHNQA4.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 1,
+        "character" : "Benoit Blanc",
+        "creditId" : "5b8f0c9cc3a36837fe001aad",
+        "gender" : 2,
+        "id" : 8784,
+        "name" : "Daniel Craig",
+        "order" : 0,
+        "profilePath" : "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Ransom Drysdale",
+        "creditId" : "5bb6e90b9251410dc101bce1",
+        "gender" : 2,
+        "id" : 16828,
+        "name" : "Chris Evans",
+        "order" : 1,
+        "profilePath" : "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Marta Cabrera",
+        "creditId" : "5bc9fa6792514156330104c6",
+        "gender" : 1,
+        "id" : 224513,
+        "name" : "Ana de Armas",
+        "order" : 2,
+        "profilePath" : "/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Linda Drysdale",
+        "creditId" : "5bd278780e0a2616eb003738",
+        "gender" : 1,
+        "id" : 8944,
+        "name" : "Jamie Lee Curtis",
+        "order" : 3,
+        "profilePath" : "/eWKubKAAssRzmFwCZKh1mdYqGCH.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Walt Thrombey",
+        "creditId" : "5bbc1f550e0a26661500e2d5",
+        "gender" : 2,
+        "id" : 335,
+        "name" : "Michael Shannon",
+        "order" : 4,
+        "profilePath" : "/6mMczfjM8CiS1WuBOgo5Xom1TcR.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Richard Drysdale",
+        "creditId" : "5bca2a090e0a260fd4016966",
+        "gender" : 2,
+        "id" : 25129,
+        "name" : "Don Johnson",
+        "order" : 5,
+        "profilePath" : "/6s6oav541p7xspCG6PvXut7knkP.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Joni Thrombey",
+        "creditId" : "5bdd53360e0a260593008858",
+        "gender" : 1,
+        "id" : 3051,
+        "name" : "Toni Collette",
+        "order" : 6,
+        "profilePath" : "/lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Lieutenant Elliott",
+        "creditId" : "5bbc1859c3a368590700db4b",
+        "gender" : 2,
+        "id" : 1200864,
+        "name" : "LaKeith Stanfield",
+        "order" : 7,
+        "profilePath" : "/x3k0HCpMNqEtVf2VKQrSCol1ia2.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Harlan Thrombey",
+        "creditId" : "5bdd52a90e0a2605930087fe",
+        "gender" : 2,
+        "id" : 290,
+        "name" : "Christopher Plummer",
+        "order" : 8,
+        "profilePath" : "/u0YBwss0ebEUp8sjRtQKnK2wZdR.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Meg Thrombey",
+        "creditId" : "5be729c80e0a263bf50163a0",
+        "gender" : 1,
+        "id" : 1636738,
+        "name" : "Katherine Langford",
+        "order" : 9,
+        "profilePath" : "/fuF3tveGFXfuGUmFiC8v9r7I2jd.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Jacob Thrombey",
+        "creditId" : "5be32eaa0e0a2614b3019421",
+        "gender" : 2,
+        "id" : 1274508,
+        "name" : "Jaeden Martell",
+        "order" : 10,
+        "profilePath" : "/29lQhfMR4nLUJROKq76x93NXPw1.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Donna Thrombrey",
+        "creditId" : "5c0973459251414795020ce8",
+        "gender" : 1,
+        "id" : 453,
+        "name" : "Riki Lindhome",
+        "order" : 11,
+        "profilePath" : "/kJAGFp0ZW5sY0NoysFZcfSRykZa.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5b8f0d09c3a3683803001b83",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 60047,
+        "job" : "Producer",
+        "name" : "Ram Bergman",
+        "profilePath" : "/7wAQ2pBptBaaD7dhLHHDj3OxCoe.jpg"
+      },
+      {
+        "creditId" : "5b8f0d2d92514173a900184c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 67367,
+        "job" : "Writer",
+        "name" : "Rian Johnson",
+        "profilePath" : "/ggwlJvCn0laNGjcvwGchuwC00hQ.jpg"
+      },
+      {
+        "creditId" : "5b8f0cfd92514173a40016d0",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 67367,
+        "job" : "Producer",
+        "name" : "Rian Johnson",
+        "profilePath" : "/ggwlJvCn0laNGjcvwGchuwC00hQ.jpg"
+      },
+      {
+        "creditId" : "5b8f0c920e0a267f5500192f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 67367,
+        "job" : "Director",
+        "name" : "Rian Johnson",
+        "profilePath" : "/ggwlJvCn0laNGjcvwGchuwC00hQ.jpg"
+      },
+      {
+        "creditId" : "5d51ad6a17b5ef0015dc5cd7",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 69077,
+        "job" : "Original Music Composer",
+        "name" : "Nathan Johnson",
+        "profilePath" : "/oXO5FSZ8ZEbFDdPzrjFHNcs4Ic6.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "KnivesOutOfficial",
+    "imdbId" : "tt8946378",
+    "instagramId" : "knivesout",
+    "twitterId" : "knivesout"
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "https://www.lionsgate.com/movies/knives-out",
+  "id" : 546554,
+  "imdbId" : "tt8946378",
+  "keywords" : [
+    {
+      "id" : 2356,
+      "name" : "immigrant"
+    },
+    {
+      "id" : 703,
+      "name" : "detective"
+    },
+    {
+      "id" : 1700,
+      "name" : "massachusetts"
+    },
+    {
+      "id" : 5340,
+      "name" : "investigation"
+    },
+    {
+      "id" : 4498,
+      "name" : "big family"
+    },
+    {
+      "id" : 12545,
+      "name" : "mansion"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-27T20:27:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 54,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "546554",
+    "externalServiceSlug4k" : null,
+    "id" : 57,
+    "imdbId" : "tt8946378",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-27T20:27:01.000Z",
+    "mediaAddedAt" : "2025-12-27T20:27:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-27T20:27:01.000Z",
+        "id" : 90,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-27T20:27:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 54,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "546554",
+          "externalServiceSlug4k" : null,
+          "id" : 57,
+          "imdbId" : "tt8946378",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-27T20:27:01.000Z",
+          "mediaAddedAt" : "2025-12-27T20:27:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/546554",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 546554,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/546554",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 546554,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Knives Out",
+  "overview" : "A comedy film released in 2019. Synthetic fixture entry.",
+  "popularity" : 17.4385,
+  "posterPath" : "/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 2531,
+      "logoPath" : "/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png",
+      "name" : "MRC",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 37871,
+      "logoPath" : "/aUOo1S2AabqQnRrXK6XuObWPDyK.png",
+      "name" : "T-Street",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "_O3eKij7jkA",
+      "name" : "Knives Out Film Daniel Craig Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=_O3eKij7jkA"
+    },
+    {
+      "key" : "9n6wIotys8I",
+      "name" : "Ode to the Murder Mystery",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=9n6wIotys8I"
+    },
+    {
+      "key" : "0eMJE12xS6Y",
+      "name" : "Official TV Spot “Biggest\"",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=0eMJE12xS6Y"
+    }
+  ],
+  "releaseDate" : "2019-11-27",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Fantastic Fest",
+            "release_date" : "2019-09-26T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-11-27T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-02-07T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-02-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD SteelBook reprint (Lionsgate Limited)",
+            "release_date" : "2025-12-09T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 312897920,
+  "runtime" : 131,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Knives Out",
+  "video" : false,
+  "voteAverage" : 7.843,
+  "voteCount" : 14859,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 30,
+          "id" : 1854,
+          "logoPath" : "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name" : "AMC Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 34,
+          "id" : 528,
+          "logoPath" : "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "name" : "AMC+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 36,
+          "id" : 635,
+          "logoPath" : "/xMyod7PSWlER7Q8FLDqVckKeyyB.png",
+          "name" : "AMC+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 166,
+          "id" : 2358,
+          "logoPath" : "/1356slxu4QrHOMrEVDKHJXRo5sW.png",
+          "name" : "Lionsgate+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 371,
+          "id" : 2754,
+          "logoPath" : "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name" : "Howdy Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/546554-knives-out/watch?locale=US"
+    }
+  ]
+}

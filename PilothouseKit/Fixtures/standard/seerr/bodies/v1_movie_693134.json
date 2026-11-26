@@ -1,0 +1,578 @@
+{
+  "adult" : false,
+  "backdropPath" : "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+  "budget" : 190000000,
+  "collection" : {
+    "backdropPath" : "/fahk0Fu7VUUfK6IkTt1R3waOD9F.jpg",
+    "id" : 726871,
+    "name" : "Dune Collection",
+    "posterPath" : "/lxIGYkpvYjLtYtZH684AQft0FhD.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Paul Atreides",
+        "creditId" : "5e959c45955c6500159f1c98",
+        "gender" : 2,
+        "id" : 1190668,
+        "name" : "Timothée Chalamet",
+        "order" : 0,
+        "profilePath" : "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Chani",
+        "creditId" : "5e959c5caf58cb001adc1c94",
+        "gender" : 1,
+        "id" : 505710,
+        "name" : "Zendaya",
+        "order" : 1,
+        "profilePath" : "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Jessica",
+        "creditId" : "5f193d28519bbb003570317b",
+        "gender" : 1,
+        "id" : 933238,
+        "name" : "Rebecca Ferguson",
+        "order" : 2,
+        "profilePath" : "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Stilgar",
+        "creditId" : "603ccede60c51d7aeb807f49",
+        "gender" : 2,
+        "id" : 3810,
+        "name" : "Javier Bardem",
+        "order" : 3,
+        "profilePath" : "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Gurney Halleck",
+        "creditId" : "5e959c7daf58cb0012dc1007",
+        "gender" : 2,
+        "id" : 16851,
+        "name" : "Josh Brolin",
+        "order" : 4,
+        "profilePath" : "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "castId" : 54,
+        "character" : "Feyd-Rautha",
+        "creditId" : "6261033257530e0066d2daa3",
+        "gender" : 2,
+        "id" : 86654,
+        "name" : "Austin Butler",
+        "order" : 5,
+        "profilePath" : "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+      },
+      {
+        "castId" : 53,
+        "character" : "Princess Irulan",
+        "creditId" : "626103233d745415a727d041",
+        "gender" : 1,
+        "id" : 1373737,
+        "name" : "Florence Pugh",
+        "order" : 6,
+        "profilePath" : "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Beast Rabban",
+        "creditId" : "5f193dd5a6d931003785f7c0",
+        "gender" : 2,
+        "id" : 543530,
+        "name" : "Dave Bautista",
+        "order" : 7,
+        "profilePath" : "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      },
+      {
+        "castId" : 55,
+        "character" : "Emperor",
+        "creditId" : "627d48c8f6596f16bc6ab4f0",
+        "gender" : 2,
+        "id" : 4690,
+        "name" : "Christopher Walken",
+        "order" : 8,
+        "profilePath" : "/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+      },
+      {
+        "castId" : 56,
+        "character" : "Lady Margot Fenring",
+        "creditId" : "62b1fdef9f51af006252fe1a",
+        "gender" : 1,
+        "id" : 121529,
+        "name" : "Léa Seydoux",
+        "order" : 9,
+        "profilePath" : "/4q6xqqWLLleQrFjeqeYYV8B0fwE.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Baron Harkonnen",
+        "creditId" : "5f193d86447f9c0034365752",
+        "gender" : 2,
+        "id" : 1640,
+        "name" : "Stellan Skarsgård",
+        "order" : 10,
+        "profilePath" : "/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Reverend Mother Mohiam",
+        "creditId" : "603cced1c56d2d0050bda663",
+        "gender" : 1,
+        "id" : 44079,
+        "name" : "Charlotte Rampling",
+        "order" : 11,
+        "profilePath" : "/7fhg5FCcl0VfYERP5D0unpybqgx.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "614bd5002b531d002943b865",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 114408,
+        "job" : "Producer",
+        "name" : "Mary Parent",
+        "profilePath" : "/jTh9ngfGF8DQvKwGM8rXSmfbQTj.jpg"
+      },
+      {
+        "creditId" : "614bd50ec7176d002da094d6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 17315,
+        "job" : "Producer",
+        "name" : "Cale Boyter",
+        "profilePath" : "/jeRsKRHuSJcTdciWmkO6LrBULw2.jpg"
+      },
+      {
+        "creditId" : "614c05fc4ccc50008695fe6d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "6178ed77c2b9df0062239903",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Screenplay",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "633c71cc68929c008177e667",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1905971,
+        "job" : "Producer",
+        "name" : "Tanya Lapointe",
+        "profilePath" : "/fSIQqm9PqqyPexLDRU5WCwS76L6.jpg"
+      },
+      {
+        "creditId" : "6451b77d33ad8f01380c844e",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 57465,
+        "job" : "Producer",
+        "name" : "Patrick McCormick",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e959beedb72c00012ad7dcf",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Director",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "5e9ca1bfe22d28001b61990e",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 564940,
+        "job" : "Screenplay",
+        "name" : "Jon Spaihts",
+        "profilePath" : "/n5JF0cYCWe8AUqb4Sto042rnG4e.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "dune",
+    "imdbId" : "tt15239678",
+    "instagramId" : "dunemovie",
+    "twitterId" : "dunemovie"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/dune-part-two",
+  "id" : 693134,
+  "imdbId" : "tt15239678",
+  "keywords" : [
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1965,
+      "name" : "sandstorm"
+    },
+    {
+      "id" : 4238,
+      "name" : "chosen one"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    },
+    {
+      "id" : 11239,
+      "name" : "distant future"
+    },
+    {
+      "id" : 13031,
+      "name" : "creature"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T20:45:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 31,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "693134",
+    "externalServiceSlug4k" : null,
+    "id" : 28,
+    "imdbId" : "tt15239678",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T20:45:01.000Z",
+    "mediaAddedAt" : "2025-12-04T20:45:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T20:45:01.000Z",
+        "id" : 60,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T20:45:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 31,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "693134",
+          "externalServiceSlug4k" : null,
+          "id" : 28,
+          "imdbId" : "tt15239678",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T20:45:01.000Z",
+          "mediaAddedAt" : "2025-12-04T20:45:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/693134",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 693134,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-04T20:45:01.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-04T20:45:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/693134",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 693134,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-04T20:45:01.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Dune: Part Two",
+  "overview" : "A science fiction film released in 2024. Synthetic fixture entry.",
+  "popularity" : 52.2283,
+  "posterPath" : "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 923,
+      "logoPath" : "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name" : "Legendary Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "oOKHVtgPJ00",
+      "name" : "In IMAX One Week Only - Tickets On Sale Now",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=oOKHVtgPJ00"
+    },
+    {
+      "key" : "RT3zGuKkf7M",
+      "name" : "Timothée Chalamet & Zendaya Spice Harvester Attack - Movie Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=RT3zGuKkf7M"
+    },
+    {
+      "key" : "8kopgAy4fwY",
+      "name" : "Rise of the Fremen Leader",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=8kopgAy4fwY"
+    }
+  ],
+  "releaseDate" : "2024-02-27",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX re-release",
+            "release_date" : "2026-11-13T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-03-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-04-16T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO Max",
+            "release_date" : "2024-05-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2024-05-14T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2024-06-01T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 714844358,
+  "runtime" : 167,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Dune: Part Two",
+  "video" : false,
+  "voteAverage" : 8.142,
+  "voteCount" : 9053,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=US"
+    }
+  ]
+}

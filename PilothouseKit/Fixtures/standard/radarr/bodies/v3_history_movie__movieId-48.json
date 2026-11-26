@@ -1,0 +1,258 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Oppenheimer.2023.MULTi.2160p.WEB.H265-FIXTURE",
+      "fileId" : "39",
+      "importedPath" : "/data/media/Oppenheimer.2023.MULTi.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "17763782372"
+    },
+    "date" : "2025-12-30T06:56:00Z",
+    "downloadId" : "09320AD8EECB3252E60C2722A9D1632D7FFB9C9A",
+    "eventType" : "downloadFolderImported",
+    "id" : 111,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 48,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Oppenheimer.2023.MULTi.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "size" : "6709748835"
+    },
+    "date" : "2025-12-30T06:56:00Z",
+    "eventType" : "movieFileDeleted",
+    "id" : 110,
+    "languages" : [
+      {
+        "id" : 27,
+        "name" : "Romanian"
+      }
+    ],
+    "movieId" : 48,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Oppenheimer (2023) 1080p WEB-DL H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.029878641166666668",
+      "ageMinutes" : "1.7927245233333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/72",
+      "guid" : "fixture-guid-72",
+      "imdbId" : "",
+      "indexer" : "Tracker A (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/71",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-30T06:42:04Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "size" : "17763786817",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "09320ad8eecb3252e60c2722a9d1632d7ffb9c9a"
+    },
+    "date" : "2025-12-30T06:43:51Z",
+    "downloadId" : "09320AD8EECB3252E60C2722A9D1632D7FFB9C9A",
+    "eventType" : "grabbed",
+    "id" : 109,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 48,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Oppenheimer.2023.MULTI.VFQ.2160p.WEB.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Oppenheimer.2023.1080p.WEB-DL.H.264-FIXTURE",
+      "fileId" : "37",
+      "importedPath" : "/data/media/Oppenheimer.2023.1080p.WEB-DL.H.264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "6709748835"
+    },
+    "date" : "2025-12-28T13:38:00Z",
+    "downloadId" : "9D3F76BC75206B96A93AB2887CFD75CA8B65BF70",
+    "eventType" : "downloadFolderImported",
+    "id" : 105,
+    "languages" : [
+      {
+        "id" : 27,
+        "name" : "Romanian"
+      }
+    ],
+    "movieId" : 48,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Oppenheimer.2023.1080p.WEB-DL.H.264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.5263312369166666",
+      "ageMinutes" : "31.579875375",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/72",
+      "guid" : "fixture-guid-73",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/72",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-28T13:01:26Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "size" : "6709748835",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "9D3F76BC75206B96A93AB2887CFD75CA8B65BF70"
+    },
+    "date" : "2025-12-28T13:33:00Z",
+    "downloadId" : "9D3F76BC75206B96A93AB2887CFD75CA8B65BF70",
+    "eventType" : "grabbed",
+    "id" : 104,
+    "languages" : [
+      {
+        "id" : 27,
+        "name" : "Romanian"
+      }
+    ],
+    "movieId" : 48,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Oppenheimer.2023.1080p.WEB-DL.AAC.x264-DEMO"
+  }
+]

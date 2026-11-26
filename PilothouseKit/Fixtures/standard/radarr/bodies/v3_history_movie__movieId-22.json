@@ -1,0 +1,307 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "86",
+      "ageHours" : "2072.6791612125835",
+      "ageMinutes" : "124360.74967291666",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/37",
+      "guid" : "fixture-guid-38",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/37",
+      "protocol" : "2",
+      "publishedDate" : "2025-09-09T12:34:15Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "8625861401",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299"
+    },
+    "date" : "2025-12-04T21:14:59Z",
+    "downloadId" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299",
+    "eventType" : "grabbed",
+    "id" : 56,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 22,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.Bluray.4KLight.DV.HDR10.TrueHD.Atmos.7.1.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "indexer" : "Tracker M (Prowlarr)",
+      "message" : "Manually marked as failed",
+      "releaseGroup" : "SYNTH",
+      "size" : "12588045920"
+    },
+    "date" : "2025-12-04T21:14:56Z",
+    "downloadId" : "EF3880854FAB3CD804D4B9B99CD0B6EE30ACB3FB",
+    "eventType" : "downloadFailed",
+    "id" : 53,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 22,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "136",
+      "ageHours" : "3276.5919308121943",
+      "ageMinutes" : "196595.51584894833",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/39",
+      "guid" : "fixture-guid-39",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/38",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-21T08:39:17Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "12588045920",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "EF3880854FAB3CD804D4B9B99CD0B6EE30ACB3FB"
+    },
+    "date" : "2025-12-04T21:14:47Z",
+    "downloadId" : "EF3880854FAB3CD804D4B9B99CD0B6EE30ACB3FB",
+    "eventType" : "grabbed",
+    "id" : 49,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 22,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "indexer" : "Tracker M (Prowlarr)",
+      "message" : "Manually marked as failed",
+      "releaseGroup" : "SYNTH",
+      "size" : "12712606822"
+    },
+    "date" : "2025-12-04T21:14:45Z",
+    "downloadId" : "1722AC87FB47B992963FE549AD0AFB40AB3DD8D9",
+    "eventType" : "downloadFailed",
+    "id" : 48,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 22,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 2
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.BluRay.4KLight.x265.DV.HDR10PLUS.TrueHD.Atmos.7.1-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "120",
+      "ageHours" : "2901.72871965625",
+      "ageMinutes" : "174103.72317955166",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/39",
+      "guid" : "fixture-guid-40",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/39",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-31T14:52:05Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "size" : "12712606822",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "1722AC87FB47B992963FE549AD0AFB40AB3DD8D9"
+    },
+    "date" : "2025-11-29T12:35:48Z",
+    "downloadId" : "1722AC87FB47B992963FE549AD0AFB40AB3DD8D9",
+    "eventType" : "grabbed",
+    "id" : 29,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 22,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 2
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.BluRay.4KLight.x265.DV.HDR10PLUS.TrueHD.Atmos.7.1-SYNTH"
+  }
+]

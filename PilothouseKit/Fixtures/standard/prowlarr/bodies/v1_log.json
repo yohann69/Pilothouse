@@ -1,0 +1,713 @@
+{
+  "page" : 1,
+  "pageSize" : 100,
+  "records" : [
+    {
+      "id" : 82303,
+      "level" : "warn",
+      "logger" : "ProwlarrErrorPipeline",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T18:03:10Z"
+    },
+    {
+      "exception" : "",
+      "exceptionType" : "",
+      "id" : 82302,
+      "level" : "error",
+      "logger" : "Http",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T18:03:10Z"
+    },
+    {
+      "id" : 82301,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T17:57:28Z"
+    },
+    {
+      "id" : 82300,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T17:57:28Z"
+    },
+    {
+      "id" : 82299,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T17:42:14Z"
+    },
+    {
+      "id" : 82298,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T17:42:14Z"
+    },
+    {
+      "id" : 82297,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:41:58Z"
+    },
+    {
+      "id" : 82296,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T17:41:58Z"
+    },
+    {
+      "id" : 82295,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T17:26:28Z"
+    },
+    {
+      "id" : 82294,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T17:26:28Z"
+    },
+    {
+      "id" : 82293,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T17:11:44Z"
+    },
+    {
+      "id" : 82292,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:11:44Z"
+    },
+    {
+      "id" : 82291,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T17:10:58Z"
+    },
+    {
+      "id" : 82290,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T17:10:58Z"
+    },
+    {
+      "id" : 82289,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T16:55:28Z"
+    },
+    {
+      "id" : 82288,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T16:55:28Z"
+    },
+    {
+      "id" : 82287,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:41:14Z"
+    },
+    {
+      "id" : 82286,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T16:41:14Z"
+    },
+    {
+      "id" : 82285,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T16:39:58Z"
+    },
+    {
+      "id" : 82284,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T16:39:58Z"
+    },
+    {
+      "id" : 82283,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T16:24:28Z"
+    },
+    {
+      "id" : 82282,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:24:28Z"
+    },
+    {
+      "id" : 82281,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T16:10:43Z"
+    },
+    {
+      "id" : 82280,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T16:10:43Z"
+    },
+    {
+      "id" : 82279,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T16:08:58Z"
+    },
+    {
+      "id" : 82278,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T16:08:58Z"
+    },
+    {
+      "id" : 82277,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:53:28Z"
+    },
+    {
+      "id" : 82276,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T15:53:28Z"
+    },
+    {
+      "id" : 82275,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T15:40:13Z"
+    },
+    {
+      "id" : 82274,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T15:40:13Z"
+    },
+    {
+      "id" : 82273,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T15:37:58Z"
+    },
+    {
+      "id" : 82272,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:37:58Z"
+    },
+    {
+      "id" : 82271,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T15:22:27Z"
+    },
+    {
+      "id" : 82270,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T15:22:27Z"
+    },
+    {
+      "id" : 82269,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T15:09:43Z"
+    },
+    {
+      "id" : 82268,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T15:09:43Z"
+    },
+    {
+      "id" : 82267,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:06:57Z"
+    },
+    {
+      "id" : 82266,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T15:06:57Z"
+    },
+    {
+      "id" : 82265,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T14:51:27Z"
+    },
+    {
+      "id" : 82264,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T14:51:27Z"
+    },
+    {
+      "id" : 82263,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T14:39:13Z"
+    },
+    {
+      "id" : 82262,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T14:39:13Z"
+    },
+    {
+      "id" : 82261,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T14:35:57Z"
+    },
+    {
+      "id" : 82260,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T14:35:57Z"
+    },
+    {
+      "id" : 82259,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T14:34:40Z"
+    },
+    {
+      "id" : 82258,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T14:33:40Z"
+    },
+    {
+      "id" : 82257,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T14:32:40Z"
+    },
+    {
+      "id" : 82256,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T14:31:40Z"
+    },
+    {
+      "id" : 82255,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T14:20:27Z"
+    },
+    {
+      "id" : 82254,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T14:20:27Z"
+    },
+    {
+      "id" : 82253,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T14:08:43Z"
+    },
+    {
+      "id" : 82252,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T14:08:43Z"
+    },
+    {
+      "id" : 82251,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T14:04:57Z"
+    },
+    {
+      "id" : 82250,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T14:04:57Z"
+    },
+    {
+      "id" : 82249,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T13:49:27Z"
+    },
+    {
+      "id" : 82248,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T13:49:27Z"
+    },
+    {
+      "id" : 82247,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T13:38:12Z"
+    },
+    {
+      "id" : 82246,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T13:38:12Z"
+    },
+    {
+      "id" : 82245,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T13:33:57Z"
+    },
+    {
+      "id" : 82244,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T13:33:57Z"
+    },
+    {
+      "id" : 82243,
+      "level" : "warn",
+      "logger" : "AllowedHostsCheck",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T13:20:13Z"
+    },
+    {
+      "exception" : "",
+      "exceptionType" : "",
+      "id" : 82242,
+      "level" : "error",
+      "logger" : "ServerSideNotificationService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T13:20:13Z"
+    },
+    {
+      "id" : 82241,
+      "level" : "warn",
+      "logger" : "HttpClient",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T13:20:13Z"
+    },
+    {
+      "id" : 82240,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T13:18:35Z"
+    },
+    {
+      "id" : 82239,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T13:18:34Z"
+    },
+    {
+      "id" : 82238,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T13:18:32Z"
+    },
+    {
+      "id" : 82237,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T13:18:32Z"
+    },
+    {
+      "id" : 82236,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T13:18:30Z"
+    },
+    {
+      "id" : 82235,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T13:18:30Z"
+    },
+    {
+      "id" : 82234,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T13:18:27Z"
+    },
+    {
+      "id" : 82233,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T13:18:27Z"
+    },
+    {
+      "id" : 82232,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T13:07:42Z"
+    },
+    {
+      "id" : 82231,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T13:07:42Z"
+    },
+    {
+      "id" : 82230,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T13:02:57Z"
+    },
+    {
+      "id" : 82229,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T13:02:57Z"
+    },
+    {
+      "id" : 82228,
+      "level" : "info",
+      "logger" : "Database",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82227,
+      "level" : "info",
+      "logger" : "Database",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82226,
+      "level" : "info",
+      "logger" : "Database",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82225,
+      "level" : "info",
+      "logger" : "Database",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82224,
+      "level" : "info",
+      "logger" : "HousekeepingService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82223,
+      "level" : "info",
+      "logger" : "HistoryService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T12:55:54Z"
+    },
+    {
+      "id" : 82222,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T12:47:26Z"
+    },
+    {
+      "id" : 82221,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T12:47:26Z"
+    },
+    {
+      "id" : 82220,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T12:37:12Z"
+    },
+    {
+      "id" : 82219,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T12:37:12Z"
+    },
+    {
+      "id" : 82218,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T12:31:56Z"
+    },
+    {
+      "id" : 82217,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T12:31:56Z"
+    },
+    {
+      "id" : 82216,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T12:16:26Z"
+    },
+    {
+      "id" : 82215,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T12:16:26Z"
+    },
+    {
+      "id" : 82214,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T12:06:42Z"
+    },
+    {
+      "id" : 82213,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T12:06:42Z"
+    },
+    {
+      "id" : 82212,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T12:00:56Z"
+    },
+    {
+      "id" : 82211,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T12:00:56Z"
+    },
+    {
+      "id" : 82210,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T11:45:26Z"
+    },
+    {
+      "id" : 82209,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T11:45:26Z"
+    },
+    {
+      "id" : 82208,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Application indexer sync",
+      "time" : "2026-01-01T11:36:11Z"
+    },
+    {
+      "id" : 82207,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T11:36:11Z"
+    },
+    {
+      "id" : 82206,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Searching indexers",
+      "time" : "2026-01-01T11:29:56Z"
+    },
+    {
+      "id" : 82205,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Indexer sync completed",
+      "time" : "2026-01-01T11:29:56Z"
+    },
+    {
+      "id" : 82204,
+      "level" : "info",
+      "logger" : "ReleaseSearchService",
+      "message" : "Checking indexer health",
+      "time" : "2026-01-01T11:14:26Z"
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "time",
+  "totalRecords" : 2163
+}

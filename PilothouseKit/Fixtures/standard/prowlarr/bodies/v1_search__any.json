@@ -1,0 +1,698 @@
+[
+  {
+    "age" : 12,
+    "ageHours" : 302,
+    "ageMinutes" : 18120,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-a.example.invalid/download/1000",
+    "fileName" : "The.Shawshank.Redemption.1994.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 186,
+    "guid" : "https://tracker-a.example.invalid/details/1000",
+    "imdbId" : 111161,
+    "indexer" : "Tracker A",
+    "indexerId" : 15,
+    "infoHash" : "00d144938c27355fbb2d7f04029dfb11acf33c7e",
+    "infoUrl" : "https://tracker-a.example.invalid/details/1000",
+    "leechers" : 19,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-19T10:00:00Z",
+    "seeders" : 141,
+    "size" : 39254734734,
+    "sortTitle" : "shawshank redemption",
+    "title" : "The.Shawshank.Redemption.1994.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 278
+  },
+  {
+    "age" : 41,
+    "ageHours" : 1007,
+    "ageMinutes" : 60420,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-b.example.invalid/download/1001",
+    "fileName" : "The.Godfather.1972.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 20,
+    "guid" : "https://tracker-b.example.invalid/details/1001",
+    "imdbId" : 68646,
+    "indexer" : "Tracker B",
+    "indexerId" : 2,
+    "infoHash" : "a5efdc7568fbdfdca2bca67379e61cbe676c872c",
+    "infoUrl" : "https://tracker-b.example.invalid/details/1001",
+    "leechers" : 13,
+    "protocol" : "torrent",
+    "publishDate" : "2025-11-20T01:00:00Z",
+    "seeders" : 134,
+    "size" : 33047761197,
+    "sortTitle" : "godfather",
+    "title" : "The.Godfather.1972.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 238
+  },
+  {
+    "age" : 0,
+    "ageHours" : 1,
+    "ageMinutes" : 60,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-c.example.invalid/download/1002",
+    "fileName" : "The.Godfather.Part.II.1974.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 317,
+    "guid" : "https://tracker-c.example.invalid/details/1002",
+    "imdbId" : 71562,
+    "indexer" : "Tracker C",
+    "indexerId" : 16,
+    "infoHash" : "c935b6a42a1c61e3f07a18769973138e331f4402",
+    "infoUrl" : "https://tracker-c.example.invalid/details/1002",
+    "leechers" : 25,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-31T23:00:00Z",
+    "seeders" : 221,
+    "size" : 9590819352,
+    "sortTitle" : "godfather part ii",
+    "title" : "The.Godfather.Part.II.1974.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 240
+  },
+  {
+    "age" : 61,
+    "ageHours" : 1482,
+    "ageMinutes" : 88920,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-d.example.invalid/download/1003",
+    "fileName" : "The.Dark.Knight.2008.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 163,
+    "guid" : "https://tracker-d.example.invalid/details/1003",
+    "imdbId" : 468569,
+    "indexer" : "Tracker D",
+    "indexerId" : 3,
+    "infoHash" : "6a3f6f8301feb0670c1e75b52235ac455492b0ee",
+    "infoUrl" : "https://tracker-d.example.invalid/details/1003",
+    "leechers" : 36,
+    "protocol" : "torrent",
+    "publishDate" : "2025-10-31T06:00:00Z",
+    "seeders" : 277,
+    "size" : 28586505027,
+    "sortTitle" : "dark knight",
+    "title" : "The.Dark.Knight.2008.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 155
+  },
+  {
+    "age" : 63,
+    "ageHours" : 1529,
+    "ageMinutes" : 91740,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-e.example.invalid/download/1004",
+    "fileName" : "12.Angry.Men.1957.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 206,
+    "guid" : "https://tracker-e.example.invalid/details/1004",
+    "imdbId" : 50083,
+    "indexer" : "Tracker E",
+    "indexerId" : 4,
+    "infoHash" : "c46ab5b18970376c4839e600baa82b0df66d5a04",
+    "infoUrl" : "https://tracker-e.example.invalid/details/1004",
+    "leechers" : 17,
+    "protocol" : "torrent",
+    "publishDate" : "2025-10-29T07:00:00Z",
+    "seeders" : 41,
+    "size" : 38744749092,
+    "sortTitle" : "12 angry men",
+    "title" : "12.Angry.Men.1957.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 389
+  },
+  {
+    "age" : 50,
+    "ageHours" : 1216,
+    "ageMinutes" : 72960,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-f.example.invalid/download/1005",
+    "fileName" : "Schindlers.List.1993.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 56,
+    "guid" : "https://tracker-f.example.invalid/details/1005",
+    "imdbId" : 108052,
+    "indexer" : "Tracker F",
+    "indexerId" : 5,
+    "infoHash" : "4b58c097895f317bc07863cab2f19100c1006914",
+    "infoUrl" : "https://tracker-f.example.invalid/details/1005",
+    "leechers" : 38,
+    "protocol" : "torrent",
+    "publishDate" : "2025-11-11T08:00:00Z",
+    "seeders" : 136,
+    "size" : 38799989902,
+    "sortTitle" : "schindlers list",
+    "title" : "Schindlers.List.1993.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 424
+  },
+  {
+    "age" : 20,
+    "ageHours" : 501,
+    "ageMinutes" : 30060,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-g.example.invalid/download/1006",
+    "fileName" : "Pulp.Fiction.1994.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 15,
+    "guid" : "https://tracker-g.example.invalid/details/1006",
+    "imdbId" : 110912,
+    "indexer" : "Tracker G",
+    "indexerId" : 6,
+    "infoHash" : "52a947bf42cf5c45c4a486f7c5c7c9260801830a",
+    "infoUrl" : "https://tracker-g.example.invalid/details/1006",
+    "leechers" : 19,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-11T03:00:00Z",
+    "seeders" : 173,
+    "size" : 28466103481,
+    "sortTitle" : "pulp fiction",
+    "title" : "Pulp.Fiction.1994.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 680
+  },
+  {
+    "age" : 14,
+    "ageHours" : 343,
+    "ageMinutes" : 20580,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-h.example.invalid/download/1007",
+    "fileName" : "The.Lord.of.the.Rings.The.Return.of.the.King.2003.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 442,
+    "guid" : "https://tracker-h.example.invalid/details/1007",
+    "imdbId" : 167260,
+    "indexer" : "Tracker H",
+    "indexerId" : 7,
+    "infoHash" : "bdb8ae4a08f94220747de9b4bb0f7f7be8d5aa0f",
+    "infoUrl" : "https://tracker-h.example.invalid/details/1007",
+    "leechers" : 18,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-17T17:00:00Z",
+    "seeders" : 82,
+    "size" : 38502559680,
+    "sortTitle" : "lord of the rings the return of the king",
+    "title" : "The.Lord.of.the.Rings.The.Return.of.the.King.2003.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 122
+  },
+  {
+    "age" : 19,
+    "ageHours" : 460,
+    "ageMinutes" : 27600,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-i.example.invalid/download/1008",
+    "fileName" : "The.Good.the.Bad.and.the.Ugly.1966.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 272,
+    "guid" : "https://tracker-i.example.invalid/details/1008",
+    "imdbId" : 60196,
+    "indexer" : "Tracker I",
+    "indexerId" : 8,
+    "infoHash" : "0a12415071a58bd6ba254fbf4176a41094d79734",
+    "infoUrl" : "https://tracker-i.example.invalid/details/1008",
+    "leechers" : 16,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-12T20:00:00Z",
+    "seeders" : 101,
+    "size" : 10966054229,
+    "sortTitle" : "good the bad and the ugly",
+    "title" : "The.Good.the.Bad.and.the.Ugly.1966.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 429
+  },
+  {
+    "age" : 31,
+    "ageHours" : 766,
+    "ageMinutes" : 45960,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-j.example.invalid/download/1009",
+    "fileName" : "Fight.Club.1999.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 374,
+    "guid" : "https://tracker-j.example.invalid/details/1009",
+    "imdbId" : 137523,
+    "indexer" : "Tracker J",
+    "indexerId" : 10,
+    "infoHash" : "c52bfc0ab9ec6dd4b9e8b997c5ddf9dc08e60ffe",
+    "infoUrl" : "https://tracker-j.example.invalid/details/1009",
+    "leechers" : 4,
+    "protocol" : "torrent",
+    "publishDate" : "2025-11-30T02:00:00Z",
+    "seeders" : 148,
+    "size" : 31608094070,
+    "sortTitle" : "fight club",
+    "title" : "Fight.Club.1999.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 550
+  },
+  {
+    "age" : 33,
+    "ageHours" : 813,
+    "ageMinutes" : 48780,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-k.example.invalid/download/1010",
+    "fileName" : "Forrest.Gump.1994.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 390,
+    "guid" : "https://tracker-k.example.invalid/details/1010",
+    "imdbId" : 109830,
+    "indexer" : "Tracker K",
+    "indexerId" : 9,
+    "infoHash" : "9c63115147ca1521038b85f330118057b6174266",
+    "infoUrl" : "https://tracker-k.example.invalid/details/1010",
+    "leechers" : 2,
+    "protocol" : "torrent",
+    "publishDate" : "2025-11-28T03:00:00Z",
+    "seeders" : 217,
+    "size" : 19849507139,
+    "sortTitle" : "forrest gump",
+    "title" : "Forrest.Gump.1994.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 13
+  },
+  {
+    "age" : 63,
+    "ageHours" : 1535,
+    "ageMinutes" : 92100,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-l.example.invalid/download/1011",
+    "fileName" : "Inception.2010.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 349,
+    "guid" : "https://tracker-l.example.invalid/details/1011",
+    "imdbId" : 1375666,
+    "indexer" : "Tracker L",
+    "indexerId" : 11,
+    "infoHash" : "e5d477f2edc179e15d13ed58ebfd7e1148a04ef3",
+    "infoUrl" : "https://tracker-l.example.invalid/details/1011",
+    "leechers" : 39,
+    "protocol" : "torrent",
+    "publishDate" : "2025-10-29T01:00:00Z",
+    "seeders" : 182,
+    "size" : 8059031829,
+    "sortTitle" : "inception",
+    "title" : "Inception.2010.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 27205
+  },
+  {
+    "age" : 19,
+    "ageHours" : 464,
+    "ageMinutes" : 27840,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-m.example.invalid/download/1012",
+    "fileName" : "The.Matrix.1999.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 457,
+    "guid" : "https://tracker-m.example.invalid/details/1012",
+    "imdbId" : 133093,
+    "indexer" : "Tracker M",
+    "indexerId" : 1,
+    "infoHash" : "e475a02c53871073eafeb04b90a70c66951c4a29",
+    "infoUrl" : "https://tracker-m.example.invalid/details/1012",
+    "leechers" : 4,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-12T16:00:00Z",
+    "seeders" : 69,
+    "size" : 7674598203,
+    "sortTitle" : "matrix",
+    "title" : "The.Matrix.1999.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 603
+  },
+  {
+    "age" : 8,
+    "ageHours" : 194,
+    "ageMinutes" : 11640,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-n.example.invalid/download/1013",
+    "fileName" : "GoodFellas.1990.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 401,
+    "guid" : "https://tracker-n.example.invalid/details/1013",
+    "imdbId" : 99685,
+    "indexer" : "Tracker N",
+    "indexerId" : 12,
+    "infoHash" : "e931630ab62d02607e9293a58de0e17bcedf423a",
+    "infoUrl" : "https://tracker-n.example.invalid/details/1013",
+    "leechers" : 8,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-23T22:00:00Z",
+    "seeders" : 130,
+    "size" : 13277933277,
+    "sortTitle" : "goodfellas",
+    "title" : "GoodFellas.1990.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 769
+  },
+  {
+    "age" : 13,
+    "ageHours" : 319,
+    "ageMinutes" : 19140,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-o.example.invalid/download/1014",
+    "fileName" : "Star.Wars.1977.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 294,
+    "guid" : "https://tracker-o.example.invalid/details/1014",
+    "imdbId" : 76759,
+    "indexer" : "Tracker O",
+    "indexerId" : 13,
+    "infoHash" : "b69ddf0a9bd9417d7f3888c026af76f36c2bdce8",
+    "infoUrl" : "https://tracker-o.example.invalid/details/1014",
+    "leechers" : 19,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-18T17:00:00Z",
+    "seeders" : 37,
+    "size" : 7110630159,
+    "sortTitle" : "star wars",
+    "title" : "Star.Wars.1977.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 11
+  },
+  {
+    "age" : 30,
+    "ageHours" : 727,
+    "ageMinutes" : 43620,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-p.example.invalid/download/1015",
+    "fileName" : "The.Empire.Strikes.Back.1980.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 163,
+    "guid" : "https://tracker-p.example.invalid/details/1015",
+    "imdbId" : 80684,
+    "indexer" : "Tracker P",
+    "indexerId" : 14,
+    "infoHash" : "9d741f40e10d43e1b944139769956fb0303196ed",
+    "infoUrl" : "https://tracker-p.example.invalid/details/1015",
+    "leechers" : 1,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-01T17:00:00Z",
+    "seeders" : 42,
+    "size" : 4933406696,
+    "sortTitle" : "empire strikes back",
+    "title" : "The.Empire.Strikes.Back.1980.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 1891
+  },
+  {
+    "age" : 75,
+    "ageHours" : 1800,
+    "ageMinutes" : 108000,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-a.example.invalid/download/1016",
+    "fileName" : "Return.of.the.Jedi.1983.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 271,
+    "guid" : "https://tracker-a.example.invalid/details/1016",
+    "imdbId" : 86190,
+    "indexer" : "Tracker A",
+    "indexerId" : 15,
+    "infoHash" : "31036ea686fc460cc6d267cac2e490eefcd5b694",
+    "infoUrl" : "https://tracker-a.example.invalid/details/1016",
+    "leechers" : 17,
+    "protocol" : "torrent",
+    "publishDate" : "2025-10-18T00:00:00Z",
+    "seeders" : 157,
+    "size" : 36582127106,
+    "sortTitle" : "return of the jedi",
+    "title" : "Return.of.the.Jedi.1983.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 1892
+  },
+  {
+    "age" : 73,
+    "ageHours" : 1772,
+    "ageMinutes" : 106320,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-b.example.invalid/download/1017",
+    "fileName" : "Seven.Samurai.1954.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 322,
+    "guid" : "https://tracker-b.example.invalid/details/1017",
+    "imdbId" : 47478,
+    "indexer" : "Tracker B",
+    "indexerId" : 2,
+    "infoHash" : "cb2e7d1239df07ed4dbdfe7f25b142bc6472a317",
+    "infoUrl" : "https://tracker-b.example.invalid/details/1017",
+    "leechers" : 2,
+    "protocol" : "torrent",
+    "publishDate" : "2025-10-19T04:00:00Z",
+    "seeders" : 190,
+    "size" : 39657813984,
+    "sortTitle" : "seven samurai",
+    "title" : "Seven.Samurai.1954.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 346
+  },
+  {
+    "age" : 27,
+    "ageHours" : 654,
+    "ageMinutes" : 39240,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-c.example.invalid/download/1018",
+    "fileName" : "Spirited.Away.2001.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 173,
+    "guid" : "https://tracker-c.example.invalid/details/1018",
+    "imdbId" : 245429,
+    "indexer" : "Tracker C",
+    "indexerId" : 16,
+    "infoHash" : "6c69eb5ee61df245917655e81ebac0da1ef89e38",
+    "infoUrl" : "https://tracker-c.example.invalid/details/1018",
+    "leechers" : 36,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-04T18:00:00Z",
+    "seeders" : 56,
+    "size" : 2075535245,
+    "sortTitle" : "spirited away",
+    "title" : "Spirited.Away.2001.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 129
+  },
+  {
+    "age" : 46,
+    "ageHours" : 1113,
+    "ageMinutes" : 66780,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-d.example.invalid/download/1019",
+    "fileName" : "Interstellar.2014.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 64,
+    "guid" : "https://tracker-d.example.invalid/details/1019",
+    "imdbId" : 816692,
+    "indexer" : "Tracker D",
+    "indexerId" : 3,
+    "infoHash" : "250e152b341c9f15ac3d5b965fa8c4e1599eff4c",
+    "infoUrl" : "https://tracker-d.example.invalid/details/1019",
+    "leechers" : 30,
+    "protocol" : "torrent",
+    "publishDate" : "2025-11-15T15:00:00Z",
+    "seeders" : 178,
+    "size" : 16471121908,
+    "sortTitle" : "interstellar",
+    "title" : "Interstellar.2014.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 157336
+  },
+  {
+    "age" : 21,
+    "ageHours" : 510,
+    "ageMinutes" : 30600,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-e.example.invalid/download/1020",
+    "fileName" : "Parasite.2019.2160p.UHD.BluRay.x265.HDR-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 456,
+    "guid" : "https://tracker-e.example.invalid/details/1020",
+    "imdbId" : 6751668,
+    "indexer" : "Tracker E",
+    "indexerId" : 4,
+    "infoHash" : "3a4e63e57461b4cfe2ef9cf1966d554ca33f5e06",
+    "infoUrl" : "https://tracker-e.example.invalid/details/1020",
+    "leechers" : 39,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-10T18:00:00Z",
+    "seeders" : 13,
+    "size" : 13570295959,
+    "sortTitle" : "parasite",
+    "title" : "Parasite.2019.2160p.UHD.BluRay.x265.HDR-SYNTH",
+    "tmdbId" : 496243
+  },
+  {
+    "age" : 3,
+    "ageHours" : 79,
+    "ageMinutes" : 4740,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-f.example.invalid/download/1021",
+    "fileName" : "The.Silence.of.the.Lambs.1991.1080p.BluRay.x264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 364,
+    "guid" : "https://tracker-f.example.invalid/details/1021",
+    "imdbId" : 102926,
+    "indexer" : "Tracker F",
+    "indexerId" : 5,
+    "infoHash" : "1a8f8b39b8c474b90eaeb95bba7923a77fa29522",
+    "infoUrl" : "https://tracker-f.example.invalid/details/1021",
+    "leechers" : 10,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-28T17:00:00Z",
+    "seeders" : 289,
+    "size" : 35744069369,
+    "sortTitle" : "silence of the lambs",
+    "title" : "The.Silence.of.the.Lambs.1991.1080p.BluRay.x264-SYNTH",
+    "tmdbId" : 274
+  },
+  {
+    "age" : 3,
+    "ageHours" : 79,
+    "ageMinutes" : 4740,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-g.example.invalid/download/1022",
+    "fileName" : "Saving.Private.Ryan.1998.1080p.WEB-DL.DDP5.1.H.264-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 167,
+    "guid" : "https://tracker-g.example.invalid/details/1022",
+    "imdbId" : 120815,
+    "indexer" : "Tracker G",
+    "indexerId" : 6,
+    "infoHash" : "86484b461d507113191ccd1c42b816ebe7ec842e",
+    "infoUrl" : "https://tracker-g.example.invalid/details/1022",
+    "leechers" : 15,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-28T17:00:00Z",
+    "seeders" : 128,
+    "size" : 32020885756,
+    "sortTitle" : "saving private ryan",
+    "title" : "Saving.Private.Ryan.1998.1080p.WEB-DL.DDP5.1.H.264-SYNTH",
+    "tmdbId" : 857
+  },
+  {
+    "age" : 13,
+    "ageHours" : 317,
+    "ageMinutes" : 19020,
+    "categories" : [
+      {
+        "id" : 2000,
+        "name" : "Movies"
+      }
+    ],
+    "downloadUrl" : "https://tracker-h.example.invalid/download/1023",
+    "fileName" : "The.Green.Mile.1999.720p.WEBRip.AAC-SYNTH.torrent",
+    "files" : 1,
+    "grabs" : 440,
+    "guid" : "https://tracker-h.example.invalid/details/1023",
+    "imdbId" : 120689,
+    "indexer" : "Tracker H",
+    "indexerId" : 7,
+    "infoHash" : "87ef343f10c46a92c7173a8733856cf9a3d8722a",
+    "infoUrl" : "https://tracker-h.example.invalid/details/1023",
+    "leechers" : 30,
+    "protocol" : "torrent",
+    "publishDate" : "2025-12-18T19:00:00Z",
+    "seeders" : 65,
+    "size" : 18032914070,
+    "sortTitle" : "green mile",
+    "title" : "The.Green.Mile.1999.720p.WEBRip.AAC-SYNTH",
+    "tmdbId" : 497
+  }
+]

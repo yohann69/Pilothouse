@@ -1,0 +1,770 @@
+{
+  "backdropPath" : "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U/A 16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "P13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "18+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5ca7a5990e0a264c69f04ea8",
+      "gender" : 2,
+      "id" : 35796,
+      "name" : "Craig Mazin",
+      "original_name" : "Craig Mazin",
+      "profile_path" : "/uEhna6qcMuyU5TP7irpTUZ2ZsZc.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Valery Legasov",
+        "creditId" : "5c73c35ec3a3685a3518e63e",
+        "gender" : 2,
+        "id" : 15440,
+        "name" : "Jared Harris",
+        "order" : 0,
+        "profilePath" : "/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg"
+      },
+      {
+        "character" : "Boris Shcherbina",
+        "creditId" : "5c73c54492514119e1b0e213",
+        "gender" : 2,
+        "id" : 1640,
+        "name" : "Stellan Skarsgård",
+        "order" : 1,
+        "profilePath" : "/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+      },
+      {
+        "character" : "Ulana Khomyuk",
+        "creditId" : "5c73c567c3a3685a3518e99b",
+        "gender" : 1,
+        "id" : 1639,
+        "name" : "Emily Watson",
+        "order" : 2,
+        "profilePath" : "/bd0qiJXHoLNpkCqABsh67AKRtjC.jpg"
+      },
+      {
+        "character" : "Anatoly Dyatlov",
+        "creditId" : "5c9d494d0e0a260a2ad94aa0",
+        "gender" : 2,
+        "id" : 52888,
+        "name" : "Paul Ritter",
+        "order" : 3,
+        "profilePath" : "/hYRSjC5vxrIFZ5sx1rM6V4ZEI8G.jpg"
+      },
+      {
+        "character" : "Lyudmilla Ignatenko",
+        "creditId" : "5c9d49b00e0a260a1dd9485b",
+        "gender" : 1,
+        "id" : 1498158,
+        "name" : "Jessie Buckley",
+        "order" : 4,
+        "profilePath" : "/qbz9175DERSqsCQeYWGJWwqb38z.jpg"
+      },
+      {
+        "character" : "Vasily Ignatenko",
+        "creditId" : "5cf69ccd9251413c86b94b71",
+        "gender" : 2,
+        "id" : 1435230,
+        "name" : "Adam Nagaitis",
+        "order" : 5,
+        "profilePath" : "/e05YxtScfLCI723ZFU6WOzLiJ6u.jpg"
+      },
+      {
+        "character" : "Alexandr Akimov",
+        "creditId" : "5d051689c3a3680a571f45cd",
+        "gender" : 2,
+        "id" : 5421,
+        "name" : "Sam Troughton",
+        "order" : 6,
+        "profilePath" : "/daT0NIIeYxCsxjJ0200wAfJGfEE.jpg"
+      },
+      {
+        "character" : "Leonid Toptunov",
+        "creditId" : "5d05169e92514163d1bd83df",
+        "gender" : 2,
+        "id" : 589652,
+        "name" : "Robert Emms",
+        "order" : 7,
+        "profilePath" : "/gAUB9R1MnGBgg2UbI2LOYWikCyr.jpg"
+      },
+      {
+        "character" : "Viktor Bryukhanov",
+        "creditId" : "5d05165a9251413ec5bb3a75",
+        "gender" : 2,
+        "id" : 96279,
+        "name" : "Con O'Neill",
+        "order" : 8,
+        "profilePath" : "/7Fnj1dB9kStTuy29eEVK4IuOxWO.jpg"
+      },
+      {
+        "character" : "Nikolai Fomin",
+        "creditId" : "5d051671925141131bb98f41",
+        "gender" : 2,
+        "id" : 1643,
+        "name" : "Adrian Rawlins",
+        "order" : 9,
+        "profilePath" : "/G0PGZqTjenuVTAQiib4ScU7vAI.jpg"
+      },
+      {
+        "character" : "KGB Chairman Charkov",
+        "creditId" : "5d0516d00e0a261fbbd5e063",
+        "gender" : 2,
+        "id" : 122589,
+        "name" : "Alan Williams",
+        "order" : 10,
+        "profilePath" : "/hvfjcPUtKkbBewvJdJ6uGutwS51.jpg"
+      },
+      {
+        "character" : "Mikhail Gorbachev",
+        "creditId" : "5cfbab93925141749ab92bb3",
+        "gender" : 2,
+        "id" : 93236,
+        "name" : "David Dencik",
+        "order" : 11,
+        "profilePath" : "/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5c73c4dc9251415ee8b61c55",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1213459,
+        "job" : "Producer",
+        "name" : "Sanne Wohlenberg",
+        "profilePath" : "/eHwHwjxS6xH8lPiZ1h0fko5lMZq.jpg"
+      },
+      {
+        "creditId" : "5cf69bf39251411882c2cec5",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 1178828,
+        "job" : "Original Music Composer",
+        "name" : "Hildur Guðnadóttir",
+        "profilePath" : "/xkJTSLeYZkOqouzflrUNgLSC1lL.jpg"
+      },
+      {
+        "creditId" : "6aba4729c5d7d353c8ddbef3",
+        "department" : "Crew",
+        "gender" : 2,
+        "id" : 35796,
+        "job" : "Creator",
+        "name" : "Craig Mazin",
+        "profilePath" : "/uEhna6qcMuyU5TP7irpTUZ2ZsZc.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "chernobylminiseries",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt7366338",
+    "instagramId" : "",
+    "tvdbId" : 360893,
+    "tvrageId" : null,
+    "twitterId" : ""
+  },
+  "firstAirDate" : "2019-05-06",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/chernobyl",
+  "id" : 87108,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 9672,
+      "name" : "based on true story"
+    },
+    {
+      "id" : 10617,
+      "name" : "disaster"
+    },
+    {
+      "id" : 11162,
+      "name" : "miniseries"
+    },
+    {
+      "id" : 204146,
+      "name" : "nuclear catastrophe"
+    },
+    {
+      "id" : 208289,
+      "name" : "1980s"
+    },
+    {
+      "id" : 210326,
+      "name" : "chernobyl, ukraine"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2019-06-03",
+  "lastEpisodeToAir" : {
+    "airDate" : "2019-06-03",
+    "episodeNumber" : 5,
+    "id" : 1747127,
+    "name" : "Episode 5",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 1,
+    "showId" : 87108,
+    "stillPath" : "/mgXm2Y6SOFDHtD5thi2LmS7uQBj.jpg",
+    "voteAverage" : 9.342,
+    "voteCount" : 269
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-30T13:01:32.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 7,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "chernobyl",
+    "externalServiceSlug4k" : null,
+    "id" : 26,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-20T23:00:16.721Z",
+    "mediaAddedAt" : "2025-11-30T13:01:32.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-30T13:01:32.000Z",
+        "id" : 58,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-30T13:01:32.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 7,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "chernobyl",
+          "externalServiceSlug4k" : null,
+          "id" : 26,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-20T23:00:16.721Z",
+          "mediaAddedAt" : "2025-11-30T13:01:32.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/chernobyl",
+          "status" : 7,
+          "status4k" : 1,
+          "tmdbId" : 87108,
+          "tvdbId" : 360893,
+          "updatedAt" : "2025-12-21T03:30:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 7,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/tv",
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T13:01:32.000Z",
+            "id" : 54,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-12-01T03:30:00.000Z"
+          }
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "tv",
+        "updatedAt" : "2025-12-01T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-01T03:30:00.000Z",
+        "id" : 18,
+        "seasonNumber" : 1,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-20T23:00:16.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/chernobyl",
+    "status" : 7,
+    "status4k" : 1,
+    "tmdbId" : 87108,
+    "tvdbId" : 360893,
+    "updatedAt" : "2025-12-21T03:30:00.000Z"
+  },
+  "name" : "Chernobyl",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 5,
+  "numberOfSeasons" : 1,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Chernobyl",
+  "overview" : "A drama series that premiered in 2019 on HBO. Synthetic fixture entry.",
+  "popularity" : 31.4617,
+  "posterPath" : "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 112447,
+      "logoPath" : "/kL6jD0jB836NqSfBusvjmYX1wAB.png",
+      "name" : "SISTER",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 115241,
+      "logoPath" : null,
+      "name" : "The Mighty Mint",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 119645,
+      "logoPath" : null,
+      "name" : "Word Games",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "s9APLXM9Ei8",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=s9APLXM9Ei8"
+    },
+    {
+      "key" : "PMlwjCID3Io",
+      "name" : "Teaser Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=PMlwjCID3Io"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2019-05-06",
+      "episodeCount" : 5,
+      "id" : 119454,
+      "name" : "Miniseries",
+      "overview" : "",
+      "posterPath" : "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+      "seasonNumber" : 1
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Miniseries",
+  "voteAverage" : 8.732,
+  "voteCount" : 8587,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/87108-chernobyl/watch?locale=US"
+    }
+  ]
+}

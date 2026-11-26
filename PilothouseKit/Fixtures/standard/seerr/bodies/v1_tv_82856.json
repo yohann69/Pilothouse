@@ -1,0 +1,560 @@
+{
+  "backdropPath" : "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "12AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "PG13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U/A 13+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+          "Violence / Horror",
+          "Negative examples"
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "13+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "AA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "12+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5bb6f5c39251410dc601d77f",
+      "gender" : 2,
+      "id" : 15277,
+      "name" : "Jon Favreau",
+      "original_name" : "Jon Favreau",
+      "profile_path" : "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Din Djarin / The Mandalorian",
+        "creditId" : "5beb247f92514143e6058194",
+        "gender" : 2,
+        "id" : 1253360,
+        "name" : "Pedro Pascal",
+        "order" : 0,
+        "profilePath" : "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      },
+      {
+        "character" : "Bo-Katan Kryze",
+        "creditId" : "5faedeff7a4ee7003fb49e00",
+        "gender" : 1,
+        "id" : 51798,
+        "name" : "Katee Sackhoff",
+        "order" : 3,
+        "profilePath" : "/kzcwfDDrgXnVgyTfcpG0obOn7Qk.jpg"
+      },
+      {
+        "character" : "Pirate Coxswain (Performance Artist)",
+        "creditId" : "642d3279158c8501263a1f0f",
+        "gender" : 1,
+        "id" : 95747,
+        "name" : "Misty Rosas",
+        "order" : 595,
+        "profilePath" : "/aCa0ukemG7x3wAxtR1BM5v0BvrL.jpg"
+      },
+      {
+        "character" : "Teacher Droid Performer",
+        "creditId" : "5fbc857c8c7b0f004007ea67",
+        "gender" : 2,
+        "id" : 2456535,
+        "name" : "Chris Bartlett",
+        "order" : 600,
+        "profilePath" : "/63o4rr3zUlfkKAxru94RSfosMo0.jpg"
+      },
+      {
+        "character" : "Greef Karga",
+        "creditId" : "5fe96fe4c9054f003d3bfaea",
+        "gender" : 2,
+        "id" : 1101,
+        "name" : "Carl Weathers",
+        "order" : 604,
+        "profilePath" : "/oUwtC5hEbcIZv53WPerZ9HhlSJR.jpg"
+      },
+      {
+        "character" : "Armorer",
+        "creditId" : "5dcef473e263bb001175bb44",
+        "gender" : 1,
+        "id" : 1256020,
+        "name" : "Emily Swallow",
+        "order" : 560,
+        "profilePath" : "/jlgPZqdMsQaVv30oMqc40LzHYIw.jpg"
+      },
+      {
+        "character" : "The Mandalorian Body Actor",
+        "creditId" : "64084834d37197007cfeed65",
+        "gender" : 2,
+        "id" : 946854,
+        "name" : "Brendan Wayne",
+        "order" : 582,
+        "profilePath" : "/klsNR0ld4NjURhhn3PYZetFkaCK.jpg"
+      },
+      {
+        "character" : "Moff Gideon",
+        "creditId" : "5fe97032df857c0041384627",
+        "gender" : 2,
+        "id" : 4808,
+        "name" : "Giancarlo Esposito",
+        "order" : 609,
+        "profilePath" : "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
+      },
+      {
+        "character" : "Heavy Infantry Mando",
+        "creditId" : "5de215b00cd446001235fd15",
+        "gender" : 2,
+        "id" : 1105706,
+        "name" : "Tait Fletcher",
+        "order" : 512,
+        "profilePath" : "/zAVsHT2GBLPaQ4RpTopnHvIrCbv.jpg"
+      },
+      {
+        "character" : "The Mandalorian Body Actor",
+        "creditId" : "63ff0cc3cf62cd009d199578",
+        "gender" : 2,
+        "id" : 123812,
+        "name" : "Lateef Crowder",
+        "order" : 613,
+        "profilePath" : "/mhGArPyh3N97t3PU4YnvLZTzHjl.jpg"
+      },
+      {
+        "character" : "Cara Dune",
+        "creditId" : "5fe96ff807a808003e8db3ef",
+        "gender" : 1,
+        "id" : 78452,
+        "name" : "Gina Carano",
+        "order" : 608,
+        "profilePath" : "/6K89PVbt3v2N7cqbPyZiO74yuOj.jpg"
+      },
+      {
+        "character" : "Comms Officer",
+        "creditId" : "5fbc84b8aa659e003c99bd89",
+        "gender" : 1,
+        "id" : 2252989,
+        "name" : "Katy O'Brian",
+        "order" : 621,
+        "profilePath" : "/b7i6dQrHhCYu4Z9bgaXO5U2hrgP.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "640854eb03f0b600a3fc726c",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2089199,
+        "job" : "Original Music Composer",
+        "name" : "Joseph Shirley",
+        "profilePath" : "/7xswMkT1AWQ1t4UmMLNN0oU0Cx7.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "StarWars",
+    "freebaseId" : "",
+    "freebaseMid" : null,
+    "imdbId" : "tt8111088",
+    "instagramId" : "themandalorian",
+    "tvdbId" : 361753,
+    "tvrageId" : null,
+    "twitterId" : "themandalorian"
+  },
+  "firstAirDate" : "2019-11-12",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    }
+  ],
+  "homepage" : "https://www.disneyplus.com/series/the-mandalorian/3jLIGMDYINqD",
+  "id" : 82856,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 801,
+      "name" : "bounty hunter"
+    },
+    {
+      "id" : 2803,
+      "name" : "affectation"
+    },
+    {
+      "id" : 11606,
+      "name" : "space western"
+    },
+    {
+      "id" : 161176,
+      "name" : "space opera"
+    },
+    {
+      "id" : 191132,
+      "name" : "space exploration"
+    },
+    {
+      "id" : 207372,
+      "name" : "quest"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2023-04-19",
+  "lastEpisodeToAir" : {
+    "airDate" : "2023-04-19",
+    "episodeNumber" : 8,
+    "id" : 4237598,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 3,
+    "showId" : 82856,
+    "stillPath" : "/blG9C2voVSQlC8M1JkJZgo7BvCL.jpg",
+    "voteAverage" : 7.752,
+    "voteCount" : 109
+  },
+  "name" : "The Mandalorian",
+  "networks" : [
+    {
+      "id" : 2739,
+      "logoPath" : "/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+      "name" : "Disney+",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 24,
+  "numberOfSeasons" : 3,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Mandalorian",
+  "overview" : "A sci-fi & fantasy series that premiered in 2019 on Disney+. Synthetic fixture entry.",
+  "popularity" : 47.9219,
+  "posterPath" : "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1,
+      "logoPath" : "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+      "name" : "Lucasfilm Ltd.",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 141697,
+      "logoPath" : "/cfyTfcjSd9njenirn3d07xqwrZQ.png",
+      "name" : "Golem Creations",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7297,
+      "logoPath" : "/l29JYQVZbTcjZXoz4CUYFpKRmM3.png",
+      "name" : "Fairview Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "2RVnrBLOBcI",
+      "name" : "Special Look",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=2RVnrBLOBcI"
+    },
+    {
+      "key" : "XmI7WKrAtqs",
+      "name" : "Official Trailer 2",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=XmI7WKrAtqs"
+    },
+    {
+      "key" : "aOC8E8z_ifw",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=aOC8E8z_ifw"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2023-12-11",
+      "episodeCount" : 7,
+      "id" : 373614,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/wAHNegUvMCIZSNYu3zvXhXQTWtM.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2019-11-12",
+      "episodeCount" : 8,
+      "id" : 110346,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/K45A0qGcnGsxNKEvaOItvfVrZx.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2020-10-30",
+      "episodeCount" : 8,
+      "id" : 153254,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/pQ33MqEUEQGChyknPtvWODUza1q.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2023-03-01",
+      "episodeCount" : 8,
+      "id" : 308088,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/mYmFUlheJrXCLoZdS94kezG8Nuw.jpg",
+      "seasonNumber" : 3
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.396,
+  "voteCount" : 11421,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/82856-the-mandalorian/watch?locale=US"
+    }
+  ]
+}

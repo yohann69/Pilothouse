@@ -1,0 +1,646 @@
+{
+  "backdropPath" : "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "58c14491c3a368265b0092f6",
+      "gender" : 2,
+      "id" : 232959,
+      "name" : "Baran bo Odar",
+      "original_name" : "Baran bo Odar",
+      "profile_path" : "/3CfxoYPDPgFZ6jJMBOXCO5zhhEQ.jpg"
+    },
+    {
+      "credit_id" : "5d77e4ce5907de00132cd3df",
+      "gender" : 1,
+      "id" : 1075096,
+      "name" : "Jantje Friese",
+      "original_name" : "Jantje Friese",
+      "profile_path" : "/1FPWxHCzCmiLlmCAf7Gze6jkWP7.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Jonas Kahnwald",
+        "creditId" : "5f90a7af278d8a003a35fdaa",
+        "gender" : 2,
+        "id" : 1037348,
+        "name" : "Louis Hofmann",
+        "order" : 0,
+        "profilePath" : "/m3Mo38afbKmy9EOsfmUagvTFM9q.jpg"
+      },
+      {
+        "character" : "Martha Nielsen",
+        "creditId" : "5ec1d30ad2147c0022b41e2f",
+        "gender" : 1,
+        "id" : 142660,
+        "name" : "Lisa Vicari",
+        "order" : 1,
+        "profilePath" : "/y31tGv4Y7yijRBQdGWwIZs8Loml.jpg"
+      },
+      {
+        "character" : "The Stranger",
+        "creditId" : "5ec1df75cdf2e600204f2d7c",
+        "gender" : 2,
+        "id" : 1073985,
+        "name" : "Andreas Pietschmann",
+        "order" : 2,
+        "profilePath" : "/72Srjd11dwvovxe1tyUKU0ml04u.jpg"
+      },
+      {
+        "character" : "Hannah Kahnwald",
+        "creditId" : "5ec1d9934e52ed002136fb00",
+        "gender" : 1,
+        "id" : 568418,
+        "name" : "Maja Schöne",
+        "order" : 5,
+        "profilePath" : "/867PeMDC2fjF5tpnEDDZ9f9MGky.jpg"
+      },
+      {
+        "character" : "Peter Doppler",
+        "creditId" : "5ec2bedbd2147c0023b80491",
+        "gender" : 2,
+        "id" : 4541,
+        "name" : "Stephan Kampwirth",
+        "order" : 6,
+        "profilePath" : "/A9B8Qdrej95XaNzEmZBsaR5IxwV.jpg"
+      },
+      {
+        "character" : "Bartosz Tiedemann",
+        "creditId" : "5ec32006cdf2e6002050ca81",
+        "gender" : 2,
+        "id" : 1900308,
+        "name" : "Paul Lux",
+        "order" : 8,
+        "profilePath" : "/ba8kY09L3qz7Cm7vgf33wbhyMUL.jpg"
+      },
+      {
+        "character" : "Katharina Nielsen",
+        "creditId" : "5ec1d5af4e52ed00203713dd",
+        "gender" : 1,
+        "id" : 73926,
+        "name" : "Jördis Triebel",
+        "order" : 10,
+        "profilePath" : "/jpetRzlJix0vpUM1PyhAEgt1R3b.jpg"
+      },
+      {
+        "character" : "Charlotte Doppler",
+        "creditId" : "5ec1ceb93d3557001ce33f48",
+        "gender" : 1,
+        "id" : 28395,
+        "name" : "Karoline Eichhorn",
+        "order" : 11,
+        "profilePath" : "/bReOiTHOCNBdLRyNJRhJPVYXUsC.jpg"
+      },
+      {
+        "character" : "Magnus Nielsen",
+        "creditId" : "5ec2c487d2147c0022b56c8a",
+        "gender" : 2,
+        "id" : 1262244,
+        "name" : "Moritz Jahn",
+        "order" : 586,
+        "profilePath" : "/qxAmxpTpZ3mFiW6Ls5v1otsCxxH.jpg"
+      },
+      {
+        "character" : "Ulrich Nielsen",
+        "creditId" : "5ec2c1e0cdf2e60022514dce",
+        "gender" : 2,
+        "id" : 213581,
+        "name" : "Oliver Masucci",
+        "order" : 9,
+        "profilePath" : "/fjJc03z1cOlMxLZbC1qihsq3C37.jpg"
+      },
+      {
+        "character" : "Aleksander Tiedemann",
+        "creditId" : "5ec31b7c3d3557001ee94680",
+        "gender" : 2,
+        "id" : 147634,
+        "name" : "Peter Benedict",
+        "order" : 587,
+        "profilePath" : "/wrz9Ig5Us5lXJJzhOuM3WetSZRq.jpg"
+      },
+      {
+        "character" : "Franziska Doppler",
+        "creditId" : "5ec321c33d3557001ce4f621",
+        "gender" : 1,
+        "id" : 229400,
+        "name" : "Gina Stiebitz",
+        "order" : 588,
+        "profilePath" : "/frH4Vvnf1GN8Uf2J7xpsGuTXIwd.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5d8f7df8109cd00029432c34",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 966481,
+        "job" : "Original Music Composer",
+        "name" : "Ben Frost",
+        "profilePath" : "/AjKLD8LxNVcfRRBwrISJGPLqN3R.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "DARKNetflix",
+    "freebaseId" : "",
+    "freebaseMid" : null,
+    "imdbId" : "tt5753856",
+    "instagramId" : "darknetflix",
+    "tvdbId" : 334824,
+    "tvrageId" : null,
+    "twitterId" : "darknetflix"
+  },
+  "firstAirDate" : "2017-12-01",
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "https://www.netflix.com/title/80100172",
+  "id" : 70523,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 612,
+      "name" : "hotel"
+    },
+    {
+      "id" : 703,
+      "name" : "detective"
+    },
+    {
+      "id" : 1415,
+      "name" : "small town"
+    },
+    {
+      "id" : 1964,
+      "name" : "cave"
+    },
+    {
+      "id" : 4368,
+      "name" : "nuclear power plant"
+    },
+    {
+      "id" : 4379,
+      "name" : "time travel"
+    }
+  ],
+  "languages" : [
+    "de"
+  ],
+  "lastAirDate" : "2020-06-27",
+  "lastEpisodeToAir" : {
+    "airDate" : "2020-06-27",
+    "episodeNumber" : 8,
+    "id" : 2284019,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 3,
+    "showId" : 70523,
+    "stillPath" : "/pvPrpHjJbO6TcnBZ7OIiG39dx9X.jpg",
+    "voteAverage" : 8.968,
+    "voteCount" : 93
+  },
+  "name" : "Dark",
+  "networks" : [
+    {
+      "id" : 213,
+      "logoPath" : "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name" : "Netflix",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 26,
+  "numberOfSeasons" : 3,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "DE"
+  ],
+  "originalLanguage" : "de",
+  "originalName" : "Dark",
+  "overview" : "A crime series that premiered in 2017 on Netflix. Synthetic fixture entry.",
+  "popularity" : 43.9145,
+  "posterPath" : "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 40788,
+      "logoPath" : "/ydsYNksXNi0NzkCDSjnpsPRUCGI.png",
+      "name" : "Wiedemann & Berg Television",
+      "originCountry" : "DE"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "DE",
+      "name" : "Germany"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "fUiifh_aCLU",
+      "name" : "All The Opening Credits",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=fUiifh_aCLU"
+    },
+    {
+      "key" : "pi2k1u6eZuI",
+      "name" : "Date Announcement",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=pi2k1u6eZuI"
+    },
+    {
+      "key" : "ESEUoa-mz2c",
+      "name" : "Teaser [Subtitled]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ESEUoa-mz2c"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2017-12-11",
+      "episodeCount" : 5,
+      "id" : 101749,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/sbuYWNhmLrzaTyeCL9jLKQ7dqyc.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2017-12-01",
+      "episodeCount" : 10,
+      "id" : 85712,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/spN6icwSwuAuOcuZLC9bKjK6N2i.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2019-06-21",
+      "episodeCount" : 8,
+      "id" : 124476,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/x39GoVVHsmkz4RHZMDejUN3DDBG.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2020-06-27",
+      "episodeCount" : 8,
+      "id" : 151853,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/mShsToB19ZATeOuSzrVCkmuf7sS.jpg",
+      "seasonNumber" : 3
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.428,
+  "voteCount" : 8019,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/70523-dark/watch?locale=US"
+    }
+  ]
+}

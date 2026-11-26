@@ -1,0 +1,124 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Gladiator.II.2024.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "fileId" : "27",
+      "importedPath" : "/data/media/Gladiator.II.2024.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "13417463341"
+    },
+    "date" : "2025-12-25T19:15:00Z",
+    "downloadId" : "C364E26F5D91DB6B2E0594DD033E3B355226AF2A",
+    "eventType" : "downloadFolderImported",
+    "id" : 88,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 47,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Gladiator.II.2024.MULTi.HDR.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "16",
+      "ageHours" : "394.55085006075",
+      "ageMinutes" : "23673.05100494",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/70",
+      "guid" : "fixture-guid-71",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/70",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-09T08:33:03Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "13417467867",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "C364E26F5D91DB6B2E0594DD033E3B355226AF2A"
+    },
+    "date" : "2025-12-25T19:06:06Z",
+    "downloadId" : "C364E26F5D91DB6B2E0594DD033E3B355226AF2A",
+    "eventType" : "grabbed",
+    "id" : 84,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 47,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Gladiator.II.2024.MULTi.VFQ.2160p.WEB.HDR10.EAC3.5.1.H265-SAMPLE"
+  }
+]

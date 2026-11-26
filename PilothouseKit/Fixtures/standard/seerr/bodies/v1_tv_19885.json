@@ -1,0 +1,682 @@
+{
+  "backdropPath" : "/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "PG13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "12AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 11 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "52585c91760ee34661116ec4",
+      "gender" : 2,
+      "id" : 34546,
+      "name" : "Mark Gatiss",
+      "original_name" : "Mark Gatiss",
+      "profile_path" : "/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
+    },
+    {
+      "credit_id" : "5619db68c3a368244a00400a",
+      "gender" : 2,
+      "id" : 146459,
+      "name" : "Steven Moffat",
+      "original_name" : "Steven Moffat",
+      "profile_path" : "/fjW3laJlDnHxQbuj9LLc6EYEDy.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Sherlock Holmes",
+        "creditId" : "52585c90760ee34661116d96",
+        "gender" : 2,
+        "id" : 71580,
+        "name" : "Benedict Cumberbatch",
+        "order" : 0,
+        "profilePath" : "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+      },
+      {
+        "character" : "John Watson",
+        "creditId" : "52585c90760ee34661116db4",
+        "gender" : 2,
+        "id" : 7060,
+        "name" : "Martin Freeman",
+        "order" : 1,
+        "profilePath" : "/nrO54AzrxiNgCjBUOSz6ebyxDZY.jpg"
+      },
+      {
+        "character" : "Mrs. Hudson",
+        "creditId" : "52585c90760ee34661116e2c",
+        "gender" : 1,
+        "id" : 1218303,
+        "name" : "Una Stubbs",
+        "order" : 2,
+        "profilePath" : "/bz23ewpBlZNgSwCLqKPaa8ulKfQ.jpg"
+      },
+      {
+        "character" : "DI Greg Lestrade",
+        "creditId" : "52585c90760ee34661116dd2",
+        "gender" : 2,
+        "id" : 11278,
+        "name" : "Rupert Graves",
+        "order" : 3,
+        "profilePath" : "/6tS8XMuTS04xXTfeWFjJED6SFBF.jpg"
+      },
+      {
+        "character" : "Molly Hooper",
+        "creditId" : "52585c90760ee34661116e4a",
+        "gender" : 1,
+        "id" : 1244469,
+        "name" : "Louise Brealey",
+        "order" : 4,
+        "profilePath" : "/l7j5q2r4LNp0VOtfr3C9JbtaC8a.jpg"
+      },
+      {
+        "character" : "Mycroft Holmes",
+        "creditId" : "52585c90760ee34661116e0e",
+        "gender" : 2,
+        "id" : 34546,
+        "name" : "Mark Gatiss",
+        "order" : 5,
+        "profilePath" : "/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
+      },
+      {
+        "character" : "Jim Moriarty",
+        "creditId" : "52585c90760ee34661116e68",
+        "gender" : 2,
+        "id" : 125660,
+        "name" : "Andrew Scott",
+        "order" : 6,
+        "profilePath" : "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+      },
+      {
+        "character" : "Mary Morstan",
+        "creditId" : "5485f4679251416a720033f7",
+        "gender" : 1,
+        "id" : 199522,
+        "name" : "Amanda Abbington",
+        "order" : 500,
+        "profilePath" : "/aANxORdYZkGTUvhWOBAXk4iM92t.jpg"
+      },
+      {
+        "character" : "Dr Anderson",
+        "creditId" : "52585c91760ee34661116ea4",
+        "gender" : 2,
+        "id" : 28477,
+        "name" : "Jonathan Aris",
+        "order" : 7,
+        "profilePath" : "/e3mdBI4oCXwf4locFbPKwHsAjaI.jpg"
+      },
+      {
+        "character" : "Sgt Sally Donovan",
+        "creditId" : "56fdbc82c3a36821ae00029a",
+        "gender" : 1,
+        "id" : 21679,
+        "name" : "Vinette Robinson",
+        "order" : 8,
+        "profilePath" : "/6S4iOK9JSSuR6Rik6XZxE56BDDY.jpg"
+      },
+      {
+        "character" : "Ella",
+        "creditId" : "52585c90760ee34661116e86",
+        "gender" : 1,
+        "id" : 31427,
+        "name" : "Tanya Moodie",
+        "order" : 10,
+        "profilePath" : "/zGGeWUCOXH5ktWnNcdSUUPyVbHv.jpg"
+      },
+      {
+        "character" : "Charles Magnussen",
+        "creditId" : "52dc6fe6760ee341f300c60d",
+        "gender" : 2,
+        "id" : 71158,
+        "name" : "Lars Mikkelsen",
+        "order" : 508,
+        "profilePath" : "/xw3bJxjf8yT8TS8zigEGWQYSaXH.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52585c91760ee34661116eee",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1222402,
+        "job" : "Producer",
+        "name" : "Sue Vertue",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5cf8c368c3a3680b4e2138c1",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 6489,
+        "job" : "Original Music Composer",
+        "name" : "David Arnold",
+        "profilePath" : "/uMpcUexKclVxIex8aXXXOfmzVbO.jpg"
+      },
+      {
+        "creditId" : "5cf8c37b9251411882c6e79e",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 199526,
+        "job" : "Original Music Composer",
+        "name" : "Michael Price",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+    90
+  ],
+  "externalIds" : {
+    "facebookId" : "Sherlock.BBCW",
+    "freebaseId" : null,
+    "freebaseMid" : "/m/053x8hr",
+    "imdbId" : "tt1475582",
+    "instagramId" : null,
+    "tvdbId" : 176941,
+    "tvrageId" : 23433,
+    "twitterId" : "Sherlock221b"
+  },
+  "firstAirDate" : "2010-07-25",
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "http://www.bbc.co.uk/programmes/b018ttws",
+  "id" : 19885,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 212,
+      "name" : "london, england"
+    },
+    {
+      "id" : 703,
+      "name" : "detective"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1022,
+      "name" : "workaholic"
+    },
+    {
+      "id" : 5340,
+      "name" : "investigation"
+    },
+    {
+      "id" : 6054,
+      "name" : "friendship"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2017-01-15",
+  "lastEpisodeToAir" : {
+    "airDate" : "2017-01-15",
+    "episodeNumber" : 3,
+    "id" : 1251091,
+    "name" : "Episode 3",
+    "overview" : "",
+    "productionCode" : "403",
+    "seasonNumber" : 4,
+    "showId" : 19885,
+    "stillPath" : "/mZHXncZhEd6X7U7n24KLOdfN6Z2.jpg",
+    "voteAverage" : 7.506,
+    "voteCount" : 166
+  },
+  "name" : "Sherlock",
+  "networks" : [
+    {
+      "id" : 4,
+      "logoPath" : "/uJjcCg3O4DMEjM0xtno9OWFciRP.png",
+      "name" : "BBC One",
+      "originCountry" : "GB"
+    }
+  ],
+  "numberOfEpisodes" : 12,
+  "numberOfSeasons" : 4,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "GB"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Sherlock",
+  "overview" : "A crime series that premiered in 2010 on BBC One. Synthetic fixture entry.",
+  "popularity" : 41.6728,
+  "posterPath" : "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 9166,
+      "logoPath" : null,
+      "name" : "Hartswood Films",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 4762,
+      "logoPath" : "/igWZmjr5Zhbnxf7DinSOLoiggLU.png",
+      "name" : "BBC Cymru Wales",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 24790,
+      "logoPath" : "/4nuVPYbtH7zRngO6TaC6TAdtgOG.png",
+      "name" : "Masterpiece",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "gGqWqGOSTGQ",
+      "name" : "Official Hulu Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=gGqWqGOSTGQ"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2010-08-30",
+      "episodeCount" : 9,
+      "id" : 30120,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/zTlz1py47FtTrlaaV82cq5WQhXT.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2010-07-25",
+      "episodeCount" : 3,
+      "id" : 30121,
+      "name" : "Series 1",
+      "overview" : "",
+      "posterPath" : "/wQczbo7IKtHjmO49pVWTc2u5pSt.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2012-01-01",
+      "episodeCount" : 3,
+      "id" : 30122,
+      "name" : "Series 2",
+      "overview" : "",
+      "posterPath" : "/hSf2frcLiEWAPUZ6wbOMTTNZ7b0.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2014-01-01",
+      "episodeCount" : 3,
+      "id" : 30123,
+      "name" : "Series 3",
+      "overview" : "",
+      "posterPath" : "/z9ljxwZUQA2349ZBZAssBXpd0i6.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2017-01-01",
+      "episodeCount" : 3,
+      "id" : 62206,
+      "name" : "Series 4",
+      "overview" : "",
+      "posterPath" : "/yVaWUlLmln0xqUDxVFc8JBuzHzK.jpg",
+      "seasonNumber" : 4
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.5,
+  "voteCount" : 6902,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 30,
+          "id" : 1854,
+          "logoPath" : "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name" : "AMC Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 31,
+          "id" : 1852,
+          "logoPath" : "/r5LXOt96llVEmgwAQeheJuxUaMR.png",
+          "name" : "Britbox Apple TV channel"
+        },
+        {
+          "displayPriority" : 34,
+          "id" : 528,
+          "logoPath" : "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "name" : "AMC+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 37,
+          "id" : 526,
+          "logoPath" : "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png",
+          "name" : "AMC+"
+        },
+        {
+          "displayPriority" : 47,
+          "id" : 209,
+          "logoPath" : "/kwKCUFjKjq1GlZeIjImBV62IypB.png",
+          "name" : "PBS"
+        },
+        {
+          "displayPriority" : 64,
+          "id" : 151,
+          "logoPath" : "/eZeWGG6DDIi4Kmu1z9RfTeZtqZX.png",
+          "name" : "BritBox"
+        },
+        {
+          "displayPriority" : 76,
+          "id" : 294,
+          "logoPath" : "/aZASQOdPFvGnXiJ015OVGVJ9vt7.png",
+          "name" : "PBS Masterpiece Amazon Channel"
+        },
+        {
+          "displayPriority" : 93,
+          "id" : 197,
+          "logoPath" : "/dneArfNvYnCY0LQwDs6n0wVLpPh.png",
+          "name" : "BritBox Amazon Channel"
+        },
+        {
+          "displayPriority" : 125,
+          "id" : 486,
+          "logoPath" : "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "name" : "Spectrum On Demand"
+        },
+        {
+          "displayPriority" : 351,
+          "id" : 2622,
+          "logoPath" : "/dQKjAyrGlA3HPbDs4hp8RyaXUiK.png",
+          "name" : "Thirteen"
+        },
+        {
+          "displayPriority" : 353,
+          "id" : 2657,
+          "logoPath" : "/fwzxYZXp5T57T2WaazFhzArAmYd.png",
+          "name" : "WETA+"
+        },
+        {
+          "displayPriority" : 356,
+          "id" : 2668,
+          "logoPath" : "/q44PU5iFUrxhOLKW19BrPuEN6Go.png",
+          "name" : "Wonder Project Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/19885-sherlock/watch?locale=US"
+    }
+  ]
+}

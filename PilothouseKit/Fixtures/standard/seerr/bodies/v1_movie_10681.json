@@ -1,0 +1,546 @@
+{
+  "adult" : false,
+  "backdropPath" : "/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+  "budget" : 180000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 12,
+        "character" : "WALL·E / M-O (voice)",
+        "creditId" : "52fe43a29251416c75018111",
+        "gender" : 2,
+        "id" : 670,
+        "name" : "Ben Burtt",
+        "order" : 0,
+        "profilePath" : "/7asFDWjls2bYQSfXJf5StjXmlhI.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "EVE (voice)",
+        "creditId" : "52fe43a29251416c75018115",
+        "gender" : 1,
+        "id" : 72754,
+        "name" : "Elissa Knight",
+        "order" : 1,
+        "profilePath" : "/exRLyaNaHcgawQA0DoBxo5IvdoI.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Captain (voice)",
+        "creditId" : "52fe43a29251416c75018119",
+        "gender" : 2,
+        "id" : 60074,
+        "name" : "Jeff Garlin",
+        "order" : 2,
+        "profilePath" : "/8shJOwynglerVVxhOKbvDYTThBd.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Shelby Forthright, BnL CEO",
+        "creditId" : "52fe43a29251416c7501811d",
+        "gender" : 2,
+        "id" : 20753,
+        "name" : "Fred Willard",
+        "order" : 3,
+        "profilePath" : "/AaHxpkee9nQfBpQeDyJLoPNtYR6.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "John (voice)",
+        "creditId" : "53c61bc6c3a3686251001af8",
+        "gender" : 2,
+        "id" : 7907,
+        "name" : "John Ratzenberger",
+        "order" : 4,
+        "profilePath" : "/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Mary (voice)",
+        "creditId" : "5587d7c49251415aa900050f",
+        "gender" : 1,
+        "id" : 11074,
+        "name" : "Kathy Najimy",
+        "order" : 5,
+        "profilePath" : "/nqbZF7Igr0SC8Xq8y0jwmx0mLDN.jpg"
+      },
+      {
+        "castId" : 88,
+        "character" : "Ship's Computer (voice)",
+        "creditId" : "59bf4a4bc3a368307500cb35",
+        "gender" : 1,
+        "id" : 10205,
+        "name" : "Sigourney Weaver",
+        "order" : 6,
+        "profilePath" : "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "castId" : 49,
+        "character" : "Additional Voices (voice)",
+        "creditId" : "561be379c3a3682258001976",
+        "gender" : 1,
+        "id" : 24358,
+        "name" : "Lori Alan",
+        "order" : 7,
+        "profilePath" : "/cavATg4fX0zAl2MHwlt1IZei7EI.jpg"
+      },
+      {
+        "castId" : 41,
+        "character" : "Additional Voices (voice)",
+        "creditId" : "561be2c59251415a640016d0",
+        "gender" : 2,
+        "id" : 78317,
+        "name" : "Bob Bergen",
+        "order" : 8,
+        "profilePath" : "/soDD1xiV3zVQWOJzVdJwfgIqzfe.jpg"
+      },
+      {
+        "castId" : 42,
+        "character" : "Additional Voices (voice)",
+        "creditId" : "561be2d5c3a368225e0016fe",
+        "gender" : 2,
+        "id" : 167295,
+        "name" : "John Cygan",
+        "order" : 9,
+        "profilePath" : "/sIcRLzUyeOL9ayYOUye3LFWkfuA.jpg"
+      },
+      {
+        "castId" : 43,
+        "character" : "Additional Voices (voice)",
+        "creditId" : "561be2e49251415a67001bdc",
+        "gender" : 2,
+        "id" : 12890,
+        "name" : "Pete Docter",
+        "order" : 10,
+        "profilePath" : "/vITDphkNpSn1LP5gUEheAnlclnl.jpg"
+      },
+      {
+        "castId" : 44,
+        "character" : "Additional Voices (voice)",
+        "creditId" : "561be2ff9251415a5c001949",
+        "gender" : 2,
+        "id" : 86006,
+        "name" : "Paul Eiding",
+        "order" : 11,
+        "profilePath" : "/3Gxs9fTnkQLFlmMHROlgiDJ4p10.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe43a29251416c750180d1",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 7,
+        "job" : "Director",
+        "name" : "Andrew Stanton",
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      },
+      {
+        "creditId" : "52fe43a29251416c750180d7",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 153,
+        "job" : "Original Music Composer",
+        "name" : "Thomas Newman",
+        "profilePath" : "/j8rIiOSdBjtDL5vji8m5BtChZou.jpg"
+      },
+      {
+        "creditId" : "52fe43a29251416c750180dd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 72752,
+        "job" : "Producer",
+        "name" : "Jim Morris",
+        "profilePath" : "/5HFLUU1oz0cxG0iIrBl1H6CZcwX.jpg"
+      },
+      {
+        "creditId" : "52fe43a29251416c750180e3",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 72753,
+        "job" : "Producer",
+        "name" : "Lindsey Collins",
+        "profilePath" : "/j8GZqzfI8VvUDQLq2LT5zuLeaX7.jpg"
+      },
+      {
+        "creditId" : "52fe43a29251416c750180fb",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 15020,
+        "job" : "Screenplay",
+        "name" : "Jim Reardon",
+        "profilePath" : "/nCDoyaC3AofsXFJWdpGtBmO3uoh.jpg"
+      },
+      {
+        "creditId" : "52fe43a29251416c75018101",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7,
+        "job" : "Screenplay",
+        "name" : "Andrew Stanton",
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "PixarWallE",
+    "imdbId" : "tt0910970",
+    "instagramId" : null,
+    "twitterId" : "PixarWall_E"
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.pixar.com/wall-e",
+  "id" : 10681,
+  "imdbId" : "tt0910970",
+  "keywords" : [
+    {
+      "id" : 3700,
+      "name" : "garbage"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 3801,
+      "name" : "space travel"
+    },
+    {
+      "id" : 9840,
+      "name" : "romance"
+    },
+    {
+      "id" : 9882,
+      "name" : "space"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T11:57:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 27,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "10681",
+    "externalServiceSlug4k" : null,
+    "id" : 20,
+    "imdbId" : "tt0910970",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T11:57:01.000Z",
+    "mediaAddedAt" : "2025-11-29T11:57:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T11:57:01.000Z",
+        "id" : 39,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T11:57:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 27,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "10681",
+          "externalServiceSlug4k" : null,
+          "id" : 20,
+          "imdbId" : "tt0910970",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T11:57:01.000Z",
+          "mediaAddedAt" : "2025-11-29T11:57:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/10681",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 10681,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-30T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-30T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/10681",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 10681,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-30T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "WALL·E",
+  "overview" : "A animation film released in 2008. Synthetic fixture entry.",
+  "popularity" : 24.6433,
+  "posterPath" : "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3,
+      "logoPath" : "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name" : "Pixar",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "L3wi0o7HMC4",
+      "name" : "Celebrating Earth Month - Official Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=L3wi0o7HMC4"
+    },
+    {
+      "key" : "zrTy87bKgpI",
+      "name" : "Wall•E and the Challenges of Courtship & Dating",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=zrTy87bKgpI"
+    },
+    {
+      "key" : "Tbr_L9Gap_M",
+      "name" : "Trailer 3",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=Tbr_L9Gap_M"
+    }
+  ],
+  "releaseDate" : "2008-06-26",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2008-06-23T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D",
+            "release_date" : "2014-11-26T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2008-06-27T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2008-11-18T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2020-03-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Criterion Collection 4K Ultra HD / Blu-ray",
+            "release_date" : "2022-11-22T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 521311860,
+  "runtime" : 98,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "WALL·E",
+  "video" : false,
+  "voteAverage" : 8.129,
+  "voteCount" : 21245,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/10681-wall-e/watch?locale=US"
+    }
+  ]
+}

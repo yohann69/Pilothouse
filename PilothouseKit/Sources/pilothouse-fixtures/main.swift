@@ -137,7 +137,7 @@ case "anonymize":
     // Hashes of the recording's real names so the privacy test can catch regressions without storing them.
     let deny = out.deletingLastPathComponent().appendingPathComponent(PrivacyScanner.denylistFile)
     var hashes = Set((try? String(contentsOf: deny, encoding: .utf8))?.split(whereSeparator: \.isNewline).map(String.init) ?? [])
-    for n in anon.sensitiveNames { hashes.formUnion(PrivacyScanner.denylistEntries(n)) }
+    for n in anon.denylistNames { hashes.formUnion(PrivacyScanner.denylistEntries(n)) }
     try Data((hashes.sorted().joined(separator: "\n") + "\n").utf8).write(to: deny)
     for w in anon.warnings { log("warning: \(w)") }
     if leaks.isEmpty { log("Anonymized \(result.values.map(\.count).reduce(0, +)) responses into \(out.path). No leaks found.") }

@@ -1,0 +1,600 @@
+{
+  "adult" : false,
+  "backdropPath" : "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+  "budget" : 165000000,
+  "collection" : {
+    "backdropPath" : "/fahk0Fu7VUUfK6IkTt1R3waOD9F.jpg",
+    "id" : 726871,
+    "name" : "Dune Collection",
+    "posterPath" : "/lxIGYkpvYjLtYtZH684AQft0FhD.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 13,
+        "character" : "Paul Atreides",
+        "creditId" : "5b4d01bac3a36823d803cd45",
+        "gender" : 2,
+        "id" : 1190668,
+        "name" : "Timothée Chalamet",
+        "order" : 0,
+        "profilePath" : "/c3NJxKbnKkQsttxA2XVh4pwPpIt.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Lady Jessica Atreides",
+        "creditId" : "5b90742fc3a368222e002f41",
+        "gender" : 1,
+        "id" : 933238,
+        "name" : "Rebecca Ferguson",
+        "order" : 1,
+        "profilePath" : "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "castId" : 53,
+        "character" : "Duke Leto Atreides",
+        "creditId" : "5c50bc070e0a2612cccedcb3",
+        "gender" : 2,
+        "id" : 25072,
+        "name" : "Oscar Isaac",
+        "order" : 2,
+        "profilePath" : "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+      },
+      {
+        "castId" : 75,
+        "character" : "Duncan Idaho",
+        "creditId" : "5c6610319251412fc6017577",
+        "gender" : 2,
+        "id" : 117642,
+        "name" : "Jason Momoa",
+        "order" : 3,
+        "profilePath" : "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Baron Vladimir Harkonnen",
+        "creditId" : "5c364b61c3a368273c1c5fee",
+        "gender" : 2,
+        "id" : 1640,
+        "name" : "Stellan Skarsgård",
+        "order" : 4,
+        "profilePath" : "/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+      },
+      {
+        "castId" : 209,
+        "character" : "Thufir Hawat",
+        "creditId" : "61468a6985c0a20043d24c95",
+        "gender" : 2,
+        "id" : 196179,
+        "name" : "Stephen McKinley Henderson",
+        "order" : 5,
+        "profilePath" : "/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+      },
+      {
+        "castId" : 73,
+        "character" : "Gurney Halleck",
+        "creditId" : "5c64750d9251412fb4feec3e",
+        "gender" : 2,
+        "id" : 16851,
+        "name" : "Josh Brolin",
+        "order" : 6,
+        "profilePath" : "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "castId" : 55,
+        "character" : "Stilgar",
+        "creditId" : "5c55434c0e0a26567ac66f76",
+        "gender" : 2,
+        "id" : 3810,
+        "name" : "Javier Bardem",
+        "order" : 7,
+        "profilePath" : "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "castId" : 160,
+        "character" : "Dr. Liet Kynes",
+        "creditId" : "5e37991c4ca676001252ea99",
+        "gender" : 1,
+        "id" : 195666,
+        "name" : "Sharon Duncan-Brewster",
+        "order" : 8,
+        "profilePath" : "/gp5h6rOrqBrIGgID4AMd58O6Ow6.jpg"
+      },
+      {
+        "castId" : 103,
+        "character" : "Dr. Wellington Yueh",
+        "creditId" : "5c8e6e129251410ff4a1c158",
+        "gender" : 2,
+        "id" : 1622,
+        "name" : "Chang Chen",
+        "order" : 9,
+        "profilePath" : "/tkROVkn6yoqF3AcQ4hneOursHXR.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Beast Rabban Harkonnen",
+        "creditId" : "5c342d10c3a36851f8b52ac9",
+        "gender" : 2,
+        "id" : 543530,
+        "name" : "Dave Bautista",
+        "order" : 10,
+        "profilePath" : "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      },
+      {
+        "castId" : 77,
+        "character" : "Piter de Vries",
+        "creditId" : "5c6c967b0e0a261e069f48b6",
+        "gender" : 2,
+        "id" : 83854,
+        "name" : "David Dastmalchian",
+        "order" : 11,
+        "profilePath" : "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "58920db99251412dd10093b4",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Director",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "58e54deb925141281903016f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 17315,
+        "job" : "Producer",
+        "name" : "Cale Boyter",
+        "profilePath" : "/jeRsKRHuSJcTdciWmkO6LrBULw2.jpg"
+      },
+      {
+        "creditId" : "58e54dd29251412810030495",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 114408,
+        "job" : "Producer",
+        "name" : "Mary Parent",
+        "profilePath" : "/jTh9ngfGF8DQvKwGM8rXSmfbQTj.jpg"
+      },
+      {
+        "creditId" : "5be8c8cb0e0a263bf80350b9",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Producer",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "5c6dada90e0a266dacad0df3",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 137427,
+        "job" : "Screenplay",
+        "name" : "Denis Villeneuve",
+        "profilePath" : "/xzQYqb4nR8xT7Zdw5itbEL9K3fd.jpg"
+      },
+      {
+        "creditId" : "5c6dad950e0a267f9d9a1f7d",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 27,
+        "job" : "Screenplay",
+        "name" : "Eric Roth",
+        "profilePath" : "/vHWaxFjztf880pXp1PJwyI26oeB.jpg"
+      },
+      {
+        "creditId" : "5c6dadd992514129d5051200",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 564940,
+        "job" : "Screenplay",
+        "name" : "Jon Spaihts",
+        "profilePath" : "/n5JF0cYCWe8AUqb4Sto042rnG4e.jpg"
+      },
+      {
+        "creditId" : "5c8fbd8ec3a3681c954baf37",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10570,
+        "job" : "Producer",
+        "name" : "Joseph M. Caracciolo Jr.",
+        "profilePath" : null
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "dune",
+    "imdbId" : "tt1160419",
+    "instagramId" : "dunemovie",
+    "twitterId" : "dunemovie"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/dune",
+  "id" : 438631,
+  "imdbId" : "tt1160419",
+  "keywords" : [
+    {
+      "id" : 11195,
+      "name" : "empire"
+    },
+    {
+      "id" : 2964,
+      "name" : "future"
+    },
+    {
+      "id" : 6092,
+      "name" : "army"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 530,
+      "name" : "prophecy"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-06T12:52:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 37,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "438631",
+    "externalServiceSlug4k" : null,
+    "id" : 37,
+    "imdbId" : "tt1160419",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-06T12:52:01.000Z",
+    "mediaAddedAt" : "2025-12-06T12:52:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-06T12:52:01.000Z",
+        "id" : 69,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-06T12:52:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 37,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "438631",
+          "externalServiceSlug4k" : null,
+          "id" : 37,
+          "imdbId" : "tt1160419",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-06T12:52:01.000Z",
+          "mediaAddedAt" : "2025-12-06T12:52:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/438631",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 438631,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-07T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 1,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-12-07T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/438631",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 438631,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-07T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Dune",
+  "overview" : "A science fiction film released in 2021. Synthetic fixture entry.",
+  "popularity" : 45.4938,
+  "posterPath" : "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 923,
+      "logoPath" : "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name" : "Legendary Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "oOKHVtgPJ00",
+      "name" : "In IMAX One Week Only - Tickets On Sale Now",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=oOKHVtgPJ00"
+    },
+    {
+      "key" : "P4MviO-BXH0",
+      "name" : "Beware the Baron - Behind the Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=P4MviO-BXH0"
+    },
+    {
+      "key" : "lOu4tV7NWeA",
+      "name" : "Building the Ancient Future - Behind the Scenes",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=lOu4tV7NWeA"
+    }
+  ],
+  "releaseDate" : "2021-09-15",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "2021-10-07T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX re-release",
+            "release_date" : "2024-02-09T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX re-release",
+            "release_date" : "2026-11-13T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2021-10-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO Max",
+            "release_date" : "2021-10-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2021-12-03T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2022-01-11T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2022-03-26T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 410668500,
+  "runtime" : 155,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Dune",
+  "video" : false,
+  "voteAverage" : 7.786,
+  "voteCount" : 16040,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/438631-dune/watch?locale=US"
+    }
+  ]
+}

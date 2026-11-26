@@ -1,0 +1,3825 @@
+{
+  "page" : 1,
+  "pageSize" : 50,
+  "records" : [
+    {
+      "added" : "2025-11-30T16:42:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "joker",
+      "digitalRelease" : "2023-06-12T00:00:00Z",
+      "folderName" : "/data/media/movies/Joker (2019)",
+      "genres" : [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 30,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+          "url" : "/MediaCover/30/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+          "url" : "/MediaCover/30/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt7286456",
+      "inCinemas" : "2023-05-25T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-30T16:42:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 13,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Joker",
+      "overview" : "A crime film released in 2019. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Joker (2019)",
+      "physicalRelease" : "2023-08-15T00:00:00Z",
+      "popularity" : 6.52,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.5,
+          "votes" : 125830
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 62,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 83,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.638,
+          "votes" : 2310
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.72878,
+          "votes" : 8200
+        }
+      },
+      "releaseDate" : "2023-05-25T00:00:00Z",
+      "runtime" : 122,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 6901797144,
+      "sortTitle" : "joker",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 6901797144
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Joker",
+      "titleSlug" : "475557",
+      "tmdbId" : 475557,
+      "website" : "",
+      "year" : 2019,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-05T21:17:14Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "topgunmaverick",
+      "digitalRelease" : "2024-05-06T00:00:00Z",
+      "folderName" : "/data/media/movies/Top Gun - Maverick (2022)",
+      "genres" : [
+        "Action",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 11,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+          "url" : "/MediaCover/11/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+          "url" : "/MediaCover/11/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1745960",
+      "inCinemas" : "2024-04-19T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-31T19:41:58Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 2,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Top Gun: Maverick",
+      "overview" : "A action film released in 2022. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Top Gun - Maverick (2022)",
+      "popularity" : 1.5175,
+      "qualityProfileId" : 7,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.4,
+          "votes" : 1153
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 62,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 78,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.1,
+          "votes" : 23
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 5.50515,
+          "votes" : 97
+        }
+      },
+      "releaseDate" : "2024-04-19T00:00:00Z",
+      "runtime" : 131,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 934918676,
+      "sortTitle" : "top gun maverick",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 7,
+            "modifier" : "none",
+            "name" : "Bluray-1080p",
+            "resolution" : 1080,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "RMTeam"
+        ],
+        "sizeOnDisk" : 934918676
+      },
+      "status" : "released",
+      "studio" : "Skydance Media",
+      "tags" : [
+
+      ],
+      "title" : "Top Gun: Maverick",
+      "titleSlug" : "361743",
+      "tmdbId" : 361743,
+      "website" : "",
+      "year" : 2022,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-21T00:23:07Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "ratatouille",
+      "digitalRelease" : "2015-04-10T00:00:00Z",
+      "folderName" : "/data/media/movies/Ratatouille (2007)",
+      "genres" : [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "hasFile" : true,
+      "id" : 14,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+          "url" : "/MediaCover/14/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+          "url" : "/MediaCover/14/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0382932",
+      "inCinemas" : "2013-01-17T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-23T12:10:13Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 7,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Ratatouille",
+      "overview" : "A animation film released in 2007. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Ratatouille (2007)",
+      "physicalRelease" : "2013-04-23T00:00:00Z",
+      "popularity" : 6.5424,
+      "qualityProfileId" : 7,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.2,
+          "votes" : 523443
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 90,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.853,
+          "votes" : 8017
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.05929,
+          "votes" : 10171
+        }
+      },
+      "releaseDate" : "2013-01-17T00:00:00Z",
+      "runtime" : 111,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 8096170917,
+      "sortTitle" : "ratatouille",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 8096170917
+      },
+      "status" : "released",
+      "studio" : "Pixar",
+      "tags" : [
+
+      ],
+      "title" : "Ratatouille",
+      "titleSlug" : "2062",
+      "tmdbId" : 2062,
+      "website" : "",
+      "year" : 2007,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-04T20:57:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "furiosaamadmaxsaga",
+      "collection" : {
+        "title" : "Furiosa: A Mad Max Saga Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2025-12-05T00:00:00Z",
+      "folderName" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)",
+      "genres" : [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "hasFile" : true,
+      "id" : 34,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+          "url" : "/MediaCover/34/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+          "url" : "/MediaCover/34/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt12037194",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 17,
+      "originalLanguage" : {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      "originalTitle" : "Furiosa: A Mad Max Saga",
+      "overview" : "A action film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)",
+      "popularity" : 164.4931,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.1,
+          "votes" : 5485
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.166,
+          "votes" : 265
+        }
+      },
+      "releaseDate" : "2025-12-05T00:00:00Z",
+      "runtime" : 149,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 11997154346,
+      "sortTitle" : "furiosa a mad max saga",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "TVPASSION"
+        ],
+        "sizeOnDisk" : 11997154346
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Furiosa: A Mad Max Saga",
+      "titleSlug" : "786892",
+      "tmdbId" : 786892,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-27T20:27:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "knivesout",
+      "digitalRelease" : "2025-04-01T00:00:00Z",
+      "folderName" : "/data/media/movies/Knives Out (2019)",
+      "genres" : [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "hasFile" : true,
+      "id" : 54,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+          "url" : "/MediaCover/54/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+          "url" : "/MediaCover/54/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt8946378",
+      "inCinemas" : "2024-11-27T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-27T20:27:01Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 35,
+      "originalLanguage" : {
+        "id" : 2,
+        "name" : "French"
+      },
+      "originalTitle" : "Knives Out",
+      "overview" : "A comedy film released in 2019. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Knives Out (2019)",
+      "physicalRelease" : "2025-04-08T00:00:00Z",
+      "popularity" : 3.8678,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.2,
+          "votes" : 9833
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 72,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 93,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.5,
+          "votes" : 304
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.81453,
+          "votes" : 922
+        }
+      },
+      "releaseDate" : "2024-11-27T00:00:00Z",
+      "runtime" : 131,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 9813694533,
+      "sortTitle" : "knives out",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "Katairi"
+        ],
+        "sizeOnDisk" : 9813694533
+      },
+      "status" : "released",
+      "studio" : "MRC",
+      "tags" : [
+
+      ],
+      "title" : "Knives Out",
+      "titleSlug" : "546554",
+      "tmdbId" : 546554,
+      "website" : "",
+      "year" : 2019,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-25T19:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "cleanTitle" : "conclave",
+      "folderName" : "/data/media/movies/Conclave (2024)",
+      "genres" : [
+        "Drama",
+        "Thriller"
+      ],
+      "hasFile" : true,
+      "id" : 45,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/m5x8D0bZ3eKqIVWZ5y7TnZ2oTVg.jpg",
+          "url" : "/MediaCover/45/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+          "url" : "/MediaCover/45/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt20215234",
+      "inCinemas" : "2025-06-21T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-25T19:06:08Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 28,
+      "originalLanguage" : {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      "originalTitle" : "Conclave",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Conclave (2024)",
+      "physicalRelease" : "2025-11-25T00:00:00Z",
+      "popularity" : 6.7462,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.2,
+          "votes" : 4461
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.98,
+          "votes" : 128
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.12,
+          "votes" : 25
+        }
+      },
+      "releaseDate" : "2025-06-21T00:00:00Z",
+      "runtime" : 120,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 10574750581,
+      "sortTitle" : "conclave",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 3,
+            "modifier" : "none",
+            "name" : "WEBDL-1080p",
+            "resolution" : 1080,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "SUPPLY"
+        ],
+        "sizeOnDisk" : 10574750581
+      },
+      "status" : "released",
+      "studio" : "FilmNation Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Conclave",
+      "titleSlug" : "974576",
+      "tmdbId" : 974576,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:57:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "lalaland",
+      "digitalRelease" : "2021-04-23T00:00:00Z",
+      "folderName" : "/data/media/movies/La La Land (2016)",
+      "genres" : [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "hasFile" : true,
+      "id" : 65,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+          "url" : "/MediaCover/65/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+          "url" : "/MediaCover/65/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt3783958",
+      "inCinemas" : "2021-04-23T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:57:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 45,
+      "originalLanguage" : {
+        "id" : 14,
+        "name" : "Swedish"
+      },
+      "originalTitle" : "La La Land",
+      "overview" : "A comedy film released in 2016. Synthetic fixture entry.",
+      "path" : "/data/media/movies/La La Land (2016)",
+      "popularity" : 2.0132,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.7,
+          "votes" : 29318
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 54,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 53,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.2,
+          "votes" : 974
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.11542,
+          "votes" : 2426
+        }
+      },
+      "releaseDate" : "2021-04-23T00:00:00Z",
+      "runtime" : 129,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 13253167294,
+      "sortTitle" : "la la land",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "BONBON"
+        ],
+        "sizeOnDisk" : 13253167294
+      },
+      "status" : "released",
+      "studio" : "Summit Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "La La Land",
+      "titleSlug" : "313369",
+      "tmdbId" : 313369,
+      "website" : "",
+      "year" : 2016,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-06T12:51:42Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "madmaxfuryroad",
+      "collection" : {
+        "title" : "Mad Max: Fury Road Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2020-08-06T00:00:00Z",
+      "folderName" : "/data/media/movies/Mad Max - Fury Road (2015)",
+      "genres" : [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 36,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+          "url" : "/MediaCover/36/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+          "url" : "/MediaCover/36/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1392190",
+      "inCinemas" : "2020-08-06T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-06T12:51:42Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 18,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Mad Max: Fury Road",
+      "overview" : "A action film released in 2015. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Mad Max - Fury Road (2015)",
+      "physicalRelease" : "2021-01-23T00:00:00Z",
+      "popularity" : 15.0623,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.8,
+          "votes" : 27661
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 39,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 47,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.319,
+          "votes" : 2734
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.86131,
+          "votes" : 3432
+        }
+      },
+      "releaseDate" : "2020-08-06T00:00:00Z",
+      "runtime" : 121,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 4153611085,
+      "sortTitle" : "mad max fury road",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 4153611085
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Mad Max: Fury Road",
+      "titleSlug" : "76341",
+      "tmdbId" : 76341,
+      "website" : "",
+      "year" : 2015,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-04T20:48:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "nocountryforoldmen",
+      "digitalRelease" : "2011-08-20T00:00:00Z",
+      "folderName" : "/data/media/movies/No Country for Old Men (2007)",
+      "genres" : [
+        "Crime",
+        "Thriller",
+        "Western"
+      ],
+      "hasFile" : true,
+      "id" : 32,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+          "url" : "/MediaCover/32/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+          "url" : "/MediaCover/32/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0477348",
+      "inCinemas" : "2011-05-19T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-04T20:48:01Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 14,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "No Country for Old Men",
+      "overview" : "A crime film released in 2007. Synthetic fixture entry.",
+      "path" : "/data/media/movies/No Country for Old Men (2007)",
+      "physicalRelease" : "2011-11-04T00:00:00Z",
+      "popularity" : 9.987,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7,
+          "votes" : 499937
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 72,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.7,
+          "votes" : 8986
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.24801,
+          "votes" : 16330
+        }
+      },
+      "releaseDate" : "2011-05-19T00:00:00Z",
+      "runtime" : 122,
+      "secondaryYear" : 2011,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 8151720759,
+      "sortTitle" : "no country for old men",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "XANDER"
+        ],
+        "sizeOnDisk" : 8151720759
+      },
+      "status" : "released",
+      "studio" : "Miramax",
+      "tags" : [
+
+      ],
+      "title" : "No Country for Old Men",
+      "titleSlug" : "6977",
+      "tmdbId" : 6977,
+      "website" : "",
+      "year" : 2007,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-25T19:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "wicked",
+      "digitalRelease" : "2025-08-28T00:00:00Z",
+      "folderName" : "/data/media/movies/Wicked (2024)",
+      "genres" : [
+        "Drama",
+        "Romance",
+        "Fantasy"
+      ],
+      "hasFile" : true,
+      "id" : 46,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+          "url" : "/MediaCover/46/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+          "url" : "/MediaCover/46/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1262426",
+      "inCinemas" : "2025-06-26T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-25T19:06:04Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 29,
+      "originalLanguage" : {
+        "id" : 21,
+        "name" : "Korean"
+      },
+      "originalTitle" : "Wicked",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Wicked (2024)",
+      "physicalRelease" : "2025-11-03T00:00:00Z",
+      "popularity" : 67.7851,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.5,
+          "votes" : 24216
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 57,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 8.2,
+          "votes" : 1642
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.68702,
+          "votes" : 262
+        }
+      },
+      "releaseDate" : "2025-06-26T00:00:00Z",
+      "runtime" : 162,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 20467109834,
+      "sortTitle" : "wicked",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "XMEN"
+        ],
+        "sizeOnDisk" : 20467109834
+      },
+      "status" : "released",
+      "studio" : "Universal Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Wicked",
+      "titleSlug" : "402431",
+      "tmdbId" : 402431,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:32:43Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "arrival",
+      "digitalRelease" : "2022-05-17T00:00:00Z",
+      "folderName" : "/data/media/movies/Arrival (2016)",
+      "genres" : [
+        "Drama",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "hasFile" : true,
+      "id" : 26,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+          "url" : "/MediaCover/26/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+          "url" : "/MediaCover/26/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt2543164",
+      "inCinemas" : "2020-11-27T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-29T12:42:55Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 10,
+      "originalLanguage" : {
+        "id" : 8,
+        "name" : "Japanese"
+      },
+      "originalTitle" : "Arrival",
+      "overview" : "A drama film released in 2016. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Arrival (2016)",
+      "physicalRelease" : "2022-10-06T00:00:00Z",
+      "popularity" : 5.0432,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 4.5,
+          "votes" : 3363
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 5.4,
+          "votes" : 151
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 5.00524,
+          "votes" : 382
+        }
+      },
+      "releaseDate" : "2020-11-27T00:00:00Z",
+      "runtime" : 116,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 2607820339,
+      "sortTitle" : "arrival",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 7,
+            "modifier" : "none",
+            "name" : "Bluray-1080p",
+            "resolution" : 1080,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "H4KIG"
+        ],
+        "sizeOnDisk" : 2607820339
+      },
+      "status" : "released",
+      "studio" : "FilmNation Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Arrival",
+      "titleSlug" : "329865",
+      "tmdbId" : 329865,
+      "website" : "",
+      "year" : 2016,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-25T19:09:04Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "parasite",
+      "digitalRelease" : "2024-09-16T00:00:00Z",
+      "folderName" : "/data/media/movies/Parasite (2019)",
+      "genres" : [
+        "Comedy",
+        "Thriller",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 49,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+          "url" : "/MediaCover/49/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+          "url" : "/MediaCover/49/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt6751668",
+      "inCinemas" : "2024-08-21T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-25T19:09:04Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 30,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Parasite",
+      "overview" : "A comedy film released in 2019. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Parasite (2019)",
+      "physicalRelease" : "2024-11-26T00:00:00Z",
+      "popularity" : 4.647,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.6,
+          "votes" : 67658
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 65,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 69,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.453,
+          "votes" : 1015
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.44866,
+          "votes" : 3399
+        }
+      },
+      "releaseDate" : "2024-08-21T00:00:00Z",
+      "runtime" : 133,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 16712752833,
+      "sortTitle" : "parasite",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "MS"
+        ],
+        "sizeOnDisk" : 16712752833
+      },
+      "status" : "released",
+      "studio" : "Barunson E&A",
+      "tags" : [
+
+      ],
+      "title" : "Parasite",
+      "titleSlug" : "496243",
+      "tmdbId" : 496243,
+      "website" : "",
+      "year" : 2019,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-25T19:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "oppenheimer",
+      "digitalRelease" : "2025-12-30T00:00:00Z",
+      "folderName" : "/data/media/movies/Oppenheimer (2023)",
+      "genres" : [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "hasFile" : true,
+      "id" : 48,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+          "url" : "/MediaCover/48/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+          "url" : "/MediaCover/48/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt15398776",
+      "inCinemas" : "2025-09-24T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-25T19:06:16Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 39,
+      "originalLanguage" : {
+        "id" : 27,
+        "name" : "Romanian"
+      },
+      "originalTitle" : "Oppenheimer",
+      "overview" : "A drama film released in 2023. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Oppenheimer (2023)",
+      "popularity" : 34.6371,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.6,
+          "votes" : 7738
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 78,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.276,
+          "votes" : 163
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 8.15385,
+          "votes" : 13
+        }
+      },
+      "releaseDate" : "2025-09-24T00:00:00Z",
+      "runtime" : 181,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 17763782372,
+      "sortTitle" : "oppenheimer",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "SUPPLY"
+        ],
+        "sizeOnDisk" : 17763782372
+      },
+      "status" : "released",
+      "studio" : "Syncopy",
+      "tags" : [
+
+      ],
+      "title" : "Oppenheimer",
+      "titleSlug" : "872585",
+      "tmdbId" : 872585,
+      "website" : "",
+      "year" : 2023,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-07T22:01:08Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "her",
+      "digitalRelease" : "2016-08-29T00:00:00Z",
+      "folderName" : "/data/media/movies/Her (2013)",
+      "genres" : [
+        "Romance",
+        "Science Fiction",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 40,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+          "url" : "/MediaCover/40/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+          "url" : "/MediaCover/40/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1798709",
+      "inCinemas" : "2016-04-01T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-08T17:05:22Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 24,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Her",
+      "overview" : "A romance film released in 2013. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Her (2013)",
+      "physicalRelease" : "2016-06-28T00:00:00Z",
+      "popularity" : 16.6724,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.8,
+          "votes" : 847049
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 85,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 98,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.6,
+          "votes" : 19673
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.96068,
+          "votes" : 36192
+        }
+      },
+      "releaseDate" : "2016-04-01T00:00:00Z",
+      "runtime" : 126,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 22836433293,
+      "sortTitle" : "her",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "FLOP"
+        ],
+        "sizeOnDisk" : 22836433293
+      },
+      "status" : "released",
+      "studio" : "Annapurna Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Her",
+      "titleSlug" : "152601",
+      "tmdbId" : 152601,
+      "website" : "",
+      "year" : 2013,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-27T20:03:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "gravity",
+      "collection" : {
+        "title" : "Gravity Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2016-12-02T00:00:00Z",
+      "folderName" : "/data/media/movies/Gravity (2013)",
+      "genres" : [
+        "Science Fiction",
+        "Thriller",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 50,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+          "url" : "/MediaCover/50/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+          "url" : "/MediaCover/50/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1454468",
+      "inCinemas" : "2016-11-17T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-27T20:03:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 31,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Gravity",
+      "overview" : "A science fiction film released in 2013. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Gravity (2013)",
+      "physicalRelease" : "2017-02-21T00:00:00Z",
+      "popularity" : 6.3395,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.6,
+          "votes" : 191023
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 58,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 71,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.7,
+          "votes" : 6780
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.90054,
+          "votes" : 9099
+        }
+      },
+      "releaseDate" : "2016-11-17T00:00:00Z",
+      "runtime" : 91,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 6938591111,
+      "sortTitle" : "gravity",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 6938591111
+      },
+      "status" : "released",
+      "studio" : "Esperanto Filmoj",
+      "tags" : [
+
+      ],
+      "title" : "Gravity",
+      "titleSlug" : "49047",
+      "tmdbId" : 49047,
+      "website" : "",
+      "year" : 2013,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-27T20:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "whiplash",
+      "collection" : {
+        "title" : "Whiplash Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2018-06-05T00:00:00Z",
+      "folderName" : "/data/media/movies/Whiplash (2014)",
+      "genres" : [
+        "Drama",
+        "Music",
+        "Thriller"
+      ],
+      "hasFile" : true,
+      "id" : 51,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+          "url" : "/MediaCover/51/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+          "url" : "/MediaCover/51/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt2582802",
+      "inCinemas" : "2018-03-21T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-27T20:06:01Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 32,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Whiplash",
+      "overview" : "A drama film released in 2014. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Whiplash (2014)",
+      "physicalRelease" : "2018-06-19T00:00:00Z",
+      "popularity" : 3.7973,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.2,
+          "votes" : 98636
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 57,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 73,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.3,
+          "votes" : 3799
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.60554,
+          "votes" : 5666
+        }
+      },
+      "releaseDate" : "2018-03-21T00:00:00Z",
+      "runtime" : 107,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 7443588679,
+      "sortTitle" : "whiplash",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 7443588679
+      },
+      "status" : "released",
+      "studio" : "Bold Films",
+      "tags" : [
+
+      ],
+      "title" : "Whiplash",
+      "titleSlug" : "244786",
+      "tmdbId" : 244786,
+      "website" : "",
+      "year" : 2014,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:32:44Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "thegrandbudapesthotel",
+      "collection" : {
+        "title" : "The Grand Budapest Hotel Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2017-09-07T00:00:00Z",
+      "folderName" : "/data/media/movies/The Grand Budapest Hotel (2014)",
+      "genres" : [
+        "Comedy",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 28,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+          "url" : "/MediaCover/28/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/jK65srQczOKTpW62wPxwwKztGgE.jpg",
+          "url" : "/MediaCover/28/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt2278388",
+      "inCinemas" : "2017-07-20T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-29T12:46:37Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 8,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Grand Budapest Hotel",
+      "overview" : "A comedy film released in 2014. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Grand Budapest Hotel (2014)",
+      "physicalRelease" : "2017-12-12T00:00:00Z",
+      "popularity" : 11.7466,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.5,
+          "votes" : 380557
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 80,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.5,
+          "votes" : 14112
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.56197,
+          "votes" : 18163
+        }
+      },
+      "releaseDate" : "2017-07-20T00:00:00Z",
+      "runtime" : 100,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 4345372706,
+      "sortTitle" : "grand budapest hotel",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 4345372706
+      },
+      "status" : "released",
+      "studio" : "Fox Searchlight Pictures",
+      "tags" : [
+
+      ],
+      "title" : "The Grand Budapest Hotel",
+      "titleSlug" : "120467",
+      "tmdbId" : 120467,
+      "website" : "",
+      "year" : 2014,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:45:03Z",
+      "alternateTitles" : [
+
+      ],
+      "cleanTitle" : "everythingeverywhereallatonce",
+      "digitalRelease" : "2026-01-29T00:00:00Z",
+      "folderName" : "/data/media/movies/Everything Everywhere All at Once (2022)",
+      "genres" : [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 63,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+          "url" : "/MediaCover/63/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+          "url" : "/MediaCover/63/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt6710474",
+      "inCinemas" : "2025-07-23T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:45:05Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 43,
+      "originalLanguage" : {
+        "id" : 2,
+        "name" : "French"
+      },
+      "originalTitle" : "Everything Everywhere All at Once",
+      "overview" : "A action film released in 2022. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Everything Everywhere All at Once (2022)",
+      "physicalRelease" : "2025-12-23T00:00:00Z",
+      "popularity" : 6.1234,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.6,
+          "votes" : 1748
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 61,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.8,
+          "votes" : 108
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 8.64493,
+          "votes" : 138
+        }
+      },
+      "releaseDate" : "2025-07-23T00:00:00Z",
+      "runtime" : 140,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 21223029941,
+      "sortTitle" : "everything everywhere all at once",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 30,
+            "modifier" : "remux",
+            "name" : "Remux-1080p",
+            "resolution" : 1080,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "BATGirl"
+        ],
+        "sizeOnDisk" : 21223029941
+      },
+      "status" : "released",
+      "studio" : "IAC Films",
+      "tags" : [
+
+      ],
+      "title" : "Everything Everywhere All at Once",
+      "titleSlug" : "545611",
+      "tmdbId" : 545611,
+      "website" : "",
+      "year" : 2022,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-27T20:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "barbie",
+      "digitalRelease" : "2025-11-13T00:00:00Z",
+      "folderName" : "/data/media/movies/Barbie (2023)",
+      "genres" : [
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "hasFile" : true,
+      "id" : 52,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+          "url" : "/MediaCover/52/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+          "url" : "/MediaCover/52/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1517268",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-27T20:06:05Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 33,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Barbie",
+      "overview" : "A comedy film released in 2023. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Barbie (2023)",
+      "popularity" : 52.4979,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.6,
+          "votes" : 15022
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.483,
+          "votes" : 671
+        }
+      },
+      "releaseDate" : "2025-11-13T00:00:00Z",
+      "runtime" : 114,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 26151715216,
+      "sortTitle" : "barbie",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "FRQC"
+        ],
+        "sizeOnDisk" : 26151715216
+      },
+      "status" : "released",
+      "studio" : "LuckyChap Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Barbie",
+      "titleSlug" : "346698",
+      "tmdbId" : 346698,
+      "website" : "",
+      "year" : 2023,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-06T12:52:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG-13",
+      "cleanTitle" : "dune",
+      "collection" : {
+        "title" : "Dune Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2024-03-20T00:00:00Z",
+      "folderName" : "/data/media/movies/Dune (2021)",
+      "genres" : [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "hasFile" : true,
+      "id" : 37,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+          "url" : "/MediaCover/37/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+          "url" : "/MediaCover/37/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1160419",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-06T12:52:03Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 19,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Dune",
+      "overview" : "A science fiction film released in 2021. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Dune (2021)",
+      "popularity" : 24.1169,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.2,
+          "votes" : 19039
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.4,
+          "votes" : 631
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.44762,
+          "votes" : 2625
+        }
+      },
+      "releaseDate" : "2024-03-20T00:00:00Z",
+      "runtime" : 155,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 15383916821,
+      "sortTitle" : "dune",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "BYOR"
+        ],
+        "sizeOnDisk" : 15383916821
+      },
+      "status" : "released",
+      "studio" : "Legendary Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Dune",
+      "titleSlug" : "438631",
+      "tmdbId" : 438631,
+      "website" : "",
+      "year" : 2021,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-10T17:49:38Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "thesocialnetwork",
+      "digitalRelease" : "2015-07-09T00:00:00Z",
+      "folderName" : "/data/media/movies/The Social Network (2010)",
+      "genres" : [
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 12,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+          "url" : "/MediaCover/12/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+          "url" : "/MediaCover/12/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1285016",
+      "inCinemas" : "2015-06-21T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-14T17:04:17Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 4,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Social Network",
+      "overview" : "A drama film released in 2010. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Social Network (2010)",
+      "physicalRelease" : "2015-09-29T00:00:00Z",
+      "popularity" : 9.3543,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.4,
+          "votes" : 428999
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 70,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.138,
+          "votes" : 9137
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.42048,
+          "votes" : 18034
+        }
+      },
+      "releaseDate" : "2015-06-21T00:00:00Z",
+      "runtime" : 121,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 8005315283,
+      "sortTitle" : "social network",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 8005315283
+      },
+      "status" : "released",
+      "studio" : "Columbia Pictures",
+      "tags" : [
+
+      ],
+      "title" : "The Social Network",
+      "titleSlug" : "37799",
+      "tmdbId" : 37799,
+      "website" : "",
+      "year" : 2010,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-07T22:12:39Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "bladerunner2049",
+      "digitalRelease" : "2021-10-01T00:00:00Z",
+      "folderName" : "/data/media/movies/Blade Runner 2049 (2017)",
+      "genres" : [
+        "Science Fiction",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 42,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+          "url" : "/MediaCover/42/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+          "url" : "/MediaCover/42/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1856101",
+      "inCinemas" : "2021-08-25T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-08T17:03:42Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 23,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Blade Runner 2049",
+      "overview" : "A science fiction film released in 2017. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Blade Runner 2049 (2017)",
+      "physicalRelease" : "2021-11-30T00:00:00Z",
+      "popularity" : 9.2096,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.8,
+          "votes" : 326345
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 77,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.827,
+          "votes" : 5351
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.97304,
+          "votes" : 19068
+        }
+      },
+      "releaseDate" : "2021-08-25T00:00:00Z",
+      "runtime" : 164,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 6980927563,
+      "sortTitle" : "blade runner 2049",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 6980927563
+      },
+      "status" : "released",
+      "studio" : "Alcon Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Blade Runner 2049",
+      "titleSlug" : "335984",
+      "tmdbId" : 335984,
+      "website" : "",
+      "year" : 2017,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-17T18:45:03Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "thewildrobot",
+      "digitalRelease" : "2025-08-05T00:00:00Z",
+      "folderName" : "/data/media/movies/The Wild Robot (2024)",
+      "genres" : [
+        "Family",
+        "Animation",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 44,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+          "url" : "/MediaCover/44/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+          "url" : "/MediaCover/44/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt29623480",
+      "inCinemas" : "2025-06-18T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-17T18:45:03Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 26,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Wild Robot",
+      "overview" : "A family film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Wild Robot (2024)",
+      "physicalRelease" : "2025-08-19T00:00:00Z",
+      "popularity" : 79.7165,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.8,
+          "votes" : 436230
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 77,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 8.2,
+          "votes" : 6746
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 8.32848,
+          "votes" : 16500
+        }
+      },
+      "releaseDate" : "2025-06-18T00:00:00Z",
+      "runtime" : 102,
+      "secondaryYear" : 2025,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 5677825075,
+      "sortTitle" : "wild robot",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "Katairi"
+        ],
+        "sizeOnDisk" : 5677825075
+      },
+      "status" : "released",
+      "studio" : "DreamWorks Animation",
+      "tags" : [
+
+      ],
+      "title" : "The Wild Robot",
+      "titleSlug" : "1184918",
+      "tmdbId" : 1184918,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:39:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "spidermanintothespiderverse",
+      "digitalRelease" : "2022-09-01T00:00:00Z",
+      "folderName" : "/data/media/movies/Spider-Man - Into the Spider-Verse (2018)",
+      "genres" : [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "hasFile" : true,
+      "id" : 62,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+          "url" : "/MediaCover/62/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+          "url" : "/MediaCover/62/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt4633694",
+      "inCinemas" : "2022-07-30T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:39:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 41,
+      "originalLanguage" : {
+        "id" : 4,
+        "name" : "German"
+      },
+      "originalTitle" : "Spider-Man: Into the Spider-Verse",
+      "overview" : "A animation film released in 2018. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Spider-Man - Into the Spider-Verse (2018)",
+      "popularity" : 4.1504,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.3,
+          "votes" : 26262
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 100,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.519,
+          "votes" : 758
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.68312,
+          "votes" : 2310
+        }
+      },
+      "releaseDate" : "2022-07-30T00:00:00Z",
+      "runtime" : 117,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 2446425076,
+      "sortTitle" : "spider man into the spider verse",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 3,
+            "modifier" : "none",
+            "name" : "WEBDL-1080p",
+            "resolution" : 1080,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "GL0P"
+        ],
+        "sizeOnDisk" : 2446425076
+      },
+      "status" : "released",
+      "studio" : "Columbia Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Spider-Man: Into the Spider-Verse",
+      "titleSlug" : "324857",
+      "tmdbId" : 324857,
+      "website" : "",
+      "year" : 2018,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-25T19:06:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "gladiatorii",
+      "digitalRelease" : "2025-12-09T00:00:00Z",
+      "folderName" : "/data/media/movies/Gladiator II (2024)",
+      "genres" : [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 47,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+          "url" : "/MediaCover/47/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
+          "url" : "/MediaCover/47/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt9218128",
+      "inCinemas" : "2025-10-29T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-25T19:06:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 27,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Gladiator II",
+      "overview" : "A action film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Gladiator II (2024)",
+      "physicalRelease" : "2026-03-03T00:00:00Z",
+      "popularity" : 37.5989,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.8,
+          "votes" : 47918
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 68,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.741,
+          "votes" : 492
+        }
+      },
+      "releaseDate" : "2025-10-29T00:00:00Z",
+      "runtime" : 148,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 13417463341,
+      "sortTitle" : "gladiator ii",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "SUPPLY"
+        ],
+        "sizeOnDisk" : 13417463341
+      },
+      "status" : "released",
+      "studio" : "Paramount Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Gladiator II",
+      "titleSlug" : "558449",
+      "tmdbId" : 558449,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:36:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "thedeparted",
+      "digitalRelease" : "2005-09-18T00:00:00Z",
+      "folderName" : "/data/media/movies/The Departed (2006)",
+      "genres" : [
+        "Drama",
+        "Thriller",
+        "Crime"
+      ],
+      "hasFile" : true,
+      "id" : 58,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+          "url" : "/MediaCover/58/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+          "url" : "/MediaCover/58/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0407887",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:36:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 40,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Departed",
+      "overview" : "A drama film released in 2006. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Departed (2006)",
+      "popularity" : 2.441,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.6,
+          "votes" : 17830
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.6,
+          "votes" : 201
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.99843,
+          "votes" : 637
+        }
+      },
+      "releaseDate" : "2005-09-18T00:00:00Z",
+      "runtime" : 151,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 1197145096,
+      "sortTitle" : "departed",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 3,
+            "modifier" : "none",
+            "name" : "WEBDL-1080p",
+            "resolution" : 1080,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 1197145096
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "The Departed",
+      "titleSlug" : "1422",
+      "tmdbId" : 1422,
+      "website" : "",
+      "year" : 2006,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-28T10:12:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "godzillaminusone",
+      "digitalRelease" : "2025-11-20T00:00:00Z",
+      "folderName" : "/data/media/movies/Godzilla Minus One (2023)",
+      "genres" : [
+        "Science Fiction",
+        "Horror",
+        "Action"
+      ],
+      "hasFile" : true,
+      "id" : 56,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+          "url" : "/MediaCover/56/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
+          "url" : "/MediaCover/56/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt23289160",
+      "inCinemas" : "2025-09-17T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-28T10:12:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 36,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Godzilla Minus One",
+      "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Godzilla Minus One (2023)",
+      "popularity" : 8.4346,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5,
+          "votes" : 7571
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 48,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 5.5,
+          "votes" : 172
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 1,
+          "votes" : 1
+        }
+      },
+      "releaseDate" : "2025-09-17T00:00:00Z",
+      "runtime" : 125,
+      "secondaryYear" : 2025,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 5488596826,
+      "sortTitle" : "godzilla minus one",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 5488596826
+      },
+      "status" : "released",
+      "studio" : "TOHO",
+      "tags" : [
+
+      ],
+      "title" : "Godzilla Minus One",
+      "titleSlug" : "940721",
+      "tmdbId" : 940721,
+      "website" : "",
+      "year" : 2023,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:36:02Z",
+      "alternateTitles" : [
+
+      ],
+      "cleanTitle" : "inception",
+      "digitalRelease" : "2016-05-27T00:00:00Z",
+      "folderName" : "/data/media/movies/Inception (2010)",
+      "genres" : [
+        "Action",
+        "Science Fiction",
+        "Crime"
+      ],
+      "hasFile" : true,
+      "id" : 61,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+          "url" : "/MediaCover/61/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+          "url" : "/MediaCover/61/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1375666",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:36:22Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 42,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Inception",
+      "overview" : "A action film released in 2010. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Inception (2010)",
+      "popularity" : 2.2467,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.3,
+          "votes" : 31630
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 45,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.488,
+          "votes" : 902
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.70671,
+          "votes" : 1640
+        }
+      },
+      "releaseDate" : "2016-05-27T00:00:00Z",
+      "runtime" : 148,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 6655824579,
+      "sortTitle" : "inception",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 15,
+            "modifier" : "none",
+            "name" : "WEBRip-1080p",
+            "resolution" : 1080,
+            "source" : "webrip"
+          }
+        ],
+        "releaseGroups" : [
+
+        ],
+        "sizeOnDisk" : 6655824579
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Inception",
+      "titleSlug" : "27205",
+      "tmdbId" : 27205,
+      "website" : "",
+      "year" : 2010,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:32:44Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "walle",
+      "digitalRelease" : "2014-07-03T00:00:00Z",
+      "folderName" : "/data/media/movies/WALL·E (2008)",
+      "genres" : [
+        "Animation",
+        "Family",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 27,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+          "url" : "/MediaCover/27/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+          "url" : "/MediaCover/27/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0910970",
+      "inCinemas" : "2014-06-24T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-29T12:37:19Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 11,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "WALL·E",
+      "overview" : "A animation film released in 2008. Synthetic fixture entry.",
+      "path" : "/data/media/movies/WALL·E (2008)",
+      "physicalRelease" : "2014-11-10T00:00:00Z",
+      "popularity" : 7.5541,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.4,
+          "votes" : 201837
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 60,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 49,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.312,
+          "votes" : 7587
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.7957,
+          "votes" : 11072
+        }
+      },
+      "releaseDate" : "2014-06-24T00:00:00Z",
+      "runtime" : 98,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 28685091641,
+      "sortTitle" : "wall e",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "FoX"
+        ],
+        "sizeOnDisk" : 28685091641
+      },
+      "status" : "released",
+      "studio" : "Pixar",
+      "tags" : [
+
+      ],
+      "title" : "WALL·E",
+      "titleSlug" : "10681",
+      "tmdbId" : 10681,
+      "website" : "",
+      "year" : 2008,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-07T22:01:18Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "interstellar",
+      "digitalRelease" : "2018-07-10T00:00:00Z",
+      "folderName" : "/data/media/movies/Interstellar (2014)",
+      "genres" : [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 41,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+          "url" : "/MediaCover/41/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+          "url" : "/MediaCover/41/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0816692",
+      "inCinemas" : "2018-04-19T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-08T17:04:24Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 22,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Interstellar",
+      "overview" : "A adventure film released in 2014. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Interstellar (2014)",
+      "physicalRelease" : "2018-07-24T00:00:00Z",
+      "popularity" : 7.1275,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.8,
+          "votes" : 403764
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 81,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 93,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 6.932,
+          "votes" : 8431
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.13101,
+          "votes" : 17838
+        }
+      },
+      "releaseDate" : "2018-04-19T00:00:00Z",
+      "runtime" : 169,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 2923537211,
+      "sortTitle" : "interstellar",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 2923537211
+      },
+      "status" : "released",
+      "studio" : "Legendary Pictures",
+      "tags" : [
+
+      ],
+      "title" : "Interstellar",
+      "titleSlug" : "157336",
+      "tmdbId" : 157336,
+      "website" : "",
+      "year" : 2014,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-30T17:45:03Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "getout",
+      "collection" : {
+        "title" : "Get Out Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2022-01-25T00:00:00Z",
+      "folderName" : "/data/media/movies/Get Out (2017)",
+      "genres" : [
+        "Mystery",
+        "Thriller",
+        "Horror"
+      ],
+      "hasFile" : true,
+      "id" : 64,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+          "url" : "/MediaCover/64/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+          "url" : "/MediaCover/64/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt5052448",
+      "inCinemas" : "2022-01-05T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-30T17:45:09Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 44,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Get Out",
+      "overview" : "A mystery film released in 2017. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Get Out (2017)",
+      "physicalRelease" : "2022-03-01T00:00:00Z",
+      "popularity" : 10.1617,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6.7,
+          "votes" : 123898
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 55,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.193,
+          "votes" : 2721
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.0014,
+          "votes" : 7850
+        }
+      },
+      "releaseDate" : "2022-01-05T00:00:00Z",
+      "runtime" : 104,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 9585419380,
+      "sortTitle" : "get out",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 9585419380
+      },
+      "status" : "released",
+      "studio" : "Monkeypaw Productions",
+      "tags" : [
+
+      ],
+      "title" : "Get Out",
+      "titleSlug" : "419430",
+      "tmdbId" : 419430,
+      "website" : "",
+      "year" : 2017,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:32:43Z",
+      "alternateTitles" : [
+
+      ],
+      "cleanTitle" : "therewillbeblood",
+      "digitalRelease" : "2008-08-01T00:00:00Z",
+      "folderName" : "/data/media/movies/There Will Be Blood (2007)",
+      "genres" : [
+        "Drama"
+      ],
+      "hasFile" : true,
+      "id" : 25,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+          "url" : "/MediaCover/25/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+          "url" : "/MediaCover/25/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0469494",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-29T12:49:21Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 12,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "There Will Be Blood",
+      "overview" : "A drama film released in 2007. Synthetic fixture entry.",
+      "path" : "/data/media/movies/There Will Be Blood (2007)",
+      "physicalRelease" : "2009-06-09T00:00:00Z",
+      "popularity" : 4.2298,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 5.7,
+          "votes" : 4314
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 5.1,
+          "votes" : 94
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 5.75694,
+          "votes" : 144
+        }
+      },
+      "releaseDate" : "2008-08-01T00:00:00Z",
+      "runtime" : 158,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 1730367103,
+      "sortTitle" : "there will be blood",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 7,
+            "modifier" : "none",
+            "name" : "Bluray-1080p",
+            "resolution" : 1080,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "YTS"
+        ],
+        "sizeOnDisk" : 1730367103
+      },
+      "status" : "released",
+      "studio" : "Paramount Vantage",
+      "tags" : [
+
+      ],
+      "title" : "There Will Be Blood",
+      "titleSlug" : "7345",
+      "tmdbId" : 7345,
+      "website" : "",
+      "year" : 2007,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-15T21:52:37Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "schindlerslist",
+      "collection" : {
+        "title" : "Schindler's List Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2025-05-28T00:00:00Z",
+      "folderName" : "/data/media/movies/Schindler's List (1993)",
+      "genres" : [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "hasFile" : true,
+      "id" : 13,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+          "url" : "/MediaCover/13/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+          "url" : "/MediaCover/13/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0108052",
+      "inCinemas" : "1992-03-04T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-11-23T12:08:31Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 6,
+      "originalLanguage" : {
+        "id" : 2,
+        "name" : "French"
+      },
+      "originalTitle" : "Schindler's List",
+      "overview" : "A drama film released in 1993. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Schindler's List (1993)",
+      "physicalRelease" : "1997-07-02T00:00:00Z",
+      "popularity" : 4.4323,
+      "qualityProfileId" : 7,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7,
+          "votes" : 41736
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 31,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.1,
+          "votes" : 2120
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.30668,
+          "votes" : 1438
+        }
+      },
+      "releaseDate" : "1992-03-04T00:00:00Z",
+      "runtime" : 195,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 8218136228,
+      "sortTitle" : "schindlers list",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 7,
+            "modifier" : "none",
+            "name" : "Bluray-1080p",
+            "resolution" : 1080,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "AiRLiNE"
+        ],
+        "sizeOnDisk" : 8218136228
+      },
+      "status" : "released",
+      "studio" : "Amblin Entertainment",
+      "tags" : [
+
+      ],
+      "title" : "Schindler's List",
+      "titleSlug" : "424",
+      "tmdbId" : 424,
+      "website" : "",
+      "year" : 1993,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-11-29T12:32:44Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "G",
+      "cleanTitle" : "theprestige",
+      "digitalRelease" : "2009-10-24T00:00:00Z",
+      "folderName" : "/data/media/movies/The Prestige (2006)",
+      "genres" : [
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "hasFile" : true,
+      "id" : 29,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+          "url" : "/MediaCover/29/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+          "url" : "/MediaCover/29/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt0482571",
+      "inCinemas" : "2007-08-02T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-31T20:32:23Z",
+      "minimumAvailability" : "announced",
+      "monitored" : true,
+      "movieFileId" : 9,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "The Prestige",
+      "overview" : "A drama film released in 2006. Synthetic fixture entry.",
+      "path" : "/data/media/movies/The Prestige (2006)",
+      "physicalRelease" : "2007-12-25T00:00:00Z",
+      "popularity" : 24.6433,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 8.4,
+          "votes" : 1350657
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 95,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 8.129,
+          "votes" : 21245
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 8.55113,
+          "votes" : 36367
+        }
+      },
+      "releaseDate" : "2007-08-02T00:00:00Z",
+      "runtime" : 131,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 5994767361,
+      "sortTitle" : "prestige",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "MS"
+        ],
+        "sizeOnDisk" : 5994767361
+      },
+      "status" : "released",
+      "studio" : "Warner Bros. Pictures",
+      "tags" : [
+
+      ],
+      "title" : "The Prestige",
+      "titleSlug" : "1124",
+      "tmdbId" : 1124,
+      "website" : "",
+      "year" : 2006,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-06T21:15:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "up",
+      "digitalRelease" : "2014-11-15T00:00:00Z",
+      "folderName" : "/data/media/movies/Up (2009)",
+      "genres" : [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "hasFile" : true,
+      "id" : 39,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+          "url" : "/MediaCover/39/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+          "url" : "/MediaCover/39/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt1049413",
+      "inCinemas" : "2015-03-27T00:00:00Z",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-06T21:15:02Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 20,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Up",
+      "overview" : "A animation film released in 2009. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Up (2009)",
+      "physicalRelease" : "2015-06-23T00:00:00Z",
+      "popularity" : 9.3669,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7,
+          "votes" : 364645
+        },
+        "metacritic" : {
+          "type" : "user",
+          "value" : 84,
+          "votes" : 0
+        },
+        "rottenTomatoes" : {
+          "type" : "user",
+          "value" : 91,
+          "votes" : 0
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.008,
+          "votes" : 8026
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 6.93365,
+          "votes" : 12676
+        }
+      },
+      "releaseDate" : "2015-03-27T00:00:00Z",
+      "runtime" : 96,
+      "secondaryYear" : 2015,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 4192287736,
+      "sortTitle" : "up",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 19,
+            "modifier" : "none",
+            "name" : "Bluray-2160p",
+            "resolution" : 2160,
+            "source" : "bluray"
+          }
+        ],
+        "releaseGroups" : [
+          "QTZ"
+        ],
+        "sizeOnDisk" : 4192287736
+      },
+      "status" : "released",
+      "studio" : "Pixar",
+      "tags" : [
+
+      ],
+      "title" : "Up",
+      "titleSlug" : "14160",
+      "tmdbId" : 14160,
+      "website" : "",
+      "year" : 2009,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-27T20:09:02Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "PG",
+      "cleanTitle" : "avengersendgame",
+      "digitalRelease" : "2023-04-20T00:00:00Z",
+      "folderName" : "/data/media/movies/Avengers - Endgame (2019)",
+      "genres" : [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "hasFile" : true,
+      "id" : 53,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+          "url" : "/MediaCover/53/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+          "url" : "/MediaCover/53/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt4154796",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-27T20:09:05Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 34,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Avengers: Endgame",
+      "overview" : "A adventure film released in 2019. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Avengers - Endgame (2019)",
+      "popularity" : 2.0356,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 7.1,
+          "votes" : 13819
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.4,
+          "votes" : 245
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.22505,
+          "votes" : 511
+        }
+      },
+      "releaseDate" : "2023-04-20T00:00:00Z",
+      "runtime" : 181,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 5614413428,
+      "sortTitle" : "avengers endgame",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 3,
+            "modifier" : "none",
+            "name" : "WEBDL-1080p",
+            "resolution" : 1080,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "LOST"
+        ],
+        "sizeOnDisk" : 5614413428
+      },
+      "status" : "released",
+      "studio" : "Marvel Studios",
+      "tags" : [
+
+      ],
+      "title" : "Avengers: Endgame",
+      "titleSlug" : "299534",
+      "tmdbId" : 299534,
+      "website" : "",
+      "year" : 2019,
+      "youTubeTrailerId" : ""
+    },
+    {
+      "added" : "2025-12-16T20:33:01Z",
+      "alternateTitles" : [
+
+      ],
+      "certification" : "R",
+      "cleanTitle" : "anora",
+      "collection" : {
+        "title" : "Anora Collection",
+        "tmdbId" : 0
+      },
+      "digitalRelease" : "2025-07-23T00:00:00Z",
+      "folderName" : "/data/media/movies/Anora (2024)",
+      "genres" : [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "hasFile" : true,
+      "id" : 43,
+      "images" : [
+        {
+          "coverType" : "poster",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+          "url" : "/MediaCover/43/poster.jpg"
+        },
+        {
+          "coverType" : "fanart",
+          "remoteUrl" : "https://image.tmdb.org/t/p/original/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+          "url" : "/MediaCover/43/fanart.jpg"
+        }
+      ],
+      "imdbId" : "tt28607951",
+      "isAvailable" : true,
+      "keywords" : [
+
+      ],
+      "lastSearchTime" : "2025-12-16T20:33:01Z",
+      "minimumAvailability" : "inCinemas",
+      "monitored" : true,
+      "movieFileId" : 25,
+      "originalLanguage" : {
+        "id" : 1,
+        "name" : "English"
+      },
+      "originalTitle" : "Anora",
+      "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+      "path" : "/data/media/movies/Anora (2024)",
+      "popularity" : 8.6262,
+      "qualityProfileId" : 1,
+      "ratings" : {
+        "imdb" : {
+          "type" : "user",
+          "value" : 6,
+          "votes" : 6116
+        },
+        "tmdb" : {
+          "type" : "user",
+          "value" : 7.4,
+          "votes" : 209
+        },
+        "trakt" : {
+          "type" : "user",
+          "value" : 7.58296,
+          "votes" : 1127
+        }
+      },
+      "releaseDate" : "2025-07-23T00:00:00Z",
+      "runtime" : 139,
+      "secondaryYearSourceId" : 0,
+      "sizeOnDisk" : 20140234405,
+      "sortTitle" : "anora",
+      "statistics" : {
+        "movieFileCount" : 1,
+        "movieFileQualities" : [
+          {
+            "id" : 18,
+            "modifier" : "none",
+            "name" : "WEBDL-2160p",
+            "resolution" : 2160,
+            "source" : "webdl"
+          }
+        ],
+        "releaseGroups" : [
+          "BYOR"
+        ],
+        "sizeOnDisk" : 20140234405
+      },
+      "status" : "released",
+      "studio" : "Cre Film",
+      "tags" : [
+
+      ],
+      "title" : "Anora",
+      "titleSlug" : "1064213",
+      "tmdbId" : 1064213,
+      "website" : "",
+      "year" : 2024,
+      "youTubeTrailerId" : ""
+    }
+  ],
+  "sortDirection" : "ascending",
+  "sortKey" : "movieMetadata.sortTitle",
+  "totalRecords" : 37
+}

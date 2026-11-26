@@ -1,0 +1,498 @@
+{
+  "adult" : false,
+  "backdropPath" : "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+  "budget" : 63000000,
+  "collection" : {
+    "backdropPath" : "/njFixYzIxX8jsn6KMSEtAzi4avi.jpg",
+    "id" : 328,
+    "name" : "Jurassic Park Collection",
+    "posterPath" : "/2EmqHqoAbAIIls50CT4wHSMtV2Q.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 237,
+        "character" : "Grant",
+        "creditId" : "661860c266e469014bbbd9e0",
+        "gender" : 2,
+        "id" : 4783,
+        "name" : "Sam Neill",
+        "order" : 0,
+        "profilePath" : "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+      },
+      {
+        "castId" : 238,
+        "character" : "Ellie",
+        "creditId" : "661860dcb9a0bd017c10a0c8",
+        "gender" : 1,
+        "id" : 4784,
+        "name" : "Laura Dern",
+        "order" : 1,
+        "profilePath" : "/gB9PnGEvxKg33OSlcqptQwTBwPE.jpg"
+      },
+      {
+        "castId" : 239,
+        "character" : "Malcolm",
+        "creditId" : "661860eabbcae0017c94992f",
+        "gender" : 2,
+        "id" : 4785,
+        "name" : "Jeff Goldblum",
+        "order" : 2,
+        "profilePath" : "/kcyEPgYtBP5Pm6LLeLGfXKjYovL.jpg"
+      },
+      {
+        "castId" : 240,
+        "character" : "Hammond",
+        "creditId" : "661860f90f0da5017cdea9bf",
+        "gender" : 2,
+        "id" : 4786,
+        "name" : "Richard Attenborough",
+        "order" : 3,
+        "profilePath" : "/mJGvNS69xUqiNRybKzPl2Zuxe9Z.jpg"
+      },
+      {
+        "castId" : 241,
+        "character" : "Muldoon",
+        "creditId" : "6618610a6f31af01639a3aa7",
+        "gender" : 2,
+        "id" : 4789,
+        "name" : "Bob Peck",
+        "order" : 4,
+        "profilePath" : "/66wkMHY76swadwfHLcTEKEKhUbv.jpg"
+      },
+      {
+        "castId" : 242,
+        "character" : "Gennaro",
+        "creditId" : "661861180f0da50130dea6da",
+        "gender" : 2,
+        "id" : 4790,
+        "name" : "Martin Ferrero",
+        "order" : 5,
+        "profilePath" : "/exNDaap66dmsfBQkCf7vHGj3TBK.jpg"
+      },
+      {
+        "castId" : 243,
+        "character" : "Wu",
+        "creditId" : "6618612de4c9eb016329ffe9",
+        "gender" : 2,
+        "id" : 14592,
+        "name" : "BD Wong",
+        "order" : 6,
+        "profilePath" : "/w7Hs9m6ocS2qlibvrLOvmyCKbAN.jpg"
+      },
+      {
+        "castId" : 246,
+        "character" : "Tim",
+        "creditId" : "661861580f0da5017cdea9eb",
+        "gender" : 2,
+        "id" : 4787,
+        "name" : "Joseph Mazzello",
+        "order" : 7,
+        "profilePath" : "/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg"
+      },
+      {
+        "castId" : 247,
+        "character" : "Lex",
+        "creditId" : "6618615e66e469017ebbdcd7",
+        "gender" : 1,
+        "id" : 4788,
+        "name" : "Ariana Richards",
+        "order" : 8,
+        "profilePath" : "/vExv1HJqOjM1ui0rRiOxD3XNapf.jpg"
+      },
+      {
+        "castId" : 244,
+        "character" : "Arnold",
+        "creditId" : "66186135af3da6014917f8f1",
+        "gender" : 2,
+        "id" : 2231,
+        "name" : "Samuel L. Jackson",
+        "order" : 9,
+        "profilePath" : "/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg"
+      },
+      {
+        "castId" : 245,
+        "character" : "Nedry",
+        "creditId" : "6618613f4da3d4017c9157a7",
+        "gender" : 2,
+        "id" : 4201,
+        "name" : "Wayne Knight",
+        "order" : 10,
+        "profilePath" : "/yS3k7HZ8gSWyXrvvsX7V7oEmdHY.jpg"
+      },
+      {
+        "castId" : 248,
+        "character" : "Harding",
+        "creditId" : "661861cfb9a0bd017c10a11b",
+        "gender" : 2,
+        "id" : 2211,
+        "name" : "Gerald R. Molen",
+        "order" : 11,
+        "profilePath" : "/m1C2E9MWClm3ITzxQzUxmE1qphL.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4238c3a36847f800d2c3",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 489,
+        "job" : "Producer",
+        "name" : "Kathleen Kennedy",
+        "profilePath" : "/ndgYlie0PHkyqEiEBGM8SqrPOkr.jpg"
+      },
+      {
+        "creditId" : "52fe4238c3a36847f800d2cf",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      },
+      {
+        "creditId" : "52fe4238c3a36847f800d2c9",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2211,
+        "job" : "Producer",
+        "name" : "Gerald R. Molen",
+        "profilePath" : "/m1C2E9MWClm3ITzxQzUxmE1qphL.jpg"
+      },
+      {
+        "creditId" : "52fe4238c3a36847f800d319",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 508,
+        "job" : "Screenplay",
+        "name" : "David Koepp",
+        "profilePath" : "/is3t4k8OMX0KNCD3EilDWOucYZG.jpg"
+      },
+      {
+        "creditId" : "52fe4238c3a36847f800d291",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Director",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe4238c3a36847f800d313",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 4782,
+        "job" : "Screenplay",
+        "name" : "Michael Crichton",
+        "profilePath" : "/c96x4JWCqxaUHwbzyzh3F5P4XcL.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0107290",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.universalpicturesathome.com/movies/jurassic-park",
+  "id" : 329,
+  "imdbId" : "tt0107290",
+  "keywords" : [
+    {
+      "id" : 911,
+      "name" : "exotic island"
+    },
+    {
+      "id" : 2041,
+      "name" : "island"
+    },
+    {
+      "id" : 1764,
+      "name" : "triceratops"
+    },
+    {
+      "id" : 1765,
+      "name" : "brontosaurus"
+    },
+    {
+      "id" : 1767,
+      "name" : "electric fence"
+    },
+    {
+      "id" : 1718,
+      "name" : "dna"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Jurassic Park",
+  "overview" : "A adventure film released in 1993. Synthetic fixture entry.",
+  "popularity" : 13.9735,
+  "posterPath" : "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 56,
+      "logoPath" : "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name" : "Amblin Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Snk8rf0MIzw",
+      "name" : "Welcome To Jurassic Park - Extended Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=Snk8rf0MIzw"
+    },
+    {
+      "key" : "JNJ2oYvzSCc",
+      "name" : "The Making of Jurassic Park - Full Documentary",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=JNJ2oYvzSCc"
+    },
+    {
+      "key" : "may2efCiRac",
+      "name" : "Escaping the Park",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=may2efCiRac"
+    }
+  ],
+  "releaseDate" : "1993-06-11",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Washington, D.C.",
+            "release_date" : "1993-06-09T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "1994-08-26T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Traverse City Film Festival",
+            "release_date" : "2014-07-30T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1993-06-11T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D",
+            "release_date" : "2013-04-05T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Jurassic World Dominion Double Feature",
+            "release_date" : "2022-06-10T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-05-06T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1994-10-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D Blu-ray (Blu-ray 3D + Blu-ray + DVD)",
+            "release_date" : "2013-04-23T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2018-01-09T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "NBC",
+            "release_date" : "1995-05-07T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1058454230,
+  "runtime" : 127,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Jurassic Park",
+  "video" : false,
+  "voteAverage" : 7.977,
+  "voteCount" : 18668,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 94,
+          "id" : 1794,
+          "logoPath" : "/adymMNlhhLlJl5xccRCrsh3OehD.png",
+          "name" : "Starz Amazon Channel"
+        },
+        {
+          "displayPriority" : 168,
+          "id" : 43,
+          "logoPath" : "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
+          "name" : "Starz"
+        },
+        {
+          "displayPriority" : 205,
+          "id" : 1855,
+          "logoPath" : "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
+          "name" : "Starz Apple TV channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/329-jurassic-park/watch?locale=US"
+    }
+  ]
+}

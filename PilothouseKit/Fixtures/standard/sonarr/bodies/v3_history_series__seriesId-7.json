@@ -1,0 +1,1482 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1652078571"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 546,
+    "eventType" : "episodeFileDeleted",
+    "id" : 653,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E05 1080p NF WEB-DL DDP5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1697841778"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 547,
+    "eventType" : "episodeFileDeleted",
+    "id" : 652,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E06 1080p NF WEB-DL DDP5.1 x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2285626922"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 548,
+    "eventType" : "episodeFileDeleted",
+    "id" : 651,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E07 1080p NF WEB-DL DDP5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1856568252"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 549,
+    "eventType" : "episodeFileDeleted",
+    "id" : 650,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E08 1080p NF WEB-DL DDP5.1 x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2043350403"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 550,
+    "eventType" : "episodeFileDeleted",
+    "id" : 649,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E09 1080p NF WEB-DL DDP5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1847393262"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 551,
+    "eventType" : "episodeFileDeleted",
+    "id" : 648,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E10 1080p NF WEB-DL DDP5.1 x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2415832216"
+    },
+    "date" : "2025-12-20T23:00:03Z",
+    "episodeId" : 542,
+    "eventType" : "episodeFileDeleted",
+    "id" : 597,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E01 1080p NF WEB-DL DDP5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2998005071"
+    },
+    "date" : "2025-12-20T23:00:03Z",
+    "episodeId" : 543,
+    "eventType" : "episodeFileDeleted",
+    "id" : 596,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E02 1080p NF WEB-DL DDP5.1 x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2228148138"
+    },
+    "date" : "2025-12-20T23:00:03Z",
+    "episodeId" : 544,
+    "eventType" : "episodeFileDeleted",
+    "id" : 595,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E03 1080p NF WEB-DL DDP5.1 x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2133760864"
+    },
+    "date" : "2025-12-20T23:00:03Z",
+    "episodeId" : 545,
+    "eventType" : "episodeFileDeleted",
+    "id" : 594,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl S01E04 1080p NF WEB-DL DDP5.1 x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E10.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "fileId" : "86",
+      "importedPath" : "/data/media/Chernobyl.S01E10.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1847393262"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 551,
+    "eventType" : "downloadFolderImported",
+    "id" : 516,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E10.1080p.NF.WEB-DL.DDP5.1.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E09.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "fileId" : "85",
+      "importedPath" : "/data/media/Chernobyl.S01E09.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2043350403"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 550,
+    "eventType" : "downloadFolderImported",
+    "id" : 515,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E09.1080p.NF.WEB-DL.DDP5.1.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E08.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "fileId" : "84",
+      "importedPath" : "/data/media/Chernobyl.S01E08.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1856568252"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 549,
+    "eventType" : "downloadFolderImported",
+    "id" : 514,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E08.1080p.NF.WEB-DL.DDP5.1.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E07.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "fileId" : "83",
+      "importedPath" : "/data/media/Chernobyl.S01E07.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2285626922"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 548,
+    "eventType" : "downloadFolderImported",
+    "id" : 513,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E07.1080p.NF.WEB-DL.DDP5.1.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E06.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "fileId" : "82",
+      "importedPath" : "/data/media/Chernobyl.S01E06.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1697841778"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 547,
+    "eventType" : "downloadFolderImported",
+    "id" : 512,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E06.1080p.NF.WEB-DL.DDP5.1.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E05.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "fileId" : "81",
+      "importedPath" : "/data/media/Chernobyl.S01E05.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1652078571"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 546,
+    "eventType" : "downloadFolderImported",
+    "id" : 511,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E05.1080p.NF.WEB-DL.DDP5.1.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E04.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "fileId" : "80",
+      "importedPath" : "/data/media/Chernobyl.S01E04.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2133760864"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 545,
+    "eventType" : "downloadFolderImported",
+    "id" : 510,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E04.1080p.NF.WEB-DL.DDP5.1.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E03.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "fileId" : "79",
+      "importedPath" : "/data/media/Chernobyl.S01E03.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2228148138"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 544,
+    "eventType" : "downloadFolderImported",
+    "id" : 509,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E03.1080p.NF.WEB-DL.DDP5.1.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E02.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "fileId" : "78",
+      "importedPath" : "/data/media/Chernobyl.S01E02.1080p.NF.WEB-DL.DDP5.1.x264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2998005071"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 543,
+    "eventType" : "downloadFolderImported",
+    "id" : 508,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E02.1080p.NF.WEB-DL.DDP5.1.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Chernobyl.S01E01.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "fileId" : "77",
+      "importedPath" : "/data/media/Chernobyl.S01E01.1080p.NF.WEB-DL.DDP5.1.x264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "2415832216"
+    },
+    "date" : "2025-11-30T14:14:00Z",
+    "downloadId" : "62D8D5659F98349EBF17B76979177F01F4717AC7",
+    "episodeId" : 542,
+    "eventType" : "downloadFolderImported",
+    "id" : 507,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01E01.1080p.NF.WEB-DL.DDP5.1.x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581208246943",
+      "ageMinutes" : "214515.48724949665",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/496",
+      "guid" : "fixture-guid-497",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/496",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 551,
+    "eventType" : "grabbed",
+    "id" : 506,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581206215277",
+      "ageMinutes" : "214515.48723730666",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/497",
+      "guid" : "fixture-guid-498",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/497",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 550,
+    "eventType" : "grabbed",
+    "id" : 505,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581203539166",
+      "ageMinutes" : "214515.48722125334",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/498",
+      "guid" : "fixture-guid-499",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/498",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 549,
+    "eventType" : "grabbed",
+    "id" : 504,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.258120139333",
+      "ageMinutes" : "214515.48720837332",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/500",
+      "guid" : "fixture-guid-500",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/499",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 548,
+    "eventType" : "grabbed",
+    "id" : 503,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581198733333",
+      "ageMinutes" : "214515.48719242166",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/500",
+      "guid" : "fixture-guid-501",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/500",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 547,
+    "eventType" : "grabbed",
+    "id" : 502,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581196439446",
+      "ageMinutes" : "214515.48717865333",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/501",
+      "guid" : "fixture-guid-502",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/502",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 546,
+    "eventType" : "grabbed",
+    "id" : 501,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.258119315083",
+      "ageMinutes" : "214515.48715893834",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/503",
+      "guid" : "fixture-guid-503",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/503",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 545,
+    "eventType" : "grabbed",
+    "id" : 500,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581191101112",
+      "ageMinutes" : "214515.48714663",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/504",
+      "guid" : "fixture-guid-504",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/504",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 544,
+    "eventType" : "grabbed",
+    "id" : 499,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.25811881275",
+      "ageMinutes" : "214515.48712880834",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/504",
+      "guid" : "fixture-guid-505",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/505",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 543,
+    "eventType" : "grabbed",
+    "id" : 498,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "148",
+      "ageHours" : "3575.2581180980833",
+      "ageMinutes" : "214515.487086155",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/506",
+      "guid" : "fixture-guid-506",
+      "imdbId" : "tt7366338",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/506",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-04T13:46:07Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "13522031025",
+      "torrentInfoHash" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-30T13:01:36Z",
+    "downloadId" : "5607F3114CEA1541CF5365751CAE3DC702743A74",
+    "episodeId" : 542,
+    "eventType" : "grabbed",
+    "id" : 497,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 7,
+    "sourceTitle" : "Chernobyl.S01.FRENCH.1080p.WEBRip.x264.EAC3.5.1-SAMPLE"
+  }
+]

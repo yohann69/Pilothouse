@@ -1,0 +1,721 @@
+{
+  "backdropPath" : "/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "11"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CL",
+        "rating" : "R"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+          "Negative examples",
+          "Sexuality"
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5e174dac0cb335001505b3d0",
+      "gender" : 2,
+      "id" : 1216859,
+      "name" : "Bill Lawrence",
+      "original_name" : "Bill Lawrence",
+      "profile_path" : "/75mV8qLqPA9oMy23lTxmcoEGWAe.jpg"
+    },
+    {
+      "credit_id" : "5e174da4c2f44b0017bf0e91",
+      "gender" : 2,
+      "id" : 58224,
+      "name" : "Jason Sudeikis",
+      "original_name" : "Jason Sudeikis",
+      "profile_path" : "/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+    },
+    {
+      "credit_id" : "5f0dc58d13a3200033783397",
+      "gender" : 2,
+      "id" : 1222180,
+      "name" : "Joe Kelly",
+      "original_name" : "Joe Kelly",
+      "profile_path" : null
+    },
+    {
+      "credit_id" : "5f0dc58013a320003378338f",
+      "gender" : 2,
+      "id" : 1113365,
+      "name" : "Brendan Hunt",
+      "original_name" : "Brendan Hunt",
+      "profile_path" : "/7Z8q2WUop3q5BdyaBD6YvweGWrZ.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Ted Lasso",
+        "creditId" : "5e174e70c2f44b0017bf0f91",
+        "gender" : 2,
+        "id" : 58224,
+        "name" : "Jason Sudeikis",
+        "order" : 0,
+        "profilePath" : "/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+      },
+      {
+        "character" : "Rebecca Welton",
+        "creditId" : "5f0dc1f21a32480037cec580",
+        "gender" : 1,
+        "id" : 1278487,
+        "name" : "Hannah Waddingham",
+        "order" : 1,
+        "profilePath" : "/eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg"
+      },
+      {
+        "character" : "Leslie Higgins",
+        "creditId" : "5f0dc21e81c7be0034fa0760",
+        "gender" : 2,
+        "id" : 3555,
+        "name" : "Jeremy Swift",
+        "order" : 2,
+        "profilePath" : "/muRh4WbyEE4S2763bv777ywpKP3.jpg"
+      },
+      {
+        "character" : "Roy Kent",
+        "creditId" : "5f0dc33181c7be0032fcfae6",
+        "gender" : 2,
+        "id" : 21422,
+        "name" : "Brett Goldstein",
+        "order" : 4,
+        "profilePath" : "/xYdFNE7EkncE8uiPJzT3RrkqcAQ.jpg"
+      },
+      {
+        "character" : "Coach Beard",
+        "creditId" : "5e174e7f1d01910013f222c9",
+        "gender" : 2,
+        "id" : 1113365,
+        "name" : "Brendan Hunt",
+        "order" : 5,
+        "profilePath" : "/7Z8q2WUop3q5BdyaBD6YvweGWrZ.jpg"
+      },
+      {
+        "character" : "Keeley Jones",
+        "creditId" : "5f0dc208109dec0039e4b5cd",
+        "gender" : 1,
+        "id" : 36594,
+        "name" : "Juno Temple",
+        "order" : 14,
+        "profilePath" : "/n20TNExAma6q9iVcWtPRxLl7pEc.jpg"
+      },
+      {
+        "character" : "Jamie Tartt",
+        "creditId" : "5f0dc234109dec0038e4acc3",
+        "gender" : 2,
+        "id" : 1502430,
+        "name" : "Phil Dunster",
+        "order" : 3,
+        "profilePath" : "/mKPBzvglLwMoL2LwShO8eHYGgjo.jpg"
+      },
+      {
+        "character" : "Nathan Shelley",
+        "creditId" : "5f0dc34aeec5b50033d3a4a8",
+        "gender" : 2,
+        "id" : 1509615,
+        "name" : "Nick Mohammed",
+        "order" : 6,
+        "profilePath" : "/2cFSHotCLLauzqq8iDKWK6meRAY.jpg"
+      },
+      {
+        "character" : "Sam Obisanya",
+        "creditId" : "5f361d84111da100346896ab",
+        "gender" : 2,
+        "id" : 2519330,
+        "name" : "Toheeb Jimoh",
+        "order" : 9,
+        "profilePath" : "/mGOYOEflarb0BEYPBG9AodLWP2Z.jpg"
+      },
+      {
+        "character" : "Isaac McAdoo",
+        "creditId" : "5f36221d6bdec30033c5f164",
+        "gender" : 2,
+        "id" : 1711173,
+        "name" : "Kola Bokinni",
+        "order" : 11,
+        "profilePath" : "/viNocsYg0dJo2OHs08S6lktorMi.jpg"
+      },
+      {
+        "character" : "Colin Hughes",
+        "creditId" : "5f3ff703c175b2003764d566",
+        "gender" : 2,
+        "id" : 2750233,
+        "name" : "Billy Harris",
+        "order" : 12,
+        "profilePath" : "/dCQJjTUDkorhmWeaurj8SY8FoS.jpg"
+      },
+      {
+        "character" : "Richard Montlaur",
+        "creditId" : "5f36226233ad8f0036a5c955",
+        "gender" : 2,
+        "id" : 2741635,
+        "name" : "Stephen Manas",
+        "order" : 644,
+        "profilePath" : "/uEfImsK3Obe3tpPOsUZCih5ZbO3.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "60fc38242afb25002ceaa20c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1189235,
+        "job" : "Producer",
+        "name" : "Andrew Warren",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "60fc39f40fb3980074fcff75",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1785135,
+        "job" : "Original Music Composer",
+        "name" : "Tom Howe",
+        "profilePath" : "/87DOUTcZoOZd5m2ewKx1cyROhtD.jpg"
+      },
+      {
+        "creditId" : "5f3621a78813e40036528beb",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1059011,
+        "job" : "Original Music Composer",
+        "name" : "Marcus Mumford",
+        "profilePath" : "/3widQCAShGo229D5IKOYlcvKliQ.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : null,
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt10986410",
+    "instagramId" : null,
+    "tvdbId" : 383203,
+    "tvrageId" : null,
+    "twitterId" : "TedLasso"
+  },
+  "firstAirDate" : "2020-08-14",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://tv.apple.com/show/umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
+  "id" : 97546,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 392,
+      "name" : "england"
+    },
+    {
+      "id" : 3230,
+      "name" : "male friendship"
+    },
+    {
+      "id" : 6054,
+      "name" : "friendship"
+    },
+    {
+      "id" : 11860,
+      "name" : "fish out of water"
+    },
+    {
+      "id" : 13042,
+      "name" : "football (soccer)"
+    },
+    {
+      "id" : 34061,
+      "name" : "american abroad"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2026-10-06",
+  "lastEpisodeToAir" : {
+    "airDate" : "2026-10-06",
+    "episodeNumber" : 10,
+    "id" : 7203315,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 4,
+    "showId" : 97546,
+    "stillPath" : "/5xHtC62mNKDRnNA7aMXeM1zwhzc.jpg",
+    "voteAverage" : 7.944,
+    "voteCount" : 27
+  },
+  "name" : "Ted Lasso",
+  "networks" : [
+    {
+      "id" : 2552,
+      "logoPath" : "/bngHRFi794mnMq34gfVcm9nDxN1.png",
+      "name" : "Apple TV",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 44,
+  "numberOfSeasons" : 4,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Ted Lasso",
+  "overview" : "A drama series that premiered in 2020 on Apple TV. Synthetic fixture entry.",
+  "popularity" : 110.902,
+  "posterPath" : "/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 23672,
+      "logoPath" : "/a0sVfKvMT1d55p2XJXPpRfm7rRh.png",
+      "name" : "Doozer",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1957,
+      "logoPath" : "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+      "name" : "Warner Bros. Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 26727,
+      "logoPath" : "/jeTxdjXhzgKZyLr3l9MllkTn3fy.png",
+      "name" : "Universal Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 152855,
+      "logoPath" : null,
+      "name" : "Ruby's Tuna",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "BwPcMIDFVKw",
+      "name" : "Ted Lasso: The Richmond Way - Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=BwPcMIDFVKw"
+    },
+    {
+      "key" : "PHoCM31_jbM",
+      "name" : "Opening Credits",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=PHoCM31_jbM"
+    },
+    {
+      "key" : "WZXgJQRoCaI",
+      "name" : "First Look",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=WZXgJQRoCaI"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2021-12-15",
+      "episodeCount" : 1,
+      "id" : 236137,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/n0hVO6rYbH3HtCLroKLQ19uzWRp.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2020-08-14",
+      "episodeCount" : 10,
+      "id" : 140381,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/oX7QdfiQEbyvIvpKgJHRCgbrLdK.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2021-07-23",
+      "episodeCount" : 12,
+      "id" : 191511,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/a3tL7vRFN63zE8IrpjLHtheAcBM.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2023-03-14",
+      "episodeCount" : 12,
+      "id" : 328941,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/7NS4VYNTm2J1XQk5OVUwImbV4vZ.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2026-08-04",
+      "episodeCount" : 10,
+      "id" : 466392,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+      "seasonNumber" : 4
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.369,
+  "voteCount" : 2890,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/97546-ted-lasso/watch?locale=US"
+    }
+  ]
+}

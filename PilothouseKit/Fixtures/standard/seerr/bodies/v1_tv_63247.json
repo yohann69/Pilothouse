@@ -1,0 +1,825 @@
+{
+  "backdropPath" : "/rX5hvSRB2k4YoIvRg6Zky52rWk0.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "10"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "NR"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U/A 16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "55a6280992514109ab000f13",
+      "gender" : 2,
+      "id" : 527,
+      "name" : "Jonathan Nolan",
+      "original_name" : "Jonathan Nolan",
+      "profile_path" : "/qgTOwfg2B4C0ZFGAP4EnRZ7domo.jpg"
+    },
+    {
+      "credit_id" : "55d2f13ac3a368463c000b66",
+      "gender" : 1,
+      "id" : 1497967,
+      "name" : "Lisa Joy",
+      "original_name" : "Lisa Joy",
+      "profile_path" : "/3MfahHunri6zikX0kfK4oKHn6SJ.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Dolores Abernathy",
+        "creditId" : "5f9131dbac617c00378a52a3",
+        "gender" : 1,
+        "id" : 38940,
+        "name" : "Evan Rachel Wood",
+        "order" : 0,
+        "profilePath" : "/oVp8ctWKjskREG5bPoMGL1NOGdt.jpg"
+      },
+      {
+        "character" : "Maeve Millay",
+        "creditId" : "55a61080c3a3682bb4000bda",
+        "gender" : 1,
+        "id" : 9030,
+        "name" : "Thandiwe Newton",
+        "order" : 2,
+        "profilePath" : "/hZQLvxj7nV7pBrRyWTvWVz1CDi8.jpg"
+      },
+      {
+        "character" : "Bernard Lowe",
+        "creditId" : "55a611aec3a3682bbf000d43",
+        "gender" : 2,
+        "id" : 2954,
+        "name" : "Jeffrey Wright",
+        "order" : 3,
+        "profilePath" : "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
+      },
+      {
+        "character" : "Charlotte Hale",
+        "creditId" : "5a1dded2c3a3680b8807036f",
+        "gender" : 1,
+        "id" : 62561,
+        "name" : "Tessa Thompson",
+        "order" : 4,
+        "profilePath" : "/19ze60jXlb2j7dXc2UpA3MujXA8.jpg"
+      },
+      {
+        "character" : "Man in Black",
+        "creditId" : "55a6104bc3a3682bb2000c35",
+        "gender" : 2,
+        "id" : 228,
+        "name" : "Ed Harris",
+        "order" : 11,
+        "profilePath" : "/kUbUA70WPiosPT4kBJMWtGk0ASd.jpg"
+      },
+      {
+        "character" : "Ashley Stubbs",
+        "creditId" : "583375799251411dc20001b1",
+        "gender" : 2,
+        "id" : 216986,
+        "name" : "Luke Hemsworth",
+        "order" : 21,
+        "profilePath" : "/djq5j4VVUxpnCvrTnqaax4n3pqD.jpg"
+      },
+      {
+        "character" : "Clementine Pennyfeather",
+        "creditId" : "55a6109e92514109ab000cf6",
+        "gender" : 1,
+        "id" : 85143,
+        "name" : "Angela Sarafyan",
+        "order" : 7,
+        "profilePath" : "/n23SKRSGUZL5sJz4MFkjnPxLgPl.jpg"
+      },
+      {
+        "character" : "Theodore 'Teddy' Flood",
+        "creditId" : "55a6107192514109a1000d01",
+        "gender" : 2,
+        "id" : 11006,
+        "name" : "James Marsden",
+        "order" : 6,
+        "profilePath" : "/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+      },
+      {
+        "character" : "Hector Escaton",
+        "creditId" : "55a610949251410996000c10",
+        "gender" : 2,
+        "id" : 17289,
+        "name" : "Rodrigo Santoro",
+        "order" : 243,
+        "profilePath" : "/d3MaF9SPHDn2PMYHuqdnO0Csik6.jpg"
+      },
+      {
+        "character" : "Lee Sizemore",
+        "creditId" : "55a6108a92514109a1000d05",
+        "gender" : 2,
+        "id" : 141463,
+        "name" : "Simon Quarterman",
+        "order" : 20,
+        "profilePath" : "/m9U1BfmPT9XJLizKaWb7mp9IZje.jpg"
+      },
+      {
+        "character" : "Lawrence / El Lazo",
+        "creditId" : "5ad6c6290e0a2674d8005206",
+        "gender" : 2,
+        "id" : 5365,
+        "name" : "Clifton Collins Jr.",
+        "order" : 24,
+        "profilePath" : "/xfD0scqaPvAxKCPHYLo8553Le5g.jpg"
+      },
+      {
+        "character" : "Dr. Robert Ford",
+        "creditId" : "55a61059c3a3682bba000d3a",
+        "gender" : 2,
+        "id" : 4173,
+        "name" : "Anthony Hopkins",
+        "order" : 8,
+        "profilePath" : "/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "62c2a683af6e942c97fad85b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2194373,
+        "job" : "Producer",
+        "name" : "Don Bensko",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "62c2a68f0bb07617a6fa15d2",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1747687,
+        "job" : "Producer",
+        "name" : "Jay Worth",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "62c2a69c9672ed23cefeeab9",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1237515,
+        "job" : "Producer",
+        "name" : "Noreen O'Toole",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "58e81d2bc3a36872ee05a1db",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 10851,
+        "job" : "Original Music Composer",
+        "name" : "Ramin Djawadi",
+        "profilePath" : "/wgUxW19nyPnrzj4ViVOpAfmhCdr.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "WestworldHBO",
+    "freebaseId" : null,
+    "freebaseMid" : "/m/011c6zcc",
+    "imdbId" : "tt0475784",
+    "instagramId" : "westworldhbo",
+    "tvdbId" : 296762,
+    "tvrageId" : 37537,
+    "twitterId" : "WestworldHBO"
+  },
+  "firstAirDate" : "2016-10-02",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 37,
+      "name" : "Western"
+    }
+  ],
+  "homepage" : "http://www.hbo.com/westworld",
+  "id" : 63247,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 9714,
+      "name" : "remake"
+    },
+    {
+      "id" : 10196,
+      "name" : "role playing"
+    },
+    {
+      "id" : 10440,
+      "name" : "second life"
+    },
+    {
+      "id" : 14544,
+      "name" : "robot"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2022-08-14",
+  "lastEpisodeToAir" : {
+    "airDate" : "2022-08-14",
+    "episodeNumber" : 8,
+    "id" : 3725697,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 4,
+    "showId" : 63247,
+    "stillPath" : "/fgFhnAsAmFZxRaJjjf1WYYdbzYZ.jpg",
+    "voteAverage" : 6.7,
+    "voteCount" : 58
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 3,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "westworld",
+    "externalServiceSlug4k" : null,
+    "id" : 14,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-20T23:00:16.619Z",
+    "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 53,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 3,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "westworld",
+          "externalServiceSlug4k" : null,
+          "id" : 14,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-20T23:00:16.619Z",
+          "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/westworld",
+          "status" : 7,
+          "status4k" : 1,
+          "tmdbId" : 63247,
+          "tvdbId" : 296762,
+          "updatedAt" : "2025-12-21T03:30:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 2,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-29T12:24:01.000Z",
+            "id" : 52,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-29T12:24:01.000Z",
+            "id" : 53,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-11-30T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 13,
+        "seasonNumber" : 1,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-20T23:00:16.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 16,
+        "seasonNumber" : 2,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-20T23:00:16.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/westworld",
+    "status" : 7,
+    "status4k" : 1,
+    "tmdbId" : 63247,
+    "tvdbId" : 296762,
+    "updatedAt" : "2025-12-21T03:30:00.000Z"
+  },
+  "name" : "Westworld",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 36,
+  "numberOfSeasons" : 4,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Westworld",
+  "overview" : "A sci-fi & fantasy series that premiered in 2016 on HBO. Synthetic fixture entry.",
+  "popularity" : 75.6729,
+  "posterPath" : "/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1957,
+      "logoPath" : "/pJJw98MtNFC9cHn3o15G7vaUnnX.png",
+      "name" : "Warner Bros. Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2596,
+      "logoPath" : "/755EAcJW7MqKFpCPgbWicsb2QV6.png",
+      "name" : "Jerry Weintraub Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11461,
+      "logoPath" : "/p9FoEt5shEKRWRKVIlvFaEmRnun.png",
+      "name" : "Bad Robot",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 103490,
+      "logoPath" : "/xnDEtomiDZ8aLOhokbeSqh8HI99.png",
+      "name" : "Kilter Films",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "jAygEy8dujg",
+      "name" : "Westworld Season 1- Episode Clip: Welcome To Westworld",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=jAygEy8dujg"
+    },
+    {
+      "key" : "oGE8MQujAfM",
+      "name" : "Westworld Season 1- Episode Clip: Rare Honor",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=oGE8MQujAfM"
+    },
+    {
+      "key" : "aaM10beYWJk",
+      "name" : "Westworld Season 1- Episode Clip: Something Different About You",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=aaM10beYWJk"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2017-11-07",
+      "episodeCount" : 61,
+      "id" : 113677,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/jYSVcXHAq6FOETKWxCRPvx2YJUr.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2016-10-02",
+      "episodeCount" : 10,
+      "id" : 68638,
+      "name" : "Season One: The Maze",
+      "overview" : "",
+      "posterPath" : "/iOtDxaKgrp8htbY4SoCZTfXa9lh.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2018-04-22",
+      "episodeCount" : 10,
+      "id" : 98895,
+      "name" : "Season Two: The Door",
+      "overview" : "",
+      "posterPath" : "/6hgSFgYGj42rSKBBax2rhFXgYuE.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2020-03-15",
+      "episodeCount" : 8,
+      "id" : 128116,
+      "name" : "Season Three: The New World",
+      "overview" : "",
+      "posterPath" : "/mUjK0jqx485OM7hmJiOQ6nHfBD0.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2022-06-26",
+      "episodeCount" : 8,
+      "id" : 293172,
+      "name" : "Season Four: The Choice",
+      "overview" : "",
+      "posterPath" : "/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
+      "seasonNumber" : 4
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Canceled",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.009,
+  "voteCount" : 6516,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/63247-westworld/watch?locale=US"
+    }
+  ]
+}

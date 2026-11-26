@@ -1,0 +1,191 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/The Grand Budapest Hotel (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-DEMO",
+      "fileId" : "8",
+      "importedPath" : "/data/media/The Grand Budapest Hotel (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "4345372706"
+    },
+    "date" : "2025-11-29T12:51:00Z",
+    "downloadId" : "3E3032D406A8EF4CC176A590C339B353ED28B0A4",
+    "eventType" : "downloadFolderImported",
+    "id" : 35,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 28,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The Grand Budapest Hotel (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "253",
+      "ageHours" : "6093.406300062833",
+      "ageMinutes" : "365604.378004125",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/47",
+      "guid" : "fixture-guid-48",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/47",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-20T15:22:52Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "4345372706",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "76CEBBBD17DE7E15307FC6FFFEEA96ADDB55E53F"
+    },
+    "date" : "2025-11-29T12:47:14Z",
+    "downloadId" : "76CEBBBD17DE7E15307FC6FFFEEA96ADDB55E53F",
+    "eventType" : "grabbed",
+    "id" : 34,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 28,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The Grand Budapest Hotel (2014) MULTi VFF 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "2898",
+      "ageHours" : "69568.41462370845",
+      "ageMinutes" : "4174104.8774230485",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/48",
+      "guid" : "fixture-guid-49",
+      "imdbId" : "",
+      "indexer" : "Tracker K (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/48",
+      "protocol" : "2",
+      "publishedDate" : "2017-12-22T20:09:20Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "size" : "45207237206",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "D558AD2A9C2D021FDD7A315A1DC031406BF762C3"
+    },
+    "date" : "2025-11-29T12:34:12Z",
+    "downloadId" : "D558AD2A9C2D021FDD7A315A1DC031406BF762C3",
+    "eventType" : "grabbed",
+    "id" : 26,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 28,
+    "quality" : {
+      "quality" : {
+        "id" : 31,
+        "modifier" : "remux",
+        "name" : "Remux-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "sourceTitle" : "The.Grand.Budapest.Hotel.2014.Multi.UHD.2160p.BluRay.Remux.HEVC.HDR.Atmos-SYNTH"
+  }
+]

@@ -1,0 +1,609 @@
+{
+  "backdropPath" : "/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U/A 16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "53513084c3a3681da00012ef",
+      "gender" : 2,
+      "id" : 202816,
+      "name" : "Noah Hawley",
+      "original_name" : "Noah Hawley",
+      "profile_path" : "/pxVP1lywEBA9y8x5Xe3kM7m4ai3.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Narrator (voice)",
+        "creditId" : "65797082a1d33200e1b8ddb1",
+        "gender" : 2,
+        "id" : 17881,
+        "name" : "Jason Schwartzman",
+        "order" : 371,
+        "profilePath" : "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+      },
+      {
+        "character" : "Molly Solverson",
+        "creditId" : "650c93933d745400ac9c90cd",
+        "gender" : 1,
+        "id" : 1331652,
+        "name" : "Allison Tolman",
+        "order" : 5,
+        "profilePath" : "/uMn33sVI4bhYdUhLJPxntOmisio.jpg"
+      },
+      {
+        "character" : "Gus Grimly",
+        "creditId" : "532322219251411f8c004962",
+        "gender" : 2,
+        "id" : 3492,
+        "name" : "Colin Hanks",
+        "order" : 6,
+        "profilePath" : "/iljyDSiJRcwJL8QXQZ2WTyU1wh5.jpg"
+      },
+      {
+        "character" : "Loy Cannon",
+        "creditId" : "5d35e6c3caab6d7911958156",
+        "gender" : 2,
+        "id" : 2632,
+        "name" : "Chris Rock",
+        "order" : 10,
+        "profilePath" : "/5lILFeBvX3sC0EfbHhrvMEc7bPD.jpg"
+      },
+      {
+        "character" : "Oraetta Mayflower",
+        "creditId" : "5f71ac4f3dd126003867927e",
+        "gender" : 1,
+        "id" : 1498158,
+        "name" : "Jessie Buckley",
+        "order" : 18,
+        "profilePath" : "/qbz9175DERSqsCQeYWGJWwqb38z.jpg"
+      },
+      {
+        "character" : "Patrick 'Rabbi' Milligan",
+        "creditId" : "5d35e6ddcaab6d7c7e957bb6",
+        "gender" : 2,
+        "id" : 17064,
+        "name" : "Ben Whishaw",
+        "order" : 25,
+        "profilePath" : "/e74Cz65ifeNb9zHfUTvF5rTix0d.jpg"
+      },
+      {
+        "character" : "Odis Weff",
+        "creditId" : "5d35e739befb090c06b7b1f6",
+        "gender" : 2,
+        "id" : 54738,
+        "name" : "Jack Huston",
+        "order" : 28,
+        "profilePath" : "/qWGoZaUbeuaOLbDvyP5txYr9Hct.jpg"
+      },
+      {
+        "character" : "Gaetano Fadda",
+        "creditId" : "5fa32fcc0443c9003fb95cb1",
+        "gender" : 2,
+        "id" : 1343865,
+        "name" : "Salvatore Esposito",
+        "order" : 31,
+        "profilePath" : "/lvTeMD1NqYmYbaH0jYek2oXaSvR.jpg"
+      },
+      {
+        "character" : "Ethelrida Pearl Smutny",
+        "creditId" : "5f71ad0ffea0d70033fcc2dd",
+        "gender" : 1,
+        "id" : 1503922,
+        "name" : "Emyri Crutchfield",
+        "order" : 33,
+        "profilePath" : "/wsdVu6Duu5MjvAc82u1rrNM2AAK.jpg"
+      },
+      {
+        "character" : "Dibrell Smutny",
+        "creditId" : "5f71ad507ecd28003889c106",
+        "gender" : 1,
+        "id" : 2090871,
+        "name" : "Anji White",
+        "order" : 36,
+        "profilePath" : "/6JcZUdPQ3sz35g4N6JDarfRnPOo.jpg"
+      },
+      {
+        "character" : "Leon Bittle",
+        "creditId" : "5f71ad58e4b5760038e88163",
+        "gender" : 2,
+        "id" : 1349102,
+        "name" : "Jeremie Harris",
+        "order" : 37,
+        "profilePath" : "/ch08czz0JbGFm346bDpoladXwsG.jpg"
+      },
+      {
+        "character" : "Lemuel Cannon",
+        "creditId" : "5f71ad7ce4b5760037eb6505",
+        "gender" : 2,
+        "id" : 2794859,
+        "name" : "Matthew Elam",
+        "order" : 38,
+        "profilePath" : "/vYV8zfLEFOiOXTXoHfF1oEmwbYG.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "656426df8f26bc00ff6fa9ba",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 963861,
+        "job" : "Producer",
+        "name" : "Dana Gonzales",
+        "profilePath" : "/iuOOySMCHUdmfnfqMNx2oDxdKtV.jpg"
+      },
+      {
+        "creditId" : "656426cad9554b010036bbe4",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1598764,
+        "job" : "Producer",
+        "name" : "Leslie Cowan",
+        "profilePath" : "/olws2ccoBhUJ0f3zdk92YDYpcz.jpg"
+      },
+      {
+        "creditId" : "5f71b2971f748b0039282348",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1231379,
+        "job" : "Producer",
+        "name" : "Regis Kimble",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "567fcf659251417def00cf1f",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1219207,
+        "job" : "Original Music Composer",
+        "name" : "Jeff Russo",
+        "profilePath" : "/xmH1qDuU8KC2evd7GXd0hCWWny1.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "FargoFX",
+    "freebaseId" : null,
+    "freebaseMid" : " /m/0y7x4fd ",
+    "imdbId" : "tt2802850",
+    "instagramId" : "fargo",
+    "tvdbId" : 269613,
+    "tvrageId" : 35276,
+    "twitterId" : "FargoFX"
+  },
+  "firstAirDate" : "2014-04-15",
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "http://www.fxnetworks.com/fargo",
+  "id" : 60622,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 703,
+      "name" : "detective"
+    },
+    {
+      "id" : 1360,
+      "name" : "minnesota"
+    },
+    {
+      "id" : 1442,
+      "name" : "winter"
+    },
+    {
+      "id" : 4204,
+      "name" : "deputy"
+    },
+    {
+      "id" : 9409,
+      "name" : "north dakota"
+    },
+    {
+      "id" : 9706,
+      "name" : "anthology"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2024-01-16",
+  "lastEpisodeToAir" : {
+    "airDate" : "2024-01-16",
+    "episodeNumber" : 10,
+    "id" : 4661620,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "XFO05010",
+    "seasonNumber" : 5,
+    "showId" : 60622,
+    "stillPath" : "/eH29pckIQbdrV9sOAihry4iJypJ.jpg",
+    "voteAverage" : 7.189,
+    "voteCount" : 45
+  },
+  "name" : "Fargo",
+  "networks" : [
+    {
+      "id" : 88,
+      "logoPath" : "/aexGjtcs42DgRtZh7zOxayiry4J.png",
+      "name" : "FX",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 51,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Fargo",
+  "overview" : "A crime series that premiered in 2014 on FX. Synthetic fixture entry.",
+  "popularity" : 79.4336,
+  "posterPath" : "/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 20814,
+      "logoPath" : null,
+      "name" : "26 Keys Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 20815,
+      "logoPath" : null,
+      "name" : "The Littlefield Company",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2092,
+      "logoPath" : "/9IAf3DxvsjOVSQVjX5F22jTU4Nh.png",
+      "name" : "Mike Zoss Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2230,
+      "logoPath" : "/igOjospzsKQIbpuFCGhoN5F9icS.png",
+      "name" : "MGM Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 15990,
+      "logoPath" : "/5cT4zwHA66uNAr2p3CcBDLddXu2.png",
+      "name" : "FX Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "FXIeYKlMA_0",
+      "name" : "Fargo | FX",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=FXIeYKlMA_0"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : null,
+      "episodeCount" : 7,
+      "id" : 132992,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/9GDlDVtkz6yHiRhBtld84s2YyOr.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2014-04-15",
+      "episodeCount" : 10,
+      "id" : 60040,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/matO9b040ibkviZV5mmDdKpQMEV.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2015-10-12",
+      "episodeCount" : 10,
+      "id" : 62204,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/ww5ec8tSMhhMDwRg2gWGIx4imrf.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2017-04-19",
+      "episodeCount" : 10,
+      "id" : 83007,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/dYHoNzcpQXzU2qBMZYbyOnrcuvi.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2020-09-27",
+      "episodeCount" : 11,
+      "id" : 128208,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/6ZqbbBQ764dL7O5nqx6KWIEIlXW.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2023-11-21",
+      "episodeCount" : 10,
+      "id" : 353058,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/6U9CPeD8obHzweikFhiLhpc7YBT.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.291,
+  "voteCount" : 3550,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/60622-fargo/watch?locale=US"
+    }
+  ]
+}

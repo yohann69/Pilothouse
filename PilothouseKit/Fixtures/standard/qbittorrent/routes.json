@@ -1,0 +1,1093 @@
+{
+  "kind" : "qbittorrent",
+  "routes" : [
+    {
+      "body" : "v2_app_defaultSavePath.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/defaultSavePath",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_preferences.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/app/preferences",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_version.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/version",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_webapiVersion.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/webapiVersion",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_log_main.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/log/main",
+      "query" : "last_known_id=-1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_maindata__rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/maindata",
+      "query" : "rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-09320ad8eecb3252e60c2722a9d1632d7ffb9c9a_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=09320ad8eecb3252e60c2722a9d1632d7ffb9c9a&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-09cb56e63a87a86993725c14d66877018f863902_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=09cb56e63a87a86993725c14d66877018f863902&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-4bbf5c5a856700c2409d48479e8eee297c323487_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=4bbf5c5a856700c2409d48479e8eee297c323487&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-4fd65be9d8f2539ee36e0b7d882915aaea990e40_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=4fd65be9d8f2539ee36e0b7d882915aaea990e40&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-503c8edad11371b2ab9a8405737d8dd636952f0c_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=503c8edad11371b2ab9a8405737d8dd636952f0c&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-65c07d21cd0ee248701ae70879797c04d9b9059b_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=65c07d21cd0ee248701ae70879797c04d9b9059b&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-6a22d3422bb6339208c8ba494934a01024d22c80_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=6a22d3422bb6339208c8ba494934a01024d22c80&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-6f93112635fb755f459d67971dd69a82548280b5_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=6f93112635fb755f459d67971dd69a82548280b5&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-755da524cfa53272804f10bcc3a6fc38de57e67b_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=755da524cfa53272804f10bcc3a6fc38de57e67b&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-756d9982bc3e72353b4ecf028e3193df5e209c28_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=756d9982bc3e72353b4ecf028e3193df5e209c28&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-80d5d6e4dbd64675de5a22224ffdeae95c4ca40d_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=80d5d6e4dbd64675de5a22224ffdeae95c4ca40d&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-9210e297dcd9fda8f30cedec4b52e4903dc7569d_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=9210e297dcd9fda8f30cedec4b52e4903dc7569d&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-97b77e5b483682c889ae88c99dae516c947f18c3_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=97b77e5b483682c889ae88c99dae516c947f18c3&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-aecd42abbfd360f81d9ae4bfd3ed362276bfeee8_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=aecd42abbfd360f81d9ae4bfd3ed362276bfeee8&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-c115c7ea0122d6a74f320cd768e167a781ca213b_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=c115c7ea0122d6a74f320cd768e167a781ca213b&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-ce90440c3d8133b5cf4f1cc92e9989d75c63f636_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=ce90440c3d8133b5cf4f1cc92e9989d75c63f636&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-cf7796abcc09fef42549ad9620d99326a026a4b5_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=cf7796abcc09fef42549ad9620d99326a026a4b5&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-d328426608840552b4054661e612b0a7437fda28_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=d328426608840552b4054661e612b0a7437fda28&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-d349f497671d4ce9071811719187d92a751890b2_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=d349f497671d4ce9071811719187d92a751890b2&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_torrentPeers__hash-ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480_rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/torrentPeers",
+      "query" : "hash=ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480&rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-09320ad8eecb3252e60c2722a9d1632d7ffb9c9a.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=09320ad8eecb3252e60c2722a9d1632d7ffb9c9a",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-09cb56e63a87a86993725c14d66877018f863902.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=09cb56e63a87a86993725c14d66877018f863902",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-4bbf5c5a856700c2409d48479e8eee297c323487.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=4bbf5c5a856700c2409d48479e8eee297c323487",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-4fd65be9d8f2539ee36e0b7d882915aaea990e40.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=4fd65be9d8f2539ee36e0b7d882915aaea990e40",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-503c8edad11371b2ab9a8405737d8dd636952f0c.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=503c8edad11371b2ab9a8405737d8dd636952f0c",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-65c07d21cd0ee248701ae70879797c04d9b9059b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=65c07d21cd0ee248701ae70879797c04d9b9059b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-6a22d3422bb6339208c8ba494934a01024d22c80.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=6a22d3422bb6339208c8ba494934a01024d22c80",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-6f93112635fb755f459d67971dd69a82548280b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=6f93112635fb755f459d67971dd69a82548280b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-755da524cfa53272804f10bcc3a6fc38de57e67b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=755da524cfa53272804f10bcc3a6fc38de57e67b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-756d9982bc3e72353b4ecf028e3193df5e209c28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=756d9982bc3e72353b4ecf028e3193df5e209c28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-80d5d6e4dbd64675de5a22224ffdeae95c4ca40d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=80d5d6e4dbd64675de5a22224ffdeae95c4ca40d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-9210e297dcd9fda8f30cedec4b52e4903dc7569d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=9210e297dcd9fda8f30cedec4b52e4903dc7569d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-97b77e5b483682c889ae88c99dae516c947f18c3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=97b77e5b483682c889ae88c99dae516c947f18c3",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-aecd42abbfd360f81d9ae4bfd3ed362276bfeee8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=aecd42abbfd360f81d9ae4bfd3ed362276bfeee8",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-c115c7ea0122d6a74f320cd768e167a781ca213b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=c115c7ea0122d6a74f320cd768e167a781ca213b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-ce90440c3d8133b5cf4f1cc92e9989d75c63f636.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=ce90440c3d8133b5cf4f1cc92e9989d75c63f636",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-cf7796abcc09fef42549ad9620d99326a026a4b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=cf7796abcc09fef42549ad9620d99326a026a4b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-d328426608840552b4054661e612b0a7437fda28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=d328426608840552b4054661e612b0a7437fda28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-d349f497671d4ce9071811719187d92a751890b2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=d349f497671d4ce9071811719187d92a751890b2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_files__hash-ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/files",
+      "query" : "hash=ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-09320ad8eecb3252e60c2722a9d1632d7ffb9c9a.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=09320ad8eecb3252e60c2722a9d1632d7ffb9c9a",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-09cb56e63a87a86993725c14d66877018f863902.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=09cb56e63a87a86993725c14d66877018f863902",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-4bbf5c5a856700c2409d48479e8eee297c323487.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=4bbf5c5a856700c2409d48479e8eee297c323487",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-4fd65be9d8f2539ee36e0b7d882915aaea990e40.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=4fd65be9d8f2539ee36e0b7d882915aaea990e40",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-503c8edad11371b2ab9a8405737d8dd636952f0c.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=503c8edad11371b2ab9a8405737d8dd636952f0c",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-65c07d21cd0ee248701ae70879797c04d9b9059b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=65c07d21cd0ee248701ae70879797c04d9b9059b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-6a22d3422bb6339208c8ba494934a01024d22c80.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=6a22d3422bb6339208c8ba494934a01024d22c80",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-6f93112635fb755f459d67971dd69a82548280b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=6f93112635fb755f459d67971dd69a82548280b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-755da524cfa53272804f10bcc3a6fc38de57e67b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=755da524cfa53272804f10bcc3a6fc38de57e67b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-756d9982bc3e72353b4ecf028e3193df5e209c28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=756d9982bc3e72353b4ecf028e3193df5e209c28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-80d5d6e4dbd64675de5a22224ffdeae95c4ca40d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=80d5d6e4dbd64675de5a22224ffdeae95c4ca40d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-9210e297dcd9fda8f30cedec4b52e4903dc7569d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=9210e297dcd9fda8f30cedec4b52e4903dc7569d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-97b77e5b483682c889ae88c99dae516c947f18c3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=97b77e5b483682c889ae88c99dae516c947f18c3",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-aecd42abbfd360f81d9ae4bfd3ed362276bfeee8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=aecd42abbfd360f81d9ae4bfd3ed362276bfeee8",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-c115c7ea0122d6a74f320cd768e167a781ca213b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=c115c7ea0122d6a74f320cd768e167a781ca213b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-ce90440c3d8133b5cf4f1cc92e9989d75c63f636.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=ce90440c3d8133b5cf4f1cc92e9989d75c63f636",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-cf7796abcc09fef42549ad9620d99326a026a4b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=cf7796abcc09fef42549ad9620d99326a026a4b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-d328426608840552b4054661e612b0a7437fda28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=d328426608840552b4054661e612b0a7437fda28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-d349f497671d4ce9071811719187d92a751890b2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=d349f497671d4ce9071811719187d92a751890b2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_properties__hash-ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/properties",
+      "query" : "hash=ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-09320ad8eecb3252e60c2722a9d1632d7ffb9c9a.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=09320ad8eecb3252e60c2722a9d1632d7ffb9c9a",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-09cb56e63a87a86993725c14d66877018f863902.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=09cb56e63a87a86993725c14d66877018f863902",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-4bbf5c5a856700c2409d48479e8eee297c323487.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=4bbf5c5a856700c2409d48479e8eee297c323487",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-4fd65be9d8f2539ee36e0b7d882915aaea990e40.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=4fd65be9d8f2539ee36e0b7d882915aaea990e40",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-503c8edad11371b2ab9a8405737d8dd636952f0c.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=503c8edad11371b2ab9a8405737d8dd636952f0c",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-65c07d21cd0ee248701ae70879797c04d9b9059b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=65c07d21cd0ee248701ae70879797c04d9b9059b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-6a22d3422bb6339208c8ba494934a01024d22c80.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=6a22d3422bb6339208c8ba494934a01024d22c80",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-6f93112635fb755f459d67971dd69a82548280b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=6f93112635fb755f459d67971dd69a82548280b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-755da524cfa53272804f10bcc3a6fc38de57e67b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=755da524cfa53272804f10bcc3a6fc38de57e67b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-756d9982bc3e72353b4ecf028e3193df5e209c28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=756d9982bc3e72353b4ecf028e3193df5e209c28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-80d5d6e4dbd64675de5a22224ffdeae95c4ca40d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=80d5d6e4dbd64675de5a22224ffdeae95c4ca40d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-9210e297dcd9fda8f30cedec4b52e4903dc7569d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=9210e297dcd9fda8f30cedec4b52e4903dc7569d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-97b77e5b483682c889ae88c99dae516c947f18c3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=97b77e5b483682c889ae88c99dae516c947f18c3",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-aecd42abbfd360f81d9ae4bfd3ed362276bfeee8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=aecd42abbfd360f81d9ae4bfd3ed362276bfeee8",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-c115c7ea0122d6a74f320cd768e167a781ca213b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=c115c7ea0122d6a74f320cd768e167a781ca213b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-ce90440c3d8133b5cf4f1cc92e9989d75c63f636.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=ce90440c3d8133b5cf4f1cc92e9989d75c63f636",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-cf7796abcc09fef42549ad9620d99326a026a4b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=cf7796abcc09fef42549ad9620d99326a026a4b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-d328426608840552b4054661e612b0a7437fda28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=d328426608840552b4054661e612b0a7437fda28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-d349f497671d4ce9071811719187d92a751890b2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=d349f497671d4ce9071811719187d92a751890b2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_trackers__hash-ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/trackers",
+      "query" : "hash=ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-09320ad8eecb3252e60c2722a9d1632d7ffb9c9a.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=09320ad8eecb3252e60c2722a9d1632d7ffb9c9a",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-09cb56e63a87a86993725c14d66877018f863902.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=09cb56e63a87a86993725c14d66877018f863902",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=0dfa01cb69ca2c8db6bb5a44d19401dab6ff5be1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=36d5a95a16a1abf269c69bf62c51f02dc9c5a3d5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-4bbf5c5a856700c2409d48479e8eee297c323487.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=4bbf5c5a856700c2409d48479e8eee297c323487",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-4fd65be9d8f2539ee36e0b7d882915aaea990e40.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=4fd65be9d8f2539ee36e0b7d882915aaea990e40",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-503c8edad11371b2ab9a8405737d8dd636952f0c.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=503c8edad11371b2ab9a8405737d8dd636952f0c",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-65c07d21cd0ee248701ae70879797c04d9b9059b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=65c07d21cd0ee248701ae70879797c04d9b9059b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-6a22d3422bb6339208c8ba494934a01024d22c80.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=6a22d3422bb6339208c8ba494934a01024d22c80",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-6f93112635fb755f459d67971dd69a82548280b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=6f93112635fb755f459d67971dd69a82548280b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-755da524cfa53272804f10bcc3a6fc38de57e67b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=755da524cfa53272804f10bcc3a6fc38de57e67b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-756d9982bc3e72353b4ecf028e3193df5e209c28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=756d9982bc3e72353b4ecf028e3193df5e209c28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-80d5d6e4dbd64675de5a22224ffdeae95c4ca40d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=80d5d6e4dbd64675de5a22224ffdeae95c4ca40d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-9210e297dcd9fda8f30cedec4b52e4903dc7569d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=9210e297dcd9fda8f30cedec4b52e4903dc7569d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-97b77e5b483682c889ae88c99dae516c947f18c3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=97b77e5b483682c889ae88c99dae516c947f18c3",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=9d5d9c6c2f641c18c41316f5ecebbf6ae82a45f2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-aecd42abbfd360f81d9ae4bfd3ed362276bfeee8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=aecd42abbfd360f81d9ae4bfd3ed362276bfeee8",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=b92b6e3fb94e24cb3efa8c3887fe9d02c64a6192",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-c115c7ea0122d6a74f320cd768e167a781ca213b.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=c115c7ea0122d6a74f320cd768e167a781ca213b",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=ccc37b4602d9d6ca8132e6a097f5cbcf513bac2d",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-ce90440c3d8133b5cf4f1cc92e9989d75c63f636.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=ce90440c3d8133b5cf4f1cc92e9989d75c63f636",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-cf7796abcc09fef42549ad9620d99326a026a4b5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=cf7796abcc09fef42549ad9620d99326a026a4b5",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-d328426608840552b4054661e612b0a7437fda28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=d328426608840552b4054661e612b0a7437fda28",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-d349f497671d4ce9071811719187d92a751890b2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=d349f497671d4ce9071811719187d92a751890b2",
+      "status" : 200
+    },
+    {
+      "body" : "v2_torrents_webseeds__hash-ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/torrents/webseeds",
+      "query" : "hash=ec8aa27fd4328ecd6e93af7c3ba21a17d9ba9480",
+      "status" : 200
+    },
+    {
+      "body" : "v2_transfer_speedLimitsMode.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/transfer/speedLimitsMode",
+      "query" : "",
+      "status" : 200
+    }
+  ]
+}
