@@ -1,0 +1,7 @@
+[
+  {"MessageType":"LibraryChanged","Data":{"CollectionFolders":["f137a2dd21bbc1b99aa5c0f6bf02a805"],"FoldersAddedTo":[],"FoldersRemovedFrom":[],"ItemsAdded":["a1"],"ItemsRemoved":["r1"],"ItemsUpdated":["u1","u2"],"IsEmpty":false},"MessageId":"0b4b2b3e9b3f4f0d9b9f7d7c1e5a9a11"},
+  {"MessageType":"UserDataChanged","Data":{"UserId":"u","UserDataList":[{"PlaybackPositionTicks":1234500000,"PlayCount":0,"IsFavorite":false,"Played":false,"Key":"k","ItemId":"item42"}]},"MessageId":"m2"},
+  {"MessageType":"LibraryChanged","Data":"{\"ItemsAdded\":[\"e1\"],\"ItemsUpdated\":[],\"ItemsRemoved\":[],\"FoldersAddedTo\":[],\"FoldersRemovedFrom\":[],\"CollectionFolders\":[]}"},
+  {"MessageType":"Sessions","Data":[]},
+  {"MessageType":"ForceKeepAlive","Data":60}
+]
