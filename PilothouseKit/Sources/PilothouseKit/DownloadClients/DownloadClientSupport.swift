@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// Builds the download-client provider for a connection, or nil when the kind isn't a
 /// download client with a provider in this build.
