@@ -1,0 +1,87 @@
+{
+ "MediaContainer": {
+  "size": 3,
+  "allowSync": false,
+  "title1": "Plex Library",
+  "Directory": [
+   {
+    "allowSync": false,
+    "filters": true,
+    "refreshing": false,
+    "key": "1",
+    "type": "movie",
+    "title": "Movies",
+    "agent": "tv.plex.agents.movie",
+    "scanner": "Plex Movie",
+    "language": "en-US",
+    "metadataAgentProviderGroupId": 1,
+    "uuid": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+    "updatedAt": 1795716290,
+    "createdAt": 1795716290,
+    "scannedAt": 1795716293,
+    "content": true,
+    "directory": true,
+    "contentChangedAt": 22,
+    "hidden": 0,
+    "Location": [
+     {
+      "id": 1,
+      "path": "/data/Movies"
+     }
+    ]
+   },
+   {
+    "allowSync": false,
+    "filters": true,
+    "refreshing": false,
+    "key": "2",
+    "type": "show",
+    "title": "TV Shows",
+    "agent": "tv.plex.agents.series",
+    "scanner": "Plex TV Series",
+    "language": "en-US",
+    "metadataAgentProviderGroupId": 2,
+    "uuid": "cb98faf8-6edf-4ca1-b0d9-4da1d2c9e2d2",
+    "updatedAt": 1795716296,
+    "createdAt": 1795716296,
+    "scannedAt": 1795716297,
+    "content": true,
+    "directory": true,
+    "contentChangedAt": 48,
+    "hidden": 0,
+    "Location": [
+     {
+      "id": 2,
+      "path": "/data/TV Shows"
+     }
+    ]
+   },
+   {
+    "allowSync": false,
+    "filters": true,
+    "refreshing": false,
+    "key": "3",
+    "type": "artist",
+    "title": "Music",
+    "agent": "tv.plex.agents.music",
+    "scanner": "Plex Music",
+    "language": "en-US",
+    "metadataAgentProviderGroupId": 3,
+    "uuid": "2098069b-0087-4831-8c1a-b22020572f40",
+    "updatedAt": 1795716296,
+    "createdAt": 1795716296,
+    "scannedAt": 1795716297,
+    "content": true,
+    "directory": true,
+    "contentChangedAt": 84,
+    "hidden": 0,
+    "Location": [
+     {
+      "id": 3,
+      "path": "/data/Music"
+     }
+    ]
+   }
+  ]
+ }
+}

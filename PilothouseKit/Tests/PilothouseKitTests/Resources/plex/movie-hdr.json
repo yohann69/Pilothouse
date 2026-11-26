@@ -1,0 +1,177 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "allowSync": true,
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 1,
+  "librarySectionTitle": "Movies",
+  "librarySectionUUID": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "Metadata": [
+   {
+    "ratingKey": "2",
+    "key": "/library/metadata/2",
+    "guid": "local://2",
+    "type": "movie",
+    "title": "HDR Sample",
+    "librarySectionTitle": "Movies",
+    "librarySectionID": 1,
+    "librarySectionKey": "/library/sections/1",
+    "summary": "",
+    "year": 2002,
+    "thumb": "/library/metadata/2/thumb/1795716292",
+    "art": "/library/metadata/2/art/1795716292",
+    "duration": 20020,
+    "addedAt": 1795716218,
+    "updatedAt": 1795716292,
+    "chapterSource": "media",
+    "Media": [
+     {
+      "id": 2,
+      "duration": 20020,
+      "bitrate": 2444,
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.78,
+      "audioChannels": 6,
+      "audioCodec": "eac3",
+      "videoCodec": "hevc",
+      "videoResolution": "1080",
+      "container": "mkv",
+      "videoFrameRate": "24p",
+      "videoProfile": "main 10",
+      "Part": [
+       {
+        "id": 2,
+        "key": "/library/parts/2/1795716218/file.mkv",
+        "duration": 20020,
+        "file": "/data/Movies/HDR Remux Sample (2002)/HDR Remux Sample (2002).mkv",
+        "size": 6116320,
+        "container": "mkv",
+        "videoProfile": "main 10",
+        "Stream": [
+         {
+          "id": 3,
+          "streamType": 1,
+          "codec": "hevc",
+          "index": 0,
+          "bitrate": 1868,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "bitDepth": 10,
+          "chromaLocation": "left",
+          "chromaSubsampling": "4:2:0",
+          "codedHeight": 1088,
+          "codedWidth": 1920,
+          "colorPrimaries": "bt2020",
+          "colorRange": "tv",
+          "colorSpace": "bt2020nc",
+          "colorTrc": "smpte2084",
+          "frameRate": 23.976,
+          "height": 1080,
+          "level": 120,
+          "profile": "main 10",
+          "refFrames": 1,
+          "scanType": "progressive",
+          "width": 1920,
+          "displayTitle": "1080p HDR10",
+          "extendedDisplayTitle": "1080p HDR10 (HEVC Main 10)"
+         },
+         {
+          "id": 4,
+          "streamType": 2,
+          "default": true,
+          "codec": "eac3",
+          "index": 1,
+          "channels": 6,
+          "bitrate": 384,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "audioChannelLayout": "5.1(side)",
+          "samplingRate": 48000,
+          "title": "English 5.1",
+          "displayTitle": "English (EAC3 5.1)",
+          "extendedDisplayTitle": "English 5.1 (EAC3)"
+         },
+         {
+          "id": 5,
+          "streamType": 2,
+          "selected": true,
+          "codec": "ac3",
+          "index": 2,
+          "channels": 1,
+          "bitrate": 192,
+          "language": "Français",
+          "languageTag": "fr",
+          "languageCode": "fra",
+          "audioChannelLayout": "mono",
+          "samplingRate": 48000,
+          "title": "Français",
+          "displayTitle": "Français (AC3 Mono)",
+          "extendedDisplayTitle": "Français (AC3 Mono)"
+         },
+         {
+          "id": 6,
+          "streamType": 3,
+          "selected": true,
+          "codec": "srt",
+          "index": 3,
+          "language": "Français",
+          "languageTag": "fr",
+          "languageCode": "fra",
+          "displayTitle": "Français",
+          "extendedDisplayTitle": "Français (SRT)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "HDR Sample",
+      "type": "coverPoster",
+      "url": "/library/metadata/2/thumb/1795716292"
+     },
+     {
+      "alt": "HDR Sample",
+      "type": "background",
+      "url": "/library/metadata/2/art/1795716292"
+     }
+    ],
+    "Chapter": [
+     {
+      "id": 4,
+      "filter": "thumb=4",
+      "tag": "Opening",
+      "index": 1,
+      "startTimeOffset": 0,
+      "endTimeOffset": 6666
+     },
+     {
+      "id": 5,
+      "filter": "thumb=5",
+      "tag": "Middle",
+      "index": 2,
+      "startTimeOffset": 6666,
+      "endTimeOffset": 13333
+     },
+     {
+      "id": 6,
+      "filter": "thumb=6",
+      "tag": "Ending",
+      "index": 3,
+      "startTimeOffset": 13333,
+      "endTimeOffset": 20000
+     }
+    ],
+    "Extras": {
+     "size": 0
+    }
+   }
+  ]
+ }
+}
