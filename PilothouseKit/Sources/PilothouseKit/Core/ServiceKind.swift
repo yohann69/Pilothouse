@@ -36,8 +36,10 @@ public enum AuthStyle: Sendable, Hashable {
     case apiKeyHeader(String)
     /// API key as a query parameter (SABnzbd `apikey`, Tautulli `apikey`).
     case apiKeyQuery(String)
-    /// Username/password exchanged for a cookie session (qBittorrent, Deluge).
+    /// Username/password exchanged for a cookie session (qBittorrent).
     case formLogin
+    /// Password only, exchanged for a cookie session (Deluge web UI).
+    case passwordLogin
     /// HTTP Basic auth (Transmission, NZBGet, rTorrent behind ruTorrent).
     case basic
     /// Token from an interactive sign-in (Plex PIN, Jellyfin/Emby login or Quick Connect).
@@ -204,7 +206,8 @@ public enum ServiceKind: String, Codable, Sendable, CaseIterable, Identifiable, 
         case .jackett, .sabnzbd, .tautulli: .apiKeyQuery("apikey")
         case .jellystat: .apiKeyHeader("x-api-token")
         case .portainer: .apiKeyHeader("X-API-Key")
-        case .qbittorrent, .deluge: .formLogin
+        case .qbittorrent: .formLogin
+        case .deluge: .passwordLogin
         case .transmission, .nzbget, .rtorrent: .basic
         }
     }
@@ -213,6 +216,10 @@ public enum ServiceKind: String, Codable, Sendable, CaseIterable, Identifiable, 
         switch authStyle { case .apiKeyHeader, .apiKeyQuery: true; default: false }
     }
     public var usesLogin: Bool {
+        switch authStyle { case .formLogin, .basic, .passwordLogin: true; default: false }
+    }
+    /// Whether the login has a username field (Deluge's web UI only asks for a password).
+    public var usesUsername: Bool {
         switch authStyle { case .formLogin, .basic: true; default: false }
     }
     public var usesSignIn: Bool { authStyle == .signIn }
@@ -224,6 +231,7 @@ public enum ServiceKind: String, Codable, Sendable, CaseIterable, Identifiable, 
         case .signIn: !c.token.isEmpty
         // Many setups bypass auth on the LAN; let the connection test decide.
         case .formLogin, .basic, .none: true
+        case .passwordLogin: !c.password.isEmpty
         }
     }
 

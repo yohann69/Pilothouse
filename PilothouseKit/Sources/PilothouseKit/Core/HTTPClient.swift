@@ -34,6 +34,8 @@ public enum RequestBody: Sendable {
     case json(Data)
     case form([(String, String)])
     case multipart(boundary: String, data: Data)
+    /// Any other payload (XML-RPC…) with its content type.
+    case raw(Data, contentType: String)
 
     public static func encode<T: Encodable>(_ value: T) throws -> RequestBody {
         .json(try JSONCoding.encoder.encode(value))
@@ -143,6 +145,9 @@ public final class HTTPClient: Sendable {
         case .multipart(let boundary, let d):
             req.httpBody = d
             req.setValue("multipart/form-data; boundary=\(boundary)", forHTTPHeaderField: "Content-Type")
+        case .raw(let d, let contentType):
+            req.httpBody = d
+            req.setValue(contentType, forHTTPHeaderField: "Content-Type")
         }
         return req
     }

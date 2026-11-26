@@ -23,7 +23,7 @@
 
 set -euo pipefail
 
-ALL_SERVICES="radarr sonarr prowlarr qbittorrent lidarr bazarr transmission deluge sabnzbd nzbget"
+ALL_SERVICES="radarr sonarr prowlarr qbittorrent lidarr bazarr transmission deluge rtorrent sabnzbd nzbget"
 SERVICES="${PILOTHOUSE_CI_SERVICES:-$ALL_SERVICES}"
 TAG="${PILOTHOUSE_CI_IMAGE_TAG:-latest}"
 TIMEOUT="${PILOTHOUSE_CI_TIMEOUT:-240}"
@@ -51,6 +51,8 @@ container_port() {
     qbittorrent) host_port qbittorrent ;;
     bazarr) echo 6767 ;; transmission) echo 9091 ;;
     deluge) echo 8112 ;; sabnzbd) echo 8080 ;; nzbget) echo 6789 ;;
+    # crazymax/rtorrent-rutorrent serves rTorrent's XML-RPC (SCGI over HTTP) at /RPC2 on 8000.
+    rtorrent) echo 8000 ;;
     *) die "unknown service '$1'" ;;
   esac
 }
@@ -62,13 +64,21 @@ host_port() {
   case "$1" in
     radarr) default=17878 ;; sonarr) default=18989 ;; prowlarr) default=19696 ;; lidarr) default=18686 ;;
     bazarr) default=16767 ;; qbittorrent) default=18080 ;; transmission) default=19091 ;;
-    deluge) default=18112 ;; sabnzbd) default=18085 ;; nzbget) default=16789 ;;
+    deluge) default=18112 ;; sabnzbd) default=18085 ;; nzbget) default=16789 ;; rtorrent) default=18000 ;;
     *) die "unknown service '$1'" ;;
   esac
   echo "${!var:-$default}"
 }
 
 container() { echo "$PREFIX-$1"; }
+
+# Docker image of a service: linuxserver.io, except rTorrent (no linuxserver image exposes XML-RPC).
+image_of() {
+  case "$1" in
+    rtorrent) echo "crazymax/rtorrent-rutorrent:${PILOTHOUSE_CI_RTORRENT_TAG:-latest}" ;;
+    *) echo "lscr.io/linuxserver/$1:$TAG" ;;
+  esac
+}
 base_url() { echo "http://$HOST:$(host_port "$1")"; }
 
 # ---------------------------------------------------------------------------
@@ -139,7 +149,7 @@ file_has() { docker exec "$1" sh -c "grep -qE '$3' '$2'" 2>/dev/null; }
 start_one() {
   local svc="$1" name image
   name="$(container "$svc")"
-  image="lscr.io/linuxserver/$svc:$TAG"
+  image="$(image_of "$svc")"
   if docker ps -a --format '{{.Names}}' | grep -qx "$name"; then
     log "$name already exists; starting it if stopped"
     docker start "$name" >/dev/null
@@ -313,6 +323,20 @@ bootstrap_nzbget() {
   export_var PILOTHOUSE_CI_NZBGET_PASSWORD "$pass" secret
 }
 
+# rTorrent XML-RPC without authentication (the container is bound to 127.0.0.1 only).
+rtorrent_ready() {
+  curl -s --max-time 5 -H 'Content-Type: text/xml' \
+    -d '<?xml version="1.0"?><methodCall><methodName>system.client_version</methodName><params/></methodCall>' \
+    "$1/RPC2" | grep -q '<string>'
+}
+
+bootstrap_rtorrent() {
+  local url
+  url="$(base_url rtorrent)"
+  wait_until "rtorrent XML-RPC" rtorrent_ready "$url"
+  export_var PILOTHOUSE_CI_RTORRENT_URL "$url"
+}
+
 bootstrap_one() {
   case "$1" in
     radarr|sonarr|prowlarr|lidarr) bootstrap_servarr "$1" ;;
@@ -320,6 +344,7 @@ bootstrap_one() {
     bazarr) bootstrap_bazarr ;;
     transmission) bootstrap_transmission ;;
     deluge) bootstrap_deluge ;;
+    rtorrent) bootstrap_rtorrent ;;
     sabnzbd) bootstrap_sabnzbd ;;
     nzbget) bootstrap_nzbget ;;
     *) die "unknown service '$1'" ;;
@@ -368,8 +393,12 @@ cmd_logs() {
 }
 
 cmd_stop() {
-  local ids
-  ids="$(docker ps -aq --filter label=io.github.pilothouse.ci=1)"
+  local svc ids=""
+  # Only the selected services' containers (other pilothouse-ci-* containers are left alone).
+  for svc in $SERVICES; do
+    ids+=" $(docker ps -aq --filter label=io.github.pilothouse.ci=1 --filter "name=^$(container "$svc")\$")"
+  done
+  ids="$(echo $ids)"
   if [[ -n "$ids" ]]; then
     # shellcheck disable=SC2086 # word splitting of container ids is intended
     docker rm -f -v $ids >/dev/null
