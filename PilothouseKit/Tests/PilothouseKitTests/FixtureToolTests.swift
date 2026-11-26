@@ -298,3 +298,12 @@ struct FixturePrivacyTests {
         #expect(hit == Set(planted.keys))
     }
 }
+
+@Suite("Prowlarr decoding")
+struct ProwlarrDecodingTests {
+    @Test func indexerStatusWithoutId() throws {
+        let data = Data(#"[{"indexerId": 4, "disabledTill": "2026-11-27T10:00:00Z", "mostRecentFailure": "2026-11-27T09:00:00Z"}]"#.utf8)
+        let s = try JSONCoding.decoder.decode([ProwlarrIndexerStatus].self, from: data)
+        #expect(s.first?.id == 4 && s.first?.indexerId == 4 && s.first?.disabledTill != nil)
+    }
+}
