@@ -1,0 +1,531 @@
+{
+  "adult" : false,
+  "backdropPath" : "/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+  "budget" : 175000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Carl Fredricksen (voice)",
+        "creditId" : "52fe45d19251416c75063875",
+        "gender" : 2,
+        "id" : 68812,
+        "name" : "Ed Asner",
+        "order" : 0,
+        "profilePath" : "/AeVizz1AfAB2TbsfyzgBvqeSR3G.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Charles Muntz (voice)",
+        "creditId" : "52fe45d19251416c75063879",
+        "gender" : 2,
+        "id" : 290,
+        "name" : "Christopher Plummer",
+        "order" : 1,
+        "profilePath" : "/u0YBwss0ebEUp8sjRtQKnK2wZdR.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Russell (voice)",
+        "creditId" : "52fe45d19251416c7506387d",
+        "gender" : 2,
+        "id" : 80676,
+        "name" : "Jordan Nagai",
+        "order" : 2,
+        "profilePath" : "/j1kVS2sI3wWIHCCzzYD1buXAP9e.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Dug / Alpha (voice)",
+        "creditId" : "52fe45d19251416c75063881",
+        "gender" : 2,
+        "id" : 10,
+        "name" : "Bob Peterson",
+        "order" : 3,
+        "profilePath" : "/dJe3nTCIToebjj1WHFHP7LmZKyk.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Beta (voice)",
+        "creditId" : "52fe45d19251416c75063885",
+        "gender" : 2,
+        "id" : 18792,
+        "name" : "Delroy Lindo",
+        "order" : 4,
+        "profilePath" : "/fmnE0pLaQPrWFlRHsHWehq2L8fq.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Gamma (voice)",
+        "creditId" : "52fe45d19251416c750638ad",
+        "gender" : 2,
+        "id" : 7960,
+        "name" : "Jerome Ranft",
+        "order" : 5,
+        "profilePath" : null
+      },
+      {
+        "castId" : 10,
+        "character" : "Construction Foreman Tom (voice)",
+        "creditId" : "52fe45d19251416c75063889",
+        "gender" : 2,
+        "id" : 7907,
+        "name" : "John Ratzenberger",
+        "order" : 6,
+        "profilePath" : "/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Newsreel Announcer (voice)",
+        "creditId" : "52fe45d19251416c7506388d",
+        "gender" : 2,
+        "id" : 84490,
+        "name" : "David Kaye",
+        "order" : 7,
+        "profilePath" : "/izxtFSio5twcVA1oJWPvobxpcZj.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Young Ellie (voice)",
+        "creditId" : "52fe45d19251416c75063891",
+        "gender" : 1,
+        "id" : 84491,
+        "name" : "Elie Docter",
+        "order" : 8,
+        "profilePath" : null
+      },
+      {
+        "castId" : 13,
+        "character" : "Young Carl (voice)",
+        "creditId" : "52fe45d19251416c75063895",
+        "gender" : 2,
+        "id" : 84492,
+        "name" : "Jeremy Leary",
+        "order" : 9,
+        "profilePath" : "/yYBprLIwXLt1stCGmrPTYLaiZyW.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Police Officer Edith (voice)",
+        "creditId" : "52fe45d19251416c75063899",
+        "gender" : 1,
+        "id" : 84493,
+        "name" : "Mickie McGowan",
+        "order" : 10,
+        "profilePath" : "/4K1HF10EvDjdaIoDAnWqFZjnmvk.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Construction Worker Steve (voice)",
+        "creditId" : "52fe45d19251416c7506389d",
+        "gender" : 2,
+        "id" : 52699,
+        "name" : "Danny Mann",
+        "order" : 11,
+        "profilePath" : "/980QYqXIZCMn5Knx0vjROkw9vKo.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe45d19251416c75063871",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 10,
+        "job" : "Screenplay",
+        "name" : "Bob Peterson",
+        "profilePath" : "/dJe3nTCIToebjj1WHFHP7LmZKyk.jpg"
+      },
+      {
+        "creditId" : "5683b65d92514132db0152f4",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 7940,
+        "job" : "Producer",
+        "name" : "Jonas Rivera",
+        "profilePath" : "/uzoCan3ZeK2jXt3NaZ6uilvcQTU.jpg"
+      },
+      {
+        "creditId" : "5692ed0e9251414453000a9c",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 12890,
+        "job" : "Director",
+        "name" : "Pete Docter",
+        "profilePath" : "/vITDphkNpSn1LP5gUEheAnlclnl.jpg"
+      },
+      {
+        "creditId" : "6452c97dd48cee00fced6bc3",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12890,
+        "job" : "Screenplay",
+        "name" : "Pete Docter",
+        "profilePath" : "/vITDphkNpSn1LP5gUEheAnlclnl.jpg"
+      },
+      {
+        "creditId" : "64831b24bf31f250570581d9",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 15347,
+        "job" : "Original Music Composer",
+        "name" : "Michael Giacchino",
+        "profilePath" : "/xgurVFMLVgtgz9f5bgrrCppm4xq.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "PixarUp",
+    "imdbId" : "tt1049413",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "http://disney.go.com/disneypictures/up/",
+  "id" : 14160,
+  "imdbId" : "tt1049413",
+  "keywords" : [
+    {
+      "id" : 1291,
+      "name" : "central and south america"
+    },
+    {
+      "id" : 965,
+      "name" : "age difference"
+    },
+    {
+      "id" : 3289,
+      "name" : "villain"
+    },
+    {
+      "id" : 9903,
+      "name" : "balloon"
+    },
+    {
+      "id" : 9935,
+      "name" : "travel"
+    },
+    {
+      "id" : 15162,
+      "name" : "dog"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-06T21:15:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 39,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "14160",
+    "externalServiceSlug4k" : null,
+    "id" : 39,
+    "imdbId" : "tt1049413",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-06T21:15:01.000Z",
+    "mediaAddedAt" : "2025-12-06T21:15:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-06T21:15:01.000Z",
+        "id" : 71,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-06T21:15:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 39,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "14160",
+          "externalServiceSlug4k" : null,
+          "id" : 39,
+          "imdbId" : "tt1049413",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-06T21:15:01.000Z",
+          "mediaAddedAt" : "2025-12-06T21:15:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/14160",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 14160,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-07T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-07T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/14160",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 14160,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-07T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Up",
+  "overview" : "A animation film released in 2009. Synthetic fixture entry.",
+  "popularity" : 21.9034,
+  "posterPath" : "/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3,
+      "logoPath" : "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name" : "Pixar",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "1cEO0-gD3C0",
+      "name" : "Carl's House in Watercolor | Painting Pixar",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=1cEO0-gD3C0"
+    },
+    {
+      "key" : "ytD0v3L7v0c",
+      "name" : "ASMRchives \"Up\": Carl's Chair",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=ytD0v3L7v0c"
+    },
+    {
+      "key" : "J-Ed9nVq4Fo",
+      "name" : "PixARCADE: \"UP\" | Movie Producer Plays Video Game for First Time",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=J-Ed9nVq4Fo"
+    }
+  ],
+  "releaseDate" : "2009-05-28",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "2009-05-16T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2009-05-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2009-11-10T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2020-03-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D Blu-ray",
+            "release_date" : "2012-12-04T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 735103954,
+  "runtime" : 96,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Up",
+  "video" : false,
+  "voteAverage" : 7.96,
+  "voteCount" : 22455,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/14160-up/watch?locale=US"
+    }
+  ]
+}

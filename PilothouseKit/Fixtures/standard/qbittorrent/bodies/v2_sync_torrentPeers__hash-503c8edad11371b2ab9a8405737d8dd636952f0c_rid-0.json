@@ -1,0 +1,26 @@
+{
+  "full_update" : true,
+  "peers" : {
+    "203.0.113.86:45257" : {
+      "client" : "",
+      "connection" : "BT",
+      "country" : "Switzerland",
+      "country_code" : "ch",
+      "dl_speed" : 0,
+      "downloaded" : 0,
+      "files" : "",
+      "flags" : "",
+      "flags_desc" : "",
+      "host_name" : "",
+      "ip" : "203.0.113.87",
+      "peer_id_client" : "",
+      "port" : 45257,
+      "progress" : 0,
+      "relevance" : 0,
+      "up_speed" : 0,
+      "uploaded" : 0
+    }
+  },
+  "rid" : 1,
+  "show_flags" : true
+}

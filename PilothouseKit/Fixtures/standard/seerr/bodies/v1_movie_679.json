@@ -1,0 +1,439 @@
+{
+  "adult" : false,
+  "backdropPath" : "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+  "budget" : 18500000,
+  "collection" : {
+    "backdropPath" : "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg",
+    "id" : 8091,
+    "name" : "Alien Collection",
+    "posterPath" : "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 21,
+        "character" : "Ripley",
+        "creditId" : "52fe4269c3a36847f801c9bf",
+        "gender" : 1,
+        "id" : 10205,
+        "name" : "Sigourney Weaver",
+        "order" : 0,
+        "profilePath" : "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Newt",
+        "creditId" : "52fe4269c3a36847f801c9c3",
+        "gender" : 1,
+        "id" : 10206,
+        "name" : "Carrie Henn",
+        "order" : 1,
+        "profilePath" : "/iNaYp4liKvKsEZp5g5xjd94OFCz.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Corporal Hicks",
+        "creditId" : "52fe4269c3a36847f801c9c7",
+        "gender" : 2,
+        "id" : 2712,
+        "name" : "Michael Biehn",
+        "order" : 2,
+        "profilePath" : "/9oFLsADWQm2TvU8XzLIzBbjdMkU.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Burke",
+        "creditId" : "52fe4269c3a36847f801c9cf",
+        "gender" : 2,
+        "id" : 781,
+        "name" : "Paul Reiser",
+        "order" : 3,
+        "profilePath" : "/rGryzG00uSk8LsidacSBXVgo3iv.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Bishop",
+        "creditId" : "52fe4269c3a36847f801c9cb",
+        "gender" : 2,
+        "id" : 2714,
+        "name" : "Lance Henriksen",
+        "order" : 4,
+        "profilePath" : "/1PkFmD5HdjmRa2DumtwINnnAjTH.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Private Hudson",
+        "creditId" : "52fe4269c3a36847f801c9d3",
+        "gender" : 2,
+        "id" : 2053,
+        "name" : "Bill Paxton",
+        "order" : 5,
+        "profilePath" : "/aLdNe6mt1cSi2zWlUYRregzfis5.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Lieutenant Gorman",
+        "creditId" : "52fe4269c3a36847f801c9d7",
+        "gender" : 2,
+        "id" : 10207,
+        "name" : "William Hope",
+        "order" : 6,
+        "profilePath" : "/blKMEeCftWVBPI2hqvzycmdE9nS.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Private Vasquez",
+        "creditId" : "52fe4269c3a36847f801c9db",
+        "gender" : 1,
+        "id" : 3981,
+        "name" : "Jenette Goldstein",
+        "order" : 7,
+        "profilePath" : "/4YZVLLWEFtxPLaOAlndfzxH1WG1.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Sergeant Apone",
+        "creditId" : "52fe4269c3a36847f801c9df",
+        "gender" : 2,
+        "id" : 10208,
+        "name" : "Al Matthews",
+        "order" : 8,
+        "profilePath" : "/ugW320vaF9XdIaowEDIwcF3CXyU.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Private Drake",
+        "creditId" : "52fe4269c3a36847f801c9e3",
+        "gender" : 2,
+        "id" : 6576,
+        "name" : "Mark Rolston",
+        "order" : 9,
+        "profilePath" : "/hcrNRIptYMRXgkJ9k76BlQu6DQp.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Private Frost",
+        "creditId" : "52fe4269c3a36847f801c9f3",
+        "gender" : 2,
+        "id" : 10212,
+        "name" : "Ricco Ross",
+        "order" : 10,
+        "profilePath" : "/uXnxQldNApoiTJMecHA5xbi222S.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Corporal Ferro",
+        "creditId" : "52fe4269c3a36847f801c9e7",
+        "gender" : 1,
+        "id" : 10209,
+        "name" : "Colette Hiller",
+        "order" : 11,
+        "profilePath" : "/oOF8jmi10ZuwkUDOobGmYGfjOIt.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4269c3a36847f801c94f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Director",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4269c3a36847f801c955",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 869,
+        "job" : "Producer",
+        "name" : "Gale Anne Hurd",
+        "profilePath" : "/oBCc2U9CKTcljQ27gFG7YtXt9wb.jpg"
+      },
+      {
+        "creditId" : "52fe4269c3a36847f801c95b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1729,
+        "job" : "Original Music Composer",
+        "name" : "James Horner",
+        "profilePath" : "/g2C3Fb4fHCU2gnqUcwTQCv5EZc4.jpg"
+      },
+      {
+        "creditId" : "52fe4269c3a36847f801c9fd",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Screenplay",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "alienanthology",
+    "imdbId" : "tt0090605",
+    "instagramId" : "alienanthology",
+    "twitterId" : "alienanthology"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.20thcenturystudios.com/movies/aliens",
+  "id" : 679,
+  "imdbId" : "tt0090605",
+  "keywords" : [
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 1826,
+      "name" : "space marine"
+    },
+    {
+      "id" : 1603,
+      "name" : "extraterrestrial technology"
+    },
+    {
+      "id" : 2345,
+      "name" : "spaceman"
+    },
+    {
+      "id" : 3801,
+      "name" : "space travel"
+    },
+    {
+      "id" : 3591,
+      "name" : "settler"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Aliens",
+  "overview" : "A action film released in 1986. Synthetic fixture entry.",
+  "popularity" : 18.0538,
+  "posterPath" : "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 396,
+      "logoPath" : "/5iNXO7nAiSsms7ur1Qy2UwuwcDP.png",
+      "name" : "SLM Production Group",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 25,
+      "logoPath" : "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+      "name" : "20th Century Fox",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 401,
+      "logoPath" : "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+      "name" : "Brandywine Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Gc_FCxz0lc4",
+      "name" : "Gale Anne Hurd on Producing ALIENS",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=Gc_FCxz0lc4"
+    },
+    {
+      "key" : "C2FZNO7JoIg",
+      "name" : "Aliens. 1986 - EXTRA, Deleted Footages",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=C2FZNO7JoIg"
+    },
+    {
+      "key" : "8OxirbuHsBA",
+      "name" : "Modern Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=8OxirbuHsBA"
+    }
+  ],
+  "releaseDate" : "1986-07-18",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Westwood, California",
+            "release_date" : "1986-07-14T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1986-07-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Ultimate Collector's Edition (Theatrical Cut and Special Edition)",
+            "release_date" : "2024-03-12T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Collector's Edition LaserDisc",
+            "release_date" : "1991-12-18T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Edition & The Alien Legacy Box Set DVD",
+            "release_date" : "1999-06-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Alien Quadrilogy (Theatrical Cut and Special Edition)",
+            "release_date" : "2003-12-02T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "30th Anniversary Edition (Theatrical Cut and Special Edition)",
+            "release_date" : "2016-09-13T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 183316455,
+  "runtime" : 137,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Aliens",
+  "video" : false,
+  "voteAverage" : 8,
+  "voteCount" : 11422,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/679-aliens/watch?locale=US"
+    }
+  ]
+}

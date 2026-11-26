@@ -1,0 +1,87 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-11-29T13:05:00Z",
+    "edition" : "",
+    "id" : 10,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 8,
+        "name" : "Japanese"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 186126,
+      "audioChannels" : 5.1,
+      "audioCodec" : "Opus",
+      "audioLanguages" : "und",
+      "audioStreamCount" : 1,
+      "audioStreams" : [
+        {
+          "bitrate" : 186126,
+          "channelPositions" : "5.1",
+          "channels" : 5.1,
+          "codec" : "Opus",
+          "language" : "und",
+          "title" : "VO"
+        }
+      ],
+      "resolution" : "1920x1024",
+      "runTime" : "1:48:38",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FULL"
+        }
+      ],
+      "subtitles" : "fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 3012129,
+      "videoCodec" : "AV1",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "movieId" : 26,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Arrival (2016)/Arrival (2016) Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Arrival (2016) Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Arrival.2016.VOSTFR.1080p.BluRay.Opus.AV1-SAMPLE",
+    "size" : 2607820339
+  }
+]

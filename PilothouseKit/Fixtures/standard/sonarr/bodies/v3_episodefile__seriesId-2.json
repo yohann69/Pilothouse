@@ -1,0 +1,2444 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 140,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "1:08:05",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E01 - Episode 1 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E01 - Episode 1 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2745671409
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 141,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:34",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E02 - Episode 2 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E02 - Episode 2 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2829264364
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 142,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:27",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E03 - Episode 3 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E03 - Episode 3 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2715785671
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 143,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:33",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/eng/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E04 - Episode 4 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E04 - Episode 4 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2964514529
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 144,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "56:32",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/eng/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E05 - Episode 5 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E05 - Episode 5 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 3026499719
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 145,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "57:13",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E06 - Episode 6 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E06 - Episode 6 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2408269881
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 146,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "56:29",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E07 - Episode 7 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E07 - Episode 7 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 2796700643
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 147,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "57:36",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E08 - Episode 8 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E08 - Episode 8 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 3246487219
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 148,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:27",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E09 - Episode 9 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E09 - Episode 9 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 3529992414
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-20T23:14:02Z",
+    "id" : 149,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "1:30:00",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 01/Stranger Things - S01E10 - Episode 10 Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Stranger Things - S01E10 - Episode 10 Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "seasonNumber" : 1,
+    "seriesId" : 2,
+    "size" : 4742463865
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:00Z",
+    "id" : 150,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "1:09:32",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E01 - Episode 1 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E01 - Episode 1 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E01.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-SYNTH",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 21362239125
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:00Z",
+    "id" : 151,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "57:49",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E02 - Episode 2 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E02 - Episode 2 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E02.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-FIXTURE",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 17835295052
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:00Z",
+    "id" : 152,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:02",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E03 - Episode 3 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E03 - Episode 3 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E03.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-DEMO",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 17846162322
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:00Z",
+    "id" : 153,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "1:10:40",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E04 - Episode 4 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E04 - Episode 4 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E04.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-SAMPLE",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 21744817289
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:00Z",
+    "id" : 154,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:24",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E05 - Episode 5 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E05 - Episode 5 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E05.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-SYNTH",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 19524286064
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:01Z",
+    "id" : 155,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "57:52",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E06 - Episode 6 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E06 - Episode 6 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E06.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-FIXTURE",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 19134380429
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:01Z",
+    "id" : 156,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:29",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E07 - Episode 7 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E07 - Episode 7 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E07.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-DEMO",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 19687983351
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:01Z",
+    "id" : 157,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:06",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E08 - Episode 8 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E08 - Episode 8 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E08.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-SAMPLE",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 19401963884
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:01Z",
+    "id" : 158,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:28",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E09 - Episode 9 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E09 - Episode 9 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E09.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-SYNTH",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 22134705589
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T01:28:01Z",
+    "id" : 159,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/fre",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "1:29:59",
+      "scanType" : "Progressive",
+      "subtitles" : "eng/fre/fre",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 02/Stranger Things - S02E10 - Episode 10 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 02/Stranger Things - S02E10 - Episode 10 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S02E10.MULTI.VFI.REMUX.HEVC.2160P.TRUEHD-FIXTURE",
+    "seasonNumber" : 2,
+    "seriesId" : 2,
+    "size" : 33849313087
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 160,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "54:12",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E01 - Episode 1 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E01 - Episode 1 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E01.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-DEMO",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 25472968152
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 161,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "49:59",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E02 - Episode 2 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E02 - Episode 2 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E02.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-SAMPLE",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 23703613835
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 162,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "55:01",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E03 - Episode 3 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E03 - Episode 3 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E03.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-SYNTH",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 26365576441
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 163,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "50:35",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E04 - Episode 4 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E04 - Episode 4 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E04.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-FIXTURE",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 24154462125
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 164,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:54",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E05 - Episode 5 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E05 - Episode 5 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E05.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-DEMO",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 28018572156
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 165,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "57:54",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E06 - Episode 6 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E06 - Episode 6 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E06.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-SAMPLE",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 27663274124
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 166,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "52:41",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E07 - Episode 7 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E07 - Episode 7 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E07.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-SYNTH",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 25249426994
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-21T06:50:01Z",
+    "id" : 167,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "3840x2160",
+      "runTime" : "58:48",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 0,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 04/Stranger Things - S04E08 - Episode 8 Bluray-2160p Remux.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 21,
+        "name" : "Bluray-2160p Remux",
+        "resolution" : 2160,
+        "source" : "blurayRaw"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Season 04/Stranger Things - S04E08 - Episode 8 Bluray-2160p Remux.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S04E08.MULTi.2160p.UHD.BluRay.REMUX.HEVC.DV.HDR.TrueHD.Atmos.7.1-FIXTURE",
+    "seasonNumber" : 4,
+    "seriesId" : 2,
+    "size" : 28051072441
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 218,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "1:07:48",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E01 - Episode 1 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E01 - Episode 1 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E01.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-DEMO",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1991338557
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 219,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:26",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E02 - Episode 2 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E02 - Episode 2 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E02.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SAMPLE",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1716097731
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 220,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:05",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E03 - Episode 3 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E03 - Episode 3 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1705387099
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 221,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:23",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E04 - Episode 4 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E04 - Episode 4 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E04.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-FIXTURE",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1714066691
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 222,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:04",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E05 - Episode 5 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E05 - Episode 5 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E05.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-DEMO",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1704461265
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 223,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:00",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E06 - Episode 6 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E06 - Episode 6 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E06.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SAMPLE",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1703308882
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 224,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "58:24",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E07 - Episode 7 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E07 - Episode 7 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E07.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 1714858744
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-31T04:15:00Z",
+    "id" : 225,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/eng",
+      "audioStreamCount" : 2,
+      "resolution" : "1920x1080",
+      "runTime" : "1:15:57",
+      "scanType" : "Progressive",
+      "subtitles" : "fre/fre/eng",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Stranger Things/Season 03/Stranger Things - S03E08 - Episode 8 Bluray-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 03/Stranger Things - S03E08 - Episode 8 Bluray-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Stranger.Things.S03E08.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-FIXTURE",
+    "seasonNumber" : 3,
+    "seriesId" : 2,
+    "size" : 2229063059
+  }
+]

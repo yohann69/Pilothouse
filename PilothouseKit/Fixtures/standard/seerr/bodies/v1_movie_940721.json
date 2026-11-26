@@ -1,0 +1,583 @@
+{
+  "adult" : false,
+  "backdropPath" : "/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
+  "budget" : 15000000,
+  "collection" : {
+    "backdropPath" : "/mTfkjYslpoCm6BC9RlIYgedNwcE.jpg",
+    "id" : 1474814,
+    "name" : "Godzilla Minus Collection",
+    "posterPath" : "/gbo6zavrKwKVcxpV8GKolN8WA4T.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 5,
+        "character" : "Koichi Shikishima",
+        "creditId" : "64f577b48c22c0013c047103",
+        "gender" : 2,
+        "id" : 225730,
+        "name" : "Ryunosuke Kamiki",
+        "order" : 0,
+        "profilePath" : "/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Noriko Oishi",
+        "creditId" : "64f577be8c22c00100cae709",
+        "gender" : 1,
+        "id" : 1516266,
+        "name" : "Minami Hamabe",
+        "order" : 1,
+        "profilePath" : "/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Shiro Mizushima",
+        "creditId" : "64f577cd12197e00ac4dbcd3",
+        "gender" : 2,
+        "id" : 1161474,
+        "name" : "Yuki Yamada",
+        "order" : 2,
+        "profilePath" : "/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Sosaku Tachibana",
+        "creditId" : "64f577d68c22c000e3eebfc2",
+        "gender" : 2,
+        "id" : 111640,
+        "name" : "Munetaka Aoki",
+        "order" : 3,
+        "profilePath" : "/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Kenji Noda",
+        "creditId" : "64f6b453e0ca7f00cbe6e746",
+        "gender" : 2,
+        "id" : 111691,
+        "name" : "Hidetaka Yoshioka",
+        "order" : 4,
+        "profilePath" : "/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Sumiko Ota",
+        "creditId" : "64f6b3fce0ca7f014f6cb3ce",
+        "gender" : 1,
+        "id" : 100766,
+        "name" : "Sakura Ando",
+        "order" : 5,
+        "profilePath" : "/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Yoji Akitsu",
+        "creditId" : "64f6b466ffc9de00c4a11047",
+        "gender" : 2,
+        "id" : 121716,
+        "name" : "Kuranosuke Sasaki",
+        "order" : 6,
+        "profilePath" : "/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Akiko",
+        "creditId" : "655cb95eb5400214d27e7ee9",
+        "gender" : 1,
+        "id" : 4389435,
+        "name" : "Sae Nagatani",
+        "order" : 7,
+        "profilePath" : "/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Captain Tatsuo Hotta",
+        "creditId" : "655cbaac0816c700e01ccc40",
+        "gender" : 2,
+        "id" : 2430993,
+        "name" : "Miou Tanaka",
+        "order" : 8,
+        "profilePath" : "/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Tadayuki Saito",
+        "creditId" : "655cbdc77f054018d5188209",
+        "gender" : 2,
+        "id" : 552538,
+        "name" : "Yuya Endo",
+        "order" : 9,
+        "profilePath" : "/wkM6ZBelFelI4iHu4kH3CCC1y2m.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Akio Itagaki",
+        "creditId" : "655cbddeb5400214d071a385",
+        "gender" : 2,
+        "id" : 43667,
+        "name" : "Kisuke Iida",
+        "order" : 10,
+        "profilePath" : "/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+      },
+      {
+        "castId" : 48,
+        "character" : "",
+        "creditId" : "6629a284fd140b011d4e467e",
+        "gender" : 2,
+        "id" : 583009,
+        "name" : "Kenji Anan",
+        "order" : 11,
+        "profilePath" : "/w9yvx9PMHd8v9N9XywkT8fVHcFh.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "6210c6ece0ca7f001b6ed426",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 43652,
+        "job" : "Director",
+        "name" : "Takashi Yamazaki",
+        "profilePath" : "/uMBvVGGHRupMpnkdveXdWA0oZwC.jpg"
+      },
+      {
+        "creditId" : "64f59110e0ca7f00ec88c052",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1537405,
+        "job" : "Original Music Composer",
+        "name" : "Naoki Sato",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6590be1aa58902717f9603de",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2131363,
+        "job" : "Producer",
+        "name" : "Kenji Yamada",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6590bdd0f5f1c576f900ac42",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2161698,
+        "job" : "Producer",
+        "name" : "Go Abe",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6590be0557176f6aed7fa1f8",
+        "department" : "Production",
+        "gender" : 0,
+        "id" : 1367199,
+        "job" : "Producer",
+        "name" : "Keichiiro Moriya",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6590bdfd64f716662d8eca5f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2257815,
+        "job" : "Producer",
+        "name" : "Kazuaki Kishida",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6368c08ccaaca2007a08de62",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 43652,
+        "job" : "Screenplay",
+        "name" : "Takashi Yamazaki",
+        "profilePath" : "/uMBvVGGHRupMpnkdveXdWA0oZwC.jpg"
+      },
+      {
+        "creditId" : "669b780bc45c7ff45f9bc3fb",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 425396,
+        "job" : "Original Music Composer",
+        "name" : "Akira Ifukube",
+        "profilePath" : "/bBc4rGqkN0OBHcw3DRa9jlMvje3.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt23289160",
+    "instagramId" : "godzilla231103",
+    "twitterId" : "godzilla231103"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    }
+  ],
+  "homepage" : "https://godzillafilm.co.uk",
+  "id" : 940721,
+  "imdbId" : "tt23289160",
+  "keywords" : [
+    {
+      "id" : 1299,
+      "name" : "monster"
+    },
+    {
+      "id" : 697,
+      "name" : "loss of loved one"
+    },
+    {
+      "id" : 11100,
+      "name" : "giant monster"
+    },
+    {
+      "id" : 11423,
+      "name" : "kamikaze"
+    },
+    {
+      "id" : 4263,
+      "name" : "duty"
+    },
+    {
+      "id" : 4593,
+      "name" : "atomic bomb test"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-28T10:12:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 56,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "940721",
+    "externalServiceSlug4k" : null,
+    "id" : 59,
+    "imdbId" : "tt23289160",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-28T10:12:02.000Z",
+    "mediaAddedAt" : "2025-12-28T10:12:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-28T10:12:02.000Z",
+        "id" : 92,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-28T10:12:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 56,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "940721",
+          "externalServiceSlug4k" : null,
+          "id" : 59,
+          "imdbId" : "tt23289160",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-28T10:12:02.000Z",
+          "mediaAddedAt" : "2025-12-28T10:12:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/940721",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 940721,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-29T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-29T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/940721",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 940721,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-29T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "ja",
+  "originalTitle" : "ゴジラ-1.0",
+  "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+  "popularity" : 55.8188,
+  "posterPath" : "/2E2WTX0TJEflAged6kzErwqX1kt.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 882,
+      "logoPath" : "/fRSWWjquvzcHjACbtF53utZFIll.png",
+      "name" : "TOHO",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 182161,
+      "logoPath" : "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
+      "name" : "TOHO Studios",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 12386,
+      "logoPath" : "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
+      "name" : "Robot Communications",
+      "originCountry" : "JP"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "JP",
+      "name" : "Japan"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "MSp68m8OJus",
+      "name" : "Minus Color Official Netflix Trailer [Subtitled]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=MSp68m8OJus"
+    },
+    {
+      "key" : "nAYKaslCXPc",
+      "name" : "Official Netflix Trailer [Subtitled]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=nAYKaslCXPc"
+    },
+    {
+      "key" : "T4pi1F25sxg",
+      "name" : "The Visual Effects of Godzilla Minus One [Subtitled]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=T4pi1F25sxg"
+    }
+  ],
+  "releaseDate" : "2023-11-03",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-12-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Black and white version",
+            "release_date" : "2024-01-26T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-11-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Netflix (original version) / VOD (original and black and white versions)",
+            "release_date" : "2024-06-01T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Netflix (black and white version)",
+            "release_date" : "2024-08-01T00:00:00.000Z",
+            "type" : 4
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 113932284,
+  "runtime" : 125,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Godzilla Minus One",
+  "video" : false,
+  "voteAverage" : 7.6,
+  "voteCount" : 3752,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=US"
+    }
+  ]
+}

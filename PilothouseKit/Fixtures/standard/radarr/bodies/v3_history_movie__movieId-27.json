@@ -1,0 +1,128 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/WALL·E (2008) 2160p WEBDL MULTI VFF DTS-HD DoVi H265-SAMPLE",
+      "fileId" : "11",
+      "importedPath" : "/data/media/WALL·E (2008) 2160p WEBDL MULTI VFF DTS-HD DoVi H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "28685091641"
+    },
+    "date" : "2025-11-29T13:40:00Z",
+    "downloadId" : "83CA243A89CA729378FE690E22B94C0FF648ECAB",
+    "eventType" : "downloadFolderImported",
+    "id" : 38,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 27,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "WALL·E (2008) 2160p WEBDL MULTI VFF DTS-HD DoVi H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "104",
+      "ageHours" : "2518.09731669825",
+      "ageMinutes" : "151085.839002055",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/46",
+      "guid" : "fixture-guid-47",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/46",
+      "protocol" : "2",
+      "publishedDate" : "2025-08-16T14:27:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "28685091641",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "83CA243A89CA729378FE690E22B94C0FF648ECAB"
+    },
+    "date" : "2025-11-29T12:33:38Z",
+    "downloadId" : "83CA243A89CA729378FE690E22B94C0FF648ECAB",
+    "eventType" : "grabbed",
+    "id" : 24,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 27,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "WALL.E.2008.2160p.WEB.MULTI.VFF.DTS-HD.MA.DoVi.H265-SYNTH"
+  }
+]

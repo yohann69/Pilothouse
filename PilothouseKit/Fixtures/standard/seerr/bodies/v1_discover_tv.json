@@ -1,0 +1,923 @@
+{
+  "page" : 1,
+  "results" : [
+    {
+      "adult" : false,
+      "backdropPath" : "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "firstAirDate" : "2008-01-20",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 1396,
+      "mediaType" : "tv",
+      "name" : "Breaking Bad",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Breaking Bad",
+      "overview" : "A drama series that premiered in 2008 on AMC. Synthetic fixture entry.",
+      "popularity" : 152.2153,
+      "posterPath" : "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "voteAverage" : 8.96,
+      "voteCount" : 19186
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
+      "firstAirDate" : "2021-11-06",
+      "genreIds" : [
+        16,
+        10759,
+        10765
+      ],
+      "id" : 94605,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-27T20:09:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 13,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "arcane",
+        "externalServiceSlug4k" : null,
+        "id" : 56,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.258Z",
+        "mediaAddedAt" : "2025-12-27T20:09:02.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-28T03:30:00.000Z",
+            "id" : 25,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-30T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/arcane",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 94605,
+        "tvdbId" : 371028,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Arcane",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Arcane",
+      "overview" : "A animation series that premiered in 2021 on Netflix. Synthetic fixture entry.",
+      "popularity" : 60.8371,
+      "posterPath" : "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+      "voteAverage" : 8.748,
+      "voteCount" : 6346
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+      "firstAirDate" : "2019-05-06",
+      "genreIds" : [
+        18
+      ],
+      "id" : 87108,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-30T13:01:32.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 7,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "chernobyl",
+        "externalServiceSlug4k" : null,
+        "id" : 26,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-20T23:00:16.721Z",
+        "mediaAddedAt" : "2025-11-30T13:01:32.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-01T03:30:00.000Z",
+            "id" : 18,
+            "seasonNumber" : 1,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-20T23:00:16.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/chernobyl",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 87108,
+        "tvdbId" : 360893,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Chernobyl",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Chernobyl",
+      "overview" : "A drama series that premiered in 2019 on HBO. Synthetic fixture entry.",
+      "popularity" : 31.4617,
+      "posterPath" : "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+      "voteAverage" : 8.732,
+      "voteCount" : 8587
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/rfxryDIv8huejujg4JueDJx8zCz.jpg",
+      "firstAirDate" : "2015-02-08",
+      "genreIds" : [
+        80,
+        18
+      ],
+      "id" : 60059,
+      "mediaType" : "tv",
+      "name" : "Better Call Saul",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Better Call Saul",
+      "overview" : "A crime series that premiered in 2015 on AMC. Synthetic fixture entry.",
+      "popularity" : 105.4926,
+      "posterPath" : "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+      "voteAverage" : 8.717,
+      "voteCount" : 7132
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
+      "firstAirDate" : "1999-01-10",
+      "genreIds" : [
+        80,
+        18
+      ],
+      "id" : 1398,
+      "mediaType" : "tv",
+      "name" : "The Sopranos",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Sopranos",
+      "overview" : "A crime series that premiered in 1999 on HBO. Synthetic fixture entry.",
+      "popularity" : 108.5859,
+      "posterPath" : "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+      "voteAverage" : 8.679,
+      "voteCount" : 3822
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
+      "firstAirDate" : "2001-09-09",
+      "genreIds" : [
+        18,
+        10768
+      ],
+      "id" : 4613,
+      "mediaType" : "tv",
+      "name" : "Band of Brothers",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Band of Brothers",
+      "overview" : "A drama series that premiered in 2001 on HBO. Synthetic fixture entry.",
+      "popularity" : 36.1757,
+      "posterPath" : "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+      "voteAverage" : 8.615,
+      "voteCount" : 4501
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/aQTtua5pG490fMfeKgtYg5B853e.jpg",
+      "firstAirDate" : "2002-06-02",
+      "genreIds" : [
+        80,
+        18
+      ],
+      "id" : 1438,
+      "mediaType" : "tv",
+      "name" : "The Wire",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Wire",
+      "overview" : "A crime series that premiered in 2002 on HBO. Synthetic fixture entry.",
+      "popularity" : 1849.0609,
+      "posterPath" : "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+      "voteAverage" : 8.6,
+      "voteCount" : 2926
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9vMzIrMIncPmtalcxh1MOrgcE6C.jpg",
+      "firstAirDate" : "2005-03-24",
+      "genreIds" : [
+        35
+      ],
+      "id" : 2316,
+      "mediaType" : "tv",
+      "name" : "The Office",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Office",
+      "overview" : "A comedy series that premiered in 2005 on NBC. Synthetic fixture entry.",
+      "popularity" : 1180.4132,
+      "posterPath" : "/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
+      "voteAverage" : 8.581,
+      "voteCount" : 5764
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "firstAirDate" : "2016-07-15",
+      "genreIds" : [
+        10759,
+        9648,
+        10765
+      ],
+      "id" : 66732,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:00.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 2,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "stranger-things",
+        "externalServiceSlug4k" : null,
+        "id" : 13,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.156Z",
+        "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 11,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 12,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 15,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2026-01-01T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 17,
+            "seasonNumber" : 4,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-22T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/stranger-things",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 66732,
+        "tvdbId" : 305288,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Stranger Things",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Stranger Things",
+      "overview" : "A action & adventure series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+      "popularity" : 110.2989,
+      "posterPath" : "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "voteAverage" : 8.54,
+      "voteCount" : 22189
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+      "firstAirDate" : "2011-04-17",
+      "genreIds" : [
+        10765,
+        18,
+        10759
+      ],
+      "id" : 1399,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:00.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 4,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "game-of-thrones",
+        "externalServiceSlug4k" : null,
+        "id" : 12,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.142Z",
+        "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 2,
+            "seasonNumber" : 1,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-20T23:00:16.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 4,
+            "seasonNumber" : 2,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T23:00:11.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 5,
+            "seasonNumber" : 3,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T23:00:13.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 7,
+            "seasonNumber" : 4,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T23:00:13.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 8,
+            "seasonNumber" : 5,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 9,
+            "seasonNumber" : 6,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 10,
+            "seasonNumber" : 7,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/game-of-thrones",
+        "status" : 4,
+        "status4k" : 1,
+        "tmdbId" : 1399,
+        "tvdbId" : 121361,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Game of Thrones",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Game of Thrones",
+      "overview" : "A sci-fi & fantasy series that premiered in 2011 on HBO. Synthetic fixture entry.",
+      "popularity" : 194.1977,
+      "posterPath" : "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "voteAverage" : 8.5,
+      "voteCount" : 28240
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+      "firstAirDate" : "2010-07-25",
+      "genreIds" : [
+        80,
+        18,
+        9648
+      ],
+      "id" : 19885,
+      "mediaType" : "tv",
+      "name" : "Sherlock",
+      "originCountry" : [
+        "GB"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Sherlock",
+      "overview" : "A crime series that premiered in 2010 on BBC One. Synthetic fixture entry.",
+      "popularity" : 41.6728,
+      "posterPath" : "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+      "voteAverage" : 8.5,
+      "voteCount" : 6902
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
+      "firstAirDate" : "2017-12-01",
+      "genreIds" : [
+        80,
+        18,
+        10765,
+        9648
+      ],
+      "id" : 70523,
+      "mediaType" : "tv",
+      "name" : "Dark",
+      "originCountry" : [
+        "DE"
+      ],
+      "originalLanguage" : "de",
+      "originalName" : "Dark",
+      "overview" : "A crime series that premiered in 2017 on Netflix. Synthetic fixture entry.",
+      "popularity" : 43.9145,
+      "posterPath" : "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+      "voteAverage" : 8.428,
+      "voteCount" : 8019
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+      "firstAirDate" : "2024-02-27",
+      "genreIds" : [
+        18,
+        10768
+      ],
+      "id" : 126308,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-29T12:03:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+            "episode" : {
+              "absoluteEpisodeNumber" : 3,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 3,
+              "hasFile" : false,
+              "id" : 536,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "Vision and Tommy Shepherd join forces in order to survive while a terrifying killer strikes again.",
+              "runtime" : 52,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Reboot",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6625673480,
+            "sizeLeft" : 6117851136,
+            "status" : "paused",
+            "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH"
+          },
+          {
+            "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+            "episode" : {
+              "absoluteEpisodeNumber" : 4,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:54:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 4,
+              "hasFile" : false,
+              "id" : 537,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "As Vision confronts a new enemy, Ultron and Tommy Shepherd come face to face.",
+              "runtime" : 48,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Malware",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6091559484,
+            "sizeLeft" : 5738774528,
+            "status" : "paused",
+            "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 6,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "shogun",
+        "externalServiceSlug4k" : null,
+        "id" : 21,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-31T23:00:07.481Z",
+        "mediaAddedAt" : "2025-11-29T12:03:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 14,
+            "seasonNumber" : 1,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-31T23:00:07.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/shogun",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 126308,
+        "tvdbId" : 392573,
+        "updatedAt" : "2026-01-01T03:30:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Shōgun",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Shōgun",
+      "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+      "popularity" : 45.0792,
+      "posterPath" : "/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+      "voteAverage" : 8.424,
+      "voteCount" : 2004
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "firstAirDate" : "2019-07-25",
+      "genreIds" : [
+        10765,
+        10759
+      ],
+      "id" : 76479,
+      "mediaType" : "tv",
+      "name" : "The Boys",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Boys",
+      "overview" : "A sci-fi & fantasy series that premiered in 2019 on Prime Video. Synthetic fixture entry.",
+      "popularity" : 102.4456,
+      "posterPath" : "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "voteAverage" : 8.422,
+      "voteCount" : 13710
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "firstAirDate" : "1994-09-22",
+      "genreIds" : [
+        35
+      ],
+      "id" : 1668,
+      "mediaType" : "tv",
+      "name" : "Friends",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Friends",
+      "overview" : "A comedy series that premiered in 1994 on NBC. Synthetic fixture entry.",
+      "popularity" : 1284.058,
+      "posterPath" : "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+      "voteAverage" : 8.403,
+      "voteCount" : 9634
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+      "firstAirDate" : "1993-09-10",
+      "genreIds" : [
+        9648,
+        10765,
+        80
+      ],
+      "id" : 4087,
+      "mediaType" : "tv",
+      "name" : "The X-Files",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The X-Files",
+      "overview" : "A mystery series that premiered in 1993 on FOX. Synthetic fixture entry.",
+      "popularity" : 129.6796,
+      "posterPath" : "/rcBx0p8h51LHceyhquYMxbspJQu.jpg",
+      "voteAverage" : 8.4,
+      "voteCount" : 3807
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+      "firstAirDate" : "2022-08-21",
+      "genreIds" : [
+        10765,
+        18,
+        10759
+      ],
+      "id" : 94997,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 14,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "house-of-the-dragon",
+        "externalServiceSlug4k" : null,
+        "id" : 62,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.273Z",
+        "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-31T03:30:00.000Z",
+            "id" : 26,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-31T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/house-of-the-dragon",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 94997,
+        "tvdbId" : 371572,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "House of the Dragon",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "House of the Dragon",
+      "overview" : "A sci-fi & fantasy series that premiered in 2022 on HBO. Synthetic fixture entry.",
+      "popularity" : 87.4849,
+      "posterPath" : "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+      "voteAverage" : 8.4,
+      "voteCount" : 7351
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+      "firstAirDate" : "2019-11-12",
+      "genreIds" : [
+        10765,
+        10759
+      ],
+      "id" : 82856,
+      "mediaType" : "tv",
+      "name" : "The Mandalorian",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Mandalorian",
+      "overview" : "A sci-fi & fantasy series that premiered in 2019 on Disney+. Synthetic fixture entry.",
+      "popularity" : 47.9219,
+      "posterPath" : "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+      "voteAverage" : 8.396,
+      "voteCount" : 11421
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+      "firstAirDate" : "2023-01-15",
+      "genreIds" : [
+        18
+      ],
+      "id" : 100088,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T20:57:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 8,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "the-last-of-us",
+        "externalServiceSlug4k" : null,
+        "id" : 32,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+        "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-05T03:30:00.000Z",
+            "id" : 19,
+            "seasonNumber" : 1,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-05T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/the-last-of-us",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 100088,
+        "tvdbId" : 392256,
+        "updatedAt" : "2025-12-04T20:57:02.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "The Last of Us",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Last of Us",
+      "overview" : "A drama series that premiered in 2023 on HBO. Synthetic fixture entry.",
+      "popularity" : 50.9651,
+      "posterPath" : "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+      "voteAverage" : 8.391,
+      "voteCount" : 7541
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+      "firstAirDate" : "2022-02-17",
+      "genreIds" : [
+        18,
+        9648,
+        10765
+      ],
+      "id" : 95396,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-04T21:00:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 10,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "severance",
+        "externalServiceSlug4k" : null,
+        "id" : 35,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.192Z",
+        "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-05T03:30:00.000Z",
+            "id" : 20,
+            "seasonNumber" : 1,
+            "status" : 4,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-19T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/severance",
+        "status" : 4,
+        "status4k" : 1,
+        "tmdbId" : 95396,
+        "tvdbId" : 371980,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Severance",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Severance",
+      "overview" : "A drama series that premiered in 2022 on Apple TV. Synthetic fixture entry.",
+      "popularity" : 48.5625,
+      "posterPath" : "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+      "voteAverage" : 8.387,
+      "voteCount" : 3158
+    }
+  ],
+  "totalPages" : 1,
+  "totalResults" : 20
+}

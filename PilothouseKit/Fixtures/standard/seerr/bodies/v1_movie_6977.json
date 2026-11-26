@@ -1,0 +1,605 @@
+{
+  "adult" : false,
+  "backdropPath" : "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+  "budget" : 25000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Anton Chigurh",
+        "creditId" : "52fe446dc3a36847f80957b3",
+        "gender" : 2,
+        "id" : 3810,
+        "name" : "Javier Bardem",
+        "order" : 0,
+        "profilePath" : "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "castId" : 1,
+        "character" : "Ed Tom Bell",
+        "creditId" : "52fe446dc3a36847f80957af",
+        "gender" : 2,
+        "id" : 2176,
+        "name" : "Tommy Lee Jones",
+        "order" : 1,
+        "profilePath" : "/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Llewelyn Moss",
+        "creditId" : "52fe446dc3a36847f80957b7",
+        "gender" : 2,
+        "id" : 16851,
+        "name" : "Josh Brolin",
+        "order" : 2,
+        "profilePath" : "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Carson Wells",
+        "creditId" : "52fe446dc3a36847f80957bb",
+        "gender" : 2,
+        "id" : 57755,
+        "name" : "Woody Harrelson",
+        "order" : 3,
+        "profilePath" : "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Carla Jean Moss",
+        "creditId" : "52fe446dc3a36847f80957bf",
+        "gender" : 1,
+        "id" : 9015,
+        "name" : "Kelly Macdonald",
+        "order" : 4,
+        "profilePath" : "/k0yVocTnTMWlNdaeOO7YRViCdhO.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Wendell",
+        "creditId" : "52fe446dc3a36847f80957c3",
+        "gender" : 2,
+        "id" : 39520,
+        "name" : "Garret Dillahunt",
+        "order" : 5,
+        "profilePath" : "/7wHWTkIhre0j9L9CY2t5VVwg630.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Loretta Bell",
+        "creditId" : "52fe446dc3a36847f80957c7",
+        "gender" : 1,
+        "id" : 41249,
+        "name" : "Tess Harper",
+        "order" : 6,
+        "profilePath" : "/j46COI83EgAJTM4nqoB0eiNHY0s.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Ellis",
+        "creditId" : "52fe446dc3a36847f80957cb",
+        "gender" : 2,
+        "id" : 12852,
+        "name" : "Barry Corbin",
+        "order" : 7,
+        "profilePath" : "/avNg0rmudSPg30f8Xt9BwkPDC17.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Man Who Hires Wells",
+        "creditId" : "52fe446dc3a36847f80957cf",
+        "gender" : 2,
+        "id" : 17401,
+        "name" : "Stephen Root",
+        "order" : 8,
+        "profilePath" : "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "El Paso Sheriff",
+        "creditId" : "52fe446dc3a36847f80957d3",
+        "gender" : 2,
+        "id" : 51732,
+        "name" : "Rodger Boyce",
+        "order" : 9,
+        "profilePath" : "/7ZgjcEJWDpQhtwLBg44uJPUlPvp.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Carla Jean's Mother",
+        "creditId" : "52fe446dc3a36847f80957d7",
+        "gender" : 1,
+        "id" : 5151,
+        "name" : "Beth Grant",
+        "order" : 10,
+        "profilePath" : "/6THLoPYhIu422TqUmQDgnQRfYxA.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Poolside Woman",
+        "creditId" : "52fe446dc3a36847f80957db",
+        "gender" : 1,
+        "id" : 51733,
+        "name" : "Ana Reeder",
+        "order" : 11,
+        "profilePath" : "/vxi8a8SkBZS4UqchRw3gbLifNXq.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe446dc3a36847f809580d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1224,
+        "job" : "Producer",
+        "name" : "Ethan Coen",
+        "profilePath" : "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg"
+      },
+      {
+        "creditId" : "52fe446dc3a36847f8095807",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1223,
+        "job" : "Producer",
+        "name" : "Joel Coen",
+        "profilePath" : "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg"
+      },
+      {
+        "creditId" : "52fe446dc3a36847f8095801",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2997,
+        "job" : "Producer",
+        "name" : "Scott Rudin",
+        "profilePath" : "/sSaFhz7Fiq6T969nqQfvgeu7fyl.jpg"
+      },
+      {
+        "creditId" : "52fe446dc3a36847f80957f5",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1223,
+        "job" : "Director",
+        "name" : "Joel Coen",
+        "profilePath" : "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg"
+      },
+      {
+        "creditId" : "568466b4c3a3683628000856",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1225,
+        "job" : "Original Music Composer",
+        "name" : "Carter Burwell",
+        "profilePath" : "/dj5QcSYfXWoUnnL45kj8yoE8KdB.jpg"
+      },
+      {
+        "creditId" : "68cc39def4da692cc1bd0cdc",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1224,
+        "job" : "Director",
+        "name" : "Ethan Coen",
+        "profilePath" : "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg"
+      },
+      {
+        "creditId" : "69864f3ea72fb7a79199d999",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1224,
+        "job" : "Writer",
+        "name" : "Ethan Coen",
+        "profilePath" : "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg"
+      },
+      {
+        "creditId" : "69864f43cf9cd8704134567c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1223,
+        "job" : "Writer",
+        "name" : "Joel Coen",
+        "profilePath" : "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "NoCountryForOldMenMovie",
+    "imdbId" : "tt0477348",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 37,
+      "name" : "Western"
+    }
+  ],
+  "homepage" : "",
+  "id" : 6977,
+  "imdbId" : "tt0477348",
+  "keywords" : [
+    {
+      "id" : 422,
+      "name" : "vietnam veteran"
+    },
+    {
+      "id" : 798,
+      "name" : "sheriff"
+    },
+    {
+      "id" : 900,
+      "name" : "trailer park"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 2708,
+      "name" : "hitman"
+    },
+    {
+      "id" : 6259,
+      "name" : "psychopath"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T20:48:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 32,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "6977",
+    "externalServiceSlug4k" : null,
+    "id" : 29,
+    "imdbId" : "tt0477348",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T20:48:01.000Z",
+    "mediaAddedAt" : "2025-12-04T20:48:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T20:48:01.000Z",
+        "id" : 61,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T20:48:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 32,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "6977",
+          "externalServiceSlug4k" : null,
+          "id" : 29,
+          "imdbId" : "tt0477348",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T20:48:01.000Z",
+          "mediaAddedAt" : "2025-12-04T20:48:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/6977",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 6977,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-05T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-05T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/6977",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 6977,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-05T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "No Country for Old Men",
+  "overview" : "A crime film released in 2007. Synthetic fixture entry.",
+  "popularity" : 17.305,
+  "posterPath" : "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 14,
+      "logoPath" : "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+      "name" : "Miramax",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 838,
+      "logoPath" : "/tcW3UqV46Mdq6GyaS1ydEDocEDF.png",
+      "name" : "Paramount Vantage",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 258,
+      "logoPath" : "/tMI4xPwgxfNaNId3h9dOcHGU1NI.png",
+      "name" : "Scott Rudin Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2092,
+      "logoPath" : "/9IAf3DxvsjOVSQVjX5F22jTU4Nh.png",
+      "name" : "Mike Zoss Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hlivj9XYiIw",
+      "name" : "Matt Damon Picks NO COUNTRY FOR OLD MEN",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=hlivj9XYiIw"
+    },
+    {
+      "key" : "m8cwKEITxV8",
+      "name" : "'Cat & Mouse'",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=m8cwKEITxV8"
+    },
+    {
+      "key" : "ZR_ndxT5QTM",
+      "name" : "'Home to Mother'",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ZR_ndxT5QTM"
+    }
+  ],
+  "releaseDate" : "2007-11-09",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "El Capitan Theater in Hollywood, California",
+            "release_date" : "2007-11-04T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "2007-10-06T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2007-11-09T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2007-11-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-10-01T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "The Criterion Collection 4K+Blu-Ray",
+            "release_date" : "2024-12-10T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 171627166,
+  "runtime" : 122,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "No Country for Old Men",
+  "video" : false,
+  "voteAverage" : 7.949,
+  "voteCount" : 14124,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/6977-no-country-for-old-men/watch?locale=US"
+    }
+  ]
+}

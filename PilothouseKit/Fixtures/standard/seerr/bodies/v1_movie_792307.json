@@ -1,0 +1,623 @@
+{
+  "adult" : false,
+  "backdropPath" : "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+  "budget" : 35000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 248,
+        "character" : "Bella Baxter",
+        "creditId" : "62eb08b38566d2005a484669",
+        "gender" : 1,
+        "id" : 54693,
+        "name" : "Emma Stone",
+        "order" : 0,
+        "profilePath" : "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
+      },
+      {
+        "castId" : 250,
+        "character" : "Duncan Wedderburn",
+        "creditId" : "62eb08da273648005d9c6830",
+        "gender" : 2,
+        "id" : 103,
+        "name" : "Mark Ruffalo",
+        "order" : 1,
+        "profilePath" : "/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg"
+      },
+      {
+        "castId" : 249,
+        "character" : "Godwin Baxter",
+        "creditId" : "62eb08c7273648005d9c682a",
+        "gender" : 2,
+        "id" : 5293,
+        "name" : "Willem Dafoe",
+        "order" : 2,
+        "profilePath" : "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "castId" : 251,
+        "character" : "Max McCandles",
+        "creditId" : "62eb08fff1b571005e2c9236",
+        "gender" : 2,
+        "id" : 1382987,
+        "name" : "Ramy Youssef",
+        "order" : 3,
+        "profilePath" : "/uLQWOoq11TKqnLfJBu90aKEGj8O.jpg"
+      },
+      {
+        "castId" : 253,
+        "character" : "Alfie Blessington",
+        "creditId" : "62eb095b25cd850060e73929",
+        "gender" : 2,
+        "id" : 984629,
+        "name" : "Christopher Abbott",
+        "order" : 4,
+        "profilePath" : "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
+      },
+      {
+        "castId" : 257,
+        "character" : "Toinette",
+        "creditId" : "62eb09a9223a8b0060454cf0",
+        "gender" : 1,
+        "id" : 2331794,
+        "name" : "Suzy Bemba",
+        "order" : 5,
+        "profilePath" : "/2dDKt6umajgmpzMwn92Ch9KSQjN.jpg"
+      },
+      {
+        "castId" : 252,
+        "character" : "Harry Astley",
+        "creditId" : "62eb090f48333a005e9e1f31",
+        "gender" : 2,
+        "id" : 1400880,
+        "name" : "Jerrod Carmichael",
+        "order" : 6,
+        "profilePath" : "/v1i5xodXbPw3blXYg4v0HmH3PGK.jpg"
+      },
+      {
+        "castId" : 256,
+        "character" : "Swiney",
+        "creditId" : "62eb098f6d9fe8005eedbd1f",
+        "gender" : 1,
+        "id" : 72309,
+        "name" : "Kathryn Hunter",
+        "order" : 7,
+        "profilePath" : "/ni98cNE8kOAj6kcpEVmIfi8iAsw.jpg"
+      },
+      {
+        "castId" : 311,
+        "character" : "Mrs. Prim",
+        "creditId" : "64bfacad8ee49c0fcfd6ba9c",
+        "gender" : 1,
+        "id" : 1248292,
+        "name" : "Vicki Pepperdine",
+        "order" : 8,
+        "profilePath" : "/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
+      },
+      {
+        "castId" : 310,
+        "character" : "Martha Von Kurtzroc",
+        "creditId" : "64bfaca56ee3d7014390a074",
+        "gender" : 1,
+        "id" : 3734,
+        "name" : "Hanna Schygulla",
+        "order" : 9,
+        "profilePath" : "/hAZVxNCVzYBq3ToWzE01LXK6Oum.jpg"
+      },
+      {
+        "castId" : 254,
+        "character" : "Felicity",
+        "creditId" : "62eb0963091e62005ae4c24a",
+        "gender" : 1,
+        "id" : 1392137,
+        "name" : "Margaret Qualley",
+        "order" : 10,
+        "profilePath" : "/r5WeMrU4YLJqRRE3joeOrBVicAH.jpg"
+      },
+      {
+        "castId" : 262,
+        "character" : "Fop 1",
+        "creditId" : "62eb0aa0273648005abfbffd",
+        "gender" : 2,
+        "id" : 2538307,
+        "name" : "Jack Barton",
+        "order" : 11,
+        "profilePath" : "/fkgNikuTz3pSObRGq9LP64nzxM9.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "6053ce92031a1d0074857f34",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 122423,
+        "job" : "Producer",
+        "name" : "Yorgos Lanthimos",
+        "profilePath" : "/dvtv8eV1O8Fl385ctOu3sqO2PbD.jpg"
+      },
+      {
+        "creditId" : "6132bbbdcede69002a11ef09",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 54693,
+        "job" : "Producer",
+        "name" : "Emma Stone",
+        "profilePath" : "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
+      },
+      {
+        "creditId" : "6478914f0e29a200a65f02f3",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 4091704,
+        "job" : "Original Music Composer",
+        "name" : "Jerskin Fendrix",
+        "profilePath" : "/pF2Di6ubMSJonFgNxFnUVS8yMA6.jpg"
+      },
+      {
+        "creditId" : "60177cb2bb1057003c9495a7",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 122423,
+        "job" : "Director",
+        "name" : "Yorgos Lanthimos",
+        "profilePath" : "/dvtv8eV1O8Fl385ctOu3sqO2PbD.jpg"
+      },
+      {
+        "creditId" : "60181eb31b70ae003f6323ee",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 77723,
+        "job" : "Screenplay",
+        "name" : "Tony McNamara",
+        "profilePath" : "/rlp4SPxehpOeLZV9E6xQdMnzLw8.jpg"
+      },
+      {
+        "creditId" : "60181e74bb1057003c951d95",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 43144,
+        "job" : "Producer",
+        "name" : "Andrew Lowe",
+        "profilePath" : "/eS4ElyzgmtarcTvi8cNNy7FI4SV.jpg"
+      },
+      {
+        "creditId" : "60181e62e942ee0042f1758e",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 43147,
+        "job" : "Producer",
+        "name" : "Ed Guiney",
+        "profilePath" : "/aUvObgFaUt5BCR7b52G7jl2IzSh.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "PoorThingsFilm",
+    "imdbId" : "tt14230458",
+    "instagramId" : "poorthingsfilm",
+    "twitterId" : "PoorThingsFilm"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://www.searchlightpictures.com/poor-things",
+  "id" : 792307,
+  "imdbId" : "tt14230458",
+  "keywords" : [
+    {
+      "id" : 3799,
+      "name" : "ship"
+    },
+    {
+      "id" : 212,
+      "name" : "london, england"
+    },
+    {
+      "id" : 1706,
+      "name" : "experiment"
+    },
+    {
+      "id" : 90,
+      "name" : "paris, france"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1523,
+      "name" : "obsession"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-28T10:09:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 55,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "792307",
+    "externalServiceSlug4k" : null,
+    "id" : 58,
+    "imdbId" : "tt14230458",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-28T10:09:01.000Z",
+    "mediaAddedAt" : "2025-12-28T10:09:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-28T10:09:01.000Z",
+        "id" : 91,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-28T10:09:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 55,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "792307",
+          "externalServiceSlug4k" : null,
+          "id" : 58,
+          "imdbId" : "tt14230458",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-28T10:09:01.000Z",
+          "mediaAddedAt" : "2025-12-28T10:09:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/792307",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 792307,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T10:09:01.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T10:09:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/792307",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 792307,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T10:09:01.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Poor Things",
+  "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+  "popularity" : 14.4065,
+  "posterPath" : "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 127929,
+      "logoPath" : "/7DLKyL15ETI9645XSr9JcbMV79c.png",
+      "name" : "Searchlight Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 6705,
+      "logoPath" : "/iNB1FCwT4XjO6wkN3PnpPnwr9GX.png",
+      "name" : "Film4 Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 22213,
+      "logoPath" : "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+      "name" : "TSG Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3353,
+      "logoPath" : "/hUw1iTY3hdjyb2zXT9KxupHbL4M.png",
+      "name" : "Element Pictures",
+      "originCountry" : "IE"
+    },
+    {
+      "id" : 72597,
+      "logoPath" : null,
+      "name" : "Limp",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 138287,
+      "logoPath" : "/3I1k679J7ZLQtVFM23dJhFZQQCH.png",
+      "name" : "Fruit Tree",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "IE",
+      "name" : "Ireland"
+    },
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "okAKMlffqw4",
+      "name" : "Emma Stone as 'Mia' (La La Land) & 'Bella Baxter' (Poor Things) | Crafting Oscar-Winning Performance",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=okAKMlffqw4"
+    },
+    {
+      "key" : "Ikm-v0pZGUc",
+      "name" : "Duncan Gets Jealous Over Bella",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=Ikm-v0pZGUc"
+    },
+    {
+      "key" : "IjonIK6McDs",
+      "name" : "Film Independent Presents: An Evening With... The Costumes of Poor Things",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=IjonIK6McDs"
+    }
+  ],
+  "releaseDate" : "2023-12-07",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2023-09-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "2023-09-30T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "SCAD Savannah Film Festival",
+            "release_date" : "2023-10-23T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-12-08T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-12-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-02-27T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hulu",
+            "release_date" : "2024-03-07T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2024-03-12T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 117607117,
+  "runtime" : 141,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Portuguese",
+      "iso_639_1" : "pt",
+      "name" : "Português"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Poor Things",
+  "video" : false,
+  "voteAverage" : 7.622,
+  "voteCount" : 5956,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/792307-poor-things/watch?locale=US"
+    }
+  ]
+}

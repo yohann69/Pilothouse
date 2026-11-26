@@ -1,0 +1,596 @@
+{
+  "adult" : false,
+  "backdropPath" : "/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+  "budget" : 100000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Lance Corporal Schofield",
+        "creditId" : "5bd46f2ac3a36820e901ac22",
+        "gender" : 2,
+        "id" : 146750,
+        "name" : "George MacKay",
+        "order" : 0,
+        "profilePath" : "/wnDAg1CyCbBCklQAZ9I1dj5X6QY.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Lance Corporal Blake",
+        "creditId" : "5bd46f350e0a2622dd0195dc",
+        "gender" : 2,
+        "id" : 1332971,
+        "name" : "Dean-Charles Chapman",
+        "order" : 1,
+        "profilePath" : "/xIVxI2ECxxN5J2XNkHPjRax0IHc.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Captain Smith",
+        "creditId" : "5cbe2a11c3a36813698745cc",
+        "gender" : 2,
+        "id" : 2983,
+        "name" : "Mark Strong",
+        "order" : 2,
+        "profilePath" : "/3cNmatYsoifytg7TfQhI1EHow3v.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Lieutenant Leslie",
+        "creditId" : "5cbe2a3c92514108d1ff7aed",
+        "gender" : 2,
+        "id" : 125660,
+        "name" : "Andrew Scott",
+        "order" : 3,
+        "profilePath" : "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Lieutenant Blake",
+        "creditId" : "5cbe2a340e0a2660dcf28afa",
+        "gender" : 2,
+        "id" : 512991,
+        "name" : "Richard Madden",
+        "order" : 4,
+        "profilePath" : "/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Lauri",
+        "creditId" : "5d51eba977e1f60017ae5bc6",
+        "gender" : 1,
+        "id" : 2385743,
+        "name" : "Claire Duburcq",
+        "order" : 5,
+        "profilePath" : "/smfMUWSYOpLs7JOg5zCdcwI2vrB.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "General Erinmore",
+        "creditId" : "5cbe2a57c3a368145881c5d3",
+        "gender" : 2,
+        "id" : 5472,
+        "name" : "Colin Firth",
+        "order" : 6,
+        "profilePath" : "/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Colonel MacKenzie",
+        "creditId" : "5cbe2a450e0a261a55f3f022",
+        "gender" : 2,
+        "id" : 71580,
+        "name" : "Benedict Cumberbatch",
+        "order" : 7,
+        "profilePath" : "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Sergeant Sanders",
+        "creditId" : "5cbe2a5ec3a368092a8152a0",
+        "gender" : 2,
+        "id" : 1670,
+        "name" : "Daniel Mays",
+        "order" : 8,
+        "profilePath" : "/2qmA5mXnhA7Nelu2BTbJTvzq35u.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Major Hepburn",
+        "creditId" : "5cbe2a6e925141097dfa084b",
+        "gender" : 2,
+        "id" : 40311,
+        "name" : "Adrian Scarborough",
+        "order" : 9,
+        "profilePath" : "/4YTIIoKDECRRaceheSJ6zw8ELZf.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Private Bullen",
+        "creditId" : "5cbe2a759251410671fa398d",
+        "gender" : 2,
+        "id" : 1656685,
+        "name" : "Chris Walley",
+        "order" : 10,
+        "profilePath" : "/qASA1oFOwEvL7epg0HZkPE4SRwc.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Sepoy Jondalar",
+        "creditId" : "5cbe2a7c9251417d39fa4502",
+        "gender" : 2,
+        "id" : 2152343,
+        "name" : "Nabhaan Rizwan",
+        "order" : 11,
+        "profilePath" : "/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5b280c7892514108be001432",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 39,
+        "job" : "Director",
+        "name" : "Sam Mendes",
+        "profilePath" : "/5z89X9rB76JDblqMQ52fviwXxAN.jpg"
+      },
+      {
+        "creditId" : "5c754f30c3a368481cd339ee",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 34885,
+        "job" : "Producer",
+        "name" : "Pippa Harris",
+        "profilePath" : "/bEuEMKrqowWIe0iDHtxpo0xfTqX.jpg"
+      },
+      {
+        "creditId" : "5c754f4fc3a3684825d350eb",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1563756,
+        "job" : "Producer",
+        "name" : "Michael Lerman",
+        "profilePath" : "/kztQ2HnT4Hl3IbyrS9PGFcVmqsQ.jpg"
+      },
+      {
+        "creditId" : "5c754f600e0a260b611a3431",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10876,
+        "job" : "Producer",
+        "name" : "Callum McDougall",
+        "profilePath" : "/fDewj8W4KUYiattX7DZQWXfdNjB.jpg"
+      },
+      {
+        "creditId" : "5c754f6fc3a3684825d35166",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 39,
+        "job" : "Producer",
+        "name" : "Sam Mendes",
+        "profilePath" : "/5z89X9rB76JDblqMQ52fviwXxAN.jpg"
+      },
+      {
+        "creditId" : "5c754f7d9251416886540ea7",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1342669,
+        "job" : "Producer",
+        "name" : "Jayne-Ann Tenggren",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5d51ec030102c96f397647f2",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 153,
+        "job" : "Original Music Composer",
+        "name" : "Thomas Newman",
+        "profilePath" : "/j8rIiOSdBjtDL5vji8m5BtChZou.jpg"
+      },
+      {
+        "creditId" : "6986188fdb110a1b4834549c",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 1643383,
+        "job" : "Writer",
+        "name" : "Krysty Wilson-Cairns",
+        "profilePath" : "/iWdgTKMsmLXA1EG0vo1N9I8ZzgA.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "1917Film",
+    "imdbId" : "tt8579674",
+    "instagramId" : "1917",
+    "twitterId" : "1917"
+  },
+  "genres" : [
+    {
+      "id" : 10752,
+      "name" : "War"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 36,
+      "name" : "History"
+    }
+  ],
+  "homepage" : "https://www.1917.movie/",
+  "id" : 530915,
+  "imdbId" : "tt8579674",
+  "keywords" : [
+    {
+      "id" : 4776,
+      "name" : "race against time"
+    },
+    {
+      "id" : 2504,
+      "name" : "world war i"
+    },
+    {
+      "id" : 4100,
+      "name" : "british army"
+    },
+    {
+      "id" : 10349,
+      "name" : "survival"
+    },
+    {
+      "id" : 13065,
+      "name" : "soldier"
+    },
+    {
+      "id" : 15060,
+      "name" : "period drama"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:36:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 59,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "530915",
+    "externalServiceSlug4k" : null,
+    "id" : 61,
+    "imdbId" : "tt8579674",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+    "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "id" : 94,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:36:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 59,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "530915",
+          "externalServiceSlug4k" : null,
+          "id" : 61,
+          "imdbId" : "tt8579674",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+          "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/530915",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 530915,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-30T17:36:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-30T17:36:02.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/530915",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 530915,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-30T17:36:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "1917",
+  "overview" : "A war film released in 2019. Synthetic fixture entry.",
+  "popularity" : 15.9841,
+  "posterPath" : "/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7,
+      "logoPath" : "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name" : "DreamWorks Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7294,
+      "logoPath" : "/kK4PRgceWp9KNrycD8xx8seWxYU.png",
+      "name" : "Reliance Entertainment",
+      "originCountry" : "IN"
+    },
+    {
+      "id" : 114732,
+      "logoPath" : "/tNCbisMxO5mX2X2bOQxHHQZVYnT.png",
+      "name" : "New Republic Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1522,
+      "logoPath" : "/8uaoEVgNxFH0R94O53gUiByahVr.png",
+      "name" : "Neal Street Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 103476,
+      "logoPath" : "/1Wj9FXynetoCaNxUoBRvKxcKDsB.png",
+      "name" : "Mogambo Films",
+      "originCountry" : "ES"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    },
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "ES",
+      "name" : "Spain"
+    },
+    {
+      "iso_3166_1" : "IN",
+      "name" : "India"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "PyiNNRnZZnA",
+      "name" : "How '1917' Pulled Off the Plane Crash in One Seamless Shot!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=PyiNNRnZZnA"
+    },
+    {
+      "key" : "h1TBrxPoNfU",
+      "name" : "An Unbroken Shot Extended Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=h1TBrxPoNfU"
+    },
+    {
+      "key" : "qJ7qV54QIC8",
+      "name" : "The Incredible Story Behind 1917 | Extra Access",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=qJ7qV54QIC8"
+    }
+  ],
+  "releaseDate" : "2019-12-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-12-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-01-10T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-03-10T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2020-03-24T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 446064352,
+  "runtime" : 119,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "1917",
+  "video" : false,
+  "voteAverage" : 7.984,
+  "voteCount" : 14181,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/530915-1917/watch?locale=US"
+    }
+  ]
+}

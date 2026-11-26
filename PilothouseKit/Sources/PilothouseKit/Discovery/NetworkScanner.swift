@@ -67,30 +67,63 @@ public enum NetworkScanner {
         return out
     }
 
+    /// Ports used to tell whether a host exists at all (an answer, even "refused", means it's alive).
+    static let livenessPorts = [80, 443, 22, 445, 8080, 32400, 8096, 7878, 8989, 9696]
+
     /// Scan for the given kinds. Results stream as they are found.
+    /// Phase 1 finds live hosts with a few probes each (dead addresses only cost one timeout per probe);
+    /// phase 2 checks every candidate port on the live hosts only.
     public static func scan(kinds: [ServiceKind] = ServiceKind.allCases, extraHosts: [String] = [],
-                            timeout: Double = 0.7, concurrency: Int = 128) -> AsyncStream<DiscoveredService> {
+                            timeout: Double = 0.7, concurrency: Int = 256) -> AsyncStream<DiscoveredService> {
         AsyncStream { continuation in
             let task = Task {
                 let hosts = candidateHosts(extra: extraHosts)
                 let ports = Array(Set(kinds.flatMap(ports(for:)))).sorted()
-                var targets: [(String, Int)] = []
-                for h in hosts { for p in ports { targets.append((h, p)) } }
+
+                // Phase 1: liveness.
+                var alive = Set(extraHosts)
+                var openFound = Set<String>()   // "host:port" already known open
+                let probes = hosts.filter { !alive.contains($0) }.flatMap { h in livenessPorts.map { (h, $0) } }
+                for await (h, p, state) in run(probes, concurrency: concurrency, { h, p in (h, p, await probe(host: h, port: p, timeout: timeout)) }) {
+                    if Task.isCancelled { break }
+                    if state != .silent { alive.insert(h) }
+                    if state == .open { openFound.insert("\(h):\(p)") }
+                }
+
+                // Phase 2: candidate ports on live hosts.
+                let known = openFound
                 var seen = Set<String>()
-                await withTaskGroup(of: [DiscoveredService].self) { group in
+                let targets = hosts.filter(alive.contains).flatMap { h in ports.map { (h, $0) } }
+                for await found in run(targets, concurrency: concurrency, { h, p -> [DiscoveredService] in
+                    let open = known.contains("\(h):\(p)") ? true : await isOpen(host: h, port: p, timeout: timeout)
+                    guard open else { return [] }
+                    return await fingerprint(host: h, port: p, kinds: kinds)
+                }) {
+                    if Task.isCancelled { break }
+                    for s in found where seen.insert(s.id).inserted { continuation.yield(s) }
+                }
+                continuation.finish()
+            }
+            continuation.onTermination = { _ in task.cancel() }
+        }
+    }
+
+    /// Runs `work` over targets with bounded concurrency, streaming results.
+    private static func run<R: Sendable>(_ targets: [(String, Int)], concurrency: Int,
+                                         _ work: @escaping @Sendable (String, Int) async -> R) -> AsyncStream<R> {
+        AsyncStream { continuation in
+            let task = Task {
+                await withTaskGroup(of: R.self) { group in
                     var iterator = targets.makeIterator()
                     func enqueue() -> Bool {
                         guard let (h, p) = iterator.next() else { return false }
-                        group.addTask {
-                            guard await isOpen(host: h, port: p, timeout: timeout) else { return [] }
-                            return await fingerprint(host: h, port: p, kinds: kinds)
-                        }
+                        group.addTask { await work(h, p) }
                         return true
                     }
                     for _ in 0..<concurrency { if !enqueue() { break } }
-                    while let found = await group.next() {
+                    while let r = await group.next() {
                         if Task.isCancelled { group.cancelAll(); break }
-                        for s in found where seen.insert(s.id).inserted { continuation.yield(s) }
+                        continuation.yield(r)
                         _ = enqueue()
                     }
                 }
@@ -98,6 +131,33 @@ public enum NetworkScanner {
             }
             continuation.onTermination = { _ in task.cancel() }
         }
+    }
+
+    public enum PortState: Sendable { case open, refused, silent }
+
+    /// TCP probe distinguishing open, refused (host alive) and silent (no answer / unreachable).
+    public static func probe(host: String, port: Int, timeout: Double) async -> PortState {
+        #if canImport(Network)
+        guard let nwPort = NWEndpoint.Port(rawValue: UInt16(port)) else { return .silent }
+        let conn = NWConnection(host: NWEndpoint.Host(host), port: nwPort, using: .tcp)
+        let gate = OnceGate()
+        return await withCheckedContinuation { (c: CheckedContinuation<PortState, Never>) in
+            @Sendable func finish(_ s: PortState) { if gate.claim() { conn.cancel(); c.resume(returning: s) } }
+            conn.stateUpdateHandler = { state in
+                switch state {
+                case .ready: finish(.open)
+                case .waiting(let e), .failed(let e):
+                    if case .posix(let code) = e, code == .ECONNREFUSED || code == .ECONNRESET { finish(.refused) } else { finish(.silent) }
+                case .cancelled: finish(.silent)
+                default: break
+                }
+            }
+            conn.start(queue: .global(qos: .utility))
+            DispatchQueue.global().asyncAfter(deadline: .now() + timeout) { finish(.silent) }
+        }
+        #else
+        return await isOpen(host: host, port: port, timeout: timeout) ? .open : .silent
+        #endif
     }
 
     /// TCP connect check with a hard timeout.

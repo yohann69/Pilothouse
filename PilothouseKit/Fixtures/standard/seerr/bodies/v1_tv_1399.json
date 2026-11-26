@@ -1,0 +1,1004 @@
+{
+  "backdropPath" : "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "R 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5256c8c219c2956ff604858a",
+      "gender" : 2,
+      "id" : 9813,
+      "name" : "David Benioff",
+      "original_name" : "David Benioff",
+      "profile_path" : "/xvNN5huL0X8yJ7h3IZfGG4O2zBD.jpg"
+    },
+    {
+      "credit_id" : "552e611e9251413fea000901",
+      "gender" : 2,
+      "id" : 228068,
+      "name" : "D.B. Weiss",
+      "original_name" : "D.B. Weiss",
+      "profile_path" : "/6Wt006TIQoDSSnl0YaKihfn3w7K.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Tyrion 'The Halfman' Lannister",
+        "creditId" : "5256c8b219c2956ff6047cd8",
+        "gender" : 2,
+        "id" : 22970,
+        "name" : "Peter Dinklage",
+        "order" : 0,
+        "profilePath" : "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+      },
+      {
+        "character" : "Jon Snow",
+        "creditId" : "5256c8af19c2956ff6047af6",
+        "gender" : 2,
+        "id" : 239019,
+        "name" : "Kit Harington",
+        "order" : 1,
+        "profilePath" : "/iGXlJbExWwZmo9sUDsYuzf4Sv4y.jpg"
+      },
+      {
+        "character" : "Sir Jaime 'Kingslayer' Lannister",
+        "creditId" : "5256c8ad19c2956ff604793e",
+        "gender" : 2,
+        "id" : 12795,
+        "name" : "Nikolaj Coster-Waldau",
+        "order" : 5,
+        "profilePath" : "/rpFOERbHkj7GWxkinUNiQ76sSGk.jpg"
+      },
+      {
+        "character" : "Cersei Lannister",
+        "creditId" : "5256c8ad19c2956ff60479ce",
+        "gender" : 1,
+        "id" : 17286,
+        "name" : "Lena Headey",
+        "order" : 6,
+        "profilePath" : "/cDyZLf8ddz0EgoUjpv4jjzy7qxA.jpg"
+      },
+      {
+        "character" : "Daenerys Targaryen",
+        "creditId" : "5256c8af19c2956ff60479f6",
+        "gender" : 1,
+        "id" : 1223786,
+        "name" : "Emilia Clarke",
+        "order" : 8,
+        "profilePath" : "/iFY6t7Ux9r70WB7Sp0TTVz6eGtm.jpg"
+      },
+      {
+        "character" : "Arya Stark",
+        "creditId" : "5256c8b419c2956ff6047f0c",
+        "gender" : 1,
+        "id" : 1181313,
+        "name" : "Maisie Williams",
+        "order" : 10,
+        "profilePath" : "/zk1rlBVci2fmnFhMezaPpa4kwZF.jpg"
+      },
+      {
+        "character" : "Brandon 'Bran' Stark",
+        "creditId" : "5256c8b119c2956ff6047c22",
+        "gender" : 2,
+        "id" : 239020,
+        "name" : "Isaac Hempstead Wright",
+        "order" : 12,
+        "profilePath" : "/g6ZreLmGrrOzaUCGVFRNPAWfcso.jpg"
+      },
+      {
+        "character" : "Sansa Stark",
+        "creditId" : "5256c8b419c2956ff6047f34",
+        "gender" : 1,
+        "id" : 1001657,
+        "name" : "Sophie Turner",
+        "order" : 15,
+        "profilePath" : "/8ur4aHFakVCinWk0cvrGO8qAUhv.jpg"
+      },
+      {
+        "character" : "Ser Jorah Mormont",
+        "creditId" : "5256c8af19c2956ff6047a5c",
+        "gender" : 2,
+        "id" : 20508,
+        "name" : "Iain Glen",
+        "order" : 11,
+        "profilePath" : "/d9CKAAiV1HvSnzzmpDzD0mC0HlX.jpg"
+      },
+      {
+        "character" : "Samwell 'Sam' Tarly",
+        "creditId" : "56009f37c3a36856180002b5",
+        "gender" : 2,
+        "id" : 1010135,
+        "name" : "John Bradley",
+        "order" : 17,
+        "profilePath" : "/lQuxVtH8GkSLSZQhpmSdIi88DSF.jpg"
+      },
+      {
+        "character" : "Davos Seaworth",
+        "creditId" : "5256c8b519c2956ff604803e",
+        "gender" : 2,
+        "id" : 15498,
+        "name" : "Liam Cunningham",
+        "order" : 9,
+        "profilePath" : "/y27shwpEYGq4vhdEajcmqucuq9x.jpg"
+      },
+      {
+        "character" : "Theon Greyjoy",
+        "creditId" : "5256c8b019c2956ff6047b5a",
+        "gender" : 2,
+        "id" : 71586,
+        "name" : "Alfie Allen",
+        "order" : 21,
+        "profilePath" : "/aF3SyXNd2JfktnYkUvC1tsFHJDu.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5ceab029c3a3682e93217a85",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1406855,
+        "job" : "Producer",
+        "name" : "Duncan Muggoch",
+        "profilePath" : "/ukGjJ62Ejd4cFziald03G34Fsrp.jpg"
+      },
+      {
+        "creditId" : "59a43a0a925141775b05ba2e",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1878409,
+        "job" : "Producer",
+        "name" : "Lisa McAtackney",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5256c8c819c2956ff6048836",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 56746,
+        "job" : "Producer",
+        "name" : "Greg Spence",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "59a43acf925141775b05baa5",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1223799,
+        "job" : "Producer",
+        "name" : "Christopher Newman",
+        "profilePath" : "/ih2QUcObX8Xaq9GailAUSf5B1hg.jpg"
+      },
+      {
+        "creditId" : "54eeea3bc3a3680b80006048",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 10851,
+        "job" : "Original Music Composer",
+        "name" : "Ramin Djawadi",
+        "profilePath" : "/wgUxW19nyPnrzj4ViVOpAfmhCdr.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "GameOfThrones",
+    "freebaseId" : "/en/game_of_thrones",
+    "freebaseMid" : "/m/0524b41",
+    "imdbId" : "tt0944947",
+    "instagramId" : "gameofthrones",
+    "tvdbId" : 121361,
+    "tvrageId" : 24493,
+    "twitterId" : "GameOfThrones"
+  },
+  "firstAirDate" : "2011-04-17",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/game-of-thrones",
+  "id" : 1399,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 4152,
+      "name" : "kingdom"
+    },
+    {
+      "id" : 12554,
+      "name" : "dragon"
+    },
+    {
+      "id" : 13084,
+      "name" : "king"
+    },
+    {
+      "id" : 34038,
+      "name" : "intrigue"
+    },
+    {
+      "id" : 170362,
+      "name" : "fantasy world"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2019-05-19",
+  "lastEpisodeToAir" : {
+    "airDate" : "2019-05-19",
+    "episodeNumber" : 6,
+    "id" : 1551830,
+    "name" : "Episode 6",
+    "overview" : "",
+    "productionCode" : "806",
+    "seasonNumber" : 8,
+    "showId" : 1399,
+    "stillPath" : "/zBi2O5EJfgTS6Ae0HdAYLm9o2nf.jpg",
+    "voteAverage" : 4.476,
+    "voteCount" : 481
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:00.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 4,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "game-of-thrones",
+    "externalServiceSlug4k" : null,
+    "id" : 12,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2026-01-01T04:00:00.142Z",
+    "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-23T12:09:00.000Z",
+        "id" : 24,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:00.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 4,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "game-of-thrones",
+          "externalServiceSlug4k" : null,
+          "id" : 12,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.142Z",
+          "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/game-of-thrones",
+          "status" : 4,
+          "status4k" : 1,
+          "tmdbId" : 1399,
+          "tvdbId" : 121361,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 7,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 27,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 28,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "updatedAt" : "2025-12-07T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 29,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "updatedAt" : "2025-12-15T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 30,
+            "seasonNumber" : 4,
+            "status" : 5,
+            "updatedAt" : "2025-12-15T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 31,
+            "seasonNumber" : 5,
+            "status" : 5,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 32,
+            "seasonNumber" : 6,
+            "status" : 5,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:09:00.000Z",
+            "id" : 33,
+            "seasonNumber" : 7,
+            "status" : 5,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-28T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 2,
+        "seasonNumber" : 1,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-20T23:00:16.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 4,
+        "seasonNumber" : 2,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-21T23:00:11.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 5,
+        "seasonNumber" : 3,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-28T23:00:13.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 7,
+        "seasonNumber" : 4,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-28T23:00:13.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 8,
+        "seasonNumber" : 5,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-28T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 9,
+        "seasonNumber" : 6,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-28T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 10,
+        "seasonNumber" : 7,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-28T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/game-of-thrones",
+    "status" : 4,
+    "status4k" : 1,
+    "tmdbId" : 1399,
+    "tvdbId" : 121361,
+    "updatedAt" : "2026-01-01T04:00:00.000Z"
+  },
+  "name" : "Game of Thrones",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 73,
+  "numberOfSeasons" : 8,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Game of Thrones",
+  "overview" : "A sci-fi & fantasy series that premiered in 2011 on HBO. Synthetic fixture entry.",
+  "popularity" : 194.1977,
+  "posterPath" : "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 12525,
+      "logoPath" : null,
+      "name" : "Television 360",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 5820,
+      "logoPath" : null,
+      "name" : "Generator Entertainment",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 12526,
+      "logoPath" : null,
+      "name" : "Bighead Littlehead",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 286828,
+      "logoPath" : null,
+      "name" : "Grok! Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 258229,
+      "logoPath" : null,
+      "name" : "Startling Television",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "KPLWWIOCOOQ",
+      "name" : "Official Series Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=KPLWWIOCOOQ"
+    },
+    {
+      "key" : "y2ZJ3lTaREY",
+      "name" : "Inside Game of Thrones: A Story in Camera Work",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=y2ZJ3lTaREY"
+    },
+    {
+      "key" : "f3MUpuRF6Ck",
+      "name" : "Inside Game of Thrones: A Story in Prosthetics",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=f3MUpuRF6Ck"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2010-12-05",
+      "episodeCount" : 300,
+      "id" : 3627,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/aos6lC1JGYt6ZRL85lgstNsfSeY.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2011-04-17",
+      "episodeCount" : 10,
+      "id" : 3624,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/wgfKiqzuMrFIkU1M68DDDY8kGC1.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2012-04-01",
+      "episodeCount" : 10,
+      "id" : 3625,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/9xfNkPwDOqyeUvfNhs1XlWA0esP.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2013-03-31",
+      "episodeCount" : 10,
+      "id" : 3626,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/5MkZjRnCKiIGn3bkXrXfndEzqOU.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2014-04-06",
+      "episodeCount" : 10,
+      "id" : 3628,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/jXIMScXE4J4EVHUba1JgxZnWbo4.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2015-04-12",
+      "episodeCount" : 10,
+      "id" : 62090,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/7Q1Hy1AHxAzA2lsmzEMBvuWTX0x.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "2016-04-24",
+      "episodeCount" : 10,
+      "id" : 71881,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/p1udLh0gfqyZFmXBGa393gk8go5.jpg",
+      "seasonNumber" : 6
+    },
+    {
+      "airDate" : "2017-07-16",
+      "episodeCount" : 7,
+      "id" : 81266,
+      "name" : "Season 7",
+      "overview" : "",
+      "posterPath" : "/oX51n32QyHeFP5kErksemJsJljL.jpg",
+      "seasonNumber" : 7
+    },
+    {
+      "airDate" : "2019-04-14",
+      "episodeCount" : 6,
+      "id" : 107971,
+      "name" : "Season 8",
+      "overview" : "",
+      "posterPath" : "/yToCshWmirenreC6mrHwFAScFNJ.jpg",
+      "seasonNumber" : 8
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.5,
+  "voteCount" : 28240,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1399-game-of-thrones/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "availability" : -1,
+    "index" : 0,
+    "is_seed" : true,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E08.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      0,
+      1096
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1150008188
+  },
+  {
+    "availability" : -1,
+    "index" : 1,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E02.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      1096,
+      1891
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 833805085
+  },
+  {
+    "availability" : -1,
+    "index" : 2,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E03.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      1891,
+      2625
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 768701852
+  },
+  {
+    "availability" : -1,
+    "index" : 3,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E04.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      2625,
+      3692
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1119790562
+  },
+  {
+    "availability" : -1,
+    "index" : 4,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E05.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      3692,
+      4528
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 876244301
+  },
+  {
+    "availability" : -1,
+    "index" : 5,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E06.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      4528,
+      5535
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1055618095
+  },
+  {
+    "availability" : -1,
+    "index" : 6,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E07.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      5535,
+      6346
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 850165388
+  },
+  {
+    "availability" : -1,
+    "index" : 7,
+    "name" : "House.of.the.Dragon.S01.MULTi.1080p.WEB.H265-SAMPLE/House.of.the.Dragon.S01E01.MULTi.1080p.WEB.H265-SAMPLE.mkv",
+    "piece_range" : [
+      6346,
+      7319
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1020567093
+  }
+]

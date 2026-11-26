@@ -1,0 +1,184 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/The Social Network (2010) MULTi VFF 2160p 10bit 4KLight DV HDR BluRay DDP 5.1 Atmos x265-SAMPLE",
+      "fileId" : "4",
+      "importedPath" : "/data/media/The Social Network (2010) MULTi VFF 2160p 10bit 4KLight DV HDR BluRay DDP 5.1 Atmos x265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "8005315283"
+    },
+    "date" : "2025-11-14T19:44:00Z",
+    "downloadId" : "799D722958D21A014D34E9593329BFB1BE038623",
+    "eventType" : "downloadFolderImported",
+    "id" : 16,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 12,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The Social Network (2010) MULTi VFF 2160p 10bit 4KLight DV HDR BluRay DDP 5.1 Atmos x265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "207",
+      "ageHours" : "4989.9392231018055",
+      "ageMinutes" : "299396.35338764335",
+      "customFormatScore" : "70",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/29",
+      "guid" : "fixture-guid-30",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/29",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-20T18:50:14Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "size" : "8005315283",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "799D722958D21A014D34E9593329BFB1BE038623"
+    },
+    "date" : "2025-11-14T16:46:35Z",
+    "downloadId" : "799D722958D21A014D34E9593329BFB1BE038623",
+    "eventType" : "grabbed",
+    "id" : 9,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 12,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The.Social.Network.2010.MULTi.VFF.2160p.10bit.4KLight.DV.HDR.BluRay.DDP.5.1.Atmos.x265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "478",
+      "ageHours" : "11484.1885349895",
+      "ageMinutes" : "689051.3121002234",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/31",
+      "guid" : "fixture-guid-31",
+      "imdbId" : "",
+      "indexer" : "Tracker K (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Title",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/30",
+      "protocol" : "2",
+      "publishedDate" : "2024-07-24T04:08:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "size" : "32930296516",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "57292C903D6AD34F5A803B39D5A2CE86F275C621"
+    },
+    "date" : "2025-11-14T16:19:39Z",
+    "downloadId" : "57292C903D6AD34F5A803B39D5A2CE86F275C621",
+    "eventType" : "grabbed",
+    "id" : 6,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 12,
+    "quality" : {
+      "quality" : {
+        "id" : 30,
+        "modifier" : "remux",
+        "name" : "Remux-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 2
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The Social Network (2010) PROPER BluRay 1080p TrueHD Atmos AVC REMUX-FIXTURE"
+  }
+]

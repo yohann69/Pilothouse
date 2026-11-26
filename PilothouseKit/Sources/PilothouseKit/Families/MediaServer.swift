@@ -328,7 +328,7 @@ public enum MSPlaybackURL: Sendable, Hashable {
 public enum MSHLSTimeline: Sendable, Hashable {
     /// Playlist time 0 is the requested `startAt` (Jellyfin/Emby style): add the offset to the player clock.
     case startsAtOffset
-    /// Playlist covers the whole file and begins playback with EXT-X-START (Plex): player time is media time.
+    /// Playlist covers the whole file (Plex, Jellyfin, Emby): player time is media time, so the player seeks to `startAt`.
     case wholeFile
 }
 

@@ -1,0 +1,92 @@
+[
+  {
+    "id" : 7,
+    "interval" : 360,
+    "lastDuration" : "00:00:00.0990500",
+    "lastExecution" : "2026-01-01T14:26:25Z",
+    "lastStartTime" : "2026-01-01T14:26:25Z",
+    "name" : "Application Indexer Sync",
+    "nextExecution" : "2026-01-01T20:26:25Z",
+    "taskName" : "ApplicationIndexerSync"
+  },
+  {
+    "id" : 2,
+    "interval" : 360,
+    "lastDuration" : "00:00:00.2435497",
+    "lastExecution" : "2026-01-01T13:01:55Z",
+    "lastStartTime" : "2026-01-01T13:01:54Z",
+    "name" : "Application Update Check",
+    "nextExecution" : "2026-01-01T19:01:55Z",
+    "taskName" : "ApplicationUpdateCheck"
+  },
+  {
+    "id" : 8,
+    "interval" : 10080,
+    "lastDuration" : "00:00:00.4326239",
+    "lastExecution" : "2025-12-27T12:52:01Z",
+    "lastStartTime" : "2025-12-27T12:52:01Z",
+    "name" : "Backup",
+    "nextExecution" : "2026-01-03T12:52:01Z",
+    "taskName" : "Backup"
+  },
+  {
+    "id" : 3,
+    "interval" : 360,
+    "lastDuration" : "00:00:59.7665066",
+    "lastExecution" : "2026-01-01T13:20:24Z",
+    "lastStartTime" : "2026-01-01T13:19:24Z",
+    "name" : "Check Health",
+    "nextExecution" : "2026-01-01T19:20:24Z",
+    "taskName" : "CheckHealth"
+  },
+  {
+    "id" : 5,
+    "interval" : 1440,
+    "lastDuration" : "00:00:00.0170606",
+    "lastExecution" : "2026-01-01T12:55:54Z",
+    "lastStartTime" : "2026-01-01T12:55:54Z",
+    "name" : "Clean Up History",
+    "nextExecution" : "2026-01-02T12:55:54Z",
+    "taskName" : "CleanUpHistory"
+  },
+  {
+    "id" : 9,
+    "interval" : 5,
+    "lastDuration" : "00:00:00.0030370",
+    "lastExecution" : "2026-01-01T18:05:57Z",
+    "lastStartTime" : "2026-01-01T18:05:56Z",
+    "name" : "Clear Expired Cache",
+    "nextExecution" : "2026-01-01T18:10:57Z",
+    "taskName" : "ClearExpiredCache"
+  },
+  {
+    "id" : 4,
+    "interval" : 1440,
+    "lastDuration" : "00:00:00.0601187",
+    "lastExecution" : "2026-01-01T12:55:54Z",
+    "lastStartTime" : "2026-01-01T12:55:54Z",
+    "name" : "Housekeeping",
+    "nextExecution" : "2026-01-02T12:55:54Z",
+    "taskName" : "Housekeeping"
+  },
+  {
+    "id" : 6,
+    "interval" : 1440,
+    "lastDuration" : "00:00:00.3497733",
+    "lastExecution" : "2026-01-01T12:55:55Z",
+    "lastStartTime" : "2026-01-01T12:55:54Z",
+    "name" : "Indexer Definition Update",
+    "nextExecution" : "2026-01-02T12:55:55Z",
+    "taskName" : "IndexerDefinitionUpdate"
+  },
+  {
+    "id" : 1,
+    "interval" : 5,
+    "lastDuration" : "00:00:00.0054118",
+    "lastExecution" : "2026-01-01T18:01:56Z",
+    "lastStartTime" : "2026-01-01T18:01:56Z",
+    "name" : "Messaging Cleanup",
+    "nextExecution" : "2026-01-01T18:06:56Z",
+    "taskName" : "MessagingCleanup"
+  }
+]

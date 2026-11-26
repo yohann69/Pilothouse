@@ -1,0 +1,120 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/La.La.Land.2016.MULTi.2160p.NF.WEB-DL.DV.HDR.DDP5.1.H265-SYNTH",
+      "fileId" : "45",
+      "importedPath" : "/data/media/La.La.Land.2016.MULTi.2160p.NF.WEB-DL.DV.HDR.DDP5.1.H265-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "13253167294"
+    },
+    "date" : "2025-12-30T18:03:00Z",
+    "downloadId" : "B92B6E3FB94E24CB3EFA8C3887FE9D02C64A6192",
+    "eventType" : "downloadFolderImported",
+    "id" : 125,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 14,
+        "name" : "Swedish"
+      }
+    ],
+    "movieId" : 65,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "La.La.Land.2016.MULTi.2160p.NF.WEB-DL.DV.HDR.DDP5.1.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "281",
+      "ageHours" : "6766.017465705306",
+      "ageMinutes" : "405961.04794239",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/87",
+      "guid" : "fixture-guid-88",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/87",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-23T19:56:01Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "13253167294",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "B92B6E3FB94E24CB3EFA8C3887FE9D02C64A6192"
+    },
+    "date" : "2025-12-30T17:57:03Z",
+    "downloadId" : "B92B6E3FB94E24CB3EFA8C3887FE9D02C64A6192",
+    "eventType" : "grabbed",
+    "id" : 124,
+    "languages" : [
+      {
+        "id" : 14,
+        "name" : "Swedish"
+      }
+    ],
+    "movieId" : 65,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "La.La.Land.2016.MULTi.2160p.NF.WEB-DL.DV.HDR.DDP5.1.H265-SAMPLE"
+  }
+]

@@ -1,0 +1,446 @@
+{
+  "adult" : false,
+  "backdropPath" : "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "budget" : 11000000,
+  "collection" : {
+    "backdropPath" : "/6X42JnSMdo3dPAswOHUuvebdTq7.jpg",
+    "id" : 8091,
+    "name" : "Alien Collection",
+    "posterPath" : "/gWFHIY77cRVoBRGERwMHqpD27gc.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 108,
+        "character" : "Dallas",
+        "creditId" : "66185dd1ea84c7017d55f034",
+        "gender" : 2,
+        "id" : 4139,
+        "name" : "Tom Skerritt",
+        "order" : 0,
+        "profilePath" : "/oWFCyBLm1lsbsbT5Nmx3SPMaqFZ.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Ripley",
+        "creditId" : "52fe423bc3a36847f800e125",
+        "gender" : 1,
+        "id" : 10205,
+        "name" : "Sigourney Weaver",
+        "order" : 1,
+        "profilePath" : "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "castId" : 102,
+        "character" : "Lambert",
+        "creditId" : "66185d6baf3da6017c17fa55",
+        "gender" : 1,
+        "id" : 5047,
+        "name" : "Veronica Cartwright",
+        "order" : 2,
+        "profilePath" : "/1CiknHO8ssMM4bWPsIMMzCTVHeB.jpg"
+      },
+      {
+        "castId" : 106,
+        "character" : "Brett",
+        "creditId" : "66185dbbea84c7017d55f028",
+        "gender" : 2,
+        "id" : 5048,
+        "name" : "Harry Dean Stanton",
+        "order" : 3,
+        "profilePath" : "/9zOTpVMwMHNjPFBNoPy9vOBT1NC.jpg"
+      },
+      {
+        "castId" : 107,
+        "character" : "Kane",
+        "creditId" : "66185dc5ea84c7016455eefe",
+        "gender" : 2,
+        "id" : 5049,
+        "name" : "John Hurt",
+        "order" : 4,
+        "profilePath" : "/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
+      },
+      {
+        "castId" : 103,
+        "character" : "Ash",
+        "creditId" : "66185d7866e469014bbbd962",
+        "gender" : 2,
+        "id" : 65,
+        "name" : "Ian Holm",
+        "order" : 5,
+        "profilePath" : "/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
+      },
+      {
+        "castId" : 101,
+        "character" : "Parker",
+        "creditId" : "66185d534da3d40130915567",
+        "gender" : 2,
+        "id" : 5050,
+        "name" : "Yaphet Kotto",
+        "order" : 6,
+        "profilePath" : "/f0jquWLj22hvYf6PTIggdolhiDx.jpg"
+      },
+      {
+        "castId" : 104,
+        "character" : "Alien",
+        "creditId" : "66185d9fb9a0bd017c109f87",
+        "gender" : 2,
+        "id" : 5051,
+        "name" : "Bolaji Badejo",
+        "order" : 7,
+        "profilePath" : "/7ddxWlDIOVKBK6TjP66vb9Qp3MW.jpg"
+      },
+      {
+        "castId" : 105,
+        "character" : "Mother (voice)",
+        "creditId" : "66185daee4c9eb017c29ffcd",
+        "gender" : 1,
+        "id" : 5052,
+        "name" : "Helen Horton",
+        "order" : 8,
+        "profilePath" : "/ghK0UV1cMPThtRmx5vn9dbDwRYb.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe423bc3a36847f800e117",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 578,
+        "job" : "Director",
+        "name" : "Ridley Scott",
+        "profilePath" : "/zABJmN9opmqD4orWl3KSdCaSo7Q.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800e147",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5053,
+        "job" : "Producer",
+        "name" : "Gordon Carroll",
+        "profilePath" : "/4bV1qBUqtifoJmEgdBrNHeUXr4V.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800e14d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 915,
+        "job" : "Producer",
+        "name" : "David Giler",
+        "profilePath" : "/mKsyy0SS0YNWBgDQp2Hse3i9g2h.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800e153",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1723,
+        "job" : "Producer",
+        "name" : "Walter Hill",
+        "profilePath" : "/3CiICrmhaYnirmOMHEaFXYTbsnT.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800e165",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1760,
+        "job" : "Original Music Composer",
+        "name" : "Jerry Goldsmith",
+        "profilePath" : "/uf7jSAculrBbEwdWWAPu6Rs9bXz.jpg"
+      },
+      {
+        "creditId" : "66185d3db9a0bd017c109f53",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5045,
+        "job" : "Screenplay",
+        "name" : "Dan O'Bannon",
+        "profilePath" : "/cg7v9I6bgfJTacud7KHG6cTXBcY.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "alienanthology",
+    "imdbId" : "tt0078748",
+    "instagramId" : "alienanthology",
+    "twitterId" : "alienanthology"
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.20thcenturystudios.com/movies/alien",
+  "id" : 348,
+  "imdbId" : "tt0078748",
+  "keywords" : [
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 1826,
+      "name" : "space marine"
+    },
+    {
+      "id" : 6016,
+      "name" : "biology"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 1825,
+      "name" : "countdown"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Alien",
+  "overview" : "A horror film released in 1979. Synthetic fixture entry.",
+  "popularity" : 25.3138,
+  "posterPath" : "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 401,
+      "logoPath" : "/t7mM3DvQ9MwDT3YzMCBrkWpWiiz.png",
+      "name" : "Brandywine Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 276266,
+      "logoPath" : null,
+      "name" : "Twentieth Century-Fox Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 276267,
+      "logoPath" : null,
+      "name" : "Ronald Shusett Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    },
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hGWwnlR3_-Q",
+      "name" : "The Impossible Build: How They Made the Alien Suit",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=hGWwnlR3_-Q"
+    },
+    {
+      "key" : "NV4giPePDYI",
+      "name" : "Ridley Scott & Yaphet Kotto on ALIEN: THE DIRECTOR'S CUT (2003) | TIFF REWIND",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=NV4giPePDYI"
+    },
+    {
+      "key" : "QXPmY6cAjKM",
+      "name" : "Behind the Scenes #4",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=QXPmY6cAjKM"
+    }
+  ],
+  "releaseDate" : "1979-05-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1979-05-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1979-06-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Director's Cut",
+            "release_date" : "2003-10-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "45th Anniversary Edition",
+            "release_date" : "2024-04-26T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1999-06-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD (Director's Cut)",
+            "release_date" : "2004-01-06T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray (Theatrical and Director's Cuts)",
+            "release_date" : "2011-05-10T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "35th Anniversary Edition Blu-ray (Theatrical and Director's Cuts)",
+            "release_date" : "2014-10-07T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "40th Anniversary Edition 4K UHD (Theatrical and Director's Cuts)",
+            "release_date" : "2019-04-01T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 104931801,
+  "runtime" : 117,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Alien",
+  "video" : false,
+  "voteAverage" : 8.176,
+  "voteCount" : 17202,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/348-alien/watch?locale=US"
+    }
+  ]
+}

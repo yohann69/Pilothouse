@@ -1,0 +1,891 @@
+{
+  "backdropPath" : "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SK",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "660a15345aadc4016362526f",
+      "gender" : 1,
+      "id" : 3102407,
+      "name" : "Rachel Kondo",
+      "original_name" : "Rachel Kondo",
+      "profile_path" : "/1W265VLdnqVzx5ZoWxtV6mv2uxM.jpg"
+    },
+    {
+      "credit_id" : "6544cbfd1ac292013b61d244",
+      "gender" : 2,
+      "id" : 78428,
+      "name" : "Justin Marks",
+      "original_name" : "Justin Marks",
+      "profile_path" : "/dwUvMbNyljjafUzANkFWE64BNCu.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Yoshii Toranaga",
+        "creditId" : "60ac28e305b549006da1758f",
+        "gender" : 2,
+        "id" : 9195,
+        "name" : "Hiroyuki Sanada",
+        "order" : 0,
+        "profilePath" : "/SOwDxhGnRccP2lAtssQ7TxCzOe.jpg"
+      },
+      {
+        "character" : "John Blackthorne",
+        "creditId" : "60ac28cd77b1fb004140fc77",
+        "gender" : 2,
+        "id" : 1363054,
+        "name" : "Cosmo Jarvis",
+        "order" : 1,
+        "profilePath" : "/1kgghZ558CxZCJip5ufO6BAqUGp.jpg"
+      },
+      {
+        "character" : "Toda Mariko",
+        "creditId" : "6156102ad2147c008d00b404",
+        "gender" : 1,
+        "id" : 1434487,
+        "name" : "Anna Sawai",
+        "order" : 2,
+        "profilePath" : "/6uFaCOupDTPRnTiedveTUvjOikC.jpg"
+      },
+      {
+        "character" : "Kashigi Yabushige",
+        "creditId" : "65d8451d99259c016293b941",
+        "gender" : 2,
+        "id" : 13275,
+        "name" : "Tadanobu Asano",
+        "order" : 3,
+        "profilePath" : "/3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg"
+      },
+      {
+        "character" : "Ishido Kazunari",
+        "creditId" : "65d845a4caa508018a33dfeb",
+        "gender" : 2,
+        "id" : 1082509,
+        "name" : "Takehiro Hira",
+        "order" : 4,
+        "profilePath" : "/f8UK7xqwkfpIZiECcDgc0AErkj6.jpg"
+      },
+      {
+        "character" : "Father Martin Alvito",
+        "creditId" : "65f1b752d64ac2014b5d76a1",
+        "gender" : 2,
+        "id" : 73358,
+        "name" : "Tommy Bastow",
+        "order" : 5,
+        "profilePath" : "/dIQcrDm9dZqc98Ca6Em67x5ivba.jpg"
+      },
+      {
+        "character" : "Ochiba No Kata / Ruri",
+        "creditId" : "65f1b77899259c01635d4ba2",
+        "gender" : 1,
+        "id" : 1018945,
+        "name" : "Fumi Nikaido",
+        "order" : 6,
+        "profilePath" : "/tqxgrZdOpx2FuTJYlhago4fttI3.jpg"
+      },
+      {
+        "character" : "Takemaru",
+        "creditId" : "65dd80aa5ed8e9017c358d21",
+        "gender" : 2,
+        "id" : 2970631,
+        "name" : "Yuki Kedoin",
+        "order" : 526,
+        "profilePath" : "/ireujt2ysSmgFxaSHfKaTdUE9xh.jpg"
+      },
+      {
+        "character" : "Setsu / Noh Performer 'Ochiba'",
+        "creditId" : "66026631b84cdd017df70e4c",
+        "gender" : 1,
+        "id" : 558671,
+        "name" : "Akiko Kobayashi",
+        "order" : 553,
+        "profilePath" : "/fvCXXrLSMggck0cy5b7hY5zCoYx.jpg"
+      },
+      {
+        "character" : "Yoshii Nagakado",
+        "creditId" : "65dd7f7d9ae613018674e41f",
+        "gender" : 2,
+        "id" : 2647155,
+        "name" : "Yuki Kura",
+        "order" : 505,
+        "profilePath" : "/dPTlgkUvQXPfc1yZLXSsdF5gOQM.jpg"
+      },
+      {
+        "character" : "Mariko's Lady in Waiting #2",
+        "creditId" : "65dd8141a894d601870cec54",
+        "gender" : 1,
+        "id" : 4560282,
+        "name" : "Saeko Kimura",
+        "order" : 529,
+        "profilePath" : null
+      },
+      {
+        "character" : "Yabushige's Green Kosho #2",
+        "creditId" : "65e6bf131db65d0164931c6d",
+        "gender" : 2,
+        "id" : 4379928,
+        "name" : "Lee Eu-shin",
+        "order" : 555,
+        "profilePath" : "/9Ktss9lOkaH3zaVaKbLCcjNgmWp.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "615611b2e18b97008c9aab8a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 9195,
+        "job" : "Producer",
+        "name" : "Hiroyuki Sanada",
+        "profilePath" : "/SOwDxhGnRccP2lAtssQ7TxCzOe.jpg"
+      },
+      {
+        "creditId" : "65dd7e5c903c520163bc4a39",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1396406,
+        "job" : "Producer",
+        "name" : "Erin Smith",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "65dd7e713ff2df01870b00b8",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1445974,
+        "job" : "Producer",
+        "name" : "Eriko Miyagawa",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "65dd7f0f89d97f0163989c2d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 142391,
+        "job" : "Original Music Composer",
+        "name" : "Atticus Ross",
+        "profilePath" : "/q9FkywKCRqe3pNnhTApHYfnwMiC.jpg"
+      },
+      {
+        "creditId" : "65dd7f1789d97f0163989c35",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 968471,
+        "job" : "Original Music Composer",
+        "name" : "Leopold Ross",
+        "profilePath" : "/1RkgxbxmI9AyvfNsba3UJED73lW.jpg"
+      },
+      {
+        "creditId" : "65dd7f21c92c5d0163472728",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1676921,
+        "job" : "Original Music Composer",
+        "name" : "Nick Chuba",
+        "profilePath" : "/1gVRSfP7LhCNjFXkY9RJrWopzh4.jpg"
+      },
+      {
+        "creditId" : "65dd96be2ac4990130ca72a4",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 3165251,
+        "job" : "Producer",
+        "name" : "Tom Winchester",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "FXShogun",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt2788316",
+    "instagramId" : "shogunfx",
+    "tvdbId" : 392573,
+    "tvrageId" : null,
+    "twitterId" : "shogunfx"
+  },
+  "firstAirDate" : "2024-02-27",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10768,
+      "name" : "War & Politics"
+    }
+  ],
+  "homepage" : "https://www.fxnetworks.com/shows/shogun/viewers-guide",
+  "id" : 126308,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 233,
+      "name" : "japan"
+    },
+    {
+      "id" : 393,
+      "name" : "civil war"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1462,
+      "name" : "samurai"
+    },
+    {
+      "id" : 2297,
+      "name" : "interpreter"
+    },
+    {
+      "id" : 11860,
+      "name" : "fish out of water"
+    }
+  ],
+  "languages" : [
+    "en",
+    "ja"
+  ],
+  "lastAirDate" : "2024-04-23",
+  "lastEpisodeToAir" : {
+    "airDate" : "2024-04-23",
+    "episodeNumber" : 10,
+    "id" : 5146999,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "XJPV1010",
+    "seasonNumber" : 1,
+    "showId" : 126308,
+    "stillPath" : "/dIXtG4MafmmjzNhU7ANJZByGmvr.jpg",
+    "voteAverage" : 8.082,
+    "voteCount" : 85
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T12:03:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+        "episode" : {
+          "absoluteEpisodeNumber" : 3,
+          "airDate" : "2025-11-25",
+          "airDateUtc" : "2025-11-26T01:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 3,
+          "hasFile" : false,
+          "id" : 536,
+          "lastSearchTime" : "2025-11-29T12:34:38Z",
+          "monitored" : false,
+          "overview" : "Vision and Tommy Shepherd join forces in order to survive while a terrifying killer strikes again.",
+          "runtime" : 52,
+          "seasonNumber" : 1,
+          "seriesId" : 6,
+          "title" : "Reboot",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 6,
+        "mediaType" : "tv",
+        "size" : 6625673480,
+        "sizeLeft" : 6117851136,
+        "status" : "paused",
+        "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH"
+      },
+      {
+        "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+        "episode" : {
+          "absoluteEpisodeNumber" : 4,
+          "airDate" : "2025-11-25",
+          "airDateUtc" : "2025-11-26T01:54:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 4,
+          "hasFile" : false,
+          "id" : 537,
+          "lastSearchTime" : "2025-11-29T12:34:38Z",
+          "monitored" : false,
+          "overview" : "As Vision confronts a new enemy, Ultron and Tommy Shepherd come face to face.",
+          "runtime" : 48,
+          "seasonNumber" : 1,
+          "seriesId" : 6,
+          "title" : "Malware",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 6,
+        "mediaType" : "tv",
+        "size" : 6091559484,
+        "sizeLeft" : 5738774528,
+        "status" : "paused",
+        "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 6,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "shogun",
+    "externalServiceSlug4k" : null,
+    "id" : 21,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-31T23:00:07.481Z",
+    "mediaAddedAt" : "2025-11-29T12:03:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:03:01.000Z",
+        "id" : 40,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T12:03:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+              "episode" : {
+                "absoluteEpisodeNumber" : 3,
+                "airDate" : "2025-11-25",
+                "airDateUtc" : "2025-11-26T01:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 3,
+                "hasFile" : false,
+                "id" : 536,
+                "lastSearchTime" : "2025-11-29T12:34:38Z",
+                "monitored" : false,
+                "overview" : "Vision and Tommy Shepherd join forces in order to survive while a terrifying killer strikes again.",
+                "runtime" : 52,
+                "seasonNumber" : 1,
+                "seriesId" : 6,
+                "title" : "Reboot",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 6,
+              "mediaType" : "tv",
+              "size" : 6625673480,
+              "sizeLeft" : 6117851136,
+              "status" : "paused",
+              "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH"
+            },
+            {
+              "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+              "episode" : {
+                "absoluteEpisodeNumber" : 4,
+                "airDate" : "2025-11-25",
+                "airDateUtc" : "2025-11-26T01:54:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 4,
+                "hasFile" : false,
+                "id" : 537,
+                "lastSearchTime" : "2025-11-29T12:34:38Z",
+                "monitored" : false,
+                "overview" : "As Vision confronts a new enemy, Ultron and Tommy Shepherd come face to face.",
+                "runtime" : 48,
+                "seasonNumber" : 1,
+                "seriesId" : 6,
+                "title" : "Malware",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 6,
+              "mediaType" : "tv",
+              "size" : 6091559484,
+              "sizeLeft" : 5738774528,
+              "status" : "paused",
+              "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 6,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "shogun",
+          "externalServiceSlug4k" : null,
+          "id" : 21,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-31T23:00:07.481Z",
+          "mediaAddedAt" : "2025-11-29T12:03:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/shogun",
+          "status" : 7,
+          "status4k" : 1,
+          "tmdbId" : 126308,
+          "tvdbId" : 392573,
+          "updatedAt" : "2026-01-01T03:30:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-29T12:03:01.000Z",
+            "id" : 46,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-12-17T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-17T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 14,
+        "seasonNumber" : 1,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-31T23:00:07.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/shogun",
+    "status" : 7,
+    "status4k" : 1,
+    "tmdbId" : 126308,
+    "tvdbId" : 392573,
+    "updatedAt" : "2026-01-01T03:30:00.000Z"
+  },
+  "name" : "Shōgun",
+  "networks" : [
+    {
+      "id" : 88,
+      "logoPath" : "/aexGjtcs42DgRtZh7zOxayiry4J.png",
+      "name" : "FX",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 453,
+      "logoPath" : "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+      "name" : "Hulu",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 10,
+  "numberOfSeasons" : 1,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Shōgun",
+  "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+  "popularity" : 45.0792,
+  "posterPath" : "/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 15990,
+      "logoPath" : "/5cT4zwHA66uNAr2p3CcBDLddXu2.png",
+      "name" : "FX Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11370,
+      "logoPath" : null,
+      "name" : "Michael De Luca Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 221908,
+      "logoPath" : null,
+      "name" : "Gate 34",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "LX8BOLwDPfU",
+      "name" : "Official Title Sequence",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=LX8BOLwDPfU"
+    },
+    {
+      "key" : "m191PH7ohuk",
+      "name" : "Teaser - Duty",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=m191PH7ohuk"
+    },
+    {
+      "key" : "u0B3njQTIBA",
+      "name" : "Critics Review - “A Genuine Masterpiece”",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=u0B3njQTIBA"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2024-02-27",
+      "episodeCount" : 10,
+      "id" : 196786,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+      "seasonNumber" : 1
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "englishName" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.424,
+  "voteCount" : 2004,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/126308-shogun/watch?locale=US"
+    }
+  ]
+}

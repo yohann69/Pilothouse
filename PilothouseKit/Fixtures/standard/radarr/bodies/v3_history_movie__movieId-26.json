@@ -1,0 +1,124 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arrival.2016.VOSTFR.1080p.BluRay.Opus.AV1-SYNTH",
+      "fileId" : "10",
+      "importedPath" : "/data/media/Arrival.2016.VOSTFR.1080p.BluRay.Opus.AV1-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "2607820339"
+    },
+    "date" : "2025-11-29T13:05:00Z",
+    "downloadId" : "EC171232CD7257FA5A3CEA3136EABBBC375DD77A",
+    "eventType" : "downloadFolderImported",
+    "id" : 37,
+    "languages" : [
+      {
+        "id" : 8,
+        "name" : "Japanese"
+      }
+    ],
+    "movieId" : 26,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Arrival.2016.VOSTFR.1080p.BluRay.Opus.AV1-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "105",
+      "ageHours" : "2522.917995893889",
+      "ageMinutes" : "151375.07975607333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/45",
+      "guid" : "fixture-guid-46",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/45",
+      "protocol" : "2",
+      "publishedDate" : "2025-08-16T09:38:25Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "2607820339",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "EC171232CD7257FA5A3CEA3136EABBBC375DD77A"
+    },
+    "date" : "2025-11-29T12:33:29Z",
+    "downloadId" : "EC171232CD7257FA5A3CEA3136EABBBC375DD77A",
+    "eventType" : "grabbed",
+    "id" : 23,
+    "languages" : [
+      {
+        "id" : 8,
+        "name" : "Japanese"
+      }
+    ],
+    "movieId" : 26,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Arrival.2016.VOSTFR.1080p.BluRay.AV1.Opus-FIXTURE"
+  }
+]

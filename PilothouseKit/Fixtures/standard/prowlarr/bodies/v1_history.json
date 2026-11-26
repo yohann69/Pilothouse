@@ -1,0 +1,1005 @@
+{
+  "page" : 1,
+  "pageSize" : 50,
+  "records" : [
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "178",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:57:29Z",
+      "eventType" : "indexerRss",
+      "id" : 40451,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "130",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:57:29Z",
+      "eventType" : "indexerRss",
+      "id" : 40450,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "84",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:42:14Z",
+      "eventType" : "indexerRss",
+      "id" : 40449,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "52",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:42:14Z",
+      "eventType" : "indexerRss",
+      "id" : 40448,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "208",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:41:59Z",
+      "eventType" : "indexerRss",
+      "id" : 40447,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "121",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:41:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40446,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "180",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:26:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40445,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "149",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:26:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40444,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "225",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:11:44Z",
+      "eventType" : "indexerRss",
+      "id" : 40443,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "61",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:11:44Z",
+      "eventType" : "indexerRss",
+      "id" : 40442,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "184",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:10:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40441,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "108",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T17:10:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40440,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "177",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:55:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40439,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "125",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:55:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40438,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "151",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:41:14Z",
+      "eventType" : "indexerRss",
+      "id" : 40437,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "106",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:41:14Z",
+      "eventType" : "indexerRss",
+      "id" : 40436,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "237",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:39:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40435,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "148",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:39:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40434,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "173",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:24:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40433,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "102",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:24:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40432,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "158",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:10:44Z",
+      "eventType" : "indexerRss",
+      "id" : 40431,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "67",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:10:43Z",
+      "eventType" : "indexerRss",
+      "id" : 40430,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "225",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:08:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40429,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "185",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T16:08:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40428,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "196",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:53:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40427,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "158",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:53:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40426,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "218",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:40:13Z",
+      "eventType" : "indexerRss",
+      "id" : 40425,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "81",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:40:13Z",
+      "eventType" : "indexerRss",
+      "id" : 40424,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "190",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:37:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40423,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "129",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:37:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40422,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "200",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:22:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40421,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "113",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:22:28Z",
+      "eventType" : "indexerRss",
+      "id" : 40420,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "174",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:09:43Z",
+      "eventType" : "indexerRss",
+      "id" : 40419,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "102",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:09:43Z",
+      "eventType" : "indexerRss",
+      "id" : 40418,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "238",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:06:58Z",
+      "eventType" : "indexerRss",
+      "id" : 40417,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "134",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T15:06:57Z",
+      "eventType" : "indexerRss",
+      "id" : 40416,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "207",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:51:27Z",
+      "eventType" : "indexerRss",
+      "id" : 40415,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "119",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:51:27Z",
+      "eventType" : "indexerRss",
+      "id" : 40414,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "138",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:39:13Z",
+      "eventType" : "indexerRss",
+      "id" : 40413,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "129",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:39:13Z",
+      "eventType" : "indexerRss",
+      "id" : 40412,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "252",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:35:57Z",
+      "eventType" : "indexerRss",
+      "id" : 40411,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "118",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:35:57Z",
+      "eventType" : "indexerRss",
+      "id" : 40410,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "",
+        "elapsedTime" : "68",
+        "host" : "host164.example.invalid",
+        "query" : "Inside Out 2",
+        "queryResults" : "0",
+        "queryType" : "tvsearch",
+        "season" : "1",
+        "source" : "CrossSeed",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:34:40Z",
+      "eventType" : "indexerQuery",
+      "id" : 40409,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "",
+        "elapsedTime" : "87",
+        "host" : "host164.example.invalid",
+        "query" : "The Incredibles",
+        "queryResults" : "16",
+        "queryType" : "movie",
+        "source" : "CrossSeed",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:33:40Z",
+      "eventType" : "indexerQuery",
+      "id" : 40408,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "",
+        "elapsedTime" : "116",
+        "host" : "host164.example.invalid",
+        "query" : "Fight Club",
+        "queryResults" : "7",
+        "queryType" : "tvsearch",
+        "season" : "2",
+        "source" : "CrossSeed",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:32:40Z",
+      "eventType" : "indexerQuery",
+      "id" : 40407,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "",
+        "elapsedTime" : "203",
+        "episode" : "5",
+        "host" : "host164.example.invalid",
+        "query" : "Dune",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "season" : "1",
+        "source" : "CrossSeed",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:31:40Z",
+      "eventType" : "indexerQuery",
+      "id" : 40406,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5070",
+        "elapsedTime" : "175",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:20:27Z",
+      "eventType" : "indexerRss",
+      "id" : 40405,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "5000,5040,5070",
+        "elapsedTime" : "107",
+        "host" : "host162.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "tvsearch",
+        "source" : "Sonarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:20:27Z",
+      "eventType" : "indexerRss",
+      "id" : 40404,
+      "indexerId" : 1,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2020,2010",
+        "elapsedTime" : "185",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:08:43Z",
+      "eventType" : "indexerRss",
+      "id" : 40403,
+      "indexerId" : 15,
+      "successful" : true
+    },
+    {
+      "data" : {
+        "cached" : "0",
+        "categories" : "2000,2010,2040",
+        "elapsedTime" : "76",
+        "host" : "host163.example.invalid",
+        "limit" : "100",
+        "offset" : "0",
+        "query" : "",
+        "queryResults" : "100",
+        "queryType" : "movie",
+        "source" : "Radarr",
+        "url" : "https://tracker-a.example.invalid/"
+      },
+      "date" : "2026-01-01T14:08:43Z",
+      "eventType" : "indexerRss",
+      "id" : 40402,
+      "indexerId" : 1,
+      "successful" : true
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "date",
+  "totalRecords" : 5444
+}

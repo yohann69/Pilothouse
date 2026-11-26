@@ -1,0 +1,555 @@
+{
+  "adult" : false,
+  "backdropPath" : "/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+  "budget" : 7000000,
+  "collection" : {
+    "backdropPath" : "/us13Po7SYoHl9wBNVcz04t0oh7F.jpg",
+    "id" : 2366,
+    "name" : "Jaws Collection",
+    "posterPath" : "/ckwrReFkBTHQ2con1Ewm3QSmfsQ.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 15,
+        "character" : "Brody",
+        "creditId" : "52fe4255c3a36847f8016071",
+        "gender" : 2,
+        "id" : 6355,
+        "name" : "Roy Scheider",
+        "order" : 0,
+        "profilePath" : "/yyZ0DwUz3qAelJIUGVoOktGgMIh.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Quint",
+        "creditId" : "52fe4255c3a36847f8016075",
+        "gender" : 2,
+        "id" : 8606,
+        "name" : "Robert Shaw",
+        "order" : 1,
+        "profilePath" : "/c8SIbGEmGIfhD9bObSf4FELUEns.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Hooper",
+        "creditId" : "52fe4255c3a36847f8016079",
+        "gender" : 2,
+        "id" : 3037,
+        "name" : "Richard Dreyfuss",
+        "order" : 2,
+        "profilePath" : "/q2BPu6zWwFtnzQfpl4fgbKqURXM.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Ellen Brody",
+        "creditId" : "52fe4255c3a36847f801607d",
+        "gender" : 1,
+        "id" : 8607,
+        "name" : "Lorraine Gary",
+        "order" : 3,
+        "profilePath" : "/6JKNdZopypnFnD9xSSlDs6YTHMC.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Vaughn",
+        "creditId" : "52fe4255c3a36847f8016081",
+        "gender" : 2,
+        "id" : 8608,
+        "name" : "Murray Hamilton",
+        "order" : 4,
+        "profilePath" : "/kEAXyzRQ5POdciTjAUjRW4lIslj.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Meadows",
+        "creditId" : "52fe4255c3a36847f8016085",
+        "gender" : 2,
+        "id" : 8555,
+        "name" : "Carl Gottlieb",
+        "order" : 5,
+        "profilePath" : "/tXsKWTANoQLwLyXTUteuDcDIc8b.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Hendricks",
+        "creditId" : "52fe4255c3a36847f8016089",
+        "gender" : 2,
+        "id" : 8609,
+        "name" : "Jeffrey Kramer",
+        "order" : 6,
+        "profilePath" : "/tLlMHQtZWhR3qHXBu1RR6NanERX.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Chrissie",
+        "creditId" : "52fe4255c3a36847f801608d",
+        "gender" : 1,
+        "id" : 8610,
+        "name" : "Susan Backlinie",
+        "order" : 7,
+        "profilePath" : "/A0WzKdjIf7MFxyV4adJE5vMRn5J.jpg"
+      },
+      {
+        "castId" : 86,
+        "character" : "Cassidy",
+        "creditId" : "6597fe01d7a70a11c76af5b1",
+        "gender" : 2,
+        "id" : 5286,
+        "name" : "Jonathan Filley",
+        "order" : 8,
+        "profilePath" : null
+      },
+      {
+        "castId" : 32,
+        "character" : "Estuary Victim",
+        "creditId" : "55de5a40925141472d00038c",
+        "gender" : 2,
+        "id" : 8591,
+        "name" : "Ted Grossman",
+        "order" : 9,
+        "profilePath" : "/2L7S57LmXg1EFwVOkI06JS5oAhM.jpg"
+      },
+      {
+        "castId" : 87,
+        "character" : "Michael Brody",
+        "creditId" : "6597fe4ed7a70a122e6aa251",
+        "gender" : 2,
+        "id" : 8611,
+        "name" : "Chris Rebello",
+        "order" : 10,
+        "profilePath" : "/hN1yEzEicDuihVv7RAsEAmwVkwO.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Sean Brody",
+        "creditId" : "52fe4255c3a36847f8016099",
+        "gender" : 2,
+        "id" : 8612,
+        "name" : "Jay Mello",
+        "order" : 11,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4255c3a36847f801602b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 8555,
+        "job" : "Screenplay",
+        "name" : "Carl Gottlieb",
+        "profilePath" : "/tXsKWTANoQLwLyXTUteuDcDIc8b.jpg"
+      },
+      {
+        "creditId" : "52fe4255c3a36847f8016031",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5322,
+        "job" : "Producer",
+        "name" : "David Brown",
+        "profilePath" : "/jO7wWA8NJEh3azVFCNDwVJ13cUP.jpg"
+      },
+      {
+        "creditId" : "52fe4255c3a36847f80160af",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 8554,
+        "job" : "Screenplay",
+        "name" : "Peter Benchley",
+        "profilePath" : "/bkiyTDgdvyXkowNvJ3QYy9IOGG.jpg"
+      },
+      {
+        "creditId" : "52fe4255c3a36847f801601f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Director",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe4255c3a36847f8016037",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1297,
+        "job" : "Producer",
+        "name" : "Richard D. Zanuck",
+        "profilePath" : "/xnqVhmH5MAEuBEZMVpBRjVb2fIN.jpg"
+      },
+      {
+        "creditId" : "52fe4255c3a36847f801603d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "JawsMovie",
+    "imdbId" : "tt0073195",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.uphe.com/movies/jaws",
+  "id" : 578,
+  "imdbId" : "tt0073195",
+  "keywords" : [
+    {
+      "id" : 3737,
+      "name" : "dying and death"
+    },
+    {
+      "id" : 966,
+      "name" : "beach"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 2069,
+      "name" : "bathing"
+    },
+    {
+      "id" : 2580,
+      "name" : "shipwreck"
+    },
+    {
+      "id" : 1495,
+      "name" : "fishing"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Jaws",
+  "overview" : "A horror film released in 1975. Synthetic fixture entry.",
+  "popularity" : 16.8029,
+  "posterPath" : "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1865,
+      "logoPath" : null,
+      "name" : "The Zanuck/Brown Company",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "tfvpg6PMuaw",
+      "name" : "The Final Shark Attack",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=tfvpg6PMuaw"
+    },
+    {
+      "key" : "eYbrAitC7NU",
+      "name" : "The Fin-Tastic Memorabilia Displayed at the JAWS Exhibition",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=eYbrAitC7NU"
+    },
+    {
+      "key" : "uLs5Osygj1M",
+      "name" : "Steven Spielberg: “I Thought JAWS Was Going to End My Career!”",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=uLs5Osygj1M"
+    }
+  ],
+  "releaseDate" : "1975-06-20",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2022-09-02T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1975-06-20T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "1979-05-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "50th Anniversary Re-Release",
+            "release_date" : "2025-08-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2012-08-14T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : " LaserDisc",
+            "release_date" : "1978-12-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Signature Collection LaserDisc (Limited Edition)",
+            "release_date" : "1995-11-28T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Signature Collection LaserDisc",
+            "release_date" : "1996-11-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1992-06-11T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Anniversary Collector's Edition DVD / VHS",
+            "release_date" : "2000-07-11T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "30th Anniversary Edition DVD",
+            "release_date" : "2005-06-14T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2012-08-14T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "45th Anniversary Edition 4K Ultra HD",
+            "release_date" : "2020-06-02T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2023-01-12T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1980-04-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Collector's Edition VHS",
+            "release_date" : "1995-11-21T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "50th Anniversary Limited Edition Steelbook 4K Blu-ray",
+            "release_date" : "2025-06-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "ABC",
+            "release_date" : "1979-11-04T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 470653000,
+  "runtime" : 124,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Jaws",
+  "video" : false,
+  "voteAverage" : 7.687,
+  "voteCount" : 12071,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/578-jaws/watch?locale=US"
+    }
+  ]
+}

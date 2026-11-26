@@ -1,0 +1,228 @@
+{
+  "pageInfo" : {
+    "page" : 3,
+    "pageSize" : 30,
+    "pages" : 3,
+    "results" : 62
+  },
+  "results" : [
+    {
+      "canRemove" : true,
+      "createdAt" : "2025-11-10T18:22:47.000Z",
+      "id" : 15,
+      "ignoreQuota" : false,
+      "is4k" : false,
+      "isAutoRequest" : false,
+      "languageProfileId" : null,
+      "media" : {
+        "createdAt" : "2025-11-02T10:49:48.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 12,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "37799",
+        "externalServiceSlug4k" : null,
+        "id" : 5,
+        "imdbId" : "tt1285016",
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-02T10:49:48.000Z",
+        "mediaAddedAt" : "2025-11-02T10:49:48.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/37799",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 37799,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-15T02:00:00.000Z"
+      },
+      "modifiedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "profileId" : 1,
+      "profileName" : "Any",
+      "requestedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "rootFolder" : "/data/media/movies",
+      "seasonCount" : 0,
+      "seasons" : [
+
+      ],
+      "serverId" : 0,
+      "status" : 5,
+      "tags" : [
+
+      ],
+      "type" : "movie",
+      "updatedAt" : "2025-11-15T02:00:00.000Z"
+    },
+    {
+      "canRemove" : true,
+      "createdAt" : "2025-11-10T17:49:03.000Z",
+      "id" : 13,
+      "ignoreQuota" : false,
+      "is4k" : false,
+      "isAutoRequest" : false,
+      "languageProfileId" : null,
+      "media" : {
+        "createdAt" : "2025-11-10T17:49:03.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 11,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "361743",
+        "externalServiceSlug4k" : null,
+        "id" : 8,
+        "imdbId" : "tt1745960",
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-11-10T17:49:03.000Z",
+        "mediaAddedAt" : "2025-11-10T17:49:03.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/361743",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 361743,
+        "tvdbId" : null,
+        "updatedAt" : "2025-11-15T02:00:00.000Z"
+      },
+      "modifiedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "profileId" : 7,
+      "profileName" : "Best",
+      "requestedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "rootFolder" : "/data/media/movies",
+      "seasonCount" : 0,
+      "seasons" : [
+
+      ],
+      "serverId" : 0,
+      "status" : 5,
+      "tags" : [
+
+      ],
+      "type" : "movie",
+      "updatedAt" : "2025-11-15T02:00:00.000Z"
+    }
+  ],
+  "serviceErrors" : {
+    "radarr" : [
+
+    ],
+    "sonarr" : [
+
+    ]
+  }
+}

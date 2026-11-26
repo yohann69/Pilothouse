@@ -1,0 +1,97 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-30T06:56:00Z",
+    "edition" : "",
+    "id" : 39,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "fre/nno",
+      "audioStreamCount" : 2,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "French (Canadien)"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "nno"
+        }
+      ],
+      "resolution" : "3840x1600",
+      "runTime" : "2:26:37",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "French (Canadien) (Forced)"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : true,
+          "language" : "fre",
+          "title" : "French (Canadien) (SDH)"
+        }
+      ],
+      "subtitles" : "fre/fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 14870032,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "movieId" : 48,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Oppenheimer (2023)/Oppenheimer (2023) WEBDL-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Oppenheimer (2023) WEBDL-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Oppenheimer.2023.MULTi.2160p.WEB.H265-SYNTH",
+    "size" : 17763782372
+  }
+]

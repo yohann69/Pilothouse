@@ -1,0 +1,636 @@
+{
+  "adult" : false,
+  "backdropPath" : "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+  "budget" : 170000000,
+  "collection" : {
+    "backdropPath" : "/10PdtglnvJM2bAv5qeyezzrgUTH.jpg",
+    "id" : 531330,
+    "name" : "Top Gun Collection",
+    "posterPath" : "/wtpIx0Gsra1IGHH8af5kNK90Xy8.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 165,
+        "character" : "Capt. Pete 'Maverick' Mitchell",
+        "creditId" : "62a180ad4f9a9900a4cf58f7",
+        "gender" : 2,
+        "id" : 500,
+        "name" : "Tom Cruise",
+        "order" : 0,
+        "profilePath" : "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Lt. Bradley 'Rooster' Bradshaw",
+        "creditId" : "5b3bf2b992514102e2002a1d",
+        "gender" : 2,
+        "id" : 996701,
+        "name" : "Miles Teller",
+        "order" : 1,
+        "profilePath" : "/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Penny Benjamin",
+        "creditId" : "5b524c4e9251411f84000faa",
+        "gender" : 1,
+        "id" : 6161,
+        "name" : "Jennifer Connelly",
+        "order" : 2,
+        "profilePath" : "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Wo-1. Bernie 'Hondo' Coleman",
+        "creditId" : "5b7e508ac3a368340900c426",
+        "gender" : 2,
+        "id" : 1241330,
+        "name" : "Bashir Salahuddin",
+        "order" : 3,
+        "profilePath" : "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
+      },
+      {
+        "castId" : 41,
+        "character" : "Adm. Beau 'Cyclone' Simpson",
+        "creditId" : "5d8481cd1f748b023c89e2e8",
+        "gender" : 2,
+        "id" : 65717,
+        "name" : "Jon Hamm",
+        "order" : 4,
+        "profilePath" : "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Adm. Solomon 'Warlock' Bates",
+        "creditId" : "5b7e50730e0a2615c500f198",
+        "gender" : 2,
+        "id" : 124112,
+        "name" : "Charles Parnell",
+        "order" : 5,
+        "profilePath" : "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Lt. Natasha 'Phoenix' Trace",
+        "creditId" : "5b7e50a90e0a2615bf010ba5",
+        "gender" : 1,
+        "id" : 1525043,
+        "name" : "Monica Barbaro",
+        "order" : 6,
+        "profilePath" : "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
+      },
+      {
+        "castId" : 44,
+        "character" : "Lt. Robert 'Bob' Floyd",
+        "creditId" : "5e7197efb1f68d0012dbd306",
+        "gender" : 2,
+        "id" : 1700685,
+        "name" : "Lewis Pullman",
+        "order" : 7,
+        "profilePath" : "/i2wJQ2eaVuTPaA84jzxNtxs54mO.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Lt. Reuben 'Payback' Fitch",
+        "creditId" : "5b7e507c0e0a2615cf00e426",
+        "gender" : 2,
+        "id" : 151680,
+        "name" : "Jay Ellis",
+        "order" : 8,
+        "profilePath" : "/78JH7CfMrWrI3Vx2XLbx0GW4c2X.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Lt. Mickey 'Fanboy' Garcia",
+        "creditId" : "5b7e50970e0a2615c500f1b5",
+        "gender" : 2,
+        "id" : 1773397,
+        "name" : "Danny Ramirez",
+        "order" : 9,
+        "profilePath" : "/7ZvcfWA5O5ULiupbHZtGGEPwnpI.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Lt. Jake 'Hangman' Seresin",
+        "creditId" : "5b799ae10e0a264728031805",
+        "gender" : 2,
+        "id" : 83271,
+        "name" : "Glen Powell",
+        "order" : 10,
+        "profilePath" : "/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Adm. Tom 'Iceman' Kazansky",
+        "creditId" : "5925e17c9251413b4a01401f",
+        "gender" : 2,
+        "id" : 5576,
+        "name" : "Val Kilmer",
+        "order" : 11,
+        "profilePath" : "/j2bJH6rxZkJJt8tHsBFMOxIVZdE.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "60a10ba180729800584b0ef8",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1279644,
+        "job" : "Screenplay",
+        "name" : "Eric Warren Singer",
+        "profilePath" : "/b5ygQ7u1RBZQaNN88W2ZiTBiKNV.jpg"
+      },
+      {
+        "creditId" : "60a10b950f3655005743efeb",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 15244,
+        "job" : "Screenplay",
+        "name" : "Ehren Kruger",
+        "profilePath" : "/jGwR9TRGhV9Fpw8cQrSN5FGQd9W.jpg"
+      },
+      {
+        "creditId" : "60a10bab8390180029f0f57b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 9033,
+        "job" : "Screenplay",
+        "name" : "Christopher McQuarrie",
+        "profilePath" : "/xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg"
+      },
+      {
+        "creditId" : "625f5148db952d009e4c512b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 9033,
+        "job" : "Producer",
+        "name" : "Christopher McQuarrie",
+        "profilePath" : "/xVbQBRpqzKkllUAvjJbgnAmTwaZ.jpg"
+      },
+      {
+        "creditId" : "62733282b6cff10067d4ebec",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 237405,
+        "job" : "Original Music Composer",
+        "name" : "Lady Gaga",
+        "profilePath" : "/9Y4Pz7AEXhB9qNar2tMsx5EVXML.jpg"
+      },
+      {
+        "creditId" : "5925e13f9251413b8a013b20",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 770,
+        "job" : "Producer",
+        "name" : "Jerry Bruckheimer",
+        "profilePath" : "/sYjNrmbMi4DGAPX6Kt8wVy7LNXI.jpg"
+      },
+      {
+        "creditId" : "5925e0fac3a36877fd011ca8",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 86270,
+        "job" : "Director",
+        "name" : "Joseph Kosinski",
+        "profilePath" : "/oWLUXWY0j8TYzwnf2wETYWO181S.jpg"
+      },
+      {
+        "creditId" : "5925e12f9251413ba0013195",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 58433,
+        "job" : "Producer",
+        "name" : "David Ellison",
+        "profilePath" : "/gaT9cIEJPm7nWxpJyZWMy4Ayv6y.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "TopGunMovie",
+    "imdbId" : "tt1745960",
+    "instagramId" : "topgunmovie",
+    "twitterId" : "TopGunMovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.topgunmovie.com",
+  "id" : 361743,
+  "imdbId" : "tt1745960",
+  "keywords" : [
+    {
+      "id" : 2533,
+      "name" : "fighter pilot"
+    },
+    {
+      "id" : 4410,
+      "name" : "u.s. navy"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    },
+    {
+      "id" : 160381,
+      "name" : "nuclear weapons"
+    },
+    {
+      "id" : 162365,
+      "name" : "military"
+    },
+    {
+      "id" : 221092,
+      "name" : "aircraft carrier"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-10T17:49:03.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 11,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "361743",
+    "externalServiceSlug4k" : null,
+    "id" : 8,
+    "imdbId" : "tt1745960",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-10T17:49:03.000Z",
+    "mediaAddedAt" : "2025-11-10T17:49:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-10T17:49:03.000Z",
+        "id" : 13,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-10T17:49:03.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 11,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "361743",
+          "externalServiceSlug4k" : null,
+          "id" : 8,
+          "imdbId" : "tt1745960",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-10T17:49:03.000Z",
+          "mediaAddedAt" : "2025-11-10T17:49:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/361743",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 361743,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-15T02:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 7,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-11-15T02:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/361743",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 361743,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-15T02:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Top Gun: Maverick",
+  "overview" : "A action film released in 2022. Synthetic fixture entry.",
+  "popularity" : 28.4271,
+  "posterPath" : "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 82819,
+      "logoPath" : "/gXfFl9pRPaoaq14jybEn1pHeldr.png",
+      "name" : "Skydance Media",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 10288,
+      "logoPath" : "/Aszf09kIVXR6cwG9lwjZIawbYVS.png",
+      "name" : "Don Simpson/Jerry Bruckheimer Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 4,
+      "logoPath" : "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name" : "Paramount Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "nqsIbXqd2jw",
+      "name" : "The Story Continues",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=nqsIbXqd2jw"
+    },
+    {
+      "key" : "Klc__shdj88",
+      "name" : "40th Anniversary Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=Klc__shdj88"
+    },
+    {
+      "key" : "tjbXXpGXDgk",
+      "name" : "Mock Dog Fight",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=tjbXXpGXDgk"
+    }
+  ],
+  "releaseDate" : "2022-05-21",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "USS Midway Museum",
+            "release_date" : "2022-05-04T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-05-27T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-12-02T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Top Gun 40th anniversary re-release",
+            "release_date" : "2026-05-13T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2022-08-23T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Paramount+",
+            "release_date" : "2022-12-22T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Netflix",
+            "release_date" : "2026-09-22T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2022-11-01T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1488732821,
+  "runtime" : 131,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Top Gun: Maverick",
+  "video" : false,
+  "voteAverage" : 8.154,
+  "voteCount" : 11967,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/361743-top-gun-maverick/watch?locale=US"
+    }
+  ]
+}

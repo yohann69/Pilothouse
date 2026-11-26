@@ -1,0 +1,44 @@
+{
+  "avatar" : "",
+  "avatarETag" : null,
+  "avatarVersion" : null,
+  "createdAt" : "2025-11-01T12:27:27.000Z",
+  "displayName" : "Alex",
+  "email" : "alex.example.invalid",
+  "id" : 1,
+  "jellyfinUserId" : null,
+  "jellyfinUsername" : null,
+  "movieQuotaDays" : null,
+  "movieQuotaLimit" : null,
+  "permissions" : 2,
+  "plexId" : 100001,
+  "plexUsername" : "alex",
+  "recoveryLinkExpirationDate" : null,
+  "requestCount" : 62,
+  "settings" : {
+    "discoverRegion" : null,
+    "locale" : "",
+    "notificationTypes" : {
+      "discord" : 0,
+      "email" : 8190,
+      "pushbullet" : 0,
+      "pushover" : 0,
+      "slack" : 0,
+      "telegram" : 0,
+      "webhook" : 0,
+      "webpush" : 8190
+    },
+    "originalLanguage" : null,
+    "streamingRegion" : null,
+    "watchlistSyncMovies" : true,
+    "watchlistSyncTv" : true
+  },
+  "tvQuotaDays" : null,
+  "tvQuotaLimit" : null,
+  "updatedAt" : "2025-11-14T17:13:30.000Z",
+  "userType" : 1,
+  "username" : null,
+  "warnings" : [
+
+  ]
+}

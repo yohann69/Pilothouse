@@ -1,0 +1,188 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "120",
+      "ageHours" : "2903.7834041930555",
+      "ageMinutes" : "174227.00425183168",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/35",
+      "guid" : "fixture-guid-36",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/35",
+      "protocol" : "2",
+      "publishedDate" : "2025-08-05T21:27:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "24518275879",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8"
+    },
+    "date" : "2025-12-04T21:14:56Z",
+    "downloadId" : "8FF2C1361241BF1C0DBA08723F2729BD0768AAF8",
+    "eventType" : "grabbed",
+    "id" : 54,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 21,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 2
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Mission.Impossible.The.Final.Reckoning.2025.PROPER.MULTi.VF2.HDR.DV.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "indexer" : "Tracker M (Prowlarr)",
+      "message" : "Manually marked as failed",
+      "releaseGroup" : "SYNTH",
+      "size" : "22826405279"
+    },
+    "date" : "2025-12-04T21:14:51Z",
+    "downloadId" : "D8DA6F7B25E32AD94CB4E7B15E635DCED7185B67",
+    "eventType" : "downloadFailed",
+    "id" : 51,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 21,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Mission.Impossible.The.Final.Reckoning.2025.MULTi.VF2.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "58",
+      "ageHours" : "1414.118455665611",
+      "ageMinutes" : "84847.1073405",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/37",
+      "guid" : "fixture-guid-37",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/36",
+      "protocol" : "2",
+      "publishedDate" : "2025-10-01T14:29:02Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "size" : "22826405279",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "D8DA6F7B25E32AD94CB4E7B15E635DCED7185B67"
+    },
+    "date" : "2025-11-29T12:36:08Z",
+    "downloadId" : "D8DA6F7B25E32AD94CB4E7B15E635DCED7185B67",
+    "eventType" : "grabbed",
+    "id" : 30,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 21,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Mission.Impossible.The.Final.Reckoning.2025.MULTi.VF2.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-DEMO"
+  }
+]

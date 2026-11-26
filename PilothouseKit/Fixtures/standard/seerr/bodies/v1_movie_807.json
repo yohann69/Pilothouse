@@ -1,0 +1,412 @@
+{
+  "adult" : false,
+  "backdropPath" : "/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+  "budget" : 33000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 18,
+        "character" : "Somerset",
+        "creditId" : "52fe4279c3a36847f802178f",
+        "gender" : 2,
+        "id" : 192,
+        "name" : "Morgan Freeman",
+        "order" : 0,
+        "profilePath" : "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Mills",
+        "creditId" : "52fe4279c3a36847f802178b",
+        "gender" : 2,
+        "id" : 287,
+        "name" : "Brad Pitt",
+        "order" : 1,
+        "profilePath" : "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Tracy",
+        "creditId" : "52fe4279c3a36847f8021793",
+        "gender" : 1,
+        "id" : 12052,
+        "name" : "Gwyneth Paltrow",
+        "order" : 2,
+        "profilePath" : "/ylN4A7fnnNXvHURENl5sQI8Jbib.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Officer Davis",
+        "creditId" : "52fe4279c3a36847f80217a7",
+        "gender" : 2,
+        "id" : 12055,
+        "name" : "John Cassini",
+        "order" : 3,
+        "profilePath" : "/kn2Rtn0I8ivCR7ydZTY74XUBh1K.jpg"
+      },
+      {
+        "castId" : 85,
+        "character" : "Dr. O'Neill",
+        "creditId" : "568b1f06c3a3684bcc02e88c",
+        "gender" : 2,
+        "id" : 30487,
+        "name" : "Peter Crombie",
+        "order" : 4,
+        "profilePath" : "/pMvhE1wwQo3eTSp4vwq8Hb22CwN.jpg"
+      },
+      {
+        "castId" : 84,
+        "character" : "Dr. Santiago",
+        "creditId" : "568b1ee492514169d0017686",
+        "gender" : 2,
+        "id" : 38951,
+        "name" : "Reg E. Cathey",
+        "order" : 5,
+        "profilePath" : "/cgyJJQUdbK4S7ihkL9hgIIwutk3.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Police Captain",
+        "creditId" : "52fe4279c3a36847f8021797",
+        "gender" : 2,
+        "id" : 8655,
+        "name" : "R. Lee Ermey",
+        "order" : 6,
+        "profilePath" : "/aXFJlEGHlQT7bwxkKwq6Sx7PeEp.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Detective Taylor at First Murder",
+        "creditId" : "52fe4279c3a36847f80217a3",
+        "gender" : 2,
+        "id" : 12054,
+        "name" : "Daniel Zacapa",
+        "order" : 7,
+        "profilePath" : "/85Ve9cyC2RG3cY20HHv1JrtMqdC.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Dead Man at 1st Crime Scene",
+        "creditId" : "52fe4279c3a36847f802179b",
+        "gender" : 2,
+        "id" : 12047,
+        "name" : "Andrew Kevin Walker",
+        "order" : 8,
+        "profilePath" : "/t7O6bNRscxOYadGNB1EWvBaSC0d.jpg"
+      },
+      {
+        "castId" : 97,
+        "character" : "Workman at Door of Somerset's Office",
+        "creditId" : "56dc71b1c3a368764d000253",
+        "gender" : 2,
+        "id" : 1583695,
+        "name" : "George Christy",
+        "order" : 9,
+        "profilePath" : "/8kmZnMFtItkqASxsRtsSBZbbBBl.jpg"
+      },
+      {
+        "castId" : 98,
+        "character" : "Cab Driver",
+        "creditId" : "56dc724b925141436f000271",
+        "gender" : 2,
+        "id" : 43461,
+        "name" : "Endre Hules",
+        "order" : 10,
+        "profilePath" : "/nIAnouBLmT2kbYA7fs9R8ix9I50.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "George the Night Guard at the Library",
+        "creditId" : "52fe4279c3a36847f80217ab",
+        "gender" : 2,
+        "id" : 12056,
+        "name" : "Hawthorne James",
+        "order" : 11,
+        "profilePath" : "/n2VmK3t3LBUgVPNG8lWflhPVhCH.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4279c3a36847f802173f",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 12048,
+        "job" : "Producer",
+        "name" : "Phyllis Carlyle",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52fe4279c3a36847f8021745",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10764,
+        "job" : "Producer",
+        "name" : "Arnold Kopelson",
+        "profilePath" : "/zXDJcEm2cMcuWGw7YTC626hJMot.jpg"
+      },
+      {
+        "creditId" : "52fe4279c3a36847f8021751",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 117,
+        "job" : "Original Music Composer",
+        "name" : "Howard Shore",
+        "profilePath" : "/nJ606tXnL8vDVHi7qavrV292ljt.jpg"
+      },
+      {
+        "creditId" : "52fe4279c3a36847f80217bf",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 7467,
+        "job" : "Director",
+        "name" : "David Fincher",
+        "profilePath" : "/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
+      },
+      {
+        "creditId" : "6139b712be55b700917e3040",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12047,
+        "job" : "Writer",
+        "name" : "Andrew Kevin Walker",
+        "profilePath" : "/t7O6bNRscxOYadGNB1EWvBaSC0d.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0114369",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/seven",
+  "id" : 807,
+  "imdbId" : "tt0114369",
+  "keywords" : [
+    {
+      "id" : 3927,
+      "name" : "rage and hate"
+    },
+    {
+      "id" : 6149,
+      "name" : "police"
+    },
+    {
+      "id" : 1470,
+      "name" : "s.w.a.t."
+    },
+    {
+      "id" : 4426,
+      "name" : "sadism"
+    },
+    {
+      "id" : 476,
+      "name" : "self-fulfilling prophecy"
+    },
+    {
+      "id" : 6259,
+      "name" : "psychopath"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Se7en",
+  "overview" : "A crime film released in 1995. Synthetic fixture entry.",
+  "popularity" : 37.6235,
+  "posterPath" : "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 12,
+      "logoPath" : "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+      "name" : "New Line Cinema",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 4286,
+      "logoPath" : null,
+      "name" : "Juno Pix",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 16775,
+      "logoPath" : null,
+      "name" : "Arnold Kopelson Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "WIi1f5cUADQ",
+      "name" : "What's In The Box??",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=WIi1f5cUADQ"
+    },
+    {
+      "key" : "qXtjko9KE_g",
+      "name" : "Finding John Doe's Apartment",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=qXtjko9KE_g"
+    },
+    {
+      "key" : "Z86bQ-Arguc",
+      "name" : "Se7en (1995) 35mm film trailer, flat open matte, 4K *CROPPED",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=Z86bQ-Arguc"
+    }
+  ],
+  "releaseDate" : "1995-09-22",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1995-09-15T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX Exclusive",
+            "release_date" : "2025-01-03T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1995-09-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1996-03-26T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 327311859,
+  "runtime" : 127,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Se7en",
+  "video" : false,
+  "voteAverage" : 8.383,
+  "voteCount" : 24294,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 46,
+          "id" : 258,
+          "logoPath" : "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+          "name" : "Criterion Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/807-se7en/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "availability" : 0,
+    "index" : 0,
+    "is_seed" : false,
+    "name" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH/F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH.mkv",
+    "piece_range" : [
+      0,
+      13815
+    ],
+    "priority" : 1,
+    "progress" : 0,
+    "size" : 28972249280
+  },
+  {
+    "availability" : 0,
+    "index" : 1,
+    "name" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH/F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH.nfo",
+    "piece_range" : [
+      13815,
+      13815
+    ],
+    "priority" : 1,
+    "progress" : 0,
+    "size" : 4769
+  }
+]

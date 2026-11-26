@@ -1,0 +1,410 @@
+{
+  "adult" : false,
+  "backdropPath" : "/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
+  "budget" : 32350000,
+  "collection" : {
+    "backdropPath" : "/iY2ujEY2m68OTTlPFTiHub9joHS.jpg",
+    "id" : 10,
+    "name" : "Star Wars Collection",
+    "posterPath" : "/pWVLFh4OuejTpUaDQbB1C4zoS2p.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 8,
+        "character" : "Luke Skywalker",
+        "creditId" : "52fe431ec3a36847f803bc13",
+        "gender" : 2,
+        "id" : 2,
+        "name" : "Mark Hamill",
+        "order" : 0,
+        "profilePath" : "/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Han Solo",
+        "creditId" : "52fe431ec3a36847f803bc17",
+        "gender" : 2,
+        "id" : 3,
+        "name" : "Harrison Ford",
+        "order" : 1,
+        "profilePath" : "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Princess Leia",
+        "creditId" : "52fe431ec3a36847f803bc1b",
+        "gender" : 1,
+        "id" : 4,
+        "name" : "Carrie Fisher",
+        "order" : 2,
+        "profilePath" : "/of4yHmryKPy92eeskUQ7MRmjC3l.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Lando Calrissian",
+        "creditId" : "52fe431ec3a36847f803bc1f",
+        "gender" : 2,
+        "id" : 3799,
+        "name" : "Billy Dee Williams",
+        "order" : 3,
+        "profilePath" : "/AwFFWuXJbGCXb0cA5uZvCNtg68H.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "C-3PO",
+        "creditId" : "52fe431ec3a36847f803bc23",
+        "gender" : 2,
+        "id" : 6,
+        "name" : "Anthony Daniels",
+        "order" : 4,
+        "profilePath" : "/c876ZM5ObwYgXksrRWNNrL9KeZg.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Chewbacca",
+        "creditId" : "52fe431ec3a36847f803bc27",
+        "gender" : 2,
+        "id" : 24343,
+        "name" : "Peter Mayhew",
+        "order" : 5,
+        "profilePath" : "/rKIBv08O63pyC6PixjyhrjNB8Uh.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Anakin Skywalker",
+        "creditId" : "52fe431ec3a36847f803bc37",
+        "gender" : 2,
+        "id" : 28235,
+        "name" : "Sebastian Shaw",
+        "order" : 6,
+        "profilePath" : "/ouOX4GU9xYtaKOLxJYhwVArexSY.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "The Emperor",
+        "creditId" : "52fe431ec3a36847f803bc33",
+        "gender" : 2,
+        "id" : 27762,
+        "name" : "Ian McDiarmid",
+        "order" : 7,
+        "profilePath" : "/cqEAblt0KJRIGyMXhj5OM5WJ9SN.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Yoda (voice)",
+        "creditId" : "52fe431ec3a36847f803bc2f",
+        "gender" : 2,
+        "id" : 7908,
+        "name" : "Frank Oz",
+        "order" : 8,
+        "profilePath" : "/mb2JbT8s6LIgaxj6QTph0NW1pmI.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Darth Vader (voice)",
+        "creditId" : "52fe431ec3a36847f803bc2b",
+        "gender" : 2,
+        "id" : 15152,
+        "name" : "James Earl Jones",
+        "order" : 9,
+        "profilePath" : "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Darth Vader",
+        "creditId" : "52fe431ec3a36847f803bc3b",
+        "gender" : 2,
+        "id" : 24342,
+        "name" : "David Prowse",
+        "order" : 10,
+        "profilePath" : "/nPFKENjKHuklJ8i54mZroNAgKaI.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Ben 'Obi-Wan' Kenobi",
+        "creditId" : "52fe431ec3a36847f803bc3f",
+        "gender" : 2,
+        "id" : 12248,
+        "name" : "Alec Guinness",
+        "order" : 11,
+        "profilePath" : "/qaN3cZdd2pvKaOXIIJ5BXnbjPp3.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe431ec3a36847f803bc09",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 8844,
+        "job" : "Screenplay",
+        "name" : "Lawrence Kasdan",
+        "profilePath" : "/1c57YAUDEsyI6jwc3buKISgh2pf.jpg"
+      },
+      {
+        "creditId" : "52fe431ec3a36847f803bc03",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 665,
+        "job" : "Producer",
+        "name" : "Howard G. Kazanjian",
+        "profilePath" : "/c6BU9sH0I24hmglhXNR37itqaxT.jpg"
+      },
+      {
+        "creditId" : "52fe431ec3a36847f803bc0f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1,
+        "job" : "Screenplay",
+        "name" : "George Lucas",
+        "profilePath" : "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg"
+      },
+      {
+        "creditId" : "52fe431ec3a36847f803bbfd",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 19800,
+        "job" : "Director",
+        "name" : "Richard Marquand",
+        "profilePath" : "/t8eNuAHVc6g5bQAnCLBT5p1qs5g.jpg"
+      },
+      {
+        "creditId" : "5380c6bbc3a36805a1005465",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "StarWars",
+    "imdbId" : "tt0086190",
+    "instagramId" : "starwars",
+    "twitterId" : "starwars"
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "http://www.starwars.com/films/star-wars-episode-vi-return-of-the-jedi",
+  "id" : 1892,
+  "imdbId" : "tt0086190",
+  "keywords" : [
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 380,
+      "name" : "sibling relationship"
+    },
+    {
+      "id" : 526,
+      "name" : "rebel"
+    },
+    {
+      "id" : 2280,
+      "name" : "emperor"
+    },
+    {
+      "id" : 2902,
+      "name" : "space battle"
+    },
+    {
+      "id" : 5144,
+      "name" : "matter of life and death"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Return of the Jedi",
+  "overview" : "A adventure film released in 1983. Synthetic fixture entry.",
+  "popularity" : 10.7721,
+  "posterPath" : "/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1,
+      "logoPath" : "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+      "name" : "Lucasfilm Ltd.",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "QFgRmRfoSzI",
+      "name" : "Luke Skywalker Fights the Rancor - Official Clip",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=QFgRmRfoSzI"
+    },
+    {
+      "key" : "byUAS-_5ncM",
+      "name" : "Yoda’s Last Lesson For Luke Skywalker - Official Clip",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=byUAS-_5ncM"
+    },
+    {
+      "key" : "HIYHRa5tA68",
+      "name" : "All the Facts - Disney+ Deets",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=HIYHRa5tA68"
+    }
+  ],
+  "releaseDate" : "1983-05-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "en",
+            "note" : "New York City",
+            "release_date" : "1983-05-23T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1983-05-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Edition",
+            "release_date" : "1997-03-14T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "40th Anniversary Re-release",
+            "release_date" : "2023-04-28T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Limited Edition DVD",
+            "release_date" : "2006-09-12T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 572700000,
+  "runtime" : 132,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Return of the Jedi",
+  "video" : false,
+  "voteAverage" : 7.912,
+  "voteCount" : 17599,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 50,
+          "id" : 80,
+          "logoPath" : "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png",
+          "name" : "AMC"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1892-return-of-the-jedi/watch?locale=US"
+    }
+  ]
+}

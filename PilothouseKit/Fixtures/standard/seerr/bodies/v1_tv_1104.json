@@ -1,0 +1,654 @@
+{
+  "backdropPath" : "/A5lVyejMsP5G7rAJBwU9ug3Wzou.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "NR"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "10"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 11 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "AA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5254166019c295794037d3a1",
+      "gender" : 2,
+      "id" : 1187819,
+      "name" : "Matthew Weiner",
+      "original_name" : "Matthew Weiner",
+      "profile_path" : "/s8aoKDSUhNAiil0P2JHnZKresrH.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Don Draper",
+        "creditId" : "5254165119c295794037d173",
+        "gender" : 2,
+        "id" : 65717,
+        "name" : "Jon Hamm",
+        "order" : 0,
+        "profilePath" : "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+      },
+      {
+        "character" : "Peggy Olson",
+        "creditId" : "5254165119c295794037d17d",
+        "gender" : 1,
+        "id" : 32798,
+        "name" : "Elisabeth Moss",
+        "order" : 1,
+        "profilePath" : "/vZDe22EtLtcHvPr28l4ZM0b7qjG.jpg"
+      },
+      {
+        "character" : "Pete Campbell",
+        "creditId" : "5254165119c295794037d1a3",
+        "gender" : 2,
+        "id" : 52646,
+        "name" : "Vincent Kartheiser",
+        "order" : 2,
+        "profilePath" : "/h6rT6R3Zys2acrOunX7Hep1XQIZ.jpg"
+      },
+      {
+        "character" : "Betty Draper",
+        "creditId" : "5254165119c295794037d1cd",
+        "gender" : 1,
+        "id" : 31717,
+        "name" : "January Jones",
+        "order" : 3,
+        "profilePath" : "/9HYdabnECNzUPG9QcO9qLnZZG8h.jpg"
+      },
+      {
+        "character" : "Joan Holloway",
+        "creditId" : "5254165119c295794037d1ad",
+        "gender" : 1,
+        "id" : 110014,
+        "name" : "Christina Hendricks",
+        "order" : 4,
+        "profilePath" : "/nwSh3NXQtUT3joHbCVwLvOoBxJG.jpg"
+      },
+      {
+        "character" : "Ken Cosgrove",
+        "creditId" : "5254165119c295794037d1c3",
+        "gender" : 2,
+        "id" : 41296,
+        "name" : "Aaron Staton",
+        "order" : 6,
+        "profilePath" : "/arYrQ4vj598Rtdgl5miYZOg4RT4.jpg"
+      },
+      {
+        "character" : "Harry Crane",
+        "creditId" : "5254165119c295794037d1b7",
+        "gender" : 2,
+        "id" : 10581,
+        "name" : "Rich Sommer",
+        "order" : 7,
+        "profilePath" : "/cfbJ3nyiyRpSq2mLrbbrbg1k3Dh.jpg"
+      },
+      {
+        "character" : "Sally Draper",
+        "creditId" : "5254165219c295794037d1e3",
+        "gender" : 1,
+        "id" : 934289,
+        "name" : "Kiernan Shipka",
+        "order" : 8,
+        "profilePath" : "/5r7JAew3ngO4KZj7PaD6rn4wa4p.jpg"
+      },
+      {
+        "character" : "Roger Sterling",
+        "creditId" : "5254165119c295794037d1d7",
+        "gender" : 2,
+        "id" : 21134,
+        "name" : "John Slattery",
+        "order" : 14,
+        "profilePath" : "/tm7g84OWD5gQRoyfG4hduBphP1j.jpg"
+      },
+      {
+        "character" : "Bertram Cooper",
+        "creditId" : "5254165219c295794037d20b",
+        "gender" : 2,
+        "id" : 40173,
+        "name" : "Robert Morse",
+        "order" : 16,
+        "profilePath" : "/23LtcAskyppohk1nGM9L97vrUjP.jpg"
+      },
+      {
+        "character" : "Henry Francis",
+        "creditId" : "5254165719c295794037d2e5",
+        "gender" : 2,
+        "id" : 1222215,
+        "name" : "Christopher Stanley",
+        "order" : 10,
+        "profilePath" : "/wlxO1LFX092dzV1WbeZy1ChHTrY.jpg"
+      },
+      {
+        "character" : "Megan Draper",
+        "creditId" : "5254165419c295794037d2ad",
+        "gender" : 1,
+        "id" : 82096,
+        "name" : "Jessica Paré",
+        "order" : 234,
+        "profilePath" : "/d6Xz1zmV8L0Zt04shYKDy4xOPV.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "58a395af9251414b75000384",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1633581,
+        "job" : "Producer",
+        "name" : "Tom Smuts",
+        "profilePath" : "/7VgERYas94k5d1DkAdT9Go05ZMS.jpg"
+      },
+      {
+        "creditId" : "5254166e19c295794037d535",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 65717,
+        "job" : "Producer",
+        "name" : "Jon Hamm",
+        "profilePath" : "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+      },
+      {
+        "creditId" : "5254166919c295794037d471",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1222231,
+        "job" : "Producer",
+        "name" : "Blake McCormick",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6886c26b268343956855f152",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 5340,
+        "job" : "Original Music Composer",
+        "name" : "David Carbonara",
+        "profilePath" : "/jZZw8738CJj4aQXCRdHdbNBJ6lB.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "MadMen",
+    "freebaseId" : "/en/mad_men",
+    "freebaseMid" : "/m/02rzdcp",
+    "imdbId" : "tt0804503",
+    "instagramId" : null,
+    "tvdbId" : 80337,
+    "tvrageId" : 16356,
+    "twitterId" : "MadMen_AMC"
+  },
+  "firstAirDate" : "2007-07-19",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.amc.com/shows/mad-men--1002238",
+  "id" : 1104,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 3640,
+      "name" : "work"
+    },
+    {
+      "id" : 3983,
+      "name" : "marketing"
+    },
+    {
+      "id" : 6038,
+      "name" : "marriage"
+    },
+    {
+      "id" : 6282,
+      "name" : "workplace"
+    },
+    {
+      "id" : 15060,
+      "name" : "period drama"
+    },
+    {
+      "id" : 15086,
+      "name" : "advertising"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2015-05-17",
+  "lastEpisodeToAir" : {
+    "airDate" : "2015-05-17",
+    "episodeNumber" : 14,
+    "id" : 1050297,
+    "name" : "Episode 14",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 7,
+    "showId" : 1104,
+    "stillPath" : "/aUdsTLpO0KxIIR2vpOuJcJf5u9m.jpg",
+    "voteAverage" : 8.1,
+    "voteCount" : 31
+  },
+  "name" : "Mad Men",
+  "networks" : [
+    {
+      "id" : 174,
+      "logoPath" : "/pmvRmATOCaDykE6JrVoeYxlFHw3.png",
+      "name" : "AMC",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 92,
+  "numberOfSeasons" : 7,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Mad Men",
+  "overview" : "A drama series that premiered in 2007 on AMC. Synthetic fixture entry.",
+  "popularity" : 77.9991,
+  "posterPath" : "/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 89394,
+      "logoPath" : "/m1Hku3PhgdsQiPO8uVe7szyrxAb.png",
+      "name" : "RadicalMedia",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 235376,
+      "logoPath" : null,
+      "name" : "Weiner Bros.",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 28523,
+      "logoPath" : "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
+      "name" : "Lionsgate Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 122304,
+      "logoPath" : "/oe1xnRABeZpnI0tA50x0gB014oX.png",
+      "name" : "AMC",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "B8b0B2-hvhc",
+      "name" : "Mad Men | Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=B8b0B2-hvhc"
+    },
+    {
+      "key" : "keWXIhH00cs",
+      "name" : "Inside Mad Men's Era-Defining Production Design | Prime Video Essay",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=keWXIhH00cs"
+    },
+    {
+      "key" : "cQ2rpazr2Ug",
+      "name" : "Janie Bryant on Costumes in Episode 503: Inside Mad Men",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=cQ2rpazr2Ug"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2007-07-19",
+      "episodeCount" : 50,
+      "id" : 3564,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/rqlOaPIByRnOwpXeBtbnLjpROTU.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2007-07-19",
+      "episodeCount" : 13,
+      "id" : 3566,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/3yCFuEHPmCGo09Va6wwhMpqyxoG.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2008-07-27",
+      "episodeCount" : 13,
+      "id" : 3567,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/6KBQqutgqVfNJBIat1ZYv0RIwJv.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2009-08-16",
+      "episodeCount" : 13,
+      "id" : 3568,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/vLZMY8UUxx8w2tizezT3AFBzmIJ.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2010-07-25",
+      "episodeCount" : 13,
+      "id" : 3569,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/2gy1LQrHlSZT8b1ifX5ypXArL0.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2012-03-25",
+      "episodeCount" : 13,
+      "id" : 3570,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/6geGVQMYsczv6n0F6Fjnig04OPp.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "2013-04-07",
+      "episodeCount" : 13,
+      "id" : 3571,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/Aq8IR2rdiDL1gNm9FNz0IPu8HDi.jpg",
+      "seasonNumber" : 6
+    },
+    {
+      "airDate" : "2014-04-13",
+      "episodeCount" : 14,
+      "id" : 3565,
+      "name" : "Season 7",
+      "overview" : "",
+      "posterPath" : "/uGYQJz3HcoU4Qcv0skxMGBNKZSh.jpg",
+      "seasonNumber" : 7
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.127,
+  "voteCount" : 1658,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 30,
+          "id" : 1854,
+          "logoPath" : "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name" : "AMC Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 34,
+          "id" : 528,
+          "logoPath" : "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "name" : "AMC+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 37,
+          "id" : 526,
+          "logoPath" : "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png",
+          "name" : "AMC+"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 125,
+          "id" : 486,
+          "logoPath" : "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "name" : "Spectrum On Demand"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1104-mad-men/watch?locale=US"
+    }
+  ]
+}

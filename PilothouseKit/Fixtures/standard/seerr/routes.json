@@ -1,0 +1,1349 @@
+{
+  "kind" : "seerr",
+  "routes" : [
+    {
+      "body" : "v1_auth_me.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/auth/me",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_movies.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/movies",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_movies_upcoming.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/movies/upcoming",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_trending.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/trending",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_tv.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/tv",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_tv_upcoming.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/tv/upcoming",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-all.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=all&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-open.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=open&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-resolved.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=resolved&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie___recommendations__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/*/recommendations",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_101.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/101",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1022789.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1022789",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_103.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/103",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_105.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/105",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1061474.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1061474",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1064213.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1064213",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_10681.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/10681",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1078605.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1078605",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_11.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/11",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1124.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1124",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1184918.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1184918",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_12.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/12",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_120467.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/120467",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_122.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/122",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1233413.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1233413",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_129.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/129",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_13.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/13",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_14160.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/14160",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1422.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1422",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_15.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/15",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_152601.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/152601",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_155.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/155",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_157336.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/157336",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_185.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/185",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1891.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1891",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_1892.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/1892",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_194.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/194",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_2062.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/2062",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_213.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/213",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_218.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/218",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_238.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/238",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_240.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/240",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_244786.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/244786",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_27205.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/27205",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_274.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/274",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_278.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/278",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_28.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/28",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_280.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/280",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_289.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/289",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_299534.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/299534",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_313369.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/313369",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_324857.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/324857",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_329.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/329",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_329865.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/329865",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_335984.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/335984",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_346.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/346",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_346698.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/346698",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_348.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/348",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_361743.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/361743",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_37799.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/37799",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_389.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/389",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_402431.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/402431",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_419430.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/419430",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_424.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/424",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_426.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/426",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_429.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/429",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_438631.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/438631",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_475557.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/475557",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_49047.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/49047",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_496243.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/496243",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_497.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/497",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_530915.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/530915",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_539.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/539",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_545611.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/545611",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_546554.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/546554",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_550.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/550",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_558449.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/558449",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_567.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/567",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_569094.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/569094",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_575265.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/575265",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_578.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/578",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_585.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/585",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_601.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/601",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_603.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/603",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_62.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/62",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_637.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/637",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_679.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/679",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_680.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/680",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_693134.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/693134",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_694.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/694",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_6977.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/6977",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_7345.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/7345",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_76341.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/76341",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_769.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/769",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_77.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/77",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_78.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/78",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_786892.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/786892",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_792307.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/792307",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_807.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/807",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_85.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/85",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_857.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/857",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_8587.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/8587",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_862.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/862",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_872585.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/872585",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_911430.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/911430",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_929590.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/929590",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_940721.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/940721",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_974576.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/974576",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_98.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/98",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie_9806.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/9806",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all-2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=30&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all-3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=60&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-approved.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=approved&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-available.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=available&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-completed.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=completed&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-deleted.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=deleted&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-failed.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=failed&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-pending.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=pending&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-processing.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=processing&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-unavailable.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=unavailable&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request_count.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request/count",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_search__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/search",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_radarr.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/radarr",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_radarr_0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/radarr/0",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_sonarr.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/sonarr",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_sonarr_0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/sonarr/0",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv___recommendations__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/*/recommendations",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_100088.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/100088",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1104.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1104",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_126308.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/126308",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_136315.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/136315",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1396.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1396",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1398.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1398",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1399.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1399",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1400.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1400",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1437.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1437",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1438.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1438",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1668.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1668",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1920.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1920",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_1972.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/1972",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_19885.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/19885",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_2316.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/2316",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_4087.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/4087",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_42009.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/42009",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_456.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/456",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_4607.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/4607",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_4613.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/4613",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_46648.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/46648",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_57243.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/57243",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_60059.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/60059",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_60622.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/60622",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_62560.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/62560",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_63247.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/63247",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_65494.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/65494",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_655.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/655",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_66732.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/66732",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_70523.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/70523",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_76331.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/76331",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_76479.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/76479",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_82856.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/82856",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_83867.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/83867",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_87108.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/87108",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_94605.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/94605",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_94997.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/94997",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_95396.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/95396",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv_97546.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/97546",
+      "query" : "",
+      "status" : 200
+    }
+  ]
+}

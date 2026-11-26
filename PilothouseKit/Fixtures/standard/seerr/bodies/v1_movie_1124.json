@@ -1,0 +1,553 @@
+{
+  "adult" : false,
+  "backdropPath" : "/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+  "budget" : 40000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 11,
+        "character" : "Robert Angier",
+        "creditId" : "52fe42e8c3a36847f802bf27",
+        "gender" : 2,
+        "id" : 6968,
+        "name" : "Hugh Jackman",
+        "order" : 0,
+        "profilePath" : "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Alfred Borden",
+        "creditId" : "52fe42e8c3a36847f802bf2b",
+        "gender" : 2,
+        "id" : 3894,
+        "name" : "Christian Bale",
+        "order" : 1,
+        "profilePath" : "/7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Cutter",
+        "creditId" : "52fe42e8c3a36847f802bf2f",
+        "gender" : 2,
+        "id" : 3895,
+        "name" : "Michael Caine",
+        "order" : 2,
+        "profilePath" : "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Julia McCullough",
+        "creditId" : "52fe42e8c3a36847f802bf3f",
+        "gender" : 1,
+        "id" : 15555,
+        "name" : "Piper Perabo",
+        "order" : 3,
+        "profilePath" : "/5XrzISDEox0KubRDzJU668Oxmxy.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Sarah",
+        "creditId" : "52fe42e8c3a36847f802bf43",
+        "gender" : 1,
+        "id" : 15556,
+        "name" : "Rebecca Hall",
+        "order" : 4,
+        "profilePath" : "/coC58ANiDbqRIyle5zEl9QDektf.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Olivia Wenscombe",
+        "creditId" : "52fe42e8c3a36847f802bf33",
+        "gender" : 1,
+        "id" : 1245,
+        "name" : "Scarlett Johansson",
+        "order" : 5,
+        "profilePath" : "/TiJIJGNWk0r1Y4bYuB50clneUd.jpg"
+      },
+      {
+        "castId" : 56,
+        "character" : "Jess",
+        "creditId" : "56c8aedfc3a368408c003e82",
+        "gender" : 1,
+        "id" : 1580598,
+        "name" : "Samantha Mahurin",
+        "order" : 6,
+        "profilePath" : "/sjC2WFVNnDlh5n4O1UCxKALYK42.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Tesla",
+        "creditId" : "52fe42e8c3a36847f802bf3b",
+        "gender" : 2,
+        "id" : 7487,
+        "name" : "David Bowie",
+        "order" : 7,
+        "profilePath" : "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Alley",
+        "creditId" : "52fe42e8c3a36847f802bf37",
+        "gender" : 2,
+        "id" : 1333,
+        "name" : "Andy Serkis",
+        "order" : 8,
+        "profilePath" : "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Judge",
+        "creditId" : "52fe42e8c3a36847f802bf47",
+        "gender" : 2,
+        "id" : 177765,
+        "name" : "Daniel Davis",
+        "order" : 9,
+        "profilePath" : "/tzUjClFGhYDcTb2hYc8uk5oYfSs.jpg"
+      },
+      {
+        "castId" : 57,
+        "character" : "Prosecutor",
+        "creditId" : "56d9c30bc3a3681e360226bb",
+        "gender" : 2,
+        "id" : 120560,
+        "name" : "Jim Piddock",
+        "order" : 10,
+        "profilePath" : "/kcEcWZVNkF1h9LQr5N60vViVZxu.jpg"
+      },
+      {
+        "castId" : 58,
+        "character" : "Defender",
+        "creditId" : "56d9c378c3a3682cef012047",
+        "gender" : 2,
+        "id" : 58860,
+        "name" : "Christopher Neame",
+        "order" : 11,
+        "profilePath" : "/6eLLa8rOAMGIjMrtedV9ERaGvZY.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe42e8c3a36847f802bef3",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 527,
+        "job" : "Screenplay",
+        "name" : "Jonathan Nolan",
+        "profilePath" : "/qgTOwfg2B4C0ZFGAP4EnRZ7domo.jpg"
+      },
+      {
+        "creditId" : "52fe42e8c3a36847f802bef9",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Screenplay",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "52fe42e8c3a36847f802bf0b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 554,
+        "job" : "Producer",
+        "name" : "Aaron Ryder",
+        "profilePath" : "/2ReBSLRRFjud0Qp3BfnvLheddBj.jpg"
+      },
+      {
+        "creditId" : "52fe42e8c3a36847f802bf11",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 556,
+        "job" : "Producer",
+        "name" : "Emma Thomas",
+        "profilePath" : "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+      },
+      {
+        "creditId" : "52fe42e8c3a36847f802bf17",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 558,
+        "job" : "Original Music Composer",
+        "name" : "David Julyan",
+        "profilePath" : "/3VP6FClhIXLwRqVwiqD5t23wPkF.jpg"
+      },
+      {
+        "creditId" : "5674abdac3a368167a000dd2",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Producer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "5e83ad1888bbe60013a69c6b",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Director",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0482571",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.co.uk/movies/prestige",
+  "id" : 1124,
+  "imdbId" : "tt0482571",
+  "keywords" : [
+    {
+      "id" : 3737,
+      "name" : "dying and death"
+    },
+    {
+      "id" : 236,
+      "name" : "suicide"
+    },
+    {
+      "id" : 4034,
+      "name" : "class society"
+    },
+    {
+      "id" : 212,
+      "name" : "london, england"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 2343,
+      "name" : "magic"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T11:48:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 29,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "1124",
+    "externalServiceSlug4k" : null,
+    "id" : 18,
+    "imdbId" : "tt0482571",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T11:48:01.000Z",
+    "mediaAddedAt" : "2025-11-29T11:48:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T11:48:01.000Z",
+        "id" : 37,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T11:48:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 29,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "1124",
+          "externalServiceSlug4k" : null,
+          "id" : 18,
+          "imdbId" : "tt0482571",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T11:48:01.000Z",
+          "mediaAddedAt" : "2025-11-29T11:48:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/1124",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 1124,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-30T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-30T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/1124",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 1124,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-30T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Prestige",
+  "overview" : "A drama film released in 2006. Synthetic fixture entry.",
+  "popularity" : 20.7794,
+  "posterPath" : "/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 9195,
+      "logoPath" : "/geK5QOBsXIPGHutKwXtYjMUyYSG.png",
+      "name" : "Touchstone Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 28,
+      "logoPath" : "/7tRG0ZsmtptmzPMKupd1FZkjtnn.png",
+      "name" : "Newmarket Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 9996,
+      "logoPath" : "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+      "name" : "Syncopy",
+      "originCountry" : "GB"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "IK4ExT-KZUM",
+      "name" : "Official Announce",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=IK4ExT-KZUM"
+    },
+    {
+      "key" : "ObGVA1WOqyE",
+      "name" : "🎥 THE PRESTIGE (2006) | Full Movie Trailer in HD | 1080p",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ObGVA1WOqyE"
+    },
+    {
+      "key" : "ijXruSzfGEc",
+      "name" : "The Prestige - Trailer",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ijXruSzfGEc"
+    }
+  ],
+  "releaseDate" : "2006-10-19",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "2006-10-17T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "70mm and IMAX 20th anniversary re-release",
+            "release_date" : "2027-01-29T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2006-10-20T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 109676311,
+  "runtime" : 131,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Prestige",
+  "video" : false,
+  "voteAverage" : 8.213,
+  "voteCount" : 18526,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1124-the-prestige/watch?locale=US"
+    }
+  ]
+}

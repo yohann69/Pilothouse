@@ -1,0 +1,128 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Wicked.2024.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-SYNTH",
+      "fileId" : "29",
+      "importedPath" : "/data/media/Wicked.2024.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "20467109834"
+    },
+    "date" : "2025-12-25T19:30:00Z",
+    "downloadId" : "FCA7F038D3EBED60304CB05EAC372A53A5666DB4",
+    "eventType" : "downloadFolderImported",
+    "id" : 90,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 21,
+        "name" : "Korean"
+      }
+    ],
+    "movieId" : 46,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Wicked.2024.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "51",
+      "ageHours" : "1230.9030488120834",
+      "ageMinutes" : "73854.18292914",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/70",
+      "guid" : "fixture-guid-70",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/69",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-04T12:11:59Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "20467109834",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "FCA7F038D3EBED60304CB05EAC372A53A5666DB4"
+    },
+    "date" : "2025-12-25T19:06:09Z",
+    "downloadId" : "FCA7F038D3EBED60304CB05EAC372A53A5666DB4",
+    "eventType" : "grabbed",
+    "id" : 85,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 46,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Wicked.2024.MULTi.VFF.2160p.WEB-DL.EAC3.5.1.H265-DEMO"
+  }
+]

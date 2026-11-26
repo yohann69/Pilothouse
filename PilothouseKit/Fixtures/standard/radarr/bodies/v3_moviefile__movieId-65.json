@@ -1,0 +1,117 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-30T18:03:00Z",
+    "edition" : "",
+    "id" : 45,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 14,
+        "name" : "Swedish"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "fre/swe",
+      "audioStreamCount" : 2,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "French"
+        },
+        {
+          "bitrate" : 768000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3 Atmos",
+          "language" : "swe",
+          "profile" : "Dolby Digital Plus + Dolby Atmos",
+          "title" : "Swedish"
+        }
+      ],
+      "resolution" : "3840x2160",
+      "runTime" : "1:52:49",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "French Forced"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "French"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "swe",
+          "title" : "Swedish"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : true,
+          "language" : "swe",
+          "title" : "Swedish SDH"
+        }
+      ],
+      "subtitles" : "fre/fre/swe/swe",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 14242415,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 24
+    },
+    "movieId" : 65,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/La La Land (2016)/La La Land (2016) WEBDL-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "La La Land (2016) WEBDL-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "La.La.Land.2016.MULTi.2160p.NF.WEB-DL.DV.HDR.DDP5.1.H265-SAMPLE",
+    "size" : 13253167294
+  }
+]

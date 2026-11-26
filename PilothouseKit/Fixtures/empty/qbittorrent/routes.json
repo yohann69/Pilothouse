@@ -1,0 +1,61 @@
+{
+  "kind" : "qbittorrent",
+  "routes" : [
+    {
+      "body" : "v2_app_defaultSavePath.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/defaultSavePath",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_preferences.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/app/preferences",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_version.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/version",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_app_webapiVersion.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/app/webapiVersion",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v2_log_main.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/log/main",
+      "query" : "last_known_id=-1",
+      "status" : 200
+    },
+    {
+      "body" : "v2_sync_maindata__rid-0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v2/sync/maindata",
+      "query" : "rid=0",
+      "status" : 200
+    },
+    {
+      "body" : "v2_transfer_speedLimitsMode.txt",
+      "contentType" : "text/plain",
+      "method" : "GET",
+      "path" : "/api/v2/transfer/speedLimitsMode",
+      "query" : "",
+      "status" : 200
+    }
+  ]
+}

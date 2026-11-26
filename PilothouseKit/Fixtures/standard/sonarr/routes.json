@@ -1,0 +1,501 @@
+{
+  "kind" : "sonarr",
+  "routes" : [
+    {
+      "body" : "v3_blocklist.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/blocklist",
+      "query" : "page=1&pageSize=50&sortDirection=descending&sortKey=date",
+      "status" : 200
+    },
+    {
+      "body" : "v3_calendar.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/calendar",
+      "query" : "end=2027-02-24T18:06:50Z&includeEpisodeFile=false&includeEpisodeImages=false&includeSeries=true&start=2026-10-27T18:06:50Z&unmonitored=true",
+      "status" : 200
+    },
+    {
+      "body" : "v3_command.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/command",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_diskspace.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/diskspace",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-10.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=10",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-11.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=11",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-12.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=12",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-13.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=13",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-14.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=14",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=2",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=3",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-4.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=4",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=5",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-6.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=6",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-7.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=7",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=8",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episode__seriesId-9.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episode",
+      "query" : "seriesId=9",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-10.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=10",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-11.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=11",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-12.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=12",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-13.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=13",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-14.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=14",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=2",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=3",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-4.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=4",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=5",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-6.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=6",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-7.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=7",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=8",
+      "status" : 200
+    },
+    {
+      "body" : "v3_episodefile__seriesId-9.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/episodefile",
+      "query" : "seriesId=9",
+      "status" : 200
+    },
+    {
+      "body" : "v3_health.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/health",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history",
+      "query" : "includeEpisode=true&includeSeries=true&page=1&pageSize=50&sortDirection=descending&sortKey=date",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-10.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=10",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-11.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=11",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-12.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=12",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-13.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=13",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-14.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=14",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=2",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=3",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-4.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=4",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-5.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=5",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-6.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=6",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-7.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=7",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-8.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=8",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_series__seriesId-9.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/series",
+      "query" : "includeEpisode=true&seriesId=9",
+      "status" : 200
+    },
+    {
+      "body" : "v3_log.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/log",
+      "query" : "page=1&pageSize=100&sortDirection=descending&sortKey=time",
+      "status" : 200
+    },
+    {
+      "body" : "v3_qualityprofile.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/qualityprofile",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_queue.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/queue",
+      "query" : "includeEpisode=true&includeSeries=true&includeUnknownSeriesItems=true&page=1&pageSize=200",
+      "status" : 200
+    },
+    {
+      "body" : "v3_queue_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/queue/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_release__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/release",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_rootfolder.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/rootfolder",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_series.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/series",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_series_lookup__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/series/lookup",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_system_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/system/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_system_task.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/system/task",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_tag.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/tag",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_wanted_cutoff__monitored-true.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/wanted/cutoff",
+      "query" : "includeSeries=true&monitored=true&page=1&pageSize=50&sortDirection=descending&sortKey=episodes.airDateUtc",
+      "status" : 200
+    },
+    {
+      "body" : "v3_wanted_missing__monitored-true.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/wanted/missing",
+      "query" : "includeSeries=true&monitored=true&page=1&pageSize=50&sortDirection=descending&sortKey=episodes.airDateUtc",
+      "status" : 200
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "adult" : false,
+  "backdropPath" : "/a2n6bKD7qhCPCAEALgsAhWOAQcc.jpg",
+  "budget" : 105000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Ryan Stone",
+        "creditId" : "52fe4783c3a36847f8139d6b",
+        "gender" : 1,
+        "id" : 18277,
+        "name" : "Sandra Bullock",
+        "order" : 0,
+        "profilePath" : "/4rfjISL3Flx16jfiusXoHbpt87X.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Matt Kowalski",
+        "creditId" : "52fe4783c3a36847f8139d6f",
+        "gender" : 2,
+        "id" : 1461,
+        "name" : "George Clooney",
+        "order" : 1,
+        "profilePath" : "/dt0a7DT0SQeHb7NpURD6ifyEzsN.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Mission Control (voice)",
+        "creditId" : "52fe4783c3a36847f8139dad",
+        "gender" : 2,
+        "id" : 228,
+        "name" : "Ed Harris",
+        "order" : 2,
+        "profilePath" : "/kUbUA70WPiosPT4kBJMWtGk0ASd.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Aningaaq (voice)",
+        "creditId" : "52fe4783c3a36847f8139db5",
+        "gender" : 2,
+        "id" : 1223440,
+        "name" : "Orto Ignatiussen",
+        "order" : 3,
+        "profilePath" : "/jpbMzoXaPjgZGjNOtGAxnZSO3Pz.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Shariff (voice)",
+        "creditId" : "52fe4783c3a36847f8139db1",
+        "gender" : 2,
+        "id" : 58587,
+        "name" : "Phaldut Sharma",
+        "order" : 4,
+        "profilePath" : "/iJKcwRJXEcZngnvseylidVHCg6j.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Explorer Captain (voice)",
+        "creditId" : "52fe4783c3a36847f8139db9",
+        "gender" : 1,
+        "id" : 1223442,
+        "name" : "Amy Warren",
+        "order" : 5,
+        "profilePath" : "/6HVjs4uho7gGEfRobKrwbqFeF37.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Russian Space Station Captain (voice)",
+        "creditId" : "52fe4783c3a36847f8139d8b",
+        "gender" : 2,
+        "id" : 1027852,
+        "name" : "Basher Savage",
+        "order" : 6,
+        "profilePath" : "/xv1ZQEOOshYhFv764unwbb9Zsl6.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4783c3a36847f8139dc5",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 11218,
+        "job" : "Writer",
+        "name" : "Alfonso Cuarón",
+        "profilePath" : "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg"
+      },
+      {
+        "creditId" : "52fe4783c3a36847f8139dcb",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1003190,
+        "job" : "Writer",
+        "name" : "Jonás Cuarón",
+        "profilePath" : "/xaUVbPyTdcX4K5PvCCNtipuGIXK.jpg"
+      },
+      {
+        "creditId" : "52fe4783c3a36847f8139d91",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 11218,
+        "job" : "Producer",
+        "name" : "Alfonso Cuarón",
+        "profilePath" : "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg"
+      },
+      {
+        "creditId" : "52fe4783c3a36847f8139d67",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 11218,
+        "job" : "Director",
+        "name" : "Alfonso Cuarón",
+        "profilePath" : "/gaHhrzPfxfc3cbQLkDt54gtP3n1.jpg"
+      },
+      {
+        "creditId" : "52fe4783c3a36847f8139da9",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 16368,
+        "job" : "Original Music Composer",
+        "name" : "Steven Price",
+        "profilePath" : "/mlxbYKZv6PCTojJ3T7SHYZBWHV0.jpg"
+      },
+      {
+        "creditId" : "52fe4783c3a36847f8139d9d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10968,
+        "job" : "Producer",
+        "name" : "David Heyman",
+        "profilePath" : "/m39R6xbVfHfCEO4H0s2Fhwh9mkt.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "zerogravitymovie",
+    "imdbId" : "tt1454468",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "http://gravitymovie.warnerbros.com",
+  "id" : 49047,
+  "imdbId" : "tt1454468",
+  "keywords" : [
+    {
+      "id" : 4040,
+      "name" : "space mission"
+    },
+    {
+      "id" : 6203,
+      "name" : "loss"
+    },
+    {
+      "id" : 9882,
+      "name" : "space"
+    },
+    {
+      "id" : 14626,
+      "name" : "astronaut"
+    },
+    {
+      "id" : 156039,
+      "name" : "space station"
+    },
+    {
+      "id" : 191586,
+      "name" : "trapped in space"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-27T20:03:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 50,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "49047",
+    "externalServiceSlug4k" : null,
+    "id" : 52,
+    "imdbId" : "tt1454468",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-27T20:03:01.000Z",
+    "mediaAddedAt" : "2025-12-27T20:03:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-27T20:03:01.000Z",
+        "id" : 85,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-27T20:03:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 50,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "49047",
+          "externalServiceSlug4k" : null,
+          "id" : 52,
+          "imdbId" : "tt1454468",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-27T20:03:01.000Z",
+          "mediaAddedAt" : "2025-12-27T20:03:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/49047",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 49047,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/49047",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 49047,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Gravity",
+  "overview" : "A science fiction film released in 2013. Synthetic fixture entry.",
+  "popularity" : 11.8024,
+  "posterPath" : "/kZ2nZw8D681aphje8NJi8EfbL1U.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7470,
+      "logoPath" : null,
+      "name" : "Esperanto Filmoj",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 437,
+      "logoPath" : "/nu20mtwbEIhUNnQ5NXVhHsNknZj.png",
+      "name" : "Heyday Films",
+      "originCountry" : "GB"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "qqEX2aYFutI",
+      "name" : "Astronauts Hit By Space Debris",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=qqEX2aYFutI"
+    },
+    {
+      "key" : "OBUV0Wfm5qA",
+      "name" : "'Gravity' | Crafting Oscar-Winning Visual Effects",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=OBUV0Wfm5qA"
+    },
+    {
+      "key" : "RLqN0StNtUE",
+      "name" : "David Shirk | Behind the Oscars Speech",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=RLqN0StNtUE"
+    }
+  ],
+  "releaseDate" : "2013-10-03",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2013-08-31T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2013-10-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2013-10-04T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 723192705,
+  "runtime" : 91,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Gravity",
+  "video" : false,
+  "voteAverage" : 7.171,
+  "voteCount" : 16923,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/49047-gravity/watch?locale=US"
+    }
+  ]
+}

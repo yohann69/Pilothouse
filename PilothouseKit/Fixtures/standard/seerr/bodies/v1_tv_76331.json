@@ -1,0 +1,1233 @@
+{
+  "backdropPath" : "/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "13+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "G"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "G"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5a59de3d0e0a267fd10085ec",
+      "gender" : 2,
+      "id" : 62946,
+      "name" : "Jesse Armstrong",
+      "original_name" : "Jesse Armstrong",
+      "profile_path" : "/v2BvEzPuqrgcvElZF3sFjJoSZ0w.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Kendall Roy",
+        "creditId" : "5a59dedb9251413f6b007db7",
+        "gender" : 2,
+        "id" : 239271,
+        "name" : "Jeremy Strong",
+        "order" : 0,
+        "profilePath" : "/jcMhXWICSi4QjQttJVhFSiKVvpF.jpg"
+      },
+      {
+        "character" : "Roman Roy",
+        "creditId" : "5a59def1c3a36868020075fa",
+        "gender" : 2,
+        "id" : 18793,
+        "name" : "Kieran Culkin",
+        "order" : 2,
+        "profilePath" : "/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
+      },
+      {
+        "character" : "Siobhan 'Shiv' Roy",
+        "creditId" : "5a59df070e0a267fd3008734",
+        "gender" : 1,
+        "id" : 235416,
+        "name" : "Sarah Snook",
+        "order" : 3,
+        "profilePath" : "/w9xv72oaTISLgeT381fU4Jor9GV.jpg"
+      },
+      {
+        "character" : "Logan Roy",
+        "creditId" : "5a59dec9c3a36867d6008122",
+        "gender" : 2,
+        "id" : 1248,
+        "name" : "Brian Cox",
+        "order" : 4,
+        "profilePath" : "/scSjbFCTRngXlkJRoKptM5kQGw7.jpg"
+      },
+      {
+        "character" : "Tom Wambsgans",
+        "creditId" : "5a59df2ac3a36867de0084c3",
+        "gender" : 2,
+        "id" : 15576,
+        "name" : "Matthew Macfadyen",
+        "order" : 5,
+        "profilePath" : "/sFaIfkykJdftwrc3BdEfpdg2mYW.jpg"
+      },
+      {
+        "character" : "Connor Roy",
+        "creditId" : "5cd3c3a9c3a36869c6fb3c8f",
+        "gender" : 2,
+        "id" : 2394,
+        "name" : "Alan Ruck",
+        "order" : 6,
+        "profilePath" : "/hj7CuWinT12hMKjRhSO4XEMVq7w.jpg"
+      },
+      {
+        "character" : "Greg Hirsch",
+        "creditId" : "5a59df19c3a36867d3008684",
+        "gender" : 2,
+        "id" : 85139,
+        "name" : "Nicholas Braun",
+        "order" : 9,
+        "profilePath" : "/mpKcO5QZqD0yVC91wArLUNGubGz.jpg"
+      },
+      {
+        "character" : "Frank Vernon",
+        "creditId" : "5eb1537fedeb430023c9d1ae",
+        "gender" : 2,
+        "id" : 54246,
+        "name" : "Peter Friedman",
+        "order" : 12,
+        "profilePath" : "/3pyU0yQsRIqSZw1fYapFRXJ3EHp.jpg"
+      },
+      {
+        "character" : "Gerri Kellman",
+        "creditId" : "5d5171360102c94b1f754fa5",
+        "gender" : 1,
+        "id" : 52475,
+        "name" : "J. Smith-Cameron",
+        "order" : 8,
+        "profilePath" : "/7MBc2xJA3BpW3SnDQsww87IA0Tr.jpg"
+      },
+      {
+        "character" : "Colin",
+        "creditId" : "5d51705a0102c96f107565e4",
+        "gender" : 2,
+        "id" : 1781693,
+        "name" : "Scott Nicholson",
+        "order" : 640,
+        "profilePath" : "/csAnB3jHved9q8hFLayCWWUG4rL.jpg"
+      },
+      {
+        "character" : "Karolina Novotney",
+        "creditId" : "5d516f54b686b9241297f20e",
+        "gender" : 1,
+        "id" : 52776,
+        "name" : "Dagmara Dominczyk",
+        "order" : 11,
+        "profilePath" : "/zoZ8cJNOgAsU1rxSbhhziSTOJbZ.jpg"
+      },
+      {
+        "character" : "Willa Ferreyra",
+        "creditId" : "6282de5f0d5d85456176dc62",
+        "gender" : 1,
+        "id" : 1689289,
+        "name" : "Justine Lupe",
+        "order" : 13,
+        "profilePath" : "/9lHrHYBUJPXX1rnxczFIcBZLXw8.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5eb09c57fbe36f001cc27b3e",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1404277,
+        "job" : "Producer",
+        "name" : "Gabrielle Mahon",
+        "profilePath" : "/l87o3B5CNR3sAe7js2eZgFtZmcu.jpg"
+      },
+      {
+        "creditId" : "5eb03b00242f94001bbd9cd1",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1533516,
+        "job" : "Original Music Composer",
+        "name" : "Nicholas Britell",
+        "profilePath" : "/AruRbW6IEk09KCFokffFecZIzZU.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "SuccessionHBO",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt7660850",
+    "instagramId" : "succession",
+    "tvdbId" : 338186,
+    "tvrageId" : null,
+    "twitterId" : "succession"
+  },
+  "firstAirDate" : "2018-06-03",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/succession",
+  "id" : 76331,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 380,
+      "name" : "sibling relationship"
+    },
+    {
+      "id" : 3587,
+      "name" : "media tycoon"
+    },
+    {
+      "id" : 4480,
+      "name" : "businessman"
+    },
+    {
+      "id" : 4677,
+      "name" : "patriarch"
+    },
+    {
+      "id" : 5683,
+      "name" : "family business "
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2023-05-28",
+  "lastEpisodeToAir" : {
+    "airDate" : "2023-05-28",
+    "episodeNumber" : 10,
+    "id" : 4235227,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 4,
+    "showId" : 76331,
+    "stillPath" : "/fEWGXc9Ymd4YYJJTk3QPKJxndyJ.jpg",
+    "voteAverage" : 9.3,
+    "voteCount" : 59
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T12:12:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 1,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 1,
+          "hasFile" : false,
+          "id" : 506,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "On the way to a space Wicked, a crisis sends the Robinsons hurtling towards an unfamiliar planet, where they struggle to survive a harrowing night.",
+          "runtime" : 63,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Impact",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 2,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 2,
+          "hasFile" : false,
+          "id" : 507,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "Another crash brings more travelers to the planet as the Robinsons work to salvage their ship with help from their mysterious new companion.",
+          "runtime" : 56,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Diamonds in the Sky",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 3,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 3,
+          "hasFile" : false,
+          "id" : 508,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "Flashbacks reveal clues to Dr. Smith's past. The Robinsons contend with a new threat as the ship's fuel supply starts dropping -- fast.",
+          "runtime" : 55,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Infestation",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 4,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 4,
+          "hasFile" : false,
+          "id" : 509,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "The Robinsons make contact with another family of survivors, and Will races to protect his family after Judy learns what happened aboard the Resolute.",
+          "runtime" : 60,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "The Robinsons Were Here",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 5,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 5,
+          "hasFile" : false,
+          "id" : 510,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "As the team builds a tower to signal the Resolute, Maureen investigates a planetary anomaly, and Will braces for a tough conversation with his dad.",
+          "runtime" : 49,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Transmission",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 6,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 6,
+          "hasFile" : false,
+          "id" : 511,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "Maureen debates whether to share what she saw in the sky, Don leads a mission to find fuel, and the robot's presence stokes tensions within the group.",
+          "runtime" : 65,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Eulogy",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 7,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 7,
+          "hasFile" : false,
+          "id" : 512,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "While Dr. Smith moves ahead with her secret project, seismic activity wreaks havoc across the planet and leaves two teams facing impossible choices.",
+          "runtime" : 53,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Pressurized",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      },
+      {
+        "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+        "episode" : {
+          "absoluteEpisodeNumber" : 8,
+          "airDate" : "2017-05-19",
+          "airDateUtc" : "2017-05-19T07:00:00Z",
+          "episodeFileId" : 0,
+          "episodeNumber" : 8,
+          "hasFile" : false,
+          "id" : 513,
+          "lastSearchTime" : "2025-11-29T12:33:17Z",
+          "monitored" : true,
+          "overview" : "Maureen finds a solution to the fuel issue, but putting her plan into action proves trickier than expected. Dr. Smith realises her cover is blown.",
+          "runtime" : 58,
+          "seasonNumber" : 1,
+          "seriesId" : 5,
+          "title" : "Trajectory",
+          "tvdbId" : 0,
+          "unverifiedSceneNumbering" : false
+        },
+        "estimatedCompletionTime" : null,
+        "externalId" : 5,
+        "mediaType" : "tv",
+        "size" : 12030677432,
+        "sizeLeft" : 11893150136,
+        "status" : "paused",
+        "title" : "Succession 1080p WEB-DL x264-DEMO"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 5,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "succession",
+    "externalServiceSlug4k" : null,
+    "id" : 25,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-20T23:00:16.702Z",
+    "mediaAddedAt" : "2025-11-29T12:12:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:12:01.000Z",
+        "id" : 44,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T12:12:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 1,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 1,
+                "hasFile" : false,
+                "id" : 506,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "On the way to a space Wicked, a crisis sends the Robinsons hurtling towards an unfamiliar planet, where they struggle to survive a harrowing night.",
+                "runtime" : 63,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Impact",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 2,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 2,
+                "hasFile" : false,
+                "id" : 507,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "Another crash brings more travelers to the planet as the Robinsons work to salvage their ship with help from their mysterious new companion.",
+                "runtime" : 56,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Diamonds in the Sky",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 3,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 3,
+                "hasFile" : false,
+                "id" : 508,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "Flashbacks reveal clues to Dr. Smith's past. The Robinsons contend with a new threat as the ship's fuel supply starts dropping -- fast.",
+                "runtime" : 55,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Infestation",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 4,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 4,
+                "hasFile" : false,
+                "id" : 509,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "The Robinsons make contact with another family of survivors, and Will races to protect his family after Judy learns what happened aboard the Resolute.",
+                "runtime" : 60,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "The Robinsons Were Here",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 5,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 5,
+                "hasFile" : false,
+                "id" : 510,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "As the team builds a tower to signal the Resolute, Maureen investigates a planetary anomaly, and Will braces for a tough conversation with his dad.",
+                "runtime" : 49,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Transmission",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 6,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 6,
+                "hasFile" : false,
+                "id" : 511,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "Maureen debates whether to share what she saw in the sky, Don leads a mission to find fuel, and the robot's presence stokes tensions within the group.",
+                "runtime" : 65,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Eulogy",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 7,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 7,
+                "hasFile" : false,
+                "id" : 512,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "While Dr. Smith moves ahead with her secret project, seismic activity wreaks havoc across the planet and leaves two teams facing impossible choices.",
+                "runtime" : 53,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Pressurized",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            },
+            {
+              "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+              "episode" : {
+                "absoluteEpisodeNumber" : 8,
+                "airDate" : "2017-05-19",
+                "airDateUtc" : "2017-05-19T07:00:00Z",
+                "episodeFileId" : 0,
+                "episodeNumber" : 8,
+                "hasFile" : false,
+                "id" : 513,
+                "lastSearchTime" : "2025-11-29T12:33:17Z",
+                "monitored" : true,
+                "overview" : "Maureen finds a solution to the fuel issue, but putting her plan into action proves trickier than expected. Dr. Smith realises her cover is blown.",
+                "runtime" : 58,
+                "seasonNumber" : 1,
+                "seriesId" : 5,
+                "title" : "Trajectory",
+                "tvdbId" : 0,
+                "unverifiedSceneNumbering" : false
+              },
+              "estimatedCompletionTime" : null,
+              "externalId" : 5,
+              "mediaType" : "tv",
+              "size" : 12030677432,
+              "sizeLeft" : 11893150136,
+              "status" : "paused",
+              "title" : "Succession 1080p WEB-DL x264-DEMO"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 5,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "succession",
+          "externalServiceSlug4k" : null,
+          "id" : 25,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-20T23:00:16.702Z",
+          "mediaAddedAt" : "2025-11-29T12:12:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/succession",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 76331,
+          "tvdbId" : 338186,
+          "updatedAt" : "2025-12-21T03:30:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 3,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-29T12:12:01.000Z",
+            "id" : 47,
+            "seasonNumber" : 1,
+            "status" : 2,
+            "updatedAt" : "2025-11-29T12:12:01.000Z"
+          },
+          {
+            "createdAt" : "2025-11-29T12:12:01.000Z",
+            "id" : 48,
+            "seasonNumber" : 2,
+            "status" : 2,
+            "updatedAt" : "2025-11-29T12:12:01.000Z"
+          },
+          {
+            "createdAt" : "2025-11-29T12:12:01.000Z",
+            "id" : 49,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "updatedAt" : "2025-12-01T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-11-29T12:12:01.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 1,
+        "seasonNumber" : 1,
+        "status" : 3,
+        "status4k" : 1,
+        "updatedAt" : "2025-11-30T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 3,
+        "seasonNumber" : 2,
+        "status" : 3,
+        "status4k" : 1,
+        "updatedAt" : "2025-11-30T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 6,
+        "seasonNumber" : 3,
+        "status" : 7,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-20T23:00:16.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/succession",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 76331,
+    "tvdbId" : 338186,
+    "updatedAt" : "2025-12-21T03:30:00.000Z"
+  },
+  "name" : "Succession",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 39,
+  "numberOfSeasons" : 4,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Succession",
+  "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+  "popularity" : 1762.4372,
+  "posterPath" : "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 4740,
+      "logoPath" : "/20IuOPEwlHRXnn0MTOsEmw0wcql.png",
+      "name" : "Gary Sanchez Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 125055,
+      "logoPath" : "/8iY66HqRqdQdwOjoS3sNvokcH9r.png",
+      "name" : "Hyperobject Industries",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 169639,
+      "logoPath" : null,
+      "name" : "Project Zeus",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 222466,
+      "logoPath" : null,
+      "name" : "Hot Seat Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ZO-XX1UpsqY",
+      "name" : "Official Series Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ZO-XX1UpsqY"
+    },
+    {
+      "key" : "77PsqaWzwG0",
+      "name" : "Succession Opening Credits Theme Song | Succession | HBO",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=77PsqaWzwG0"
+    },
+    {
+      "key" : "OzYxJV_rmE8",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=OzYxJV_rmE8"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2018-06-03",
+      "episodeCount" : 10,
+      "id" : 97831,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/hS62paPx7Ls3c6voXcXJzJNaTG4.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2019-08-11",
+      "episodeCount" : 10,
+      "id" : 123438,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/hXuVhMxi3ZNzfBY8h7Hiiotmjiy.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2021-10-17",
+      "episodeCount" : 9,
+      "id" : 201216,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/zOFosA3Ew4xW9jsoWYU2ou16a5F.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2023-03-26",
+      "episodeCount" : 10,
+      "id" : 298958,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/rIGO15WSt2OcgSEYJEvJQJIY1Kj.jpg",
+      "seasonNumber" : 4
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.308,
+  "voteCount" : 1871,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/76331-succession/watch?locale=US"
+    }
+  ]
+}

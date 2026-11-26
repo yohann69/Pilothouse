@@ -1,0 +1,600 @@
+{
+  "adult" : false,
+  "backdropPath" : "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+  "budget" : 168000000,
+  "collection" : {
+    "backdropPath" : "/zI0q2ENcQOLECbe0gAEGlncVh2j.jpg",
+    "id" : 8945,
+    "name" : "Mad Max Collection",
+    "posterPath" : "/tRxkZboyyXnFgCthoViWBwISZ0r.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 10,
+        "character" : "Furiosa",
+        "creditId" : "60089d23e04d8a003fc1a908",
+        "gender" : 1,
+        "id" : 1397778,
+        "name" : "Anya Taylor-Joy",
+        "order" : 0,
+        "profilePath" : "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Dementus",
+        "creditId" : "60089d2d676ce200515ecb95",
+        "gender" : 2,
+        "id" : 74568,
+        "name" : "Chris Hemsworth",
+        "order" : 1,
+        "profilePath" : "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Praetorian Jack",
+        "creditId" : "61a5185ded28b900444a4184",
+        "gender" : 2,
+        "id" : 52891,
+        "name" : "Tom Burke",
+        "order" : 2,
+        "profilePath" : "/4IHlAZ9bJ82VAd6HUOWFgo81SDq.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Young Furiosa",
+        "creditId" : "656985a8eee18600ae636e41",
+        "gender" : 1,
+        "id" : 2431565,
+        "name" : "Alyla Browne",
+        "order" : 3,
+        "profilePath" : "/h9qYvAqEZS6HTQhE8zLA0q3u52n.jpg"
+      },
+      {
+        "castId" : 67,
+        "character" : "The History Man",
+        "creditId" : "6647c472cee5ab90aa2dfde9",
+        "gender" : 2,
+        "id" : 148899,
+        "name" : "George Shevtsov",
+        "order" : 4,
+        "profilePath" : "/cuOoCZShfvNrOvrWqH2dPyBfrZS.jpg"
+      },
+      {
+        "castId" : 38,
+        "character" : "Immortan Joe / Rizzdale Pell",
+        "creditId" : "656b81a56eecee0100acf202",
+        "gender" : 2,
+        "id" : 75122,
+        "name" : "Lachy Hulme",
+        "order" : 5,
+        "profilePath" : "/z6ZEqpIkh1LYQXgSNMcc8akW3ZR.jpg"
+      },
+      {
+        "castId" : 53,
+        "character" : "The People Eater",
+        "creditId" : "660f54dae78e2d017d2206d1",
+        "gender" : 2,
+        "id" : 102603,
+        "name" : "John Howard",
+        "order" : 6,
+        "profilePath" : "/2XwZDmoeoSiLKDjmmXxQK4m5kHM.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Organic Mechanic",
+        "creditId" : "62984c9099259c0051d54ded",
+        "gender" : 2,
+        "id" : 59117,
+        "name" : "Angus Sampson",
+        "order" : 7,
+        "profilePath" : "/8EX6ul2zyVUg91oDvI3RpYS5szV.jpg"
+      },
+      {
+        "castId" : 39,
+        "character" : "Mary Jabassa",
+        "creditId" : "65844b55ca83544194d75093",
+        "gender" : 1,
+        "id" : 4441956,
+        "name" : "Charlee Fraser",
+        "order" : 8,
+        "profilePath" : "/lFxpl1F961ORKoNX6F62iEa419m.jpg"
+      },
+      {
+        "castId" : 59,
+        "character" : "Vuvalini General / Mr Norton",
+        "creditId" : "663bedef86e5454682011259",
+        "gender" : 1,
+        "id" : 73269,
+        "name" : "Elsa Pataky",
+        "order" : 9,
+        "profilePath" : "/VxWaE3qO56PWTt4Hz3HkqrdgTd.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Rictus Erectus",
+        "creditId" : "62984ca17ad08c009e9e76d8",
+        "gender" : 2,
+        "id" : 24898,
+        "name" : "Nathan Jones",
+        "order" : 10,
+        "profilePath" : "/hlu4qYy9JGPxGn0wT8Ea6mTWR8R.jpg"
+      },
+      {
+        "castId" : 58,
+        "character" : "Scrotus",
+        "creditId" : "663bebcbb82cd84c6df041b7",
+        "gender" : 2,
+        "id" : 1056053,
+        "name" : "Josh Helman",
+        "order" : 11,
+        "profilePath" : "/1thwLjrgvFv7ifjyVtTKQh23OCh.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "65692ff471f09500aa0e5931",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1027146,
+        "job" : "Writer",
+        "name" : "Nico Lathouris",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "65692ff0ea37e000c9344a4c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Writer",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "6003f864cb3084003edde22b",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 11651,
+        "job" : "Producer",
+        "name" : "Doug Mitchell",
+        "profilePath" : "/cb6TTZ76XNB7ay7MQfW3HMCYmwh.jpg"
+      },
+      {
+        "creditId" : "6003f7f8f6787a003e2e9d8e",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Director",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "6003f856719aeb003e4741f5",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 20629,
+        "job" : "Producer",
+        "name" : "George Miller",
+        "profilePath" : "/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
+      },
+      {
+        "creditId" : "603aad68c2ff3d004e064d29",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 56827,
+        "job" : "Original Music Composer",
+        "name" : "Tom Holkenborg",
+        "profilePath" : "/oRxT9sySUewNqcfmLT8OC9ffytx.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "MadMaxSaga",
+    "imdbId" : "tt12037194",
+    "instagramId" : "madmaxsaga",
+    "twitterId" : "MadMaxMovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.furiosaamadmaxsaga.com",
+  "id" : 786892,
+  "imdbId" : "tt12037194",
+  "keywords" : [
+    {
+      "id" : 3713,
+      "name" : "chase"
+    },
+    {
+      "id" : 4458,
+      "name" : "post-apocalyptic future"
+    },
+    {
+      "id" : 4267,
+      "name" : "warlord"
+    },
+    {
+      "id" : 9675,
+      "name" : "prequel"
+    },
+    {
+      "id" : 10689,
+      "name" : "wasteland"
+    },
+    {
+      "id" : 15285,
+      "name" : "spin off"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T20:57:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 34,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "786892",
+    "externalServiceSlug4k" : null,
+    "id" : 33,
+    "imdbId" : "tt12037194",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+    "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T20:57:01.000Z",
+        "id" : 65,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T20:57:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 34,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "786892",
+          "externalServiceSlug4k" : null,
+          "id" : 33,
+          "imdbId" : "tt12037194",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T20:57:01.000Z",
+          "mediaAddedAt" : "2025-12-04T20:57:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/786892",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 786892,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-06T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-06T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/786892",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 786892,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-06T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Furiosa: A Mad Max Saga",
+  "overview" : "A action film released in 2024. Synthetic fixture entry.",
+  "popularity" : 18.0858,
+  "posterPath" : "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 28382,
+      "logoPath" : "/eaQ9IuuaSNBeSdocdtGLvhXAHfg.png",
+      "name" : "Kennedy Miller Mitchell",
+      "originCountry" : "AU"
+    },
+    {
+      "id" : 216687,
+      "logoPath" : "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name" : "Domain Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "AU",
+      "name" : "Australia"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "1GBB4_7X0F8",
+      "name" : "Beyond Vengeance",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=1GBB4_7X0F8"
+    },
+    {
+      "key" : "aH542aRaAjY",
+      "name" : "What Really Happened To Dementus?",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=aH542aRaAjY"
+    },
+    {
+      "key" : "UO1KzwXRIVw",
+      "name" : "Behind the Scenes - Chris Hemsworth as Dementus",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=UO1KzwXRIVw"
+    }
+  ],
+  "releaseDate" : "2024-05-22",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-05-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-06-25T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Max",
+            "release_date" : "2024-08-16T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2024-08-13T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2024-08-17T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 174287546,
+  "runtime" : 149,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Furiosa: A Mad Max Saga",
+  "video" : false,
+  "voteAverage" : 7.438,
+  "voteCount" : 5417,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 74,
+          "id" : 289,
+          "logoPath" : "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png",
+          "name" : "Cinemax Amazon Channel"
+        },
+        {
+          "displayPriority" : 105,
+          "id" : 363,
+          "logoPath" : "/6cgMswJ1yXtJLP1uJhM476h2WTH.png",
+          "name" : "TNT"
+        },
+        {
+          "displayPriority" : 121,
+          "id" : 506,
+          "logoPath" : "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png",
+          "name" : "TBS"
+        },
+        {
+          "displayPriority" : 127,
+          "id" : 507,
+          "logoPath" : "/sksAwn7y5P55CNGZ2znVuwLNM8S.png",
+          "name" : "tru TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        },
+        {
+          "displayPriority" : 195,
+          "id" : 2061,
+          "logoPath" : "/eArBCdklkA9DKiESboGkyv3rVQ7.png",
+          "name" : "Cinemax Apple TV channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/786892-furiosa-a-mad-max-saga/watch?locale=US"
+    }
+  ]
+}

@@ -20,7 +20,7 @@ public struct ConnectionInfo: Sendable, Hashable {
 /// Central list of implemented providers and their connection tests.
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
-    public static let implemented: [ServiceKind] = [.plex, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr,
+    public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr,
                                                     .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget]
 
     /// "4.1.4 (a6d907d9ea)" → "4.1.4".
@@ -79,6 +79,12 @@ public enum ProviderRegistry {
             let p = PlexProvider(config: config)
             let info = try await p.serverInfo()
             // `/` answers some unauthenticated clients; the library proves the token works.
+            let libs = try await p.libraries()
+            let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
+            return ConnectionInfo(product: info.product, version: info.version, detail: detail)
+        case .jellyfin, .emby:
+            let p = JellyfinProvider(config: config)
+            let info = try await p.serverInfo()
             let libs = try await p.libraries()
             let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
             return ConnectionInfo(product: info.product, version: info.version, detail: detail)

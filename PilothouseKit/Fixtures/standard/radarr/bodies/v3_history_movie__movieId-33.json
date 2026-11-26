@@ -1,0 +1,295 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE",
+      "fileId" : "38",
+      "importedPath" : "/data/media/Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "49201298486"
+    },
+    "date" : "2025-12-29T22:02:00Z",
+    "downloadId" : "65C07D21CD0EE248701AE70879797C04D9B9059B",
+    "eventType" : "downloadFolderImported",
+    "id" : 108,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 33,
+    "quality" : {
+      "quality" : {
+        "id" : 31,
+        "modifier" : "remux",
+        "name" : "Remux-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "sourceTitle" : "Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "size" : "18502172338"
+    },
+    "date" : "2025-12-29T22:02:00Z",
+    "eventType" : "movieFileDeleted",
+    "id" : 107,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 33,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Inside Out 2 (2024) MULTI 2160p WEB-DL DDP5.1 DV H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.26786194894444443",
+      "ageMinutes" : "16.07171821",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/53",
+      "guid" : "fixture-guid-54",
+      "imdbId" : "",
+      "indexer" : "Tracker A (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/53",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-29T21:18:43Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "size" : "49201298486",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "65c07d21cd0ee248701ae70879797c04d9b9059b"
+    },
+    "date" : "2025-12-29T21:34:47Z",
+    "downloadId" : "65C07D21CD0EE248701AE70879797C04D9B9059B",
+    "eventType" : "grabbed",
+    "id" : 106,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 33,
+    "quality" : {
+      "quality" : {
+        "id" : 31,
+        "modifier" : "remux",
+        "name" : "Remux-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "sourceTitle" : "Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Inside.Out.2.2024.MULTI.2160p.WEB-DL.DDP5.1.DV.H265-SAMPLE",
+      "fileId" : "15",
+      "importedPath" : "/data/media/Inside.Out.2.2024.MULTI.2160p.WEB-DL.DDP5.1.DV.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "18502172338"
+    },
+    "date" : "2025-12-04T21:05:00Z",
+    "downloadId" : "F0AEA820034C1DE43B0FAF374F359052426CF5B0",
+    "eventType" : "downloadFolderImported",
+    "id" : 45,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 33,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Inside.Out.2.2024.MULTI.2160p.WEB-DL.DDP5.1.DV.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "3",
+      "ageHours" : "72.57909029836111",
+      "ageMinutes" : "4354.745418178333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/55",
+      "guid" : "fixture-guid-55",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/54",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-01T20:19:20Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "18502172338",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "6BD8BBF35B3DD5A6F9D2D8948401935017549601"
+    },
+    "date" : "2025-12-04T20:54:04Z",
+    "downloadId" : "6BD8BBF35B3DD5A6F9D2D8948401935017549601",
+    "eventType" : "grabbed",
+    "id" : 43,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 33,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Inside.Out.2.2024.MULTi.2160p.WEB-DL.DV.HDR.EAC3.5.1.H265-SYNTH"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 204,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "34:56",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E01 - Episode 1 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E01 - Episode 1 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 1969389471
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 205,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "32:08",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E02 - Episode 2 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E02 - Episode 2 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E02.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 1309273780
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 206,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 448000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "34:30",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E03 - Episode 3 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E03 - Episode 3 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E03.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 1882153637
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 207,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "33:44",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E04 - Episode 4 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E04 - Episode 4 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E04.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 1410085549
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 208,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "29:40",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E05 - Episode 5 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E05 - Episode 5 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E05.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 663567395
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "dateAdded" : "2025-12-30T03:18:00Z",
+    "id" : 209,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "eng",
+      "audioStreamCount" : 1,
+      "resolution" : "1920x1080",
+      "runTime" : "35:30",
+      "scanType" : "Progressive",
+      "subtitles" : "fre",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "x264",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 23.976
+    },
+    "path" : "/data/media/tv/Arcane/Season 01/Arcane - S01E06 - Episode 6 WEBDL-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Season 01/Arcane - S01E06 - Episode 6 WEBDL-1080p.mkv",
+    "releaseGroup" : "SYNTH",
+    "releaseType" : "seasonPack",
+    "sceneName" : "Arcane.S01E06.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE",
+    "seasonNumber" : 1,
+    "seriesId" : 13,
+    "size" : 1773964293
+  }
+]

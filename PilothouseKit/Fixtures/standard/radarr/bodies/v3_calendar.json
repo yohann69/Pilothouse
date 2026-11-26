@@ -1,0 +1,1579 @@
+[
+  {
+    "added" : "2025-12-04T20:57:02Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "R",
+    "cleanTitle" : "furiosaamadmaxsaga",
+    "collection" : {
+      "title" : "Furiosa: A Mad Max Saga Collection",
+      "tmdbId" : 0
+    },
+    "digitalRelease" : "2025-12-05T00:00:00Z",
+    "folderName" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)",
+    "genres" : [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "hasFile" : true,
+    "id" : 34,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/iADOJ8Zymht2JPMoy3R7xceZprc.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg"
+      }
+    ],
+    "imdbId" : "tt12037194",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFile" : {
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "dateAdded" : "2025-12-05T10:19:00Z",
+      "edition" : "",
+      "id" : 17,
+      "indexerFlags" : 0,
+      "languages" : [
+        {
+          "id" : 3,
+          "name" : "Spanish"
+        },
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "mediaInfo" : {
+        "audioBitrate" : 640000,
+        "audioChannels" : 5.1,
+        "audioCodec" : "EAC3",
+        "audioLanguages" : "spa/fre/fre",
+        "audioStreamCount" : 3,
+        "audioStreams" : [
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "spa",
+            "title" : "VO"
+          },
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "VFF"
+          },
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "VFQ"
+          }
+        ],
+        "resolution" : "3840x1600",
+        "runTime" : "1:38:05",
+        "scanType" : "Progressive",
+        "subtitleStreams" : [
+          {
+            "forced" : true,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "Forcés"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "Complets"
+          },
+          {
+            "forced" : true,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "Forcés VFQ"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "Complets VFQ"
+          }
+        ],
+        "subtitles" : "fre/fre/fre/fre",
+        "videoBitDepth" : 10,
+        "videoBitrate" : 14384725,
+        "videoCodec" : "h265",
+        "videoDynamicRange" : "HDR",
+        "videoDynamicRangeType" : "DV HDR10Plus",
+        "videoFps" : 24
+      },
+      "movieId" : 34,
+      "originalFilePath" : "",
+      "path" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)/Furiosa - A Mad Max Saga (2024) WEBDL-2160p.mkv",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "qualityCutoffNotMet" : true,
+      "relativePath" : "Furiosa - A Mad Max Saga (2024) WEBDL-2160p.mkv",
+      "releaseGroup" : "SYNTH",
+      "sceneName" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.AMZN.WEB-DL.DV.H.265-DEMO",
+      "size" : 11997154346
+    },
+    "movieFileId" : 17,
+    "originalLanguage" : {
+      "id" : 3,
+      "name" : "Spanish"
+    },
+    "originalTitle" : "Furiosa: A Mad Max Saga",
+    "overview" : "A action film released in 2024. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Furiosa - A Mad Max Saga (2024)",
+    "popularity" : 164.4931,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 5.1,
+        "votes" : 5485
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 6.166,
+        "votes" : 265
+      }
+    },
+    "releaseDate" : "2025-12-05T00:00:00Z",
+    "runtime" : 149,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 11997154346,
+    "sortTitle" : "furiosa a mad max saga",
+    "statistics" : {
+      "movieFileCount" : 1,
+      "movieFileQualities" : [
+        {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        }
+      ],
+      "releaseGroups" : [
+        "TVPASSION"
+      ],
+      "sizeOnDisk" : 11997154346
+    },
+    "status" : "released",
+    "studio" : "Warner Bros. Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Furiosa: A Mad Max Saga",
+    "titleSlug" : "786892",
+    "tmdbId" : 786892,
+    "website" : "",
+    "year" : 2024,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-28T10:18:02Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG",
+    "cleanTitle" : "spidermanacrossthespiderverse",
+    "digitalRelease" : "2026-01-07T00:00:00Z",
+    "folderName" : "/data/media/movies/Spider-Man - Across the Spider-Verse (2023)",
+    "genres" : [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "hasFile" : false,
+    "id" : 57,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg"
+      }
+    ],
+    "imdbId" : "tt9362722",
+    "isAvailable" : false,
+    "keywords" : [
+
+    ],
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Spider-Man: Across the Spider-Verse",
+    "overview" : "A animation film released in 2023. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Spider-Man - Across the Spider-Verse (2023)",
+    "popularity" : 9.8129,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "tmdb" : {
+        "type" : "user",
+        "value" : 0,
+        "votes" : 0
+      }
+    },
+    "releaseDate" : "2026-01-07T00:00:00Z",
+    "runtime" : 140,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "spider man across the spider verse",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "announced",
+    "studio" : "Columbia Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Spider-Man: Across the Spider-Verse",
+    "titleSlug" : "569094",
+    "tmdbId" : 569094,
+    "website" : "",
+    "year" : 2023,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-28T10:09:01Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG-13",
+    "cleanTitle" : "poorthings",
+    "digitalRelease" : "2026-01-16T00:00:00Z",
+    "folderName" : "/data/media/movies/Poor Things (2023)",
+    "genres" : [
+      "Science Fiction",
+      "Romance",
+      "Comedy"
+    ],
+    "hasFile" : false,
+    "id" : 55,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/zh6IdheEYinU4TPtorWsjx6qPQE.jpg"
+      }
+    ],
+    "imdbId" : "tt14230458",
+    "isAvailable" : false,
+    "keywords" : [
+
+    ],
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Poor Things",
+    "overview" : "A science fiction film released in 2023. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Poor Things (2023)",
+    "popularity" : 2.029,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "tmdb" : {
+        "type" : "user",
+        "value" : 0,
+        "votes" : 0
+      }
+    },
+    "releaseDate" : "2026-01-16T00:00:00Z",
+    "runtime" : 141,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "poor things",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "announced",
+    "studio" : "Searchlight Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Poor Things",
+    "titleSlug" : "792307",
+    "tmdbId" : 792307,
+    "website" : "",
+    "year" : 2023,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-30T17:45:03Z",
+    "alternateTitles" : [
+
+    ],
+    "cleanTitle" : "everythingeverywhereallatonce",
+    "digitalRelease" : "2026-01-29T00:00:00Z",
+    "folderName" : "/data/media/movies/Everything Everywhere All at Once (2022)",
+    "genres" : [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "hasFile" : true,
+    "id" : 63,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/u68AjlvlutfEIcpmbYpKcdi09ut.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg"
+      }
+    ],
+    "imdbId" : "tt6710474",
+    "inCinemas" : "2025-07-23T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-12-30T17:45:05Z",
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFile" : {
+      "customFormatScore" : 0,
+      "customFormats" : [
+
+      ],
+      "dateAdded" : "2025-12-30T17:55:00Z",
+      "edition" : "",
+      "id" : 43,
+      "indexerFlags" : 0,
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "mediaInfo" : {
+        "audioBitrate" : 3065762,
+        "audioChannels" : 5.1,
+        "audioCodec" : "DTS-HD MA",
+        "audioLanguages" : "fre/fre/fre",
+        "audioStreamCount" : 3,
+        "audioStreams" : [
+          {
+            "bitrate" : 3065762,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "DTS-HD MA",
+            "language" : "fre",
+            "profile" : "DTS-HD MA",
+            "title" : "VOF  DTS-HD MA 5.1  3066 kbps"
+          },
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "AC3",
+            "language" : "fre",
+            "title" : "VOF  AC3 5.1  448 kbps"
+          },
+          {
+            "bitrate" : 1405795,
+            "channelPositions" : "stereo",
+            "channels" : 2,
+            "codec" : "DTS-HD MA",
+            "language" : "fre",
+            "profile" : "DTS-HD MA",
+            "title" : "AD  DTS-HD MA 2.0  1406 kbps"
+          }
+        ],
+        "resolution" : "1920x1080",
+        "runTime" : "1:25:06",
+        "scanType" : "Progressive",
+        "subtitleStreams" : [
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : true,
+            "language" : "fre",
+            "title" : "FR (SDH)  [SRT]"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : true,
+            "language" : "fre",
+            "title" : "FR (SDH)  [PGS]"
+          }
+        ],
+        "subtitles" : "fre/fre",
+        "videoBitDepth" : 8,
+        "videoBitrate" : 28113017,
+        "videoCodec" : "AVC",
+        "videoDynamicRange" : "",
+        "videoDynamicRangeType" : "",
+        "videoFps" : 24
+      },
+      "movieId" : 63,
+      "originalFilePath" : "",
+      "path" : "/data/media/movies/Everything Everywhere All at Once (2022)/Everything Everywhere All at Once (2022) Remux-1080p.mkv",
+      "quality" : {
+        "quality" : {
+          "id" : 30,
+          "modifier" : "remux",
+          "name" : "Remux-1080p",
+          "resolution" : 1080,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "qualityCutoffNotMet" : true,
+      "relativePath" : "Everything Everywhere All at Once (2022) Remux-1080p.mkv",
+      "releaseGroup" : "SYNTH",
+      "sceneName" : "Everything.Everywhere.All.at.Once.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-SAMPLE",
+      "size" : 21223029941
+    },
+    "movieFileId" : 43,
+    "originalLanguage" : {
+      "id" : 2,
+      "name" : "French"
+    },
+    "originalTitle" : "Everything Everywhere All at Once",
+    "overview" : "A action film released in 2022. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Everything Everywhere All at Once (2022)",
+    "physicalRelease" : "2025-12-23T00:00:00Z",
+    "popularity" : 6.1234,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 7.6,
+        "votes" : 1748
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 61,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 7.8,
+        "votes" : 108
+      },
+      "trakt" : {
+        "type" : "user",
+        "value" : 8.64493,
+        "votes" : 138
+      }
+    },
+    "releaseDate" : "2025-07-23T00:00:00Z",
+    "runtime" : 140,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 21223029941,
+    "sortTitle" : "everything everywhere all at once",
+    "statistics" : {
+      "movieFileCount" : 1,
+      "movieFileQualities" : [
+        {
+          "id" : 30,
+          "modifier" : "remux",
+          "name" : "Remux-1080p",
+          "resolution" : 1080,
+          "source" : "bluray"
+        }
+      ],
+      "releaseGroups" : [
+        "BATGirl"
+      ],
+      "sizeOnDisk" : 21223029941
+    },
+    "status" : "released",
+    "studio" : "IAC Films",
+    "tags" : [
+
+    ],
+    "title" : "Everything Everywhere All at Once",
+    "titleSlug" : "545611",
+    "tmdbId" : 545611,
+    "website" : "",
+    "year" : 2022,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-11-29T12:24:02Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG-13",
+    "cleanTitle" : "f1",
+    "collection" : {
+      "title" : "F1 Collection",
+      "tmdbId" : 0
+    },
+    "digitalRelease" : "2025-11-11T00:00:00Z",
+    "folderName" : "/data/media/movies/F1 (2025)",
+    "genres" : [
+      "Action",
+      "Drama"
+    ],
+    "hasFile" : false,
+    "id" : 23,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/9PXZIUsSDh4alB80jheWX4fhZmy.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/lkDYN0whyE82mcM20rwtwjbniKF.jpg"
+      }
+    ],
+    "imdbId" : "tt16311594",
+    "inCinemas" : "2025-09-03T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-11-29T12:36:45Z",
+    "minimumAvailability" : "announced",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "F1",
+    "overview" : "A action film released in 2025. Synthetic fixture entry.",
+    "path" : "/data/media/movies/F1 (2025)",
+    "physicalRelease" : "2026-01-07T00:00:00Z",
+    "popularity" : 294.2906,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 7.9,
+        "votes" : 390560
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 66,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 8.5,
+        "votes" : 7118
+      }
+    },
+    "releaseDate" : "2025-09-03T00:00:00Z",
+    "runtime" : 156,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "f1",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "released",
+    "studio" : "Plan B Entertainment",
+    "tags" : [
+
+    ],
+    "title" : "F1",
+    "titleSlug" : "911430",
+    "tmdbId" : 911430,
+    "website" : "",
+    "year" : 2025,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-25T19:06:01Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "R",
+    "cleanTitle" : "oppenheimer",
+    "digitalRelease" : "2025-12-30T00:00:00Z",
+    "folderName" : "/data/media/movies/Oppenheimer (2023)",
+    "genres" : [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "hasFile" : true,
+    "id" : 48,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
+      }
+    ],
+    "imdbId" : "tt15398776",
+    "inCinemas" : "2025-09-24T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-12-25T19:06:16Z",
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFile" : {
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "dateAdded" : "2025-12-30T06:56:00Z",
+      "edition" : "",
+      "id" : 39,
+      "indexerFlags" : 0,
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "mediaInfo" : {
+        "audioBitrate" : 640000,
+        "audioChannels" : 5.1,
+        "audioCodec" : "EAC3",
+        "audioLanguages" : "fre/nno",
+        "audioStreamCount" : 2,
+        "audioStreams" : [
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "French (Canadien)"
+          },
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "nno"
+          }
+        ],
+        "resolution" : "3840x1600",
+        "runTime" : "2:26:37",
+        "scanType" : "Progressive",
+        "subtitleStreams" : [
+          {
+            "forced" : true,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "French (Canadien) (Forced)"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : true,
+            "language" : "fre",
+            "title" : "French (Canadien) (SDH)"
+          }
+        ],
+        "subtitles" : "fre/fre",
+        "videoBitDepth" : 8,
+        "videoBitrate" : 14870032,
+        "videoCodec" : "h265",
+        "videoDynamicRange" : "",
+        "videoDynamicRangeType" : "",
+        "videoFps" : 23.976
+      },
+      "movieId" : 48,
+      "originalFilePath" : "",
+      "path" : "/data/media/movies/Oppenheimer (2023)/Oppenheimer (2023) WEBDL-2160p.mkv",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "qualityCutoffNotMet" : true,
+      "relativePath" : "Oppenheimer (2023) WEBDL-2160p.mkv",
+      "releaseGroup" : "SYNTH",
+      "sceneName" : "Oppenheimer.2023.MULTi.2160p.WEB.H265-SYNTH",
+      "size" : 17763782372
+    },
+    "movieFileId" : 39,
+    "originalLanguage" : {
+      "id" : 27,
+      "name" : "Romanian"
+    },
+    "originalTitle" : "Oppenheimer",
+    "overview" : "A drama film released in 2023. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Oppenheimer (2023)",
+    "popularity" : 34.6371,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 7.6,
+        "votes" : 7738
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 78,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 7.276,
+        "votes" : 163
+      },
+      "trakt" : {
+        "type" : "user",
+        "value" : 8.15385,
+        "votes" : 13
+      }
+    },
+    "releaseDate" : "2025-09-24T00:00:00Z",
+    "runtime" : 181,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 17763782372,
+    "sortTitle" : "oppenheimer",
+    "statistics" : {
+      "movieFileCount" : 1,
+      "movieFileQualities" : [
+        {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        }
+      ],
+      "releaseGroups" : [
+        "SUPPLY"
+      ],
+      "sizeOnDisk" : 17763782372
+    },
+    "status" : "released",
+    "studio" : "Syncopy",
+    "tags" : [
+
+    ],
+    "title" : "Oppenheimer",
+    "titleSlug" : "872585",
+    "tmdbId" : 872585,
+    "website" : "",
+    "year" : 2023,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-04T20:54:02Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "R",
+    "cleanTitle" : "insideout2",
+    "digitalRelease" : "2025-12-02T00:00:00Z",
+    "folderName" : "/data/media/movies/Inside Out 2 (2024)",
+    "genres" : [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "hasFile" : true,
+    "id" : 33,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg"
+      }
+    ],
+    "imdbId" : "tt22022452",
+    "inCinemas" : "2025-10-01T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-12-04T20:54:02Z",
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFile" : {
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "dateAdded" : "2025-12-29T22:02:00Z",
+      "edition" : "",
+      "id" : 38,
+      "indexerFlags" : 0,
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        },
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "mediaInfo" : {
+        "audioBitrate" : 4369624,
+        "audioChannels" : 7.1,
+        "audioCodec" : "TrueHD Atmos",
+        "audioLanguages" : "eng/eng/fre/fre",
+        "audioStreamCount" : 4,
+        "audioStreams" : [
+          {
+            "bitrate" : 4369624,
+            "channelPositions" : "7.1",
+            "channels" : 7.1,
+            "codec" : "TrueHD Atmos",
+            "language" : "eng",
+            "profile" : "Dolby TrueHD + Dolby Atmos",
+            "title" : "TrueHD Atmos 7.1"
+          },
+          {
+            "bitrate" : 768000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3 Atmos",
+            "language" : "eng",
+            "profile" : "Dolby Digital Plus + Dolby Atmos",
+            "title" : "E-AC3 Atmos 5.1"
+          },
+          {
+            "bitrate" : 1024000,
+            "channelPositions" : "7.1",
+            "channels" : 7.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "E-AC3 7.1"
+          },
+          {
+            "bitrate" : 1024000,
+            "channelPositions" : "7.1",
+            "channels" : 7.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "E-AC3 7.1"
+          }
+        ],
+        "resolution" : "3840x2160",
+        "runTime" : "1:58:29",
+        "scanType" : "Progressive",
+        "subtitleStreams" : [
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FULL 4K"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FORCED 4K"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FULL"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FORCED"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FULL"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FORCED"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FULL"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "FORCED"
+          },
+          {
+            "forced" : false,
+            "format" : "hdmv_pgs_subtitle",
+            "hearingImpaired" : true,
+            "language" : "eng",
+            "title" : "SDH"
+          }
+        ],
+        "subtitles" : "fre/fre/fre/fre/fre/fre/fre/fre/eng",
+        "videoBitDepth" : 10,
+        "videoBitrate" : 48071241,
+        "videoCodec" : "HEVC",
+        "videoDynamicRange" : "HDR",
+        "videoDynamicRangeType" : "DV HDR10Plus",
+        "videoFps" : 23.976
+      },
+      "movieId" : 33,
+      "originalFilePath" : "",
+      "path" : "/data/media/movies/Inside Out 2 (2024)/Inside Out 2 (2024) Remux-2160p.mkv",
+      "quality" : {
+        "quality" : {
+          "id" : 31,
+          "modifier" : "remux",
+          "name" : "Remux-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "qualityCutoffNotMet" : false,
+      "relativePath" : "Inside Out 2 (2024) Remux-2160p.mkv",
+      "releaseGroup" : "SYNTH",
+      "sceneName" : "Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE",
+      "size" : 49201298486
+    },
+    "movieFileId" : 38,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Inside Out 2",
+    "overview" : "A animation film released in 2024. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Inside Out 2 (2024)",
+    "physicalRelease" : "2026-01-06T00:00:00Z",
+    "popularity" : 66.6565,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 6.2,
+        "votes" : 35414
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 49,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 7.161,
+        "votes" : 1059
+      }
+    },
+    "releaseDate" : "2025-10-01T00:00:00Z",
+    "runtime" : 97,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 49201298486,
+    "sortTitle" : "inside out 2",
+    "statistics" : {
+      "movieFileCount" : 1,
+      "movieFileQualities" : [
+        {
+          "id" : 31,
+          "modifier" : "remux",
+          "name" : "Remux-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        }
+      ],
+      "releaseGroups" : [
+        "LaFistiniere"
+      ],
+      "sizeOnDisk" : 49201298486
+    },
+    "status" : "released",
+    "studio" : "Pixar",
+    "tags" : [
+
+    ],
+    "title" : "Inside Out 2",
+    "titleSlug" : "1022789",
+    "tmdbId" : 1022789,
+    "website" : "",
+    "year" : 2024,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-25T19:06:01Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "R",
+    "cleanTitle" : "gladiatorii",
+    "digitalRelease" : "2025-12-09T00:00:00Z",
+    "folderName" : "/data/media/movies/Gladiator II (2024)",
+    "genres" : [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "hasFile" : true,
+    "id" : 47,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg"
+      }
+    ],
+    "imdbId" : "tt9218128",
+    "inCinemas" : "2025-10-29T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-12-25T19:06:02Z",
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFile" : {
+      "customFormatScore" : 0,
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "dateAdded" : "2025-12-25T19:15:00Z",
+      "edition" : "",
+      "id" : 27,
+      "indexerFlags" : 0,
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        },
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "mediaInfo" : {
+        "audioBitrate" : 640000,
+        "audioChannels" : 5.1,
+        "audioCodec" : "EAC3",
+        "audioLanguages" : "fre/eng",
+        "audioStreamCount" : 2,
+        "audioStreams" : [
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "fre",
+            "title" : "French (Canadien)"
+          },
+          {
+            "bitrate" : 640000,
+            "channelPositions" : "5.1(side)",
+            "channels" : 5.1,
+            "codec" : "EAC3",
+            "language" : "eng"
+          }
+        ],
+        "resolution" : "3840x2160",
+        "runTime" : "1:49:49",
+        "scanType" : "Progressive",
+        "subtitleStreams" : [
+          {
+            "forced" : true,
+            "format" : "subrip",
+            "hearingImpaired" : false,
+            "language" : "fre",
+            "title" : "French (Canadien) (Forced)"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : true,
+            "language" : "fre",
+            "title" : "French (Canadien) (SDH)"
+          },
+          {
+            "forced" : false,
+            "format" : "subrip",
+            "hearingImpaired" : true,
+            "language" : "eng",
+            "title" : "SDH"
+          }
+        ],
+        "subtitles" : "fre/fre/eng",
+        "videoBitDepth" : 10,
+        "videoBitrate" : 15007006,
+        "videoCodec" : "h265",
+        "videoDynamicRange" : "HDR",
+        "videoDynamicRangeType" : "HDR10Plus",
+        "videoFps" : 23.976
+      },
+      "movieId" : 47,
+      "originalFilePath" : "",
+      "path" : "/data/media/movies/Gladiator II (2024)/Gladiator II (2024) WEBDL-2160p.mkv",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "qualityCutoffNotMet" : true,
+      "relativePath" : "Gladiator II (2024) WEBDL-2160p.mkv",
+      "releaseGroup" : "SYNTH",
+      "sceneName" : "Gladiator.II.2024.MULTi.HDR.2160p.WEB.H265-DEMO",
+      "size" : 13417463341
+    },
+    "movieFileId" : 27,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Gladiator II",
+    "overview" : "A action film released in 2024. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Gladiator II (2024)",
+    "physicalRelease" : "2026-03-03T00:00:00Z",
+    "popularity" : 37.5989,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 6.8,
+        "votes" : 47918
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 68,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 6.741,
+        "votes" : 492
+      }
+    },
+    "releaseDate" : "2025-10-29T00:00:00Z",
+    "runtime" : 148,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 13417463341,
+    "sortTitle" : "gladiator ii",
+    "statistics" : {
+      "movieFileCount" : 1,
+      "movieFileQualities" : [
+        {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        }
+      ],
+      "releaseGroups" : [
+        "SUPPLY"
+      ],
+      "sizeOnDisk" : 13417463341
+    },
+    "status" : "released",
+    "studio" : "Paramount Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Gladiator II",
+    "titleSlug" : "558449",
+    "tmdbId" : 558449,
+    "website" : "",
+    "year" : 2024,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-04T21:00:02Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG-13",
+    "cleanTitle" : "civilwar",
+    "collection" : {
+      "title" : "Civil War Collection",
+      "tmdbId" : 0
+    },
+    "folderName" : "/data/media/movies/Civil War (2024)",
+    "genres" : [
+      "War",
+      "Action",
+      "Drama"
+    ],
+    "hasFile" : false,
+    "id" : 35,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg"
+      }
+    ],
+    "imdbId" : "tt17279496",
+    "inCinemas" : "2025-12-24T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Civil War",
+    "overview" : "A war film released in 2024. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Civil War (2024)",
+    "popularity" : 373.411,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "imdb" : {
+        "type" : "user",
+        "value" : 7.7,
+        "votes" : 3518
+      },
+      "metacritic" : {
+        "type" : "user",
+        "value" : 56,
+        "votes" : 0
+      },
+      "tmdb" : {
+        "type" : "user",
+        "value" : 7.8,
+        "votes" : 364
+      }
+    },
+    "releaseDate" : "2025-12-24T00:00:00Z",
+    "runtime" : 109,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "civil war",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "inCinemas",
+    "studio" : "DNA Films",
+    "tags" : [
+
+    ],
+    "title" : "Civil War",
+    "titleSlug" : "929590",
+    "tmdbId" : 929590,
+    "website" : "",
+    "year" : 2024,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-12-04T20:45:01Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG-13",
+    "cleanTitle" : "duneparttwo",
+    "collection" : {
+      "title" : "Dune: Part Two Collection",
+      "tmdbId" : 0
+    },
+    "folderName" : "/data/media/movies/Dune - Part Two (2024)",
+    "genres" : [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "hasFile" : false,
+    "id" : 31,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+      }
+    ],
+    "imdbId" : "tt15239678",
+    "inCinemas" : "2026-01-21T00:00:00Z",
+    "isAvailable" : false,
+    "keywords" : [
+
+    ],
+    "minimumAvailability" : "inCinemas",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Dune: Part Two",
+    "overview" : "A science fiction film released in 2024. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Dune - Part Two (2024)",
+    "popularity" : 261.3654,
+    "qualityProfileId" : 1,
+    "ratings" : {
+      "tmdb" : {
+        "type" : "user",
+        "value" : 0,
+        "votes" : 0
+      }
+    },
+    "releaseDate" : "2026-01-21T00:00:00Z",
+    "runtime" : 167,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "dune part two",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "announced",
+    "studio" : "Legendary Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Dune: Part Two",
+    "titleSlug" : "693134",
+    "tmdbId" : 693134,
+    "website" : "",
+    "year" : 2024,
+    "youTubeTrailerId" : ""
+  },
+  {
+    "added" : "2025-11-02T09:07:38Z",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "PG-13",
+    "cleanTitle" : "sinners",
+    "collection" : {
+      "title" : "Sinners Collection",
+      "tmdbId" : 0
+    },
+    "folderName" : "/data/media/movies/Sinners (2025)",
+    "genres" : [
+      "Horror",
+      "Action",
+      "Thriller"
+    ],
+    "hasFile" : false,
+    "id" : 3,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/j7KqDRzjbvIjDv7cdHz9G3ZYEQy.jpg"
+      }
+    ],
+    "imdbId" : "tt31193180",
+    "inCinemas" : "2026-01-28T00:00:00Z",
+    "isAvailable" : true,
+    "keywords" : [
+
+    ],
+    "lastSearchTime" : "2025-12-31T20:27:49Z",
+    "minimumAvailability" : "announced",
+    "monitored" : true,
+    "movieFileId" : 0,
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "originalTitle" : "Sinners",
+    "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+    "path" : "/data/media/movies/Sinners (2025)",
+    "popularity" : 12.41,
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "tmdb" : {
+        "type" : "user",
+        "value" : 0,
+        "votes" : 0
+      }
+    },
+    "releaseDate" : "2026-01-28T00:00:00Z",
+    "runtime" : 138,
+    "secondaryYearSourceId" : 0,
+    "sizeOnDisk" : 0,
+    "sortTitle" : "sinners",
+    "statistics" : {
+      "movieFileCount" : 0,
+      "movieFileQualities" : [
+
+      ],
+      "releaseGroups" : [
+
+      ],
+      "sizeOnDisk" : 0
+    },
+    "status" : "announced",
+    "studio" : "Warner Bros. Pictures",
+    "tags" : [
+
+    ],
+    "title" : "Sinners",
+    "titleSlug" : "1233413",
+    "tmdbId" : 1233413,
+    "website" : "",
+    "year" : 2025,
+    "youTubeTrailerId" : ""
+  }
+]

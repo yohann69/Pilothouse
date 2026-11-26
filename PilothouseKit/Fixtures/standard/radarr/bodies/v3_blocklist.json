@@ -1,0 +1,769 @@
+{
+  "page" : 1,
+  "pageSize" : 50,
+  "records" : [
+    {
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:59Z",
+      "id" : 6,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "weapons",
+        "digitalRelease" : "2025-07-30T00:00:00Z",
+        "folderName" : "/data/media/movies/Weapons (2025)",
+        "genres" : [
+          "Horror",
+          "Mystery"
+        ],
+        "id" : 24,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg"
+          }
+        ],
+        "imdbId" : "tt26581740",
+        "inCinemas" : "2025-06-06T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:15:01Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Weapons",
+        "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Weapons (2025)",
+        "physicalRelease" : "2025-09-30T00:00:00Z",
+        "popularity" : 14.4475,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.3,
+            "votes" : 127906
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 72,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 7.87,
+            "votes" : 1953
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 8.05404,
+            "votes" : 7014
+          }
+        },
+        "releaseDate" : "2025-06-06T00:00:00Z",
+        "runtime" : 128,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "weapons",
+        "status" : "released",
+        "studio" : "Subconscious",
+        "tags" : [
+
+        ],
+        "title" : "Weapons",
+        "titleSlug" : "1078605",
+        "tmdbId" : 1078605,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 24,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "sourceTitle" : "Weapons.2025.MULTi.VF2.2160p.AMZN.WEB.H265-SYNTH"
+    },
+    {
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:56Z",
+      "id" : 5,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "superman",
+        "digitalRelease" : "2025-06-03T00:00:00Z",
+        "folderName" : "/data/media/movies/Superman (2025)",
+        "genres" : [
+          "Science Fiction",
+          "Adventure",
+          "Action"
+        ],
+        "id" : 22,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/eGX66zonvc4bXg3rM08RUxdYSDx.jpg"
+          }
+        ],
+        "imdbId" : "tt5950044",
+        "inCinemas" : "2025-04-09T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:58Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Superman",
+        "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Superman (2025)",
+        "physicalRelease" : "2025-07-08T00:00:00Z",
+        "popularity" : 29.0988,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.2,
+            "votes" : 91259
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 73,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 8.1,
+            "votes" : 2549
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.94115,
+            "votes" : 9261
+          }
+        },
+        "releaseDate" : "2025-04-09T00:00:00Z",
+        "runtime" : 130,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "superman",
+        "status" : "released",
+        "studio" : "Troll Court Entertainment",
+        "tags" : [
+
+        ],
+        "title" : "Superman",
+        "titleSlug" : "1061474",
+        "tmdbId" : 1061474,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 22,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 19,
+          "modifier" : "none",
+          "name" : "Bluray-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-FIXTURE"
+    },
+    {
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:51Z",
+      "id" : 4,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG-13",
+        "cleanTitle" : "missionimpossiblethefinalreckoning",
+        "collection" : {
+          "title" : "Mission: Impossible - The Final Reckoning Collection",
+          "tmdbId" : 0
+        },
+        "digitalRelease" : "2025-08-05T00:00:00Z",
+        "folderName" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+        "genres" : [
+          "Action",
+          "Thriller",
+          "Adventure"
+        ],
+        "id" : 21,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/iKPsC9EFUafRP9SrUznI61getVP.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg"
+          }
+        ],
+        "imdbId" : "tt9603208",
+        "inCinemas" : "2025-06-04T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:54Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Mission: Impossible - The Final Reckoning",
+        "overview" : "A action film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Mission - Impossible - The Final Reckoning (2025)",
+        "physicalRelease" : "2025-09-02T00:00:00Z",
+        "popularity" : 20.0636,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 6.3,
+            "votes" : 124843
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 63,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 7,
+            "votes" : 2586
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.46903,
+            "votes" : 9219
+          }
+        },
+        "releaseDate" : "2025-06-04T00:00:00Z",
+        "runtime" : 170,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "mission impossible the final reckoning",
+        "status" : "released",
+        "studio" : "Paramount Pictures",
+        "tags" : [
+
+        ],
+        "title" : "Mission: Impossible - The Final Reckoning",
+        "titleSlug" : "575265",
+        "tmdbId" : 575265,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 21,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 19,
+          "modifier" : "none",
+          "name" : "Bluray-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "sourceTitle" : "Mission.Impossible.The.Final.Reckoning.2025.MULTi.VF2.2160p.Bluray.DV.HDR10.TrueHD.Atmos.7.1.x265-DEMO"
+    },
+    {
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:48Z",
+      "id" : 3,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "weapons",
+        "digitalRelease" : "2025-07-30T00:00:00Z",
+        "folderName" : "/data/media/movies/Weapons (2025)",
+        "genres" : [
+          "Horror",
+          "Mystery"
+        ],
+        "id" : 24,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg"
+          }
+        ],
+        "imdbId" : "tt26581740",
+        "inCinemas" : "2025-06-06T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:15:01Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Weapons",
+        "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Weapons (2025)",
+        "physicalRelease" : "2025-09-30T00:00:00Z",
+        "popularity" : 14.4475,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.3,
+            "votes" : 127906
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 72,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 7.87,
+            "votes" : 1953
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 8.05404,
+            "votes" : 7014
+          }
+        },
+        "releaseDate" : "2025-06-06T00:00:00Z",
+        "runtime" : 128,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "weapons",
+        "status" : "released",
+        "studio" : "Subconscious",
+        "tags" : [
+
+        ],
+        "title" : "Weapons",
+        "titleSlug" : "1078605",
+        "tmdbId" : 1078605,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 24,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 18,
+          "modifier" : "none",
+          "name" : "WEBDL-2160p",
+          "resolution" : 2160,
+          "source" : "webdl"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "sourceTitle" : "Weapons.2025.MULTi.2160p.WEB.H265.EAC3.5.1-SAMPLE"
+    },
+    {
+      "customFormats" : [
+        {
+          "id" : 4,
+          "name" : "French Audio"
+        },
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:45Z",
+      "id" : 2,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 2,
+          "name" : "French"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:24:02Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "PG",
+        "cleanTitle" : "superman",
+        "digitalRelease" : "2025-06-03T00:00:00Z",
+        "folderName" : "/data/media/movies/Superman (2025)",
+        "genres" : [
+          "Science Fiction",
+          "Adventure",
+          "Action"
+        ],
+        "id" : 22,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/eGX66zonvc4bXg3rM08RUxdYSDx.jpg"
+          }
+        ],
+        "imdbId" : "tt5950044",
+        "inCinemas" : "2025-04-09T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:58Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Superman",
+        "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Superman (2025)",
+        "physicalRelease" : "2025-07-08T00:00:00Z",
+        "popularity" : 29.0988,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.2,
+            "votes" : 91259
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 73,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 8.1,
+            "votes" : 2549
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.94115,
+            "votes" : 9261
+          }
+        },
+        "releaseDate" : "2025-04-09T00:00:00Z",
+        "runtime" : 130,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "superman",
+        "status" : "released",
+        "studio" : "Troll Court Entertainment",
+        "tags" : [
+
+        ],
+        "title" : "Superman",
+        "titleSlug" : "1061474",
+        "tmdbId" : 1061474,
+        "website" : "",
+        "year" : 2025,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 22,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 19,
+          "modifier" : "none",
+          "name" : "Bluray-2160p",
+          "resolution" : 2160,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 2
+        }
+      },
+      "sourceTitle" : "Superman.2025.MULTi.VFF.2160p.BluRay.4KLight.x265.DV.HDR10PLUS.TrueHD.Atmos.7.1-SYNTH"
+    },
+    {
+      "customFormats" : [
+        {
+          "id" : 1,
+          "name" : "MULTI"
+        },
+        {
+          "id" : 7,
+          "name" : "MULTI Audio"
+        }
+      ],
+      "date" : "2025-12-04T21:14:41Z",
+      "id" : 1,
+      "indexer" : "Tracker M (Prowlarr)",
+      "languages" : [
+        {
+          "id" : 1,
+          "name" : "English"
+        }
+      ],
+      "message" : "Manually marked as failed",
+      "movie" : {
+        "added" : "2025-11-29T12:21:01Z",
+        "alternateTitles" : [
+
+        ],
+        "certification" : "R",
+        "cleanTitle" : "savingprivateryan",
+        "collection" : {
+          "title" : "Saving Private Ryan Collection",
+          "tmdbId" : 0
+        },
+        "digitalRelease" : "1998-08-29T00:00:00Z",
+        "folderName" : "/data/media/movies/Saving Private Ryan (1998)",
+        "genres" : [
+          "War",
+          "Drama",
+          "History"
+        ],
+        "id" : 16,
+        "images" : [
+          {
+            "coverType" : "poster",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
+          },
+          {
+            "coverType" : "fanart",
+            "remoteUrl" : "https://image.tmdb.org/t/p/original/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg"
+          }
+        ],
+        "imdbId" : "tt0120815",
+        "inCinemas" : "1997-08-16T00:00:00Z",
+        "isAvailable" : true,
+        "keywords" : [
+
+        ],
+        "lastSearchTime" : "2025-12-04T21:14:42Z",
+        "minimumAvailability" : "announced",
+        "monitored" : true,
+        "movieFileId" : 0,
+        "originalLanguage" : {
+          "id" : 1,
+          "name" : "English"
+        },
+        "originalTitle" : "Saving Private Ryan",
+        "overview" : "A war film released in 1998. Synthetic fixture entry.",
+        "path" : "/data/media/movies/Saving Private Ryan (1998)",
+        "physicalRelease" : "2001-01-02T00:00:00Z",
+        "popularity" : 5.6623,
+        "qualityProfileId" : 1,
+        "ratings" : {
+          "imdb" : {
+            "type" : "user",
+            "value" : 7.1,
+            "votes" : 264906
+          },
+          "metacritic" : {
+            "type" : "user",
+            "value" : 61,
+            "votes" : 0
+          },
+          "rottenTomatoes" : {
+            "type" : "user",
+            "value" : 61,
+            "votes" : 0
+          },
+          "tmdb" : {
+            "type" : "user",
+            "value" : 6.828,
+            "votes" : 5488
+          },
+          "trakt" : {
+            "type" : "user",
+            "value" : 7.14093,
+            "votes" : 9097
+          }
+        },
+        "releaseDate" : "1997-08-16T00:00:00Z",
+        "runtime" : 169,
+        "secondaryYear" : 1997,
+        "secondaryYearSourceId" : 0,
+        "sortTitle" : "saving private ryan",
+        "status" : "released",
+        "studio" : "DreamWorks Pictures",
+        "tags" : [
+
+        ],
+        "title" : "Saving Private Ryan",
+        "titleSlug" : "857",
+        "tmdbId" : 857,
+        "website" : "",
+        "year" : 1998,
+        "youTubeTrailerId" : ""
+      },
+      "movieId" : 16,
+      "protocol" : "torrent",
+      "quality" : {
+        "quality" : {
+          "id" : 7,
+          "modifier" : "none",
+          "name" : "Bluray-1080p",
+          "resolution" : 1080,
+          "source" : "bluray"
+        },
+        "revision" : {
+          "isRepack" : false,
+          "real" : 0,
+          "version" : 1
+        }
+      },
+      "sourceTitle" : "Saving.Private.Ryan.1998.MULTI.1080p.BluRay.x265.AC3-FIXTURE"
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "date",
+  "totalRecords" : 6
+}

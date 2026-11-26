@@ -1,0 +1,69 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "242",
+      "ageHours" : "5827.882353232805",
+      "ageMinutes" : "349672.9411944267",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/81",
+      "guid" : "fixture-guid-82",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/81",
+      "protocol" : "2",
+      "publishedDate" : "2025-05-01T21:43:16Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "4731395063",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "8C5D1D42D672E662053203D2D6D8797860FA8C4D"
+    },
+    "date" : "2025-12-30T17:36:12Z",
+    "downloadId" : "8C5D1D42D672E662053203D2D6D8797860FA8C4D",
+    "eventType" : "grabbed",
+    "id" : 112,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 59,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "1917.2019.MULTI.VFF.2160p.WEB.DV.HDR10.AAC.5.1.x265-SYNTH"
+  }
+]

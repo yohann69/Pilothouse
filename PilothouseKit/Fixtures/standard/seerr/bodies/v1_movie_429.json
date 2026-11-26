@@ -1,0 +1,466 @@
+{
+  "adult" : false,
+  "backdropPath" : "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+  "budget" : 1200000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 169,
+        "character" : "Blondie",
+        "creditId" : "631efe050bb076007b79b43e",
+        "gender" : 2,
+        "id" : 190,
+        "name" : "Clint Eastwood",
+        "order" : 0,
+        "profilePath" : "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg"
+      },
+      {
+        "castId" : 170,
+        "character" : "Tuco Ramirez",
+        "creditId" : "631efe6a0bb076009286d011",
+        "gender" : 2,
+        "id" : 3265,
+        "name" : "Eli Wallach",
+        "order" : 1,
+        "profilePath" : "/tX1kYpW1K8XjEA3i9FXrgFqNAaw.jpg"
+      },
+      {
+        "castId" : 171,
+        "character" : "Sentenza / Angel Eyes",
+        "creditId" : "631efe830d2f53007c6c0f9a",
+        "gender" : 2,
+        "id" : 4078,
+        "name" : "Lee Van Cleef",
+        "order" : 2,
+        "profilePath" : "/yQc5wjNCdRZzPp5E2wRPRYsEq9a.jpg"
+      },
+      {
+        "castId" : 172,
+        "character" : "Alcoholic Union Captain",
+        "creditId" : "631efe99b87aec007f89c129",
+        "gender" : 2,
+        "id" : 5813,
+        "name" : "Aldo Giuffrè",
+        "order" : 3,
+        "profilePath" : "/aT6eECl1R3YGYL4KatyIQrq0zG8.jpg"
+      },
+      {
+        "castId" : 173,
+        "character" : "Father Pablo Ramirez",
+        "creditId" : "631efeae0bb076008023ed8e",
+        "gender" : 2,
+        "id" : 5814,
+        "name" : "Luigi Pistilli",
+        "order" : 4,
+        "profilePath" : "/bH5vmD2CMBHzJyBe0P0bL6iTUNL.jpg"
+      },
+      {
+        "castId" : 174,
+        "character" : "Maria",
+        "creditId" : "631efec4b87aec007a7803fd",
+        "gender" : 1,
+        "id" : 5815,
+        "name" : "Rada Rassimov",
+        "order" : 5,
+        "profilePath" : "/xJhnSHn2vKp0MJ2KZaihrgqq0Mc.jpg"
+      },
+      {
+        "castId" : 175,
+        "character" : "Storekeeper",
+        "creditId" : "631efed5b87aec007f89c144",
+        "gender" : 2,
+        "id" : 1077276,
+        "name" : "Enzo Petito",
+        "order" : 6,
+        "profilePath" : "/6CYnAdcOg1pns5TKI8Pj6VjefT1.jpg"
+      },
+      {
+        "castId" : 176,
+        "character" : "Tuco Henchman",
+        "creditId" : "631eff050bb076008023eda8",
+        "gender" : 2,
+        "id" : 1077277,
+        "name" : "Claudio Scarchilli",
+        "order" : 7,
+        "profilePath" : "/bOSIxQUHXkSHevhWsIp9I6j5b8d.jpg"
+      },
+      {
+        "castId" : 177,
+        "character" : "Bill Carson / Jackson",
+        "creditId" : "631eff31e55937007ad9f5d1",
+        "gender" : 2,
+        "id" : 5818,
+        "name" : "Antonio Casale",
+        "order" : 8,
+        "profilePath" : "/uAhNOD1ZA9Gh1CmCWkb4RRI1OKd.jpg"
+      },
+      {
+        "castId" : 178,
+        "character" : "Baker",
+        "creditId" : "631eff3b0102c9007e4022c9",
+        "gender" : 2,
+        "id" : 5817,
+        "name" : "Livio Lorenzon",
+        "order" : 9,
+        "profilePath" : "/AkIJIeGG2w0RIWejf6QoReu3ZhB.jpg"
+      },
+      {
+        "castId" : 179,
+        "character" : "Tuco Henchman",
+        "creditId" : "631eff989c24fc007d779c8b",
+        "gender" : 2,
+        "id" : 1077278,
+        "name" : "Sandro Scarchilli",
+        "order" : 10,
+        "profilePath" : "/9QXMXMqQ3eEY2k5N6U2q4wzCJrS.jpg"
+      },
+      {
+        "castId" : 180,
+        "character" : "Member of Angel Eyes' Gang",
+        "creditId" : "631effaf435011007f98223f",
+        "gender" : 2,
+        "id" : 4661,
+        "name" : "Benito Stefanelli",
+        "order" : 11,
+        "profilePath" : "/g8wrcKWLuxq3Rmtp3LXItaGVLoQ.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4242c3a36847f80105d3",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 4385,
+        "job" : "Director",
+        "name" : "Sergio Leone",
+        "profilePath" : "/2576qoW8l9Z1nKGM10ar60aIwUu.jpg"
+      },
+      {
+        "creditId" : "52fe4242c3a36847f801062f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5810,
+        "job" : "Screenplay",
+        "name" : "Luciano Vincenzoni",
+        "profilePath" : "/3pglFmfaWCRjJDwTKcQa07kuJc9.jpg"
+      },
+      {
+        "creditId" : "52fe4242c3a36847f8010607",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1259,
+        "job" : "Original Music Composer",
+        "name" : "Ennio Morricone",
+        "profilePath" : "/lMID2Ovs2PUPLfHhA4YgBbiQJEW.jpg"
+      },
+      {
+        "creditId" : "52fe4242c3a36847f8010601",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5820,
+        "job" : "Producer",
+        "name" : "Alberto Grimaldi",
+        "profilePath" : "/pnASo0rcU50WmOhzY9SceWf0KDO.jpg"
+      },
+      {
+        "creditId" : "52fe4242c3a36847f8010635",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 4385,
+        "job" : "Screenplay",
+        "name" : "Sergio Leone",
+        "profilePath" : "/2576qoW8l9Z1nKGM10ar60aIwUu.jpg"
+      },
+      {
+        "creditId" : "553a34c9925141275e00315f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5811,
+        "job" : "Screenplay",
+        "name" : "Agenore Incrocci",
+        "profilePath" : "/nVIsX7ZvqMwk3I8iGysm2P5SMy6.jpg"
+      },
+      {
+        "creditId" : "553a34df92514138a900448d",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5812,
+        "job" : "Screenplay",
+        "name" : "Furio Scarpelli",
+        "profilePath" : "/f1TCz5Wwff0W3nseJJ15PPm9zGQ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "GoodBadUglyMovie",
+    "imdbId" : "tt0060196",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 37,
+      "name" : "Western"
+    }
+  ],
+  "homepage" : "http://www.mgm.com/#/our-titles/766/The-Good,-the-Bad-and-the-Ugly",
+  "id" : 429,
+  "imdbId" : "tt0060196",
+  "keywords" : [
+    {
+      "id" : 1321,
+      "name" : "gold"
+    },
+    {
+      "id" : 6092,
+      "name" : "army"
+    },
+    {
+      "id" : 801,
+      "name" : "bounty hunter"
+    },
+    {
+      "id" : 2708,
+      "name" : "hitman"
+    },
+    {
+      "id" : 972,
+      "name" : "refugee"
+    },
+    {
+      "id" : 2095,
+      "name" : "anti hero"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "it",
+  "originalTitle" : "Il buono, il brutto, il cattivo",
+  "overview" : "A western film released in 1966. Synthetic fixture entry.",
+  "popularity" : 22.0239,
+  "posterPath" : "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 60,
+      "logoPath" : "/4YldLvCWQL9VIAHQ2Fu3Ffkh9Si.png",
+      "name" : "United Artists",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7508,
+      "logoPath" : "/rAYoY5JGxRdY70YBs4hILLfeM3z.png",
+      "name" : "PEA",
+      "originCountry" : "IT"
+    },
+    {
+      "id" : 42498,
+      "logoPath" : null,
+      "name" : "Arturo González PC",
+      "originCountry" : "ES"
+    },
+    {
+      "id" : 47,
+      "logoPath" : "/i7Z9ot2o3N5Sa3HrF09kniFs2y8.png",
+      "name" : "Constantin Film",
+      "originCountry" : "DE"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    },
+    {
+      "iso_3166_1" : "IT",
+      "name" : "Italy"
+    },
+    {
+      "iso_3166_1" : "ES",
+      "name" : "Spain"
+    },
+    {
+      "iso_3166_1" : "DE",
+      "name" : "Germany"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "9aRhYxWC7bM",
+      "name" : "Arrow UHD Unboxing",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=9aRhYxWC7bM"
+    },
+    {
+      "key" : "WCnRSl24FPA",
+      "name" : "Official Sizzle",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=WCnRSl24FPA"
+    },
+    {
+      "key" : "pyTW_E1st-w",
+      "name" : "Tuco's Ambush",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=pyTW_E1st-w"
+    }
+  ],
+  "releaseDate" : "1966-12-23",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "TCM Classic Film Festival",
+            "release_date" : "2010-04-25T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Mill Valley Film Festival (Digitally Restored Version)",
+            "release_date" : "2014-10-08T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "AFI Fest (Digitally Restored Version)",
+            "release_date" : "2017-11-11T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1967-12-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1968-01-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2003-12-03T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 38900000,
+  "runtime" : 161,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Italian",
+      "iso_639_1" : "it",
+      "name" : "Italiano"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Good, the Bad and the Ugly",
+  "video" : false,
+  "voteAverage" : 8.468,
+  "voteCount" : 10187,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 19,
+          "id" : 583,
+          "logoPath" : "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "name" : "MGM+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 38,
+          "id" : 636,
+          "logoPath" : "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+          "name" : "MGM Plus Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 55,
+          "id" : 34,
+          "logoPath" : "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "name" : "MGM Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/429-il-buono-il-brutto-il-cattivo/watch?locale=US"
+    }
+  ]
+}

@@ -211,6 +211,11 @@ struct ConnectionEditor: View {
                                 .buttonStyle(.glass)
                         }
                     }
+                    if config.kind == .jellyfin || config.kind == .emby {
+                        field("\(config.kind.displayName) Account", help: "Signs in with your user to get an access token. Your password isn't stored.") {
+                            JellyfinSignInSection(config: $config)
+                        }
+                    }
                     field("Fallback URL", help: "Optional. Used automatically when the main URL can't be reached (for example a remote address).") {
                         TextField("", text: $config.fallbackURL, prompt: Text("Optional"))
                     }

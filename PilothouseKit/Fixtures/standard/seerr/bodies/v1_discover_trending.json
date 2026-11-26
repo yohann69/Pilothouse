@@ -1,0 +1,674 @@
+{
+  "page" : 1,
+  "results" : [
+    {
+      "adult" : false,
+      "backdropPath" : "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 278,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Shawshank Redemption",
+      "overview" : "A drama film released in 1994. Synthetic fixture entry.",
+      "popularity" : 50.6967,
+      "posterPath" : "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "releaseDate" : "1994-09-23",
+      "title" : "The Shawshank Redemption",
+      "video" : false,
+      "voteAverage" : 8.735,
+      "voteCount" : 31937
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "firstAirDate" : "2008-01-20",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 1396,
+      "mediaType" : "tv",
+      "name" : "Breaking Bad",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Breaking Bad",
+      "overview" : "A drama series that premiered in 2008 on AMC. Synthetic fixture entry.",
+      "popularity" : 152.2153,
+      "posterPath" : "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "voteAverage" : 8.96,
+      "voteCount" : 19186
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "genreIds" : [
+        12,
+        14,
+        28
+      ],
+      "id" : 122,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Lord of the Rings: The Return of the King",
+      "overview" : "A adventure film released in 2003. Synthetic fixture entry.",
+      "popularity" : 35.295,
+      "posterPath" : "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "releaseDate" : "2003-12-17",
+      "title" : "The Lord of the Rings: The Return of the King",
+      "video" : false,
+      "voteAverage" : 8.508,
+      "voteCount" : 27907
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9vMzIrMIncPmtalcxh1MOrgcE6C.jpg",
+      "firstAirDate" : "2005-03-24",
+      "genreIds" : [
+        35
+      ],
+      "id" : 2316,
+      "mediaType" : "tv",
+      "name" : "The Office",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Office",
+      "overview" : "A comedy series that premiered in 2005 on NBC. Synthetic fixture entry.",
+      "popularity" : 1180.4132,
+      "posterPath" : "/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
+      "voteAverage" : 8.581,
+      "voteCount" : 5764
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "genreIds" : [
+        12,
+        28,
+        878
+      ],
+      "id" : 11,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Star Wars",
+      "overview" : "A adventure film released in 1977. Synthetic fixture entry.",
+      "popularity" : 30.783,
+      "posterPath" : "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "releaseDate" : "1977-05-25",
+      "title" : "Star Wars",
+      "video" : false,
+      "voteAverage" : 8.206,
+      "voteCount" : 23227
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/A5lVyejMsP5G7rAJBwU9ug3Wzou.jpg",
+      "firstAirDate" : "2007-07-19",
+      "genreIds" : [
+        18
+      ],
+      "id" : 1104,
+      "mediaType" : "tv",
+      "name" : "Mad Men",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Mad Men",
+      "overview" : "A drama series that premiered in 2007 on AMC. Synthetic fixture entry.",
+      "popularity" : 77.9991,
+      "posterPath" : "/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+      "voteAverage" : 8.127,
+      "voteCount" : 1658
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+      "genreIds" : [
+        80,
+        53,
+        18
+      ],
+      "id" : 274,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Silence of the Lambs",
+      "overview" : "A crime film released in 1991. Synthetic fixture entry.",
+      "popularity" : 8.1147,
+      "posterPath" : "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+      "releaseDate" : "1991-02-14",
+      "title" : "The Silence of the Lambs",
+      "video" : false,
+      "voteAverage" : 8.346,
+      "voteCount" : 18920
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
+      "firstAirDate" : "2014-04-15",
+      "genreIds" : [
+        80,
+        18
+      ],
+      "id" : 60622,
+      "mediaType" : "tv",
+      "name" : "Fargo",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Fargo",
+      "overview" : "A crime series that premiered in 2014 on FX. Synthetic fixture entry.",
+      "popularity" : 79.4336,
+      "posterPath" : "/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+      "voteAverage" : 8.291,
+      "voteCount" : 3550
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+      "genreIds" : [
+        53,
+        9648,
+        18
+      ],
+      "id" : 567,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Rear Window",
+      "overview" : "A thriller film released in 1954. Synthetic fixture entry.",
+      "popularity" : 19.1343,
+      "posterPath" : "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+      "releaseDate" : "1954-08-01",
+      "title" : "Rear Window",
+      "video" : false,
+      "voteAverage" : 8.331,
+      "voteCount" : 7525
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+      "firstAirDate" : "2019-11-12",
+      "genreIds" : [
+        10765,
+        10759
+      ],
+      "id" : 82856,
+      "mediaType" : "tv",
+      "name" : "The Mandalorian",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Mandalorian",
+      "overview" : "A sci-fi & fantasy series that premiered in 2019 on Disney+. Synthetic fixture entry.",
+      "popularity" : 47.9219,
+      "posterPath" : "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+      "voteAverage" : 8.396,
+      "voteCount" : 11421
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+      "genreIds" : [
+        28,
+        53,
+        878
+      ],
+      "id" : 280,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Terminator 2: Judgment Day",
+      "overview" : "A action film released in 1991. Synthetic fixture entry.",
+      "popularity" : 28.9394,
+      "posterPath" : "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+      "releaseDate" : "1991-07-03",
+      "title" : "Terminator 2: Judgment Day",
+      "video" : false,
+      "voteAverage" : 8.179,
+      "voteCount" : 15244
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+      "firstAirDate" : "2022-06-23",
+      "genreIds" : [
+        18,
+        35
+      ],
+      "id" : 136315,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-07T17:21:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 11,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "the-bear",
+        "externalServiceSlug4k" : null,
+        "id" : 40,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-07T17:21:01.000Z",
+        "mediaAddedAt" : "2025-12-07T17:21:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-08T03:30:00.000Z",
+            "id" : 22,
+            "seasonNumber" : 1,
+            "status" : 3,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-08T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/the-bear",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 136315,
+        "tvdbId" : 403294,
+        "updatedAt" : "2025-12-07T17:21:01.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "The Bear",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Bear",
+      "overview" : "A drama series that premiered in 2022 on Hulu. Synthetic fixture entry.",
+      "popularity" : 51.8013,
+      "posterPath" : "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+      "voteAverage" : 8.152,
+      "voteCount" : 2063
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+      "genreIds" : [
+        16,
+        10751,
+        18
+      ],
+      "id" : 8587,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Lion King",
+      "overview" : "A animation film released in 1994. Synthetic fixture entry.",
+      "popularity" : 29.2571,
+      "posterPath" : "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "releaseDate" : "1994-06-15",
+      "title" : "The Lion King",
+      "video" : false,
+      "voteAverage" : 8.25,
+      "voteCount" : 20462
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg",
+      "firstAirDate" : "2016-11-04",
+      "genreIds" : [
+        18
+      ],
+      "id" : 65494,
+      "mediaType" : "tv",
+      "name" : "The Crown",
+      "originCountry" : [
+        "GB",
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "The Crown",
+      "overview" : "A drama series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+      "popularity" : 1156.2163,
+      "posterPath" : "/1M876KPjulVwppEpldhdc8V4o68.jpg",
+      "voteAverage" : 8.18,
+      "voteCount" : 2488
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+      "genreIds" : [
+        16,
+        35,
+        10751,
+        14
+      ],
+      "id" : 585,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Monsters, Inc.",
+      "overview" : "A animation film released in 2001. Synthetic fixture entry.",
+      "popularity" : 26.8075,
+      "posterPath" : "/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "releaseDate" : "2001-11-01",
+      "title" : "Monsters, Inc.",
+      "video" : false,
+      "voteAverage" : 7.86,
+      "voteCount" : 20570
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+      "firstAirDate" : "2005-03-26",
+      "genreIds" : [
+        10759,
+        18,
+        10765
+      ],
+      "id" : 57243,
+      "mediaType" : "tv",
+      "name" : "Doctor Who",
+      "originCountry" : [
+        "GB"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Doctor Who",
+      "overview" : "A action & adventure series that premiered in 2005 on BBC One. Synthetic fixture entry.",
+      "popularity" : 1460.5356,
+      "posterPath" : "/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
+      "voteAverage" : 7.6,
+      "voteCount" : 3522
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+      "genreIds" : [
+        878,
+        80
+      ],
+      "id" : 185,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "A Clockwork Orange",
+      "overview" : "A science fiction film released in 1971. Synthetic fixture entry.",
+      "popularity" : 13.8547,
+      "posterPath" : "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+      "releaseDate" : "1971-10-28",
+      "title" : "A Clockwork Orange",
+      "video" : false,
+      "voteAverage" : 8.164,
+      "voteCount" : 14353
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+      "firstAirDate" : "2011-04-17",
+      "genreIds" : [
+        10765,
+        18,
+        10759
+      ],
+      "id" : 1399,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:00.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 4,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "game-of-thrones",
+        "externalServiceSlug4k" : null,
+        "id" : 12,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.142Z",
+        "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 2,
+            "seasonNumber" : 1,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-20T23:00:16.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 4,
+            "seasonNumber" : 2,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T23:00:11.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 5,
+            "seasonNumber" : 3,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T23:00:13.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 7,
+            "seasonNumber" : 4,
+            "status" : 7,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T23:00:13.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 8,
+            "seasonNumber" : 5,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 9,
+            "seasonNumber" : 6,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 10,
+            "seasonNumber" : 7,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-28T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/game-of-thrones",
+        "status" : 4,
+        "status4k" : 1,
+        "tmdbId" : 1399,
+        "tvdbId" : 121361,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Game of Thrones",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Game of Thrones",
+      "overview" : "A sci-fi & fantasy series that premiered in 2011 on HBO. Synthetic fixture entry.",
+      "popularity" : 194.1977,
+      "posterPath" : "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+      "voteAverage" : 8.5,
+      "voteCount" : 28240
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+      "genreIds" : [
+        18,
+        53,
+        80
+      ],
+      "id" : 1422,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 58,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "1422",
+        "externalServiceSlug4k" : null,
+        "id" : 63,
+        "imdbId" : "tt0407887",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+        "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/1422",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 1422,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Departed",
+      "overview" : "A drama film released in 2006. Synthetic fixture entry.",
+      "popularity" : 21.3165,
+      "posterPath" : "/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+      "releaseDate" : "2006-10-04",
+      "title" : "The Departed",
+      "video" : false,
+      "voteAverage" : 8.16,
+      "voteCount" : 16990
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "firstAirDate" : "2016-07-15",
+      "genreIds" : [
+        10759,
+        9648,
+        10765
+      ],
+      "id" : 66732,
+      "mediaInfo" : {
+        "createdAt" : "2025-11-23T12:06:00.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 2,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "stranger-things",
+        "externalServiceSlug4k" : null,
+        "id" : 13,
+        "imdbId" : null,
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2026-01-01T04:00:00.156Z",
+        "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 11,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 12,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 15,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2026-01-01T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-30T03:30:00.000Z",
+            "id" : 17,
+            "seasonNumber" : 4,
+            "status" : 5,
+            "status4k" : 1,
+            "updatedAt" : "2025-12-22T03:30:00.000Z"
+          }
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/stranger-things",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 66732,
+        "tvdbId" : 305288,
+        "updatedAt" : "2026-01-01T04:00:00.000Z"
+      },
+      "mediaType" : "tv",
+      "name" : "Stranger Things",
+      "originCountry" : [
+        "US"
+      ],
+      "originalLanguage" : "en",
+      "originalName" : "Stranger Things",
+      "overview" : "A action & adventure series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+      "popularity" : 110.2989,
+      "posterPath" : "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "voteAverage" : 8.54,
+      "voteCount" : 22189
+    }
+  ],
+  "totalPages" : 1,
+  "totalResults" : 20
+}

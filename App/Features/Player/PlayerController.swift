@@ -133,7 +133,8 @@ final class PlayerController {
         case .direct(let u): url = u
         case .hls(let u, let session, let timeline):
             url = u; hlsSession = session
-            // Offset playlists already start at `startAt`; whole-file playlists start there via EXT-X-START.
+            // Offset playlists already start at `startAt`; whole-file playlists (Plex, Jellyfin, Emby)
+            // cover the entire item, so seek there (Plex also sets EXT-X-START; seeking again is harmless).
             seekTo = timeline == .startsAtOffset ? 0 : time
         }
         let asset = AVURLAsset(url: url)
@@ -142,7 +143,7 @@ final class PlayerController {
         if case .hls = target { playerItem.preferredPeakBitRate = 0 }
         observe(playerItem, hlsOffset: time - seekTo)
         player.replaceCurrentItem(with: playerItem)
-        if seekTo > 1, !(target.isWholeFileHLS) { await player.seek(to: CMTime(seconds: seekTo, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero) }
+        if seekTo > 1 { await player.seek(to: CMTime(seconds: seekTo, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero) }
         await loadSubtitle()
         player.rate = rate
         player.play()
@@ -465,8 +466,4 @@ enum TrackPreferenceStore {
         return global()
     }
     static func save(_ p: TrackPreferences, show: String) { AppModel.shared.localStore?.setPreference(p, for: "tracks.show.\(show)") }
-}
-
-private extension MSPlaybackURL {
-    var isWholeFileHLS: Bool { if case .hls(_, _, .wholeFile) = self { return true }; return false }
 }

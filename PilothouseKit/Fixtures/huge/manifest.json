@@ -1,0 +1,15 @@
+{
+  "name" : "huge",
+  "description" : "Generated at serve time from a seed (nothing large is committed): 10,000 movies, 500 series with their episodes, 1,000 torrents. Every other endpoint replays the standard recordings.",
+  "anchor" : "2026-01-01T00:00:00Z",
+  "services" : [
+    { "kind" : "radarr", "port" : 17878, "dir" : "../standard/radarr",
+      "generator" : { "name" : "huge", "seed" : 360, "movies" : 10000 } },
+    { "kind" : "sonarr", "port" : 18989, "dir" : "../standard/sonarr",
+      "generator" : { "name" : "huge", "seed" : 360, "series" : 500 } },
+    { "kind" : "prowlarr", "port" : 19696, "dir" : "../standard/prowlarr" },
+    { "kind" : "seerr", "port" : 15055, "dir" : "../standard/seerr" },
+    { "kind" : "qbittorrent", "port" : 18080, "dir" : "../standard/qbittorrent",
+      "generator" : { "name" : "huge", "seed" : 360, "torrents" : 1000 } }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "backdropPath" : "/dZklTql88IDOmkC3JAYQSTgyK6f.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "PG"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "G"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "T"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "10"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "M"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "52571ade760ee3776a198087",
+      "gender" : 2,
+      "id" : 58837,
+      "name" : "Mark Frost",
+      "original_name" : "Mark Frost",
+      "profile_path" : "/oJuLEkHUW7YTTvOGw30NMjMZPvB.jpg"
+    },
+    {
+      "credit_id" : "52571ade760ee3776a19808d",
+      "gender" : 2,
+      "id" : 5602,
+      "name" : "David Lynch",
+      "original_name" : "David Lynch",
+      "profile_path" : "/wwBzRDoIW6Ld64h6OkQ6ImCZKsR.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Dale Cooper",
+        "creditId" : "52571adb760ee3776a197e4b",
+        "gender" : 2,
+        "id" : 6677,
+        "name" : "Kyle MacLachlan",
+        "order" : 0,
+        "profilePath" : "/7gNyx8fYAUdOp2jpCEH3dyFbeV.jpg"
+      },
+      {
+        "character" : "Tommy 'Hawk' Hill",
+        "creditId" : "592f3accc3a3682c4c000bfe",
+        "gender" : 2,
+        "id" : 175468,
+        "name" : "Michael Horse",
+        "order" : 22,
+        "profilePath" : "/5111zpfxrX6Udb6rFgWQF2W5wNV.jpg"
+      },
+      {
+        "character" : "Andy Brennan",
+        "creditId" : "57b2134d9251410e92004956",
+        "gender" : 2,
+        "id" : 213799,
+        "name" : "Harry Goaz",
+        "order" : 20,
+        "profilePath" : "/oeWNUiLjboZG3UdKr4ZWKDnK3LZ.jpg"
+      },
+      {
+        "character" : "Lucy Moran",
+        "creditId" : "52571ab0760ee3776a19658c",
+        "gender" : 1,
+        "id" : 6727,
+        "name" : "Kimmy Robertson",
+        "order" : 255,
+        "profilePath" : "/nZAiIyKFNHfVdgEjvdBIPOb8m0B.jpg"
+      },
+      {
+        "character" : "Bobby Briggs",
+        "creditId" : "52571adb760ee3776a197e99",
+        "gender" : 2,
+        "id" : 6715,
+        "name" : "Dana Ashbrook",
+        "order" : 6,
+        "profilePath" : "/Aj2y03r4pEoyvr2Ed1m28aQNmMs.jpg"
+      },
+      {
+        "character" : "Benjamin Horne",
+        "creditId" : "52571adc760ee3776a197fc5",
+        "gender" : 2,
+        "id" : 6679,
+        "name" : "Richard Beymer",
+        "order" : 7,
+        "profilePath" : "/q0RQwBRnBFonTgXXDyE7I8MgucV.jpg"
+      },
+      {
+        "character" : "Shelly",
+        "creditId" : "5cb08d080e0a2626e3c48634",
+        "gender" : 1,
+        "id" : 6714,
+        "name" : "Mädchen Amick",
+        "order" : 248,
+        "profilePath" : "/Af47IaCUF9BYzmGBycZiKjqIwYf.jpg"
+      },
+      {
+        "character" : "Norma Jennings",
+        "creditId" : "52571adb760ee3776a197eeb",
+        "gender" : 1,
+        "id" : 152759,
+        "name" : "Peggy Lipton",
+        "order" : 10,
+        "profilePath" : "/kInR5Xfd2NqoxshUitOmM8Qr7SA.jpg"
+      },
+      {
+        "character" : "James Hurley",
+        "creditId" : "52571adc760ee3776a197f3b",
+        "gender" : 2,
+        "id" : 6717,
+        "name" : "James Marshall",
+        "order" : 11,
+        "profilePath" : "/ieK50VhhwNXx0rgOidaEG3JqrDT.jpg"
+      },
+      {
+        "character" : "Audrey Horne",
+        "creditId" : "52571adb760ee3776a197e15",
+        "gender" : 1,
+        "id" : 6681,
+        "name" : "Sherilyn Fenn",
+        "order" : 8,
+        "profilePath" : "/dccP3pHxQ66Dg7swNlYRwxIJwyE.jpg"
+      },
+      {
+        "character" : "Big Ed Hurley",
+        "creditId" : "57b2103dc3a36831660000ce",
+        "gender" : 2,
+        "id" : 5616,
+        "name" : "Everett McGill",
+        "order" : 12,
+        "profilePath" : "/nc3IMwRItjFzScYdJWR7MT9p5cW.jpg"
+      },
+      {
+        "character" : "Leland Palmer",
+        "creditId" : "52571adb760ee3776a197ddb",
+        "gender" : 2,
+        "id" : 6719,
+        "name" : "Ray Wise",
+        "order" : 147,
+        "profilePath" : "/198MbheQqmhIxzptqYNeSEdTXca.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "69f8b62220f19bc6753b36b1",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 5628,
+        "job" : "Original Music Composer",
+        "name" : "Angelo Badalamenti",
+        "profilePath" : "/x80I3W87lIfuPn3A3smVrGSA8Bx.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TwinPeaksOnShowtime",
+    "freebaseId" : "/en/twin_peaks",
+    "freebaseMid" : "/m/07gbf",
+    "imdbId" : "tt0098936",
+    "instagramId" : "twinpeaks",
+    "tvdbId" : 70533,
+    "tvrageId" : 6450,
+    "twitterId" : "SHO_TwinPeaks"
+  },
+  "firstAirDate" : "1990-04-08",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "http://www.sho.com/twin-peaks",
+  "id" : 1920,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 1411,
+      "name" : "brothel"
+    },
+    {
+      "id" : 1415,
+      "name" : "small town"
+    },
+    {
+      "id" : 1559,
+      "name" : "deputy sheriff"
+    },
+    {
+      "id" : 1812,
+      "name" : "fbi"
+    },
+    {
+      "id" : 2439,
+      "name" : "coffee"
+    },
+    {
+      "id" : 5774,
+      "name" : "forest"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2017-09-03",
+  "lastEpisodeToAir" : {
+    "airDate" : "2017-09-03",
+    "episodeNumber" : 18,
+    "id" : 1318525,
+    "name" : "Episode 18",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 3,
+    "showId" : 1920,
+    "stillPath" : "/SnKFCuEFsk5F1NTKje176ENPoh.jpg",
+    "voteAverage" : 7.891,
+    "voteCount" : 64
+  },
+  "name" : "Twin Peaks",
+  "networks" : [
+    {
+      "id" : 2,
+      "logoPath" : "/2uy2ZWcplrSObIyt4x0Y9rkG6qO.png",
+      "name" : "ABC",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 67,
+      "logoPath" : "/257LvQnSLHJAWf6rtJjJbxRkJhL.png",
+      "name" : "Showtime",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 48,
+  "numberOfSeasons" : 3,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Twin Peaks",
+  "overview" : "A drama series that premiered in 1990 on ABC. Synthetic fixture entry.",
+  "popularity" : 72.3763,
+  "posterPath" : "/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 272,
+      "logoPath" : "/j0Sy9TMabnwjPD482mNBAClemvv.png",
+      "name" : "Spelling Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 15621,
+      "logoPath" : null,
+      "name" : "Lynch/Frost Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 278,
+      "logoPath" : "/r3Aya3Sy7f24t6Waaug3mQn6ew7.png",
+      "name" : "Propaganda Films",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "rFuKtJjhBCQ",
+      "name" : "Official Teaser",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=rFuKtJjhBCQ"
+    },
+    {
+      "key" : "X2lkvrMa27c",
+      "name" : "Opening Credits Sequence",
+      "site" : "YouTube",
+      "size" : 480,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=X2lkvrMa27c"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "1989-12-08",
+      "episodeCount" : 130,
+      "id" : 5558,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/clfNgU5yBRq8Zh9IB5IgR7ob3Ru.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "1990-04-08",
+      "episodeCount" : 8,
+      "id" : 5556,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/2dI60F5ODC6LvpKJgatpTcKdizv.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "1990-09-30",
+      "episodeCount" : 22,
+      "id" : 5557,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/dkxtnSbbm8T6NZ1VQB87NeToE0B.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2017-05-21",
+      "episodeCount" : 18,
+      "id" : 83866,
+      "name" : "The Return",
+      "overview" : "",
+      "posterPath" : "/ei7odFMfdnNV9pr5LyfrAAQOFes.jpg",
+      "seasonNumber" : 3
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.335,
+  "voteCount" : 2779,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 29,
+          "id" : 1853,
+          "logoPath" : "/xu4LyKTwasTbta1Z0qWtZG48yZ3.png",
+          "name" : "Paramount Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 62,
+          "id" : 11,
+          "logoPath" : "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "name" : "MUBI"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 91,
+          "id" : 201,
+          "logoPath" : "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png",
+          "name" : "MUBI Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=US"
+    }
+  ]
+}

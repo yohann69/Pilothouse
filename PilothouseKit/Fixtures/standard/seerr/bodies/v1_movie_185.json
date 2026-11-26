@@ -1,0 +1,403 @@
+{
+  "adult" : false,
+  "backdropPath" : "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+  "budget" : 2200000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Alex",
+        "creditId" : "52fe4224c3a36847f80071e5",
+        "gender" : 2,
+        "id" : 56890,
+        "name" : "Malcolm McDowell",
+        "order" : 0,
+        "profilePath" : "/hL8ep4Hqj6izX7IlzE7Bbcfq62w.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Mr. Alexander",
+        "creditId" : "52fe4224c3a36847f80071e9",
+        "gender" : 2,
+        "id" : 2264,
+        "name" : "Patrick Magee",
+        "order" : 1,
+        "profilePath" : "/99xStF5zQy6qkDxLnIVaKD3urzI.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Dr. Brodsky",
+        "creditId" : "52fe4224c3a36847f8007201",
+        "gender" : 2,
+        "id" : 2272,
+        "name" : "Carl Duering",
+        "order" : 2,
+        "profilePath" : "/idrRJuQErZ2cj8F8II1LikeTgb1.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Chief Guard",
+        "creditId" : "52fe4224c3a36847f80071f1",
+        "gender" : 2,
+        "id" : 2267,
+        "name" : "Michael Bates",
+        "order" : 3,
+        "profilePath" : "/53ciikCHIcr1thlDFvQtzNNbFAd.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Dim",
+        "creditId" : "52fe4224c3a36847f80071f5",
+        "gender" : 2,
+        "id" : 2268,
+        "name" : "Warren Clarke",
+        "order" : 4,
+        "profilePath" : "/gqIPFhAaTvFZVmNiXnPtV3k4JBV.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Georgie",
+        "creditId" : "52fe4224c3a36847f80071f9",
+        "gender" : 2,
+        "id" : 2270,
+        "name" : "James Marcus",
+        "order" : 5,
+        "profilePath" : "/keW0TRtGZ15oA12jsEYfqeLEq8v.jpg"
+      },
+      {
+        "castId" : 96,
+        "character" : "Pete",
+        "creditId" : "630e0c6663536a0077b7fe95",
+        "gender" : 2,
+        "id" : 2271,
+        "name" : "Michael Tarn",
+        "order" : 6,
+        "profilePath" : "/34dqPwJtsB3CrXShZA8zhm7pq0c.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Catlady",
+        "creditId" : "52fe4224c3a36847f8007209",
+        "gender" : 1,
+        "id" : 2274,
+        "name" : "Miriam Karlin",
+        "order" : 7,
+        "profilePath" : "/3VbYzKcHJdVYGkrBcqMgcKRmICE.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Mrs. Alexander",
+        "creditId" : "52fe4224c3a36847f80071ed",
+        "gender" : 1,
+        "id" : 2265,
+        "name" : "Adrienne Corri",
+        "order" : 8,
+        "profilePath" : "/jlwXRVJUscG3GnYGfBXT5KDCbss.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Mum",
+        "creditId" : "52fe4224c3a36847f800720d",
+        "gender" : 1,
+        "id" : 2276,
+        "name" : "Sheila Raynor",
+        "order" : 9,
+        "profilePath" : "/ixB326sr3OGS6YzqR87T776aqbW.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Dad",
+        "creditId" : "52fe4224c3a36847f8007243",
+        "gender" : 2,
+        "id" : 694,
+        "name" : "Philip Stone",
+        "order" : 10,
+        "profilePath" : "/l9riEGDgSK1NkVDUN6fn1TaXdpy.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Deltoid",
+        "creditId" : "52fe4224c3a36847f8007211",
+        "gender" : 2,
+        "id" : 2278,
+        "name" : "Aubrey Morris",
+        "order" : 11,
+        "profilePath" : "/xuiSnXTy96VqANZq2x59pCEKb7z.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4224c3a36847f80071db",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Director",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe4224c3a36847f80071e1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Screenplay",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe4224c3a36847f800721f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Producer",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe4224c3a36847f8007225",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 2284,
+        "job" : "Original Music Composer",
+        "name" : "Wendy Carlos",
+        "profilePath" : "/dgLL2IzOp8Qb6V5ZtMeaQ3NAkzb.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "",
+    "imdbId" : "tt0066921",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/clockwork-orange",
+  "id" : 185,
+  "imdbId" : "tt0066921",
+  "keywords" : [
+    {
+      "id" : 212,
+      "name" : "london, england"
+    },
+    {
+      "id" : 796,
+      "name" : "police brutality"
+    },
+    {
+      "id" : 642,
+      "name" : "robbery"
+    },
+    {
+      "id" : 542,
+      "name" : "street gang"
+    },
+    {
+      "id" : 1025,
+      "name" : "great britain"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "A Clockwork Orange",
+  "overview" : "A science fiction film released in 1971. Synthetic fixture entry.",
+  "popularity" : 13.8547,
+  "posterPath" : "/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 234371,
+      "logoPath" : null,
+      "name" : "Polaris Productions Limited",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 88,
+      "logoPath" : null,
+      "name" : "Hawk Films",
+      "originCountry" : "GB"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ICOYu_ypCC8",
+      "name" : "I've Just Come to Read the Meter!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ICOYu_ypCC8"
+    },
+    {
+      "key" : "Ax6uRzwIIkA",
+      "name" : "Minister Offers Alex a Deal",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=Ax6uRzwIIkA"
+    },
+    {
+      "key" : "8reswFXFhb8",
+      "name" : "Try the Wine!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=8reswFXFhb8"
+    }
+  ],
+  "releaseDate" : "1971-10-28",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "NC-17",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1971-12-19T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "NC-17",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Originally rated X, 1973 censored version rated R",
+            "release_date" : "1972-02-02T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1983-01-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1999-06-29T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 27033812,
+  "runtime" : 137,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "A Clockwork Orange",
+  "video" : false,
+  "voteAverage" : 8.164,
+  "voteCount" : 14353,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 74,
+          "id" : 289,
+          "logoPath" : "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png",
+          "name" : "Cinemax Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        },
+        {
+          "displayPriority" : 195,
+          "id" : 2061,
+          "logoPath" : "/eArBCdklkA9DKiESboGkyv3rVQ7.png",
+          "name" : "Cinemax Apple TV channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/185-a-clockwork-orange/watch?locale=US"
+    }
+  ]
+}

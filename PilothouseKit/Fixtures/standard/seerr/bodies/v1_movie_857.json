@@ -1,0 +1,670 @@
+{
+  "adult" : false,
+  "backdropPath" : "/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+  "budget" : 70000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 10,
+        "character" : "Captain Miller",
+        "creditId" : "52fe4283c3a36847f8024aef",
+        "gender" : 2,
+        "id" : 31,
+        "name" : "Tom Hanks",
+        "order" : 0,
+        "profilePath" : "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Sergeant Horvath",
+        "creditId" : "52fe4283c3a36847f8024af3",
+        "gender" : 2,
+        "id" : 3197,
+        "name" : "Tom Sizemore",
+        "order" : 1,
+        "profilePath" : "/soINOuacuiThRb2LyPD4tTWve7C.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Private Reiben",
+        "creditId" : "52fe4283c3a36847f8024b1d",
+        "gender" : 2,
+        "id" : 12833,
+        "name" : "Edward Burns",
+        "order" : 2,
+        "profilePath" : "/pTLdPUSxDUcdmvy91LGCF3pk0AM.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Private Jackson",
+        "creditId" : "52fe4283c3a36847f8024b21",
+        "gender" : 2,
+        "id" : 12834,
+        "name" : "Barry Pepper",
+        "order" : 3,
+        "profilePath" : "/xBvW4dMoz496rItLQU6TGteYCEP.jpg"
+      },
+      {
+        "castId" : 33,
+        "character" : "Private Mellish",
+        "creditId" : "52fe4283c3a36847f8024b29",
+        "gender" : 2,
+        "id" : 6163,
+        "name" : "Adam Goldberg",
+        "order" : 4,
+        "profilePath" : "/itmV0tx1LptECxqFGfyPeVl6lM4.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Private Caparzo",
+        "creditId" : "52fe4283c3a36847f8024b25",
+        "gender" : 2,
+        "id" : 12835,
+        "name" : "Vin Diesel",
+        "order" : 5,
+        "profilePath" : "/nZdVry7lnUkE24PnXakok9okvL4.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "T/4 Medic Wade",
+        "creditId" : "52fe4283c3a36847f8024b2d",
+        "gender" : 2,
+        "id" : 1771,
+        "name" : "Giovanni Ribisi",
+        "order" : 6,
+        "profilePath" : "/8EAiS9D3YtGOrwNM0OrwmDpWK7s.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Corporal Upham",
+        "creditId" : "52fe4283c3a36847f8024b31",
+        "gender" : 2,
+        "id" : 4654,
+        "name" : "Jeremy Davies",
+        "order" : 7,
+        "profilePath" : "/tNtcpQnMxzl0OqVDsyA63oAgPbI.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Private Ryan",
+        "creditId" : "52fe4283c3a36847f8024b19",
+        "gender" : 2,
+        "id" : 1892,
+        "name" : "Matt Damon",
+        "order" : 8,
+        "profilePath" : "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Captain Hamill",
+        "creditId" : "52fe4283c3a36847f8024b35",
+        "gender" : 2,
+        "id" : 12836,
+        "name" : "Ted Danson",
+        "order" : 9,
+        "profilePath" : "/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
+      },
+      {
+        "castId" : 37,
+        "character" : "Sergeant Hill",
+        "creditId" : "52fe4283c3a36847f8024b39",
+        "gender" : 2,
+        "id" : 13242,
+        "name" : "Paul Giamatti",
+        "order" : 10,
+        "profilePath" : "/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Lieutenant Colonel Anderson",
+        "creditId" : "52fe4283c3a36847f8024af7",
+        "gender" : 2,
+        "id" : 1117,
+        "name" : "Dennis Farina",
+        "order" : 11,
+        "profilePath" : "/4hEWe0ZcDpGlB3nRizLkVMcG13B.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4283c3a36847f8024ac1",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Director",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe4283c3a36847f8024acd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 6048,
+        "job" : "Producer",
+        "name" : "Mark Gordon",
+        "profilePath" : "/lATsud5NyaXaKE5p8H1kEkUsbWN.jpg"
+      },
+      {
+        "creditId" : "52fe4283c3a36847f8024abb",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Producer",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe4283c3a36847f8024adf",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      },
+      {
+        "creditId" : "52fe4283c3a36847f8024ac7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 9987,
+        "job" : "Producer",
+        "name" : "Ian Bryce",
+        "profilePath" : "/y45uZM4RTXmC02XwsMseFMObUAF.jpg"
+      },
+      {
+        "creditId" : "52fe4283c3a36847f8024ad3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 284,
+        "job" : "Producer",
+        "name" : "Gary Levinsohn",
+        "profilePath" : "/5AgvtKIvlCTeTLvkqodTCtY53Uu.jpg"
+      },
+      {
+        "creditId" : "655fd9e7efe37c0100ec4f8b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12832,
+        "job" : "Writer",
+        "name" : "Robert Rodat",
+        "profilePath" : "/usKEcthZzcNN5pYQM1d0wqzehB2.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "SavingPrivateRyanMovie",
+    "imdbId" : "tt0120815",
+    "instagramId" : "savingpfcryan",
+    "twitterId" : "SavingPFCRyan"
+  },
+  "genres" : [
+    {
+      "id" : 10752,
+      "name" : "War"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 36,
+      "name" : "History"
+    }
+  ],
+  "homepage" : "",
+  "id" : 857,
+  "imdbId" : "tt0120815",
+  "keywords" : [
+    {
+      "id" : 3737,
+      "name" : "dying and death"
+    },
+    {
+      "id" : 1430,
+      "name" : "self sacrifice"
+    },
+    {
+      "id" : 3930,
+      "name" : "bravery"
+    },
+    {
+      "id" : 1956,
+      "name" : "world war ii"
+    },
+    {
+      "id" : 4263,
+      "name" : "duty"
+    },
+    {
+      "id" : 4299,
+      "name" : "normandy, france"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-29T12:06:03.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "DB96D96896350C3C26EB9F7199D039BD4AC93E2E",
+        "estimatedCompletionTime" : null,
+        "externalId" : 16,
+        "mediaType" : "movie",
+        "size" : 27321294993,
+        "sizeLeft" : 27084284049,
+        "status" : "paused",
+        "title" : "Saving.Private.Ryan.1998.Bluray.1080p.x265-DEMO"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 16,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "857",
+    "externalServiceSlug4k" : null,
+    "id" : 23,
+    "imdbId" : "tt0120815",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-29T12:06:03.000Z",
+    "mediaAddedAt" : "2025-11-29T12:06:03.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 52,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-29T12:06:03.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "DB96D96896350C3C26EB9F7199D039BD4AC93E2E",
+              "estimatedCompletionTime" : null,
+              "externalId" : 16,
+              "mediaType" : "movie",
+              "size" : 27321294993,
+              "sizeLeft" : 27084284049,
+              "status" : "paused",
+              "title" : "Saving.Private.Ryan.1998.Bluray.1080p.x265-DEMO"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 16,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "857",
+          "externalServiceSlug4k" : null,
+          "id" : 23,
+          "imdbId" : "tt0120815",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-29T12:06:03.000Z",
+          "mediaAddedAt" : "2025-11-29T12:06:03.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/857",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 857,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-29T12:24:01.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-29T12:24:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/857",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 857,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-29T12:24:01.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Saving Private Ryan",
+  "overview" : "A war film released in 1998. Synthetic fixture entry.",
+  "popularity" : 19.8679,
+  "posterPath" : "/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7,
+      "logoPath" : "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name" : "DreamWorks Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 4,
+      "logoPath" : "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name" : "Paramount Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 56,
+      "logoPath" : "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name" : "Amblin Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 762,
+      "logoPath" : "/3T7EpKcS13viHu3WzRtQGvi9sTY.png",
+      "name" : "Mutual Film Company",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "x3wsoR3UyKM",
+      "name" : "25th Anniversary Spot",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=x3wsoR3UyKM"
+    },
+    {
+      "key" : "y4SA9yUDgW8",
+      "name" : "Saving Private Ryan (1998) Theatrical Trailer [5.1] [4K] [FTD-1282]",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=y4SA9yUDgW8"
+    },
+    {
+      "key" : "PrthROm6ocY",
+      "name" : "Saving Private Ryan (1998) - Official Re-Release Trailer | 4K",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=PrthROm6ocY"
+    }
+  ],
+  "releaseDate" : "1998-07-24",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Westwood, California",
+            "release_date" : "1998-07-21T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1998-07-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "1999-03-05T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1999-06-29T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "60th Anniversary DVD",
+            "release_date" : "2004-05-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS / DVD",
+            "release_date" : "1999-11-02T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2010-05-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "20th Anniversary 4K UHD",
+            "release_date" : "2018-05-08T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "ABC",
+            "release_date" : "2001-11-08T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "1999-11-06T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 481840909,
+  "runtime" : 169,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Czech",
+      "iso_639_1" : "cs",
+      "name" : "čeština"
+    },
+    {
+      "english_name" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Saving Private Ryan",
+  "video" : false,
+  "voteAverage" : 8.236,
+  "voteCount" : 18134,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/857-saving-private-ryan/watch?locale=US"
+    }
+  ]
+}

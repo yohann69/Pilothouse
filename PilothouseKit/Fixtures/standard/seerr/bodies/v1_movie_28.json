@@ -1,0 +1,442 @@
+{
+  "adult" : false,
+  "backdropPath" : "/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+  "budget" : 31500000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 29,
+        "character" : "Captain Benjamin Willard",
+        "creditId" : "52fe4210c3a36847f800135b",
+        "gender" : 2,
+        "id" : 8349,
+        "name" : "Martin Sheen",
+        "order" : 0,
+        "profilePath" : "/m2Y3Q0uyuW6htrn2W9UWCWMkpZu.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Colonel Walter Kurtz",
+        "creditId" : "52fe4210c3a36847f800135f",
+        "gender" : 2,
+        "id" : 3084,
+        "name" : "Marlon Brando",
+        "order" : 1,
+        "profilePath" : "/yIvLpf9U9NfAvC7fuAgOQ8tu51T.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Jay 'Chef' Hicks",
+        "creditId" : "52fe4210c3a36847f800136f",
+        "gender" : 2,
+        "id" : 8351,
+        "name" : "Frederic Forrest",
+        "order" : 2,
+        "profilePath" : "/daSNber2lZjvxrlOR3WcEX0CFZM.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Chief Phillips",
+        "creditId" : "52fe4210c3a36847f8001373",
+        "gender" : 2,
+        "id" : 8354,
+        "name" : "Albert Hall",
+        "order" : 3,
+        "profilePath" : "/jvcOpEO0vSNy3KaDkhIldI1CoaU.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Tyrone 'Clean' Miller",
+        "creditId" : "52fe4210c3a36847f8001367",
+        "gender" : 2,
+        "id" : 2975,
+        "name" : "Laurence Fishburne",
+        "order" : 4,
+        "profilePath" : "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
+      },
+      {
+        "castId" : 33,
+        "character" : "Lance B. Johnson",
+        "creditId" : "52fe4210c3a36847f800136b",
+        "gender" : 2,
+        "id" : 8350,
+        "name" : "Sam Bottoms",
+        "order" : 5,
+        "profilePath" : "/82ACmkTCHtKAuw42Jwx4JbjuVw0.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Lieutenant Colonel Bill Kilgore",
+        "creditId" : "52fe4210c3a36847f8001363",
+        "gender" : 2,
+        "id" : 3087,
+        "name" : "Robert Duvall",
+        "order" : 6,
+        "profilePath" : "/3tcKxC5Sc3DJ6XPDKKC2EAomEWn.jpg"
+      },
+      {
+        "castId" : 39,
+        "character" : "General Corman",
+        "creditId" : "52fe4210c3a36847f800137f",
+        "gender" : 2,
+        "id" : 3173,
+        "name" : "G.D. Spradlin",
+        "order" : 7,
+        "profilePath" : "/pWNa9H3ABB3Ug9CwTfVNtHsCFjV.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Colonel",
+        "creditId" : "52fe4210c3a36847f8001377",
+        "gender" : 2,
+        "id" : 3,
+        "name" : "Harrison Ford",
+        "order" : 8,
+        "profilePath" : "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+      },
+      {
+        "castId" : 40,
+        "character" : "Jerry, Civilian",
+        "creditId" : "52fe4210c3a36847f8001383",
+        "gender" : 2,
+        "id" : 8346,
+        "name" : "Jerry Ziesmer",
+        "order" : 9,
+        "profilePath" : null
+      },
+      {
+        "castId" : 44,
+        "character" : "Lieutenant Richard M. Colby",
+        "creditId" : "52fe4210c3a36847f8001395",
+        "gender" : 2,
+        "id" : 349,
+        "name" : "Scott Glenn",
+        "order" : 10,
+        "profilePath" : "/8DHORod2l6ZFS9KR0gNAAM3WZfI.jpg"
+      },
+      {
+        "castId" : 48,
+        "character" : "Mike from San Diego",
+        "creditId" : "570d2411c3a368508c0004da",
+        "gender" : 2,
+        "id" : 1402117,
+        "name" : "Kerry Rossall",
+        "order" : 11,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4210c3a36847f80012c7",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Director",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      },
+      {
+        "creditId" : "52fe4210c3a36847f80012d9",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Producer",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      },
+      {
+        "creditId" : "52fe4210c3a36847f8001303",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2872,
+        "job" : "Original Music Composer",
+        "name" : "Carmine Coppola",
+        "profilePath" : "/iURpKXIgdtQoVCBQ8GKGvb0Qw5z.jpg"
+      },
+      {
+        "creditId" : "5c93b2de9251412b4b78c312",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 8328,
+        "job" : "Writer",
+        "name" : "John Milius",
+        "profilePath" : "/5e9PS8MtgEqpSAeqgUp7gaVU0gU.jpg"
+      },
+      {
+        "creditId" : "5c93b2e89251412b4e78ad66",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Writer",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      },
+      {
+        "creditId" : "5c93b411c3a36861bbe455a5",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Original Music Composer",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "ApocalypseNowMovie",
+    "imdbId" : "tt0078788",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10752,
+      "name" : "War"
+    }
+  ],
+  "homepage" : "http://www.apocalypsenow.com",
+  "id" : 28,
+  "imdbId" : "tt0078788",
+  "keywords" : [
+    {
+      "id" : 1008,
+      "name" : "guerrilla warfare"
+    },
+    {
+      "id" : 2957,
+      "name" : "vietnam war"
+    },
+    {
+      "id" : 736,
+      "name" : "journalist"
+    },
+    {
+      "id" : 10364,
+      "name" : "mission"
+    },
+    {
+      "id" : 2956,
+      "name" : "vietnam"
+    },
+    {
+      "id" : 2959,
+      "name" : "vietcong"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Apocalypse Now",
+  "overview" : "A drama film released in 1979. Synthetic fixture entry.",
+  "popularity" : 15.7413,
+  "posterPath" : "/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 70,
+      "logoPath" : "/ueaENQkPcy8rlr5fGZVBXKOhlBh.png",
+      "name" : "American Zoetrope",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    },
+    {
+      "iso_3166_1" : "PH",
+      "name" : "Philippines"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "jPjiQOfYKJc",
+      "name" : "Harrison Ford’s Early Role in Apocalypse Now",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=jPjiQOfYKJc"
+    },
+    {
+      "key" : "Q2KujVk1k4Y",
+      "name" : "Spike Lee to Francis Ford Coppola: I Was First in Line for APOCALYPSE NOW",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=Q2KujVk1k4Y"
+    },
+    {
+      "key" : "_oJ0xlvTzyI",
+      "name" : "Walter Murch on Apocalypse Now: The Final Cut | BFI Q&A",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=_oJ0xlvTzyI"
+    }
+  ],
+  "releaseDate" : "1979-05-19",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1979-08-15T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Redux",
+            "release_date" : "2001-03-08T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "limited expansion",
+            "release_date" : "1979-10-03T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "2019-08-15T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "1987-08-28T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1979-10-10T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray (Final Cut)",
+            "release_date" : "2019-08-27T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 150000000,
+  "runtime" : 147,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Central Khmer",
+      "iso_639_1" : "km",
+      "name" : ""
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Vietnamese",
+      "iso_639_1" : "vi",
+      "name" : "Tiếng Việt"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Apocalypse Now",
+  "video" : false,
+  "voteAverage" : 8.255,
+  "voteCount" : 9596,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 166,
+          "id" : 2358,
+          "logoPath" : "/1356slxu4QrHOMrEVDKHJXRo5sW.png",
+          "name" : "Lionsgate+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 371,
+          "id" : 2754,
+          "logoPath" : "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name" : "Howdy Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/28-apocalypse-now/watch?locale=US"
+    }
+  ]
+}

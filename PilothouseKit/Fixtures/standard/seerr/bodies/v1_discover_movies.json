@@ -1,0 +1,562 @@
+{
+  "page" : 1,
+  "results" : [
+    {
+      "adult" : false,
+      "backdropPath" : "/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 278,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Shawshank Redemption",
+      "overview" : "A drama film released in 1994. Synthetic fixture entry.",
+      "popularity" : 50.6967,
+      "posterPath" : "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "releaseDate" : "1994-09-23",
+      "title" : "The Shawshank Redemption",
+      "video" : false,
+      "voteAverage" : 8.735,
+      "voteCount" : 31937
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 238,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Godfather",
+      "overview" : "A drama film released in 1972. Synthetic fixture entry.",
+      "popularity" : 50.7671,
+      "posterPath" : "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "releaseDate" : "1972-03-14",
+      "title" : "The Godfather",
+      "video" : false,
+      "voteAverage" : 8.689,
+      "voteCount" : 24052
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+      "genreIds" : [
+        18
+      ],
+      "id" : 389,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "12 Angry Men",
+      "overview" : "A drama film released in 1957. Synthetic fixture entry.",
+      "popularity" : 23.8817,
+      "posterPath" : "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
+      "releaseDate" : "1957-04-10",
+      "title" : "12 Angry Men",
+      "video" : false,
+      "voteAverage" : 8.6,
+      "voteCount" : 10637
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 240,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Godfather Part II",
+      "overview" : "A drama film released in 1974. Synthetic fixture entry.",
+      "popularity" : 27.5697,
+      "posterPath" : "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+      "releaseDate" : "1974-12-20",
+      "title" : "The Godfather Part II",
+      "video" : false,
+      "voteAverage" : 8.574,
+      "voteCount" : 14665
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+      "genreIds" : [
+        18,
+        36,
+        10752
+      ],
+      "id" : 424,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Schindler's List",
+      "overview" : "A drama film released in 1993. Synthetic fixture entry.",
+      "popularity" : 25.26,
+      "posterPath" : "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "releaseDate" : "1993-12-15",
+      "title" : "Schindler's List",
+      "video" : false,
+      "voteAverage" : 8.57,
+      "voteCount" : 18237
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "genreIds" : [
+        28,
+        53,
+        80
+      ],
+      "id" : 155,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 60,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "155",
+        "externalServiceSlug4k" : null,
+        "id" : 64,
+        "imdbId" : "tt0468569",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+        "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/155",
+        "status" : 3,
+        "status4k" : 1,
+        "tmdbId" : 155,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-30T17:36:02.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Dark Knight",
+      "overview" : "A action film released in 2008. Synthetic fixture entry.",
+      "popularity" : 48.633,
+      "posterPath" : "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "releaseDate" : "2008-07-16",
+      "title" : "The Dark Knight",
+      "video" : false,
+      "voteAverage" : 8.54,
+      "voteCount" : 37480
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+      "genreIds" : [
+        16,
+        10751,
+        14,
+        12
+      ],
+      "id" : 129,
+      "mediaType" : "movie",
+      "originalLanguage" : "ja",
+      "originalTitle" : "千と千尋の神隠し",
+      "overview" : "A animation film released in 2001. Synthetic fixture entry.",
+      "popularity" : 42.1296,
+      "posterPath" : "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "releaseDate" : "2001-07-20",
+      "title" : "Spirited Away",
+      "video" : false,
+      "voteAverage" : 8.537,
+      "voteCount" : 19289
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "genreIds" : [
+        12,
+        14,
+        28
+      ],
+      "id" : 122,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Lord of the Rings: The Return of the King",
+      "overview" : "A adventure film released in 2003. Synthetic fixture entry.",
+      "popularity" : 35.295,
+      "posterPath" : "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "releaseDate" : "2003-12-17",
+      "title" : "The Lord of the Rings: The Return of the King",
+      "video" : false,
+      "voteAverage" : 8.508,
+      "voteCount" : 27907
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+      "genreIds" : [
+        14,
+        18,
+        80
+      ],
+      "id" : 497,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "The Green Mile",
+      "overview" : "A fantasy film released in 1999. Synthetic fixture entry.",
+      "popularity" : 30.019,
+      "posterPath" : "/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+      "releaseDate" : "1999-12-10",
+      "title" : "The Green Mile",
+      "video" : false,
+      "voteAverage" : 8.504,
+      "voteCount" : 20199
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "genreIds" : [
+        12,
+        18,
+        878
+      ],
+      "id" : 157336,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-07T22:01:18.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 41,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "157336",
+        "externalServiceSlug4k" : null,
+        "id" : 42,
+        "imdbId" : "tt0816692",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-07T22:01:18.000Z",
+        "mediaAddedAt" : "2025-12-07T22:01:18.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/157336",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 157336,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-08T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Interstellar",
+      "overview" : "A adventure film released in 2014. Synthetic fixture entry.",
+      "popularity" : 61.3826,
+      "posterPath" : "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "releaseDate" : "2014-11-04",
+      "title" : "Interstellar",
+      "video" : false,
+      "voteAverage" : 8.494,
+      "voteCount" : 42026
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+      "genreIds" : [
+        35,
+        53,
+        18
+      ],
+      "id" : 496243,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-25T19:09:03.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 49,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "496243",
+        "externalServiceSlug4k" : null,
+        "id" : 51,
+        "imdbId" : "tt6751668",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-25T19:09:03.000Z",
+        "mediaAddedAt" : "2025-12-25T19:09:03.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/496243",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 496243,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "ko",
+      "originalTitle" : "기생충",
+      "overview" : "A comedy film released in 2019. Synthetic fixture entry.",
+      "popularity" : 42.2855,
+      "posterPath" : "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "releaseDate" : "2019-05-30",
+      "title" : "Parasite",
+      "video" : false,
+      "voteAverage" : 8.489,
+      "voteCount" : 21790
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "genreIds" : [
+        53,
+        80,
+        35
+      ],
+      "id" : 680,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Pulp Fiction",
+      "overview" : "A thriller film released in 1994. Synthetic fixture entry.",
+      "popularity" : 34.8115,
+      "posterPath" : "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+      "releaseDate" : "1994-09-10",
+      "title" : "Pulp Fiction",
+      "video" : false,
+      "voteAverage" : 8.48,
+      "voteCount" : 31408
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+      "genreIds" : [
+        37
+      ],
+      "id" : 429,
+      "mediaType" : "movie",
+      "originalLanguage" : "it",
+      "originalTitle" : "Il buono, il brutto, il cattivo",
+      "overview" : "A western film released in 1966. Synthetic fixture entry.",
+      "popularity" : 22.0239,
+      "posterPath" : "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+      "releaseDate" : "1966-12-23",
+      "title" : "The Good, the Bad and the Ugly",
+      "video" : false,
+      "voteAverage" : 8.468,
+      "voteCount" : 10187
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "genreIds" : [
+        35,
+        18,
+        10749
+      ],
+      "id" : 13,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Forrest Gump",
+      "overview" : "A comedy film released in 1994. Synthetic fixture entry.",
+      "popularity" : 30.5978,
+      "posterPath" : "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+      "releaseDate" : "1994-06-23",
+      "title" : "Forrest Gump",
+      "video" : false,
+      "voteAverage" : 8.462,
+      "voteCount" : 30970
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+      "genreIds" : [
+        18,
+        80
+      ],
+      "id" : 769,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "GoodFellas",
+      "overview" : "A drama film released in 1990. Synthetic fixture entry.",
+      "popularity" : 23.2795,
+      "posterPath" : "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+      "releaseDate" : "1990-09-12",
+      "title" : "GoodFellas",
+      "video" : false,
+      "voteAverage" : 8.451,
+      "voteCount" : 15082
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+      "genreIds" : [
+        28,
+        18
+      ],
+      "id" : 346,
+      "mediaType" : "movie",
+      "originalLanguage" : "ja",
+      "originalTitle" : "七人の侍",
+      "overview" : "A action film released in 1954. Synthetic fixture entry.",
+      "popularity" : 18.1961,
+      "posterPath" : "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+      "releaseDate" : "1954-04-26",
+      "title" : "Seven Samurai",
+      "video" : false,
+      "voteAverage" : 8.451,
+      "voteCount" : 4482
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+      "genreIds" : [
+        18,
+        53
+      ],
+      "id" : 550,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Fight Club",
+      "overview" : "A drama film released in 1999. Synthetic fixture entry.",
+      "popularity" : 40.7425,
+      "posterPath" : "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "releaseDate" : "1999-10-15",
+      "title" : "Fight Club",
+      "video" : false,
+      "voteAverage" : 8.437,
+      "voteCount" : 33439
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+      "genreIds" : [
+        35,
+        18
+      ],
+      "id" : 637,
+      "mediaType" : "movie",
+      "originalLanguage" : "it",
+      "originalTitle" : "La vita è bella",
+      "overview" : "A comedy film released in 1997. Synthetic fixture entry.",
+      "popularity" : 15.3546,
+      "posterPath" : "/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+      "releaseDate" : "1997-12-20",
+      "title" : "Life Is Beautiful",
+      "video" : false,
+      "voteAverage" : 8.434,
+      "voteCount" : 14436
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+      "genreIds" : [
+        27,
+        53,
+        9648
+      ],
+      "id" : 539,
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Psycho",
+      "overview" : "A horror film released in 1960. Synthetic fixture entry.",
+      "popularity" : 17.8594,
+      "posterPath" : "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+      "releaseDate" : "1960-06-22",
+      "title" : "Psycho",
+      "video" : false,
+      "voteAverage" : 8.405,
+      "voteCount" : 11485
+    },
+    {
+      "adult" : false,
+      "backdropPath" : "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "genreIds" : [
+        16,
+        28,
+        12,
+        878
+      ],
+      "id" : 324857,
+      "mediaInfo" : {
+        "createdAt" : "2025-12-30T17:39:02.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 62,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "324857",
+        "externalServiceSlug4k" : null,
+        "id" : 66,
+        "imdbId" : "tt4633694",
+        "issues" : [
+
+        ],
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-30T17:39:02.000Z",
+        "mediaAddedAt" : "2025-12-30T17:39:02.000Z",
+        "mediaType" : "movie",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "seasons" : [
+
+        ],
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://radarr:7878/movie/324857",
+        "status" : 5,
+        "status4k" : 1,
+        "tmdbId" : 324857,
+        "tvdbId" : null,
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      },
+      "mediaType" : "movie",
+      "originalLanguage" : "en",
+      "originalTitle" : "Spider-Man: Into the Spider-Verse",
+      "overview" : "A animation film released in 2018. Synthetic fixture entry.",
+      "popularity" : 25.7204,
+      "posterPath" : "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "releaseDate" : "2018-12-06",
+      "title" : "Spider-Man: Into the Spider-Verse",
+      "video" : false,
+      "voteAverage" : 8.403,
+      "voteCount" : 18312
+    }
+  ],
+  "totalPages" : 1,
+  "totalResults" : 20
+}

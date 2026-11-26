@@ -1,0 +1,8 @@
+[
+  {
+    "message" : "Allowed Hosts is not configured, Radarr will accept requests for any hostname. Set Allowed Hosts in General settings to restrict which hostnames can be used to reach Radarr.",
+    "source" : "AllowedHostsCheck",
+    "type" : "warning",
+    "wikiUrl" : "https://wiki.servarr.com/radarr/system#allowed-hosts-not-configured"
+  }
+]

@@ -1,0 +1,657 @@
+{
+  "backdropPath" : "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "R 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5f3814c011c066003637f6a8",
+      "gender" : 2,
+      "id" : 58321,
+      "name" : "Eric Kripke",
+      "original_name" : "Eric Kripke",
+      "profile_path" : "/dd7EgfOEKPqQxWtBfAvjYZahbSc.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Billy Butcher",
+        "creditId" : "5baaac490e0a2664d400bb5a",
+        "gender" : 2,
+        "id" : 1372,
+        "name" : "Karl Urban",
+        "order" : 0,
+        "profilePath" : "/7Y96dAfg0HcFrcLjlD5eD9N0uj4.jpg"
+      },
+      {
+        "character" : "Hugh 'Hughie' Campbell",
+        "creditId" : "5d4821012d1e405083c02531",
+        "gender" : 2,
+        "id" : 1030513,
+        "name" : "Jack Quaid",
+        "order" : 1,
+        "profilePath" : "/320qW5yEbxpmyxQ3evmClJbtKag.jpg"
+      },
+      {
+        "character" : "Homelander",
+        "creditId" : "5a60c6e10e0a26102e0005eb",
+        "gender" : 2,
+        "id" : 60373,
+        "name" : "Antony Starr",
+        "order" : 2,
+        "profilePath" : "/xx3As5SWcE8vYOKZgtjDjqmT3jc.jpg"
+      },
+      {
+        "character" : "Annie January / Starlight",
+        "creditId" : "5baaac7892514150f500b2f6",
+        "gender" : 1,
+        "id" : 990393,
+        "name" : "Erin Moriarty",
+        "order" : 3,
+        "profilePath" : "/2tFblvjBRUYwcVT1V1i79Ppd6wG.jpg"
+      },
+      {
+        "character" : "Marvin T. 'Mother's Milk' Milk / M.M.",
+        "creditId" : "5f4e551e41465c0035a7af65",
+        "gender" : 2,
+        "id" : 10964,
+        "name" : "Laz Alonso",
+        "order" : 6,
+        "profilePath" : "/nmgOd3X2Xn3jIp9OLCRJzLExRWN.jpg"
+      },
+      {
+        "character" : "Kevin Moskowitz / The Deep",
+        "creditId" : "5a60c72f0e0a261028000634",
+        "gender" : 2,
+        "id" : 60899,
+        "name" : "Chace Crawford",
+        "order" : 7,
+        "profilePath" : "/yWZILsr2mBQBCG1LOcCYYshIbts.jpg"
+      },
+      {
+        "character" : "Serge / Frenchie",
+        "creditId" : "5e356e4243250f0013c0e917",
+        "gender" : 2,
+        "id" : 1550587,
+        "name" : "Tomer Capone",
+        "order" : 8,
+        "profilePath" : "/r6s7dkYZUJpd00C7p9itT6Gp8XB.jpg"
+      },
+      {
+        "character" : "Kimiko Miyashiro",
+        "creditId" : "5e7662e7b1f68d0019e46e25",
+        "gender" : 1,
+        "id" : 1461608,
+        "name" : "Karen Fukuhara",
+        "order" : 9,
+        "profilePath" : "/sG6CWLdENCtzukNFkFYyPxqyRmS.jpg"
+      },
+      {
+        "character" : "Earving / Black Noir",
+        "creditId" : "5a60c789c3a36853690006c4",
+        "gender" : 2,
+        "id" : 229422,
+        "name" : "Nathan Mitchell",
+        "order" : 10,
+        "profilePath" : "/ivaVpN1bU2HzKmncuf1IAG6ohlb.jpg"
+      },
+      {
+        "character" : "Ashley Barrett",
+        "creditId" : "5f4e569b9ecf18003693aa20",
+        "gender" : 1,
+        "id" : 1157294,
+        "name" : "Colby Minifie",
+        "order" : 13,
+        "profilePath" : "/56FVZRFdctYhZI8zHNbegkKMwl3.jpg"
+      },
+      {
+        "character" : "Reggie Franklin / A-Train",
+        "creditId" : "5a60c74ec3a368537b0005dc",
+        "gender" : 2,
+        "id" : 198847,
+        "name" : "Jessie T. Usher",
+        "order" : 5,
+        "profilePath" : "/iiu9dkYEkHJPMf7TzbrhhgwRvlt.jpg"
+      },
+      {
+        "character" : "Maggie Shaw / Queen Maeve",
+        "creditId" : "5a60c7170e0a26103700061d",
+        "gender" : 1,
+        "id" : 115146,
+        "name" : "Dominique McElligott",
+        "order" : 241,
+        "profilePath" : "/5GzfpBFLvYbgNN5XJvSPpTZGu4V.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "69d627df51b7efec45071d0e",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 60373,
+        "job" : "Producer",
+        "name" : "Antony Starr",
+        "profilePath" : "/xx3As5SWcE8vYOKZgtjDjqmT3jc.jpg"
+      },
+      {
+        "creditId" : "65a0b2fbb34409012d670895",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1539183,
+        "job" : "Original Music Composer",
+        "name" : "Matt Bowen",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "65a0ab79ecbde901312e3192",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1372,
+        "job" : "Producer",
+        "name" : "Karl Urban",
+        "profilePath" : "/7Y96dAfg0HcFrcLjlD5eD9N0uj4.jpg"
+      },
+      {
+        "creditId" : "5f3b464b1c043500358b0f90",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 49911,
+        "job" : "Original Music Composer",
+        "name" : "Christopher Lennertz",
+        "profilePath" : "/4WIa3Ntb4tDzXrOTvuhpKbKDJuc.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheBoysTV",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt1190634",
+    "instagramId" : "theboystv",
+    "tvdbId" : 355567,
+    "tvrageId" : null,
+    "twitterId" : "theboystv"
+  },
+  "firstAirDate" : "2019-07-25",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    }
+  ],
+  "homepage" : "https://www.amazon.com/dp/B07QQQHK1Y",
+  "id" : 76479,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 417,
+      "name" : "corruption"
+    },
+    {
+      "id" : 8201,
+      "name" : "satire"
+    },
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    },
+    {
+      "id" : 9717,
+      "name" : "based on comic"
+    },
+    {
+      "id" : 10292,
+      "name" : "gore"
+    },
+    {
+      "id" : 10614,
+      "name" : "tragedy"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2026-05-20",
+  "lastEpisodeToAir" : {
+    "airDate" : "2026-05-20",
+    "episodeNumber" : 8,
+    "id" : 6745012,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 5,
+    "showId" : 76479,
+    "stillPath" : "/ezEbcxPgVMPRFYxRsWkokdLRUFK.jpg",
+    "voteAverage" : 5.877,
+    "voteCount" : 134
+  },
+  "name" : "The Boys",
+  "networks" : [
+    {
+      "id" : 1024,
+      "logoPath" : "/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+      "name" : "Prime Video",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 40,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Boys",
+  "overview" : "A sci-fi & fantasy series that premiered in 2019 on Prime Video. Synthetic fixture entry.",
+  "popularity" : 102.4456,
+  "posterPath" : "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 20580,
+      "logoPath" : "/oRR9EXVoKP9szDkVKlze5HVJS7g.png",
+      "name" : "Amazon Studios",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 333,
+      "logoPath" : "/5xUJfzPZ8jWJUDzYtIeuPO4qPIa.png",
+      "name" : "Original Film",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11073,
+      "logoPath" : "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name" : "Sony Pictures Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 38398,
+      "logoPath" : null,
+      "name" : "Kripke Enterprises",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 16615,
+      "logoPath" : "/5au3v0r2brGaegO9EQ0nodLkmQ1.png",
+      "name" : "Point Grey Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2526,
+      "logoPath" : "/kzIW6QWhacDwzGoXEIWhac8rb70.png",
+      "name" : "Kickstart Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 33728,
+      "logoPath" : null,
+      "name" : "Nightsky Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 210099,
+      "logoPath" : "/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png",
+      "name" : "Amazon MGM Studios",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "hkkinS2r1Ik",
+      "name" : "Ultimate Blooper Reel | Seasons 1-4",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Bloopers",
+      "url" : "https://www.youtube.com/watch?v=hkkinS2r1Ik"
+    },
+    {
+      "key" : "tcrNsIaQkb4",
+      "name" : "Final Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=tcrNsIaQkb4"
+    },
+    {
+      "key" : "PnWEyGnC4cg",
+      "name" : "Behind the Scenes: Insider Look",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=PnWEyGnC4cg"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2019-05-01",
+      "episodeCount" : 77,
+      "id" : 163277,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/twqkXVkBuRTZSTHp6e5l8iygFEK.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2019-07-25",
+      "episodeCount" : 8,
+      "id" : 98085,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/iikrapejulhIvbNgUjj468mUE0I.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2020-09-03",
+      "episodeCount" : 8,
+      "id" : 154681,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/mY7SeH4HFFxW1hiI6cWuwCRKptN.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2022-06-02",
+      "episodeCount" : 8,
+      "id" : 215686,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/7Ns6tO3aYjppI5bFhyYZurOYGBT.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2024-06-13",
+      "episodeCount" : 8,
+      "id" : 305753,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/nWwhdt7iOFJsWM8Lz1UtaUC6EUf.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2026-04-08",
+      "episodeCount" : 8,
+      "id" : 393831,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/6O2F9LmPPmgC8yG5CsBf5BjWbNV.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.422,
+  "voteCount" : 13710,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/76479-the-boys/watch?locale=US"
+    }
+  ]
+}

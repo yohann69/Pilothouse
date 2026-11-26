@@ -1,0 +1,449 @@
+{
+  "adult" : false,
+  "backdropPath" : "/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+  "budget" : 12000000,
+  "collection" : {
+    "backdropPath" : "/mGeBxBuhU7yx2Ga4U2ST4reEDeb.jpg",
+    "id" : 4438,
+    "name" : "The Space Odyssey Series",
+    "posterPath" : "/bxQaNDuSLCllnMSQ0ZLg7e6HrMW.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 6,
+        "character" : "Dr. David Bowman",
+        "creditId" : "52fe4212c3a36847f8001a1b",
+        "gender" : 2,
+        "id" : 245,
+        "name" : "Keir Dullea",
+        "order" : 0,
+        "profilePath" : "/5QyrGWxujX8XA3Ny3M8D18TWupi.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Dr. Frank Poole",
+        "creditId" : "52fe4212c3a36847f8001a1f",
+        "gender" : 2,
+        "id" : 246,
+        "name" : "Gary Lockwood",
+        "order" : 1,
+        "profilePath" : "/1tfGE7RW8GgCLEFFJUXETq9Td1T.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Dr. Heywood Floyd",
+        "creditId" : "52fe4212c3a36847f8001a23",
+        "gender" : 2,
+        "id" : 247,
+        "name" : "William Sylvester",
+        "order" : 2,
+        "profilePath" : "/4NaExzBKqv4GPEfJ2w7S16MYS2y.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "HAL 9000 (voice)",
+        "creditId" : "52fe4212c3a36847f8001a3b",
+        "gender" : 2,
+        "id" : 253,
+        "name" : "Douglas Rain",
+        "order" : 3,
+        "profilePath" : "/wCjNcbW1u9cYc7jzlV5FPKqXGNF.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Moonwatcher",
+        "creditId" : "52fe4212c3a36847f8001a27",
+        "gender" : 2,
+        "id" : 248,
+        "name" : "Daniel Richter",
+        "order" : 4,
+        "profilePath" : "/cq8Fprv33RgYPwu39cGx6fxk5Qp.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Dr. Andrei Smyslov",
+        "creditId" : "52fe4212c3a36847f8001a2b",
+        "gender" : 2,
+        "id" : 249,
+        "name" : "Leonard Rossiter",
+        "order" : 5,
+        "profilePath" : "/qXjGUJ2TjO3ltiEYMEJ658VeqkA.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Elena",
+        "creditId" : "52fe4212c3a36847f8001a2f",
+        "gender" : 1,
+        "id" : 250,
+        "name" : "Margaret Tyzack",
+        "order" : 6,
+        "profilePath" : "/b0p8ztjdsqcG1jEua8iJG1TITIM.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Dr. Ralph Halvorsen",
+        "creditId" : "52fe4212c3a36847f8001a33",
+        "gender" : 2,
+        "id" : 251,
+        "name" : "Robert Beatty",
+        "order" : 7,
+        "profilePath" : "/zsVtibd7wYlt6p6pShgOhLBMS1j.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Dr. Roy Michaels",
+        "creditId" : "52fe4212c3a36847f8001a37",
+        "gender" : 2,
+        "id" : 252,
+        "name" : "Sean Sullivan",
+        "order" : 8,
+        "profilePath" : null
+      },
+      {
+        "castId" : 103,
+        "character" : "Mission Controller (voice)",
+        "creditId" : "6594a2085907de27c463a564",
+        "gender" : 2,
+        "id" : 4461547,
+        "name" : "Frank W. Miller",
+        "order" : 9,
+        "profilePath" : null
+      },
+      {
+        "castId" : 24,
+        "character" : "Astronaut",
+        "creditId" : "52fe4212c3a36847f8001a6f",
+        "gender" : 2,
+        "id" : 24278,
+        "name" : "Bill Weston",
+        "order" : 10,
+        "profilePath" : null
+      },
+      {
+        "castId" : 25,
+        "character" : "Aries-1B Lunar Shuttle Captain",
+        "creditId" : "52fe4212c3a36847f8001a73",
+        "gender" : 2,
+        "id" : 108277,
+        "name" : "Ed Bishop",
+        "order" : 11,
+        "profilePath" : "/uLLoKf4BknxuF1SOSD0EBB4gSmc.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4212c3a36847f8001a05",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Producer",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe4212c3a36847f8001a0b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Screenplay",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe4212c3a36847f8001a53",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 241,
+        "job" : "Screenplay",
+        "name" : "Arthur C. Clarke",
+        "profilePath" : "/60ttAkw14W62aaP54QMWhDo0Aqw.jpg"
+      },
+      {
+        "creditId" : "52fe4212c3a36847f8001a59",
+        "department" : "Production",
+        "gender" : 0,
+        "id" : 257,
+        "job" : "Producer",
+        "name" : "Victor Lyndon",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e8354893344c600182bbb4d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Director",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "2001ASpaceOdysseyFilm",
+    "imdbId" : "tt0062622",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/2001-space-odyssey",
+  "id" : 62,
+  "imdbId" : "tt0062622",
+  "keywords" : [
+    {
+      "id" : 312,
+      "name" : "man vs machine"
+    },
+    {
+      "id" : 305,
+      "name" : "moon"
+    },
+    {
+      "id" : 306,
+      "name" : "jupiter"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1576,
+      "name" : "technology"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "2001: A Space Odyssey",
+  "overview" : "A science fiction film released in 1968. Synthetic fixture entry.",
+  "popularity" : 23.5481,
+  "posterPath" : "/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 385,
+      "logoPath" : null,
+      "name" : "Stanley Kubrick Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 21,
+      "logoPath" : "/usUnaYV6hQnlVAXP6r4HwrlLFPG.png",
+      "name" : "Metro-Goldwyn-Mayer",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "tIjEt_9jIJc",
+      "name" : "Jump cut - Blue Danube - Space Waltz Sequence",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=tIjEt_9jIJc"
+    },
+    {
+      "key" : "ZFpoIMwwY1g",
+      "name" : "Bush Baby Video Call",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ZFpoIMwwY1g"
+    },
+    {
+      "key" : "374DAVJOAOk",
+      "name" : "Adam Savage Learns How The Academy Preserved Legendary '2001: A Space Odyssey' Props",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=374DAVJOAOk"
+    }
+  ],
+  "releaseDate" : "1968-04-02",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1968-04-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2026-09-05T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Philadelphia Film Festival",
+            "release_date" : "2026-10-25T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "2001-10-05T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "70mm re-release",
+            "release_date" : "2018-05-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "1974-01-01T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX version",
+            "release_date" : "2018-08-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1968-04-10T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 71923560,
+  "runtime" : 149,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "2001: A Space Odyssey",
+  "video" : false,
+  "voteAverage" : 8.043,
+  "voteCount" : 13193,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/62-2001-a-space-odyssey/watch?locale=US"
+    }
+  ]
+}

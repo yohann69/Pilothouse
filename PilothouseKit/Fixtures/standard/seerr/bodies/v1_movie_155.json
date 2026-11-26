@@ -1,0 +1,579 @@
+{
+  "adult" : false,
+  "backdropPath" : "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+  "budget" : 185000000,
+  "collection" : {
+    "backdropPath" : "/xyhrCEdB4XRkelfVsqXeUZ6rLHi.jpg",
+    "id" : 263,
+    "name" : "The Dark Knight Collection",
+    "posterPath" : "/l4T8JVwircGZlZuSl29U3TS9mpl.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 35,
+        "character" : "Bruce Wayne",
+        "creditId" : "52fe4220c3a36847f8005d17",
+        "gender" : 2,
+        "id" : 3894,
+        "name" : "Christian Bale",
+        "order" : 0,
+        "profilePath" : "/7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Joker",
+        "creditId" : "52fe421fc3a36847f8005cbf",
+        "gender" : 2,
+        "id" : 1810,
+        "name" : "Heath Ledger",
+        "order" : 1,
+        "profilePath" : "/p2z2bURSg7nuMsN9P2s61e2RvNz.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Harvey Dent",
+        "creditId" : "52fe4220c3a36847f8005cf1",
+        "gender" : 2,
+        "id" : 6383,
+        "name" : "Aaron Eckhart",
+        "order" : 2,
+        "profilePath" : "/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Alfred",
+        "creditId" : "52fe4220c3a36847f8005cf9",
+        "gender" : 2,
+        "id" : 3895,
+        "name" : "Michael Caine",
+        "order" : 3,
+        "profilePath" : "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Rachel",
+        "creditId" : "52fe421fc3a36847f8005cd5",
+        "gender" : 1,
+        "id" : 1579,
+        "name" : "Maggie Gyllenhaal",
+        "order" : 4,
+        "profilePath" : "/vsfkWdYWmA9CpzMHTJzrFxlDnEZ.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Gordon",
+        "creditId" : "52fe4220c3a36847f8005cf5",
+        "gender" : 2,
+        "id" : 64,
+        "name" : "Gary Oldman",
+        "order" : 5,
+        "profilePath" : "/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Lucius Fox",
+        "creditId" : "52fe4220c3a36847f8005d13",
+        "gender" : 2,
+        "id" : 192,
+        "name" : "Morgan Freeman",
+        "order" : 6,
+        "profilePath" : "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
+      },
+      {
+        "castId" : 258,
+        "character" : "Ramirez",
+        "creditId" : "55dc9083c3a3686572000193",
+        "gender" : 1,
+        "id" : 53651,
+        "name" : "Monique Gabriela Curnen",
+        "order" : 7,
+        "profilePath" : "/lJgLQs7cfM49m8VzVviwxIByz76.jpg"
+      },
+      {
+        "castId" : 228,
+        "character" : "Wuertz",
+        "creditId" : "52fe4220c3a36847f8005d65",
+        "gender" : 2,
+        "id" : 57597,
+        "name" : "Ron Dean",
+        "order" : 8,
+        "profilePath" : "/mgqdr4VFrTVZatkki2suNLYxeDG.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Scarecrow",
+        "creditId" : "52fe4220c3a36847f8005cfd",
+        "gender" : 2,
+        "id" : 2037,
+        "name" : "Cillian Murphy",
+        "order" : 9,
+        "profilePath" : "/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
+      },
+      {
+        "castId" : 227,
+        "character" : "Lau",
+        "creditId" : "52fe4220c3a36847f8005d61",
+        "gender" : 2,
+        "id" : 101015,
+        "name" : "Chin Han",
+        "order" : 10,
+        "profilePath" : "/3XJXmYm6r4Hvm3izOArU58fhQrT.jpg"
+      },
+      {
+        "castId" : 225,
+        "character" : "Mayor",
+        "creditId" : "52fe4220c3a36847f8005d59",
+        "gender" : 2,
+        "id" : 21316,
+        "name" : "Nestor Carbonell",
+        "order" : 11,
+        "profilePath" : "/4Xn03t2qDEMR2ecM7BtLwpvs3J0.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe421fc3a36847f8005cc5",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 527,
+        "job" : "Screenplay",
+        "name" : "Jonathan Nolan",
+        "profilePath" : "/qgTOwfg2B4C0ZFGAP4EnRZ7domo.jpg"
+      },
+      {
+        "creditId" : "52fe421fc3a36847f8005ccb",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "52fe421fc3a36847f8005cdb",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1213,
+        "job" : "Original Music Composer",
+        "name" : "James Newton Howard",
+        "profilePath" : "/qB4JgzCXCjr7NwW7UNrgBrWZDlo.jpg"
+      },
+      {
+        "creditId" : "52fe421fc3a36847f8005ce1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Producer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "52fe421fc3a36847f8005ce7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 282,
+        "job" : "Producer",
+        "name" : "Charles Roven",
+        "profilePath" : "/5fxOnoI6jKicdLBtbeumKxxV9Jp.jpg"
+      },
+      {
+        "creditId" : "52fe421fc3a36847f8005ced",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 556,
+        "job" : "Producer",
+        "name" : "Emma Thomas",
+        "profilePath" : "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+      },
+      {
+        "creditId" : "52fe4220c3a36847f8005d03",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Screenplay",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "5e83ac8b6e3b68001464b691",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Director",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "darkknighttrilogy",
+    "imdbId" : "tt0468569",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/dark-knight/",
+  "id" : 155,
+  "imdbId" : "tt0468569",
+  "keywords" : [
+    {
+      "id" : 4426,
+      "name" : "sadism"
+    },
+    {
+      "id" : 4630,
+      "name" : "chaos"
+    },
+    {
+      "id" : 1308,
+      "name" : "secret identity"
+    },
+    {
+      "id" : 853,
+      "name" : "crime fighter"
+    },
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    },
+    {
+      "id" : 2095,
+      "name" : "anti hero"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:36:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 60,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "155",
+    "externalServiceSlug4k" : null,
+    "id" : 64,
+    "imdbId" : "tt0468569",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+    "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "id" : 97,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:36:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 60,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "155",
+          "externalServiceSlug4k" : null,
+          "id" : 64,
+          "imdbId" : "tt0468569",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+          "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/155",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 155,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-30T17:36:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-30T17:36:02.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/155",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 155,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-30T17:36:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Dark Knight",
+  "overview" : "A action film released in 2008. Synthetic fixture entry.",
+  "popularity" : 48.633,
+  "posterPath" : "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 923,
+      "logoPath" : "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name" : "Legendary Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 9996,
+      "logoPath" : "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+      "name" : "Syncopy",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 429,
+      "logoPath" : "/4Y00XuSMuP1gimd0jP6JT57QbCI.png",
+      "name" : "DC",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "bS8TNDFBAHE",
+      "name" : "Car Chase Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=bS8TNDFBAHE"
+    },
+    {
+      "key" : "co2bs_OjLG8",
+      "name" : "Batman INTERROGATES The Joker - Movie Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=co2bs_OjLG8"
+    },
+    {
+      "key" : "7pVaGNOp5Vc",
+      "name" : "DC Super Scenes: The Hero Gotham Deserves",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=7pVaGNOp5Vc"
+    }
+  ],
+  "releaseDate" : "2008-07-16",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City",
+            "release_date" : "2008-07-14T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2008-07-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2008-12-09T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1008480529,
+  "runtime" : 152,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Chinese",
+      "iso_639_1" : "zh",
+      "name" : "汉语"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Dark Knight",
+  "video" : false,
+  "voteAverage" : 8.54,
+  "voteCount" : 37480,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/155-the-dark-knight/watch?locale=US"
+    }
+  ]
+}

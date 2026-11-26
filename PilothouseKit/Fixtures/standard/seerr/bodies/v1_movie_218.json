@@ -1,0 +1,465 @@
+{
+  "adult" : false,
+  "backdropPath" : "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+  "budget" : 6400000,
+  "collection" : {
+    "backdropPath" : "/sCnBEw2Yu6foEjs4Xb4eMddYHRo.jpg",
+    "id" : 528,
+    "name" : "The Terminator Collection",
+    "posterPath" : "/kpZxdNsAV7qTdTLwKM5NLqa7GEo.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 26,
+        "character" : "Terminator",
+        "creditId" : "52fe4228c3a36847f8008581",
+        "gender" : 2,
+        "id" : 1100,
+        "name" : "Arnold Schwarzenegger",
+        "order" : 0,
+        "profilePath" : "/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Kyle Reese",
+        "creditId" : "52fe4228c3a36847f800851f",
+        "gender" : 2,
+        "id" : 2712,
+        "name" : "Michael Biehn",
+        "order" : 1,
+        "profilePath" : "/9oFLsADWQm2TvU8XzLIzBbjdMkU.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Sarah Connor",
+        "creditId" : "52fe4228c3a36847f8008523",
+        "gender" : 1,
+        "id" : 2713,
+        "name" : "Linda Hamilton",
+        "order" : 2,
+        "profilePath" : "/7FNn9Z5xkRS9EFbGL2tpmpph9xV.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Traxler",
+        "creditId" : "52fe4228c3a36847f8008527",
+        "gender" : 2,
+        "id" : 1818,
+        "name" : "Paul Winfield",
+        "order" : 3,
+        "profilePath" : "/6NLUJEFJCJ2Hog1ZOz4K2iyDvMZ.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Vukovich",
+        "creditId" : "52fe4228c3a36847f800852b",
+        "gender" : 2,
+        "id" : 2714,
+        "name" : "Lance Henriksen",
+        "order" : 4,
+        "profilePath" : "/1PkFmD5HdjmRa2DumtwINnnAjTH.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Matt",
+        "creditId" : "52fe4228c3a36847f8008537",
+        "gender" : 2,
+        "id" : 2717,
+        "name" : "Rick Rossovich",
+        "order" : 5,
+        "profilePath" : "/uShNdPWbDHMejpMxuoNsqaaDbuc.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Ginger",
+        "creditId" : "52fe4228c3a36847f800852f",
+        "gender" : 1,
+        "id" : 2715,
+        "name" : "Bess Motta",
+        "order" : 6,
+        "profilePath" : "/Aw3UWQm1XzCuObNugFBAYzyJCb1.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Silberman",
+        "creditId" : "52fe4228c3a36847f8008533",
+        "gender" : 2,
+        "id" : 2716,
+        "name" : "Earl Boen",
+        "order" : 7,
+        "profilePath" : "/nRAlyqkAA84gCTDwjFR77avdfHK.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Pawnshop Clerk",
+        "creditId" : "52fe4228c3a36847f800857d",
+        "gender" : 2,
+        "id" : 102441,
+        "name" : "Dick Miller",
+        "order" : 8,
+        "profilePath" : "/zyQXh8BkLg0DDo23pxJN2dy6Bqj.jpg"
+      },
+      {
+        "castId" : 56,
+        "character" : "Nancy",
+        "creditId" : "56af9cdf92514101f2000437",
+        "gender" : 1,
+        "id" : 65001,
+        "name" : "Shawn Schepps",
+        "order" : 9,
+        "profilePath" : "/sNvRc8siK8nO5lzaXsylvQeNvc9.jpg"
+      },
+      {
+        "castId" : 57,
+        "character" : "Desk Sergeant",
+        "creditId" : "56af9d19c3a36831760004fb",
+        "gender" : 2,
+        "id" : 1258399,
+        "name" : "Bruce M. Kerner",
+        "order" : 10,
+        "profilePath" : null
+      },
+      {
+        "castId" : 22,
+        "character" : "Future Terminator",
+        "creditId" : "52fe4228c3a36847f800856d",
+        "gender" : 2,
+        "id" : 35710,
+        "name" : "Franco Columbu",
+        "order" : 11,
+        "profilePath" : "/JhEw4nZrxg1hCn7wLTMOtiC4Cx.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4228c3a36847f8008545",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 869,
+        "job" : "Producer",
+        "name" : "Gale Anne Hurd",
+        "profilePath" : "/oBCc2U9CKTcljQ27gFG7YtXt9wb.jpg"
+      },
+      {
+        "creditId" : "52fe4228c3a36847f8008557",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2722,
+        "job" : "Original Music Composer",
+        "name" : "Brad Fiedel",
+        "profilePath" : "/u7nKFeDaMAdrr1X3lJ3cCyrAECh.jpg"
+      },
+      {
+        "creditId" : "52fe4228c3a36847f8008515",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Director",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4228c3a36847f8008573",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Writer",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4228c3a36847f8008579",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 869,
+        "job" : "Writer",
+        "name" : "Gale Anne Hurd",
+        "profilePath" : "/oBCc2U9CKTcljQ27gFG7YtXt9wb.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "TheTerminatorMovie",
+    "imdbId" : "tt0088247",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.20thcenturystudios.com/movies/theterminator",
+  "id" : 218,
+  "imdbId" : "tt0088247",
+  "keywords" : [
+    {
+      "id" : 312,
+      "name" : "man vs machine"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 83,
+      "name" : "saving the world"
+    },
+    {
+      "id" : 1280,
+      "name" : "laser gun"
+    },
+    {
+      "id" : 679,
+      "name" : "cyborg"
+    },
+    {
+      "id" : 1373,
+      "name" : "killer robot"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Terminator",
+  "overview" : "A action film released in 1984. Synthetic fixture entry.",
+  "popularity" : 21.1449,
+  "posterPath" : "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3952,
+      "logoPath" : "/hLfS5FjBQjK5MUNl7kdXgIHSSWy.png",
+      "name" : "Hemdale",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 1280,
+      "logoPath" : null,
+      "name" : "Pacific Western",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ZuFkEzwi58o",
+      "name" : "Highway Chase Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ZuFkEzwi58o"
+    },
+    {
+      "key" : "ztaIu874bUc",
+      "name" : "From The Future",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ztaIu874bUc"
+    },
+    {
+      "key" : "-CvG5Ll-A3o",
+      "name" : "Come With Me If You Want To Live",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=-CvG5Ll-A3o"
+    }
+  ],
+  "releaseDate" : "1984-10-26",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1984-10-26T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1985-04-10T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1997-09-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2006-06-20T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K UHD",
+            "release_date" : "2024-11-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "1985-09-15T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 78371200,
+  "runtime" : 108,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Terminator",
+  "video" : false,
+  "voteAverage" : 7.7,
+  "voteCount" : 15481,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 30,
+          "id" : 1854,
+          "logoPath" : "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name" : "AMC Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 34,
+          "id" : 528,
+          "logoPath" : "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "name" : "AMC+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 36,
+          "id" : 635,
+          "logoPath" : "/xMyod7PSWlER7Q8FLDqVckKeyyB.png",
+          "name" : "AMC+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 37,
+          "id" : 526,
+          "logoPath" : "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png",
+          "name" : "AMC+"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 55,
+          "id" : 34,
+          "logoPath" : "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "name" : "MGM Plus"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/218-the-terminator/watch?locale=US"
+    }
+  ]
+}

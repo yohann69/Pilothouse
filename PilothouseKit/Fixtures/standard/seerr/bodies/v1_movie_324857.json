@@ -1,0 +1,602 @@
+{
+  "adult" : false,
+  "backdropPath" : "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+  "budget" : 90000000,
+  "collection" : {
+    "backdropPath" : "/xLg6LRJ6VqwJX3ZiB6mRhLYAg3I.jpg",
+    "id" : 573436,
+    "name" : "Spider-Man: Spider-Verse Collection",
+    "posterPath" : "/eD4bGQNfmqExIAzKdvX5gDHhI2.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 16,
+        "character" : "Miles Morales (voice)",
+        "creditId" : "59125a1dc3a36864d404c94c",
+        "gender" : 2,
+        "id" : 587506,
+        "name" : "Shameik Moore",
+        "order" : 0,
+        "profilePath" : "/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Peter B. Parker (voice)",
+        "creditId" : "5ae66a5b9251410cec003d8b",
+        "gender" : 2,
+        "id" : 543505,
+        "name" : "Jake Johnson",
+        "order" : 1,
+        "profilePath" : "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Gwen Stacy (voice)",
+        "creditId" : "5b1817d592514170c2001972",
+        "gender" : 1,
+        "id" : 130640,
+        "name" : "Hailee Steinfeld",
+        "order" : 2,
+        "profilePath" : "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Uncle Aaron (voice)",
+        "creditId" : "5a2bda7d925141032913ed45",
+        "gender" : 2,
+        "id" : 932967,
+        "name" : "Mahershala Ali",
+        "order" : 3,
+        "profilePath" : "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Jefferson Davis (voice)",
+        "creditId" : "5a2bdab1c3a3680b961381f9",
+        "gender" : 2,
+        "id" : 226366,
+        "name" : "Brian Tyree Henry",
+        "order" : 4,
+        "profilePath" : "/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Aunt May (voice)",
+        "creditId" : "5b1818100e0a2611ae001a28",
+        "gender" : 1,
+        "id" : 10437,
+        "name" : "Lily Tomlin",
+        "order" : 5,
+        "profilePath" : "/eoFMSqRykiaXMGCiz7Kxehfqy1W.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Rio Morales (voice)",
+        "creditId" : "5b1818380e0a2611b10019d0",
+        "gender" : 1,
+        "id" : 141610,
+        "name" : "Luna Lauren Vélez",
+        "order" : 6,
+        "profilePath" : "/98BvmTJCZHx0jPv0oNcv04Jkmfb.jpg"
+      },
+      {
+        "castId" : 40,
+        "character" : "Mary Jane (voice)",
+        "creditId" : "5bff1d8e0e0a26360e051a61",
+        "gender" : 1,
+        "id" : 37153,
+        "name" : "Zoë Kravitz",
+        "order" : 7,
+        "profilePath" : "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Spider-Ham (voice)",
+        "creditId" : "5b535c52c3a3680b560133e7",
+        "gender" : 2,
+        "id" : 933558,
+        "name" : "John Mulaney",
+        "order" : 8,
+        "profilePath" : "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg"
+      },
+      {
+        "castId" : 42,
+        "character" : "Peni Parker (voice)",
+        "creditId" : "5bff1e32c3a3685a4b04a9de",
+        "gender" : 1,
+        "id" : 1443708,
+        "name" : "Kimiko Glenn",
+        "order" : 9,
+        "profilePath" : "/6QnVIyHKbzx0ZsUr3BmIwnZxujL.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Spider-Man Noir (voice)",
+        "creditId" : "5b3c4abf92514102b200500f",
+        "gender" : 2,
+        "id" : 2963,
+        "name" : "Nicolas Cage",
+        "order" : 10,
+        "profilePath" : "/y1RtezurZYveYkVNRht7CwEgSYY.jpg"
+      },
+      {
+        "castId" : 39,
+        "character" : "Doc Ock (voice)",
+        "creditId" : "5bff1d850e0a2629ce04d86d",
+        "gender" : 1,
+        "id" : 17696,
+        "name" : "Kathryn Hahn",
+        "order" : 11,
+        "profilePath" : "/9sVllAKfEls3SJD3GoPm2JEZoa5.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "55df96f2c3a36826940001ba",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 107446,
+        "job" : "Screenplay",
+        "name" : "Phil Lord",
+        "profilePath" : "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
+      },
+      {
+        "creditId" : "55df96dbc3a36826920001bd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 107446,
+        "job" : "Producer",
+        "name" : "Phil Lord",
+        "profilePath" : "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
+      },
+      {
+        "creditId" : "57f3dd4d92514175d40001b1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 7626,
+        "job" : "Producer",
+        "name" : "Avi Arad",
+        "profilePath" : "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg"
+      },
+      {
+        "creditId" : "57f3dccb92514175cd00018e",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 155267,
+        "job" : "Producer",
+        "name" : "Christopher Miller",
+        "profilePath" : "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
+      },
+      {
+        "creditId" : "57f3dcefc3a3682f800001d9",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 936670,
+        "job" : "Director",
+        "name" : "Bob Persichetti",
+        "profilePath" : "/jmpNVUvvhJB2X2eOSKpveFnetM8.jpg"
+      },
+      {
+        "creditId" : "5a2bdc3ac3a3680b8a13468d",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 35666,
+        "job" : "Producer",
+        "name" : "Christina Steinberg",
+        "profilePath" : "/5o9DnKyNJVVi8TkKDvLmk65JGxQ.jpg"
+      },
+      {
+        "creditId" : "5a2bdafe0e0a264cbe135c20",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 59918,
+        "job" : "Screenplay",
+        "name" : "Rodney Rothman",
+        "profilePath" : "/75yKuJr1wL8qesEDYL2IHK67BEx.jpg"
+      },
+      {
+        "creditId" : "5a2bdad2925141032c13b87e",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 151007,
+        "job" : "Director",
+        "name" : "Peter Ramsey",
+        "profilePath" : "/eAL9QdCEYyxiMP9cl9lQddg8zEa.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "SpiderVerseMovie",
+    "imdbId" : "tt4633694",
+    "instagramId" : "spiderversemovie",
+    "twitterId" : "SpiderVerse"
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.sonypictures.com/movies/spidermanintothespiderverse",
+  "id" : 324857,
+  "imdbId" : "tt4633694",
+  "keywords" : [
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    },
+    {
+      "id" : 9717,
+      "name" : "based on comic"
+    },
+    {
+      "id" : 179430,
+      "name" : "aftercreditsstinger"
+    },
+    {
+      "id" : 245157,
+      "name" : "alternate universe"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:39:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 62,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "324857",
+    "externalServiceSlug4k" : null,
+    "id" : 66,
+    "imdbId" : "tt4633694",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:39:02.000Z",
+    "mediaAddedAt" : "2025-12-30T17:39:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:39:02.000Z",
+        "id" : 99,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:39:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 62,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "324857",
+          "externalServiceSlug4k" : null,
+          "id" : 66,
+          "imdbId" : "tt4633694",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:39:02.000Z",
+          "mediaAddedAt" : "2025-12-30T17:39:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/324857",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 324857,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-31T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/324857",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 324857,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-31T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Spider-Man: Into the Spider-Verse",
+  "overview" : "A animation film released in 2018. Synthetic fixture entry.",
+  "popularity" : 25.7204,
+  "posterPath" : "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 5,
+      "logoPath" : "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name" : "Columbia Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 77973,
+      "logoPath" : "/fAajboa3w8LNvweN0hNZ4K0z03L.png",
+      "name" : "Lord Miller",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 84041,
+      "logoPath" : "/nw4kyc29QRpNtFbdsBHkRSFavvt.png",
+      "name" : "Pascal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2251,
+      "logoPath" : "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+      "name" : "Sony Pictures Animation",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 14439,
+      "logoPath" : null,
+      "name" : "Arad Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7505,
+      "logoPath" : "/837VMM4wOkODc1idNxGT0KQJlej.png",
+      "name" : "Marvel Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "I3NHvQ0x4f0",
+      "name" : "Behind The Voices of Spider-Man: Into the Spider-Verse",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=I3NHvQ0x4f0"
+    },
+    {
+      "key" : "7vD8P8501bg",
+      "name" : "Visual FX Breakdown",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=7vD8P8501bg"
+    },
+    {
+      "key" : "vH-LpARZurY",
+      "name" : "Building New York City",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=vH-LpARZurY"
+    }
+  ],
+  "releaseDate" : "2018-12-06",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2018-12-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2026-02-06T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2018-12-14T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-02-26T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2019-03-19T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 394884133,
+  "runtime" : 117,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Spider-Man: Into the Spider-Verse",
+  "video" : false,
+  "voteAverage" : 8.403,
+  "voteCount" : 18312,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/324857-spider-man-into-the-spider-verse/watch?locale=US"
+    }
+  ]
+}

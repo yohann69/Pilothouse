@@ -1,0 +1,173 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-29T22:02:00Z",
+    "edition" : "",
+    "id" : 38,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 4369624,
+      "audioChannels" : 7.1,
+      "audioCodec" : "TrueHD Atmos",
+      "audioLanguages" : "eng/eng/fre/fre",
+      "audioStreamCount" : 4,
+      "audioStreams" : [
+        {
+          "bitrate" : 4369624,
+          "channelPositions" : "7.1",
+          "channels" : 7.1,
+          "codec" : "TrueHD Atmos",
+          "language" : "eng",
+          "profile" : "Dolby TrueHD + Dolby Atmos",
+          "title" : "TrueHD Atmos 7.1"
+        },
+        {
+          "bitrate" : 768000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3 Atmos",
+          "language" : "eng",
+          "profile" : "Dolby Digital Plus + Dolby Atmos",
+          "title" : "E-AC3 Atmos 5.1"
+        },
+        {
+          "bitrate" : 1024000,
+          "channelPositions" : "7.1",
+          "channels" : 7.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "E-AC3 7.1"
+        },
+        {
+          "bitrate" : 1024000,
+          "channelPositions" : "7.1",
+          "channels" : 7.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "E-AC3 7.1"
+        }
+      ],
+      "resolution" : "3840x2160",
+      "runTime" : "1:58:29",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FULL 4K"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FORCED 4K"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FULL"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FORCED"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FULL"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FORCED"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FULL"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "FORCED"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : true,
+          "language" : "eng",
+          "title" : "SDH"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre/fre/fre/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 48071241,
+      "videoCodec" : "HEVC",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10Plus",
+      "videoFps" : 23.976
+    },
+    "movieId" : 33,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Inside Out 2 (2024)/Inside Out 2 (2024) Remux-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 31,
+        "modifier" : "remux",
+        "name" : "Remux-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : false,
+    "relativePath" : "Inside Out 2 (2024) Remux-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Inside.Out.2.2024.MULTi.VF2.2160p.UHD.BLURAY.REMUX.DV.HDR10Plus.TrueHD.7.1.Atmos.HEVC-FIXTURE",
+    "size" : 49201298486
+  }
+]

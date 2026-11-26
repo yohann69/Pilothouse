@@ -1,0 +1,303 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Her.2013.MULTI.VFF.2160p.BluRay.HDR10.DTS.7.1.x265-DEMO",
+      "fileId" : "24",
+      "importedPath" : "/data/media/Her.2013.MULTI.VFF.2160p.BluRay.HDR10.DTS.7.1.x265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "22836433293"
+    },
+    "date" : "2025-12-08T17:18:00Z",
+    "downloadId" : "219F5A715CB531E11679CD84C7ADD4C5E4AC0961",
+    "eventType" : "downloadFolderImported",
+    "id" : 79,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 40,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Her.2013.MULTI.VFF.2160p.BluRay.HDR10.DTS.7.1.x265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "G_Freeleech",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "size" : "3115146109"
+    },
+    "date" : "2025-12-08T17:18:00Z",
+    "eventType" : "movieFileDeleted",
+    "id" : 78,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 40,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Her (2013) MULTi VFI 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "155",
+      "ageHours" : "3730.746428404389",
+      "ageMinutes" : "223844.78570489833",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/61",
+      "guid" : "fixture-guid-62",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/61",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-06T06:21:39Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "22836433293",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "219F5A715CB531E11679CD84C7ADD4C5E4AC0961"
+    },
+    "date" : "2025-12-08T17:06:26Z",
+    "downloadId" : "219F5A715CB531E11679CD84C7ADD4C5E4AC0961",
+    "eventType" : "grabbed",
+    "id" : 77,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 40,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Her.2013.MULTI.2160p.BluRay.x265.DTS-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Her (2013) MULTi VFI 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-DEMO",
+      "fileId" : "21",
+      "importedPath" : "/data/media/Her (2013) MULTi VFI 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-DEMO",
+      "indexerFlags" : "G_Freeleech",
+      "releaseGroup" : "SYNTH",
+      "size" : "3115146109"
+    },
+    "date" : "2025-12-07T22:15:00Z",
+    "downloadId" : "09D2D6AE3D8486CBB9BEB6A796940408C97FB60E",
+    "eventType" : "downloadFolderImported",
+    "id" : 73,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 40,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Her (2013) MULTi VFI 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "274",
+      "ageHours" : "6584.367592543695",
+      "ageMinutes" : "395062.0555529917",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/62",
+      "guid" : "fixture-guid-63",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/62",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-08T13:39:08Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "3115146109",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "09D2D6AE3D8486CBB9BEB6A796940408C97FB60E"
+    },
+    "date" : "2025-12-07T22:01:11Z",
+    "downloadId" : "09D2D6AE3D8486CBB9BEB6A796940408C97FB60E",
+    "eventType" : "grabbed",
+    "id" : 70,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 40,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Her (2013) MULTi VFI 2160p 10bit 4KLight HDR BluRay AC3 5.1 x265-SAMPLE"
+  }
+]

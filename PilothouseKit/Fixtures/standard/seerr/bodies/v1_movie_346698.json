@@ -1,0 +1,636 @@
+{
+  "adult" : false,
+  "backdropPath" : "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+  "budget" : 145000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 58,
+        "character" : "Barbie",
+        "creditId" : "5f88a9d28258fc0036ad14ff",
+        "gender" : 1,
+        "id" : 234352,
+        "name" : "Margot Robbie",
+        "order" : 0,
+        "profilePath" : "/euDPyqLnuwaWMHajcU3oZ9uZezR.jpg"
+      },
+      {
+        "castId" : 59,
+        "character" : "Ken",
+        "creditId" : "61732049a217c000434083ec",
+        "gender" : 2,
+        "id" : 30614,
+        "name" : "Ryan Gosling",
+        "order" : 1,
+        "profilePath" : "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+      },
+      {
+        "castId" : 64,
+        "character" : "Gloria",
+        "creditId" : "620408d4194186001ba589e4",
+        "gender" : 1,
+        "id" : 59174,
+        "name" : "America Ferrera",
+        "order" : 2,
+        "profilePath" : "/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+      },
+      {
+        "castId" : 69,
+        "character" : "Sasha",
+        "creditId" : "621e9f569f1be7001b137584",
+        "gender" : 1,
+        "id" : 1767250,
+        "name" : "Ariana Greenblatt",
+        "order" : 3,
+        "profilePath" : "/lp7lzzBE7EYTMvSb4foN5LyZUkP.jpg"
+      },
+      {
+        "castId" : 97,
+        "character" : "Barbie",
+        "creditId" : "628697ceec45525126899890",
+        "gender" : 1,
+        "id" : 1455336,
+        "name" : "Issa Rae",
+        "order" : 4,
+        "profilePath" : "/uFjimuDgBv8kckApr19t8DykxPH.jpg"
+      },
+      {
+        "castId" : 67,
+        "character" : "Barbie",
+        "creditId" : "620d7599e039f1001cde4012",
+        "gender" : 1,
+        "id" : 1240487,
+        "name" : "Kate McKinnon",
+        "order" : 5,
+        "profilePath" : "/2cNetzianFcxPQbyOQnkAIkKUZE.jpg"
+      },
+      {
+        "castId" : 70,
+        "character" : "Barbie",
+        "creditId" : "6234a816df29450046fe52f0",
+        "gender" : 1,
+        "id" : 1253199,
+        "name" : "Alexandra Shipp",
+        "order" : 6,
+        "profilePath" : "/98AfO5NSqWnlhIxjSg08gGYdxUG.jpg"
+      },
+      {
+        "castId" : 71,
+        "character" : "Barbie",
+        "creditId" : "623b6caa719aeb00486bf21e",
+        "gender" : 1,
+        "id" : 2201315,
+        "name" : "Emma Mackey",
+        "order" : 7,
+        "profilePath" : "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
+      },
+      {
+        "castId" : 103,
+        "character" : "Barbie",
+        "creditId" : "62a5e5b535d1bc5107d08f00",
+        "gender" : 1,
+        "id" : 1611609,
+        "name" : "Hari Nef",
+        "order" : 8,
+        "profilePath" : "/gbInNMRs3hL6JuFDX01cShL8fCo.jpg"
+      },
+      {
+        "castId" : 83,
+        "character" : "Barbie",
+        "creditId" : "62599b72fe6c18009f13f78f",
+        "gender" : 1,
+        "id" : 1474028,
+        "name" : "Sharon Rooney",
+        "order" : 9,
+        "profilePath" : "/s2u8N5UkDDwpxCrtDpordyBMP8n.jpg"
+      },
+      {
+        "castId" : 84,
+        "character" : "Barbie",
+        "creditId" : "62599b85c92c5d196aa7bc99",
+        "gender" : 1,
+        "id" : 1168285,
+        "name" : "Ana Cruz Kayne",
+        "order" : 10,
+        "profilePath" : "/zvWAOkXkW40O4705GFaPyohS3tB.jpg"
+      },
+      {
+        "castId" : 179,
+        "character" : "Barbie",
+        "creditId" : "63b4f7b9a9117f056567730f",
+        "gender" : 1,
+        "id" : 1742596,
+        "name" : "Ritu Arya",
+        "order" : 11,
+        "profilePath" : "/bBRGCBAW0wNS7fQeGQroOeA60yw.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "61f48be9c5ada500cd9344c3",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 59700,
+        "job" : "Producer",
+        "name" : "Robbie Brenner",
+        "profilePath" : "/9IBAfdNFLybTC0YBdiLV3VioIh4.jpg"
+      },
+      {
+        "creditId" : "6206016f559d2200ca084411",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10968,
+        "job" : "Producer",
+        "name" : "David Heyman",
+        "profilePath" : "/m39R6xbVfHfCEO4H0s2Fhwh9mkt.jpg"
+      },
+      {
+        "creditId" : "65dea40aa9b9a401638e2093",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1077876,
+        "job" : "Original Music Composer",
+        "name" : "Andrew Wyatt",
+        "profilePath" : "/fR7z8lsUVlSGVn98i2sz4EEgq0T.jpg"
+      },
+      {
+        "creditId" : "648ef98942bf010101befc8d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 77071,
+        "job" : "Original Music Composer",
+        "name" : "Mark Ronson",
+        "profilePath" : "/8GTi2eUkcirPDtYMh1GlvjACvTv.jpg"
+      },
+      {
+        "creditId" : "5d2cd836bf0f630011650a4c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1363079,
+        "job" : "Producer",
+        "name" : "Tom Ackerley",
+        "profilePath" : "/vsBI8HSWhfUzGhUGZVUrKkaekAk.jpg"
+      },
+      {
+        "creditId" : "5d2cd8133c887d00104fd329",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 234352,
+        "job" : "Producer",
+        "name" : "Margot Robbie",
+        "profilePath" : "/euDPyqLnuwaWMHajcU3oZ9uZezR.jpg"
+      },
+      {
+        "creditId" : "5f87d5b52385130036355b3a",
+        "department" : "Directing",
+        "gender" : 1,
+        "id" : 45400,
+        "job" : "Director",
+        "name" : "Greta Gerwig",
+        "profilePath" : "/dxKAhpkz4XNwmRzMG5QOpXjPZ1N.jpg"
+      },
+      {
+        "creditId" : "5f87d5d32d8ef30037be87c4",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5656,
+        "job" : "Writer",
+        "name" : "Noah Baumbach",
+        "profilePath" : "/jIeAFowGbCt5OSMI6to00QrIvXN.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "BarbieTheMovie",
+    "imdbId" : "tt1517268",
+    "instagramId" : "barbiethemovie",
+    "twitterId" : "barbiethemovie"
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 14,
+      "name" : "Fantasy"
+    }
+  ],
+  "homepage" : "https://www.barbie-themovie.com",
+  "id" : 346698,
+  "imdbId" : "tt1517268",
+  "keywords" : [
+    {
+      "id" : 2383,
+      "name" : "feminism"
+    },
+    {
+      "id" : 8201,
+      "name" : "satire"
+    },
+    {
+      "id" : 6337,
+      "name" : "patriarchy"
+    },
+    {
+      "id" : 11514,
+      "name" : "social satire"
+    },
+    {
+      "id" : 10542,
+      "name" : "based on toy"
+    },
+    {
+      "id" : 11322,
+      "name" : "female protagonist"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-27T20:06:00.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 52,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "346698",
+    "externalServiceSlug4k" : null,
+    "id" : 53,
+    "imdbId" : "tt1517268",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-27T20:06:00.000Z",
+    "mediaAddedAt" : "2025-12-27T20:06:00.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-27T20:06:00.000Z",
+        "id" : 86,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-27T20:06:00.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 52,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "346698",
+          "externalServiceSlug4k" : null,
+          "id" : 53,
+          "imdbId" : "tt1517268",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-27T20:06:00.000Z",
+          "mediaAddedAt" : "2025-12-27T20:06:00.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/346698",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 346698,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/346698",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 346698,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Barbie",
+  "overview" : "A comedy film released in 2023. Synthetic fixture entry.",
+  "popularity" : 24.1236,
+  "posterPath" : "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 82968,
+      "logoPath" : "/gRROMOG5bpF6TIDMbfaa5gnFFzl.png",
+      "name" : "LuckyChap Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 437,
+      "logoPath" : "/nu20mtwbEIhUNnQ5NXVhHsNknZj.png",
+      "name" : "Heyday Films",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 181486,
+      "logoPath" : null,
+      "name" : "NB/GG Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 6220,
+      "logoPath" : "/cAj69EL1zSXmZH6STbMGZrunyMD.png",
+      "name" : "Mattel",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "gXEZr-A08M0",
+      "name" : "“This Is Actually Tidy for Us!” — Barbie’s Designers Show Off Their Workspace",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=gXEZr-A08M0"
+    },
+    {
+      "key" : "IBzizInEK-I",
+      "name" : "'Barbie’s Most Famous Set Was Ugly By Design",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=IBzizInEK-I"
+    },
+    {
+      "key" : "iH6i8_eteuw",
+      "name" : "Barbie Meets Sasha & Her Friends",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=iH6i8_eteuw"
+    }
+  ],
+  "releaseDate" : "2023-07-19",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2023-07-09T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2023-09-22T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "re-release",
+            "release_date" : "2024-01-26T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-07-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-09-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Max",
+            "release_date" : "2023-12-15T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / Blu-ray / 4K UHD",
+            "release_date" : "2023-10-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2023-12-16T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1447138421,
+  "runtime" : 114,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Barbie",
+  "video" : false,
+  "voteAverage" : 6.902,
+  "voteCount" : 11860,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 105,
+          "id" : 363,
+          "logoPath" : "/6cgMswJ1yXtJLP1uJhM476h2WTH.png",
+          "name" : "TNT"
+        },
+        {
+          "displayPriority" : 121,
+          "id" : 506,
+          "logoPath" : "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png",
+          "name" : "TBS"
+        },
+        {
+          "displayPriority" : 127,
+          "id" : 507,
+          "logoPath" : "/sksAwn7y5P55CNGZ2znVuwLNM8S.png",
+          "name" : "tru TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/346698-barbie/watch?locale=US"
+    }
+  ]
+}

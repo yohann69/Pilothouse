@@ -1,0 +1,595 @@
+{
+  "adult" : false,
+  "backdropPath" : "/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+  "budget" : 10500000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 20,
+        "character" : "Elliott",
+        "creditId" : "52fe425bc3a36847f8017e4d",
+        "gender" : 2,
+        "id" : 9976,
+        "name" : "Henry Thomas",
+        "order" : 0,
+        "profilePath" : "/tyTcpTMIAyIIy30u8N59G0PI06f.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Gertie",
+        "creditId" : "52fe425bc3a36847f8017e55",
+        "gender" : 1,
+        "id" : 69597,
+        "name" : "Drew Barrymore",
+        "order" : 1,
+        "profilePath" : "/8qvMFslwrC3w1OwJYqE3mHPvffr.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Michael",
+        "creditId" : "52fe425bc3a36847f8017e51",
+        "gender" : 2,
+        "id" : 9978,
+        "name" : "Robert MacNaughton",
+        "order" : 2,
+        "profilePath" : "/fYsyr42druY9iPNOiH7QsCob2TU.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Keys",
+        "creditId" : "52fe425bc3a36847f8017e59",
+        "gender" : 2,
+        "id" : 9979,
+        "name" : "Peter Coyote",
+        "order" : 3,
+        "profilePath" : "/AglpxXP9wBM567UMGL9DAMbid1V.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Mary",
+        "creditId" : "52fe425bc3a36847f8017e83",
+        "gender" : 1,
+        "id" : 62001,
+        "name" : "Dee Wallace",
+        "order" : 4,
+        "profilePath" : "/gVnwovXGgGcny8LJ3w9j3I9xTE7.jpg"
+      },
+      {
+        "castId" : 33,
+        "character" : "Pretty Girl",
+        "creditId" : "52fe425bc3a36847f8017e7f",
+        "gender" : 1,
+        "id" : 23764,
+        "name" : "Erika Eleniak",
+        "order" : 5,
+        "profilePath" : "/lu9RKtMCHRZIzLJzWieiku0LSYU.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Greg",
+        "creditId" : "52fe425bc3a36847f8017e5d",
+        "gender" : 2,
+        "id" : 9980,
+        "name" : "K.C. Martel",
+        "order" : 6,
+        "profilePath" : "/97MS9dZlwzOQ50O9PHxjykFtAFg.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Tyler",
+        "creditId" : "52fe425bc3a36847f8017e65",
+        "gender" : 2,
+        "id" : 2878,
+        "name" : "C. Thomas Howell",
+        "order" : 7,
+        "profilePath" : "/739YbFWpAYyo9neHvBGThgmT4YH.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Steve",
+        "creditId" : "52fe425bc3a36847f8017e61",
+        "gender" : 2,
+        "id" : 9981,
+        "name" : "Sean Frye",
+        "order" : 8,
+        "profilePath" : "/fK5oztH0aqzB2uj8OaULoxi8CBy.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Schoolboy",
+        "creditId" : "52fe425bc3a36847f8017e69",
+        "gender" : 0,
+        "id" : 9982,
+        "name" : "David M. O'Dell",
+        "order" : 9,
+        "profilePath" : null
+      },
+      {
+        "castId" : 28,
+        "character" : "Science Teacher",
+        "creditId" : "52fe425bc3a36847f8017e6d",
+        "gender" : 0,
+        "id" : 9983,
+        "name" : "Richard Swingler",
+        "order" : 10,
+        "profilePath" : null
+      },
+      {
+        "castId" : 29,
+        "character" : "Policeman",
+        "creditId" : "52fe425bc3a36847f8017e71",
+        "gender" : 2,
+        "id" : 9984,
+        "name" : "Frank Toth",
+        "order" : 11,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe425bc3a36847f8017ddd",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Director",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe425bc3a36847f8017de9",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 489,
+        "job" : "Producer",
+        "name" : "Kathleen Kennedy",
+        "profilePath" : "/ndgYlie0PHkyqEiEBGM8SqrPOkr.jpg"
+      },
+      {
+        "creditId" : "52fe425bc3a36847f8017def",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 488,
+        "job" : "Producer",
+        "name" : "Steven Spielberg",
+        "profilePath" : "/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
+      },
+      {
+        "creditId" : "52fe425bc3a36847f8017df5",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      },
+      {
+        "creditId" : "6989f975b415d7f70f8c87f4",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 9964,
+        "job" : "Writer",
+        "name" : "Melissa Mathison",
+        "profilePath" : "/hkFQoyjXJI7kz7pBVVC4ptlozMS.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0083866",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    }
+  ],
+  "homepage" : "",
+  "id" : 601,
+  "imdbId" : "tt0083866",
+  "keywords" : [
+    {
+      "id" : 455,
+      "name" : "farewell"
+    },
+    {
+      "id" : 387,
+      "name" : "california"
+    },
+    {
+      "id" : 1826,
+      "name" : "space marine"
+    },
+    {
+      "id" : 1604,
+      "name" : "operation"
+    },
+    {
+      "id" : 3243,
+      "name" : "flying saucer"
+    },
+    {
+      "id" : 1432,
+      "name" : "nasa"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-06T21:12:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "6EE903C54E502BDF779EDF0F918B7D1A0D86830A",
+        "estimatedCompletionTime" : null,
+        "externalId" : 38,
+        "mediaType" : "movie",
+        "size" : 7786177400,
+        "sizeLeft" : 3842260992,
+        "status" : "paused",
+        "title" : "E.T. the Extra-Terrestrial (1982) MULTi VFI 2160p 10bit 4KLight DV HDR BluRay DDP 7.1 x265-DEMO"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 38,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "601",
+    "externalServiceSlug4k" : null,
+    "id" : 38,
+    "imdbId" : "tt0083866",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-06T21:12:01.000Z",
+    "mediaAddedAt" : "2025-12-06T21:12:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-06T21:12:01.000Z",
+        "id" : 70,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-06T21:12:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "6EE903C54E502BDF779EDF0F918B7D1A0D86830A",
+              "estimatedCompletionTime" : null,
+              "externalId" : 38,
+              "mediaType" : "movie",
+              "size" : 7786177400,
+              "sizeLeft" : 3842260992,
+              "status" : "paused",
+              "title" : "E.T. the Extra-Terrestrial (1982) MULTi VFI 2160p 10bit 4KLight DV HDR BluRay DDP 7.1 x265-DEMO"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 38,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "601",
+          "externalServiceSlug4k" : null,
+          "id" : 38,
+          "imdbId" : "tt0083866",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-06T21:12:01.000Z",
+          "mediaAddedAt" : "2025-12-06T21:12:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/601",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 601,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-06T21:12:01.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-06T21:12:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/601",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 601,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-06T21:12:01.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "E.T. the Extra-Terrestrial",
+  "overview" : "A adventure film released in 1982. Synthetic fixture entry.",
+  "popularity" : 21.1683,
+  "posterPath" : "/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 56,
+      "logoPath" : "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name" : "Amblin Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "3tdCpfUC07c",
+      "name" : "Adam Savage Discovers E.T.’s Terrifying Skeleton!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=3tdCpfUC07c"
+    },
+    {
+      "key" : "PmvZzTzR01g",
+      "name" : "The First Contact - Extended Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=PmvZzTzR01g"
+    },
+    {
+      "key" : "JqfGB0ofyN8",
+      "name" : "The Bike Ride 4K HDR",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=JqfGB0ofyN8"
+    }
+  ],
+  "releaseDate" : "1982-06-11",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Loa Angeles",
+            "release_date" : "1982-06-10T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1982-06-11T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "20th Anniversary Edition",
+            "release_date" : "2002-03-16T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "1985-07-19T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2012-10-03T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX Re-Release",
+            "release_date" : "2022-08-12T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1996-10-01T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 797307407,
+  "runtime" : 115,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "E.T. the Extra-Terrestrial",
+  "video" : false,
+  "voteAverage" : 7.519,
+  "voteCount" : 12459,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 94,
+          "id" : 1794,
+          "logoPath" : "/adymMNlhhLlJl5xccRCrsh3OehD.png",
+          "name" : "Starz Amazon Channel"
+        },
+        {
+          "displayPriority" : 168,
+          "id" : 43,
+          "logoPath" : "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
+          "name" : "Starz"
+        },
+        {
+          "displayPriority" : 205,
+          "id" : 1855,
+          "logoPath" : "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
+          "name" : "Starz Apple TV channel"
+        },
+        {
+          "displayPriority" : 352,
+          "id" : 634,
+          "logoPath" : "/tKembbxL7cYdDvFK70xBecbN0G8.png",
+          "name" : "Starz Roku Premium Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/601-e-t-the-extra-terrestrial/watch?locale=US"
+    }
+  ]
+}

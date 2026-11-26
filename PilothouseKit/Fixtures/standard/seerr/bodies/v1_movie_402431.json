@@ -1,0 +1,617 @@
+{
+  "adult" : false,
+  "backdropPath" : "/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+  "budget" : 150000000,
+  "collection" : {
+    "backdropPath" : "/oXIhFH4m4ONWScQx6TrbUdPzMv9.jpg",
+    "id" : 968080,
+    "name" : "Wicked Collection",
+    "posterPath" : "/b9xo966oVIrFtpevhLQ9XILcXTh.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 216,
+        "character" : "Elphaba",
+        "creditId" : "675aaed6b9445da4de06c53f",
+        "gender" : 1,
+        "id" : 1765068,
+        "name" : "Cynthia Erivo",
+        "order" : 0,
+        "profilePath" : "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
+      },
+      {
+        "castId" : 217,
+        "character" : "Galinda / Glinda",
+        "creditId" : "675aaee6b9445da4de06c547",
+        "gender" : 1,
+        "id" : 226001,
+        "name" : "Ariana Grande",
+        "order" : 1,
+        "profilePath" : "/d4HtCXm58GuqVJVGgDKFn0dEj8M.jpg"
+      },
+      {
+        "castId" : 219,
+        "character" : "Madame Morrible",
+        "creditId" : "675aaf0a7e7cb94bdf1ec0ad",
+        "gender" : 1,
+        "id" : 1620,
+        "name" : "Michelle Yeoh",
+        "order" : 2,
+        "profilePath" : "/i6fHvGt7Rb8oVyjjdQVV6vEHB94.jpg"
+      },
+      {
+        "castId" : 220,
+        "character" : "Fiyero",
+        "creditId" : "675aaf18b9445da4de06c559",
+        "gender" : 2,
+        "id" : 80860,
+        "name" : "Jonathan Bailey",
+        "order" : 3,
+        "profilePath" : "/i9m6JsYKQot3kbMMFsvbEuFarvq.jpg"
+      },
+      {
+        "castId" : 221,
+        "character" : "Boq",
+        "creditId" : "675aaf54661e8dd41d996e4a",
+        "gender" : 2,
+        "id" : 2271410,
+        "name" : "Ethan Slater",
+        "order" : 4,
+        "profilePath" : "/xIgqyrM78FPt7Pb2Vv3IvJcnOWS.jpg"
+      },
+      {
+        "castId" : 222,
+        "character" : "Nessarose",
+        "creditId" : "675aaf631fc28a646b731ac8",
+        "gender" : 1,
+        "id" : 3102321,
+        "name" : "Marissa Bode",
+        "order" : 5,
+        "profilePath" : "/9n4IPNHY3Yp9JGDx8syinu9z7DX.jpg"
+      },
+      {
+        "castId" : 218,
+        "character" : "The Wonderful Wizard of Oz",
+        "creditId" : "675aaefc661e8dd41d996e40",
+        "gender" : 2,
+        "id" : 4785,
+        "name" : "Jeff Goldblum",
+        "order" : 6,
+        "profilePath" : "/kcyEPgYtBP5Pm6LLeLGfXKjYovL.jpg"
+      },
+      {
+        "castId" : 223,
+        "character" : "Dr. Dillamond (voice)",
+        "creditId" : "675aaf80661e8dd41d996e59",
+        "gender" : 2,
+        "id" : 22970,
+        "name" : "Peter Dinklage",
+        "order" : 7,
+        "profilePath" : "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+      },
+      {
+        "castId" : 224,
+        "character" : "Governor Thropp",
+        "creditId" : "675aaf9accf4df966822c80b",
+        "gender" : 2,
+        "id" : 22810,
+        "name" : "Andy Nyman",
+        "order" : 8,
+        "profilePath" : "/9bN9RVoPWmsmV3VBI7hp4VKD9Kg.jpg"
+      },
+      {
+        "castId" : 225,
+        "character" : "Mrs. Thropp",
+        "creditId" : "675aafa7ccf4df966822c812",
+        "gender" : 1,
+        "id" : 4824375,
+        "name" : "Courtney-Mae Briggs",
+        "order" : 9,
+        "profilePath" : "/ofOEXvhJpbFV7v8ZnH0ztTPGKkr.jpg"
+      },
+      {
+        "castId" : 226,
+        "character" : "Pfannee",
+        "creditId" : "675aafb47e7cb94bdf1ec0ea",
+        "gender" : 2,
+        "id" : 1564920,
+        "name" : "Bowen Yang",
+        "order" : 10,
+        "profilePath" : "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+      },
+      {
+        "castId" : 227,
+        "character" : "Shenshen",
+        "creditId" : "675aafbddeb41dde9decd48e",
+        "gender" : 1,
+        "id" : 1587577,
+        "name" : "Bronwyn James",
+        "order" : 11,
+        "profilePath" : "/mSaZaVNsAVU70VH5go2D2oS8OIL.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "60b811d6c7a7e0007bac24f0",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 23485,
+        "job" : "Producer",
+        "name" : "Marc Platt",
+        "profilePath" : "/AdhoMikWWe1vjar68fuvekURno2.jpg"
+      },
+      {
+        "creditId" : "6184af17c5c1ef002c23fc85",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2348297,
+        "job" : "Producer",
+        "name" : "David Stone",
+        "profilePath" : "/qECU6jegWSXNtDMJo60VL43sknB.jpg"
+      },
+      {
+        "creditId" : "65d92f19b76cbb0189f14a25",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 42910,
+        "job" : "Original Music Composer",
+        "name" : "Stephen Schwartz",
+        "profilePath" : "/qpW74Zt3IpAGArMQigQz0vK0pR0.jpg"
+      },
+      {
+        "creditId" : "66859e760603f71697b065e8",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 11098,
+        "job" : "Original Music Composer",
+        "name" : "John Powell",
+        "profilePath" : "/trywZMdhKM04PL1lH5OECXRxL1u.jpg"
+      },
+      {
+        "creditId" : "673925fb097d404fd6670e8d",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 1222194,
+        "job" : "Screenplay",
+        "name" : "Winnie Holzman",
+        "profilePath" : "/kkGdnFvRTkK3F2TjwWFek9t6uNz.jpg"
+      },
+      {
+        "creditId" : "673926055859f981eedf96af",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 56718,
+        "job" : "Screenplay",
+        "name" : "Dana Fox",
+        "profilePath" : "/fFj1mwG74uPzakVonrn18UQEL5c.jpg"
+      },
+      {
+        "creditId" : "675b49a15c42a8c6ed8d198a",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 54507,
+        "job" : "Director",
+        "name" : "Jon M. Chu",
+        "profilePath" : "/85kOxm7w4nGRwyhquj9wtUM8KUW.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "wickedmovie",
+    "imdbId" : "tt1262426",
+    "instagramId" : "wickedmovie",
+    "twitterId" : "wickedmovie"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    },
+    {
+      "id" : 14,
+      "name" : "Fantasy"
+    }
+  ],
+  "homepage" : "https://www.wickedmovie.com",
+  "id" : 402431,
+  "imdbId" : "tt1262426",
+  "keywords" : [
+    {
+      "id" : 616,
+      "name" : "witch"
+    },
+    {
+      "id" : 246,
+      "name" : "dancing"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 3205,
+      "name" : "fairy tale"
+    },
+    {
+      "id" : 3616,
+      "name" : "college"
+    },
+    {
+      "id" : 4896,
+      "name" : "wish"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-25T19:06:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 46,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "402431",
+    "externalServiceSlug4k" : null,
+    "id" : 46,
+    "imdbId" : "tt1262426",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+    "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "id" : 79,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-25T19:06:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 46,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "402431",
+          "externalServiceSlug4k" : null,
+          "id" : 46,
+          "imdbId" : "tt1262426",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+          "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/402431",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 402431,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-26T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/402431",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 402431,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-26T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Wicked",
+  "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+  "popularity" : 18.0791,
+  "posterPath" : "/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2527,
+      "logoPath" : "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+      "name" : "Marc Platt Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "R7b-HBpbwAg",
+      "name" : "Prince Fiyero Arrives and First Meets Glinda",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=R7b-HBpbwAg"
+    },
+    {
+      "key" : "xpeNOKCifoY",
+      "name" : "ALL Behind-The-Scenes Clips",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=xpeNOKCifoY"
+    },
+    {
+      "key" : "o69Lgcs65-E",
+      "name" : "Cynthia Erivo Sings Live at Our Wicked Screening! | We Are Parable x Elphaba Q&A Round-Up",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=o69Lgcs65-E"
+    }
+  ],
+  "releaseDate" : "2024-11-20",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2024-11-09T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2024-11-14T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-11-14T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-11-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Sing-Along Version",
+            "release_date" : "2024-12-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Wicked + Wicked: For Good Double Feature",
+            "release_date" : "2025-11-20T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-12-31T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Peacock",
+            "release_date" : "2025-03-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hulu",
+            "release_date" : "2026-09-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2025-02-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "NBC",
+            "release_date" : "2025-11-19T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 763963597,
+  "runtime" : 162,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Wicked",
+  "video" : false,
+  "voteAverage" : 6.902,
+  "voteCount" : 3346,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/402431-wicked/watch?locale=US"
+    }
+  ]
+}

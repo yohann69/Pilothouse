@@ -1,0 +1,437 @@
+{
+  "adult" : false,
+  "backdropPath" : "/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+  "budget" : 19000000,
+  "collection" : {
+    "backdropPath" : "/c9C9Pg2QctyjZHRmS0P8rZg1OTA.jpg",
+    "id" : 264,
+    "name" : "Back to the Future Collection",
+    "posterPath" : "/5Xsu2o5IsZRuuxCEVZ9nVve21FP.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 14,
+        "character" : "Marty McFly",
+        "creditId" : "52fe4218c3a36847f8003a13",
+        "gender" : 2,
+        "id" : 521,
+        "name" : "Michael J. Fox",
+        "order" : 0,
+        "profilePath" : "/2JB4FMgQmnhbBlQ4SxWFN9EIVDi.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Emmett Brown",
+        "creditId" : "52fe4218c3a36847f8003a17",
+        "gender" : 2,
+        "id" : 1062,
+        "name" : "Christopher Lloyd",
+        "order" : 1,
+        "profilePath" : "/nxVjpyb3UrfbPZnEyDNlQVlFAs5.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "George McFly",
+        "creditId" : "52fe4218c3a36847f8003a1f",
+        "gender" : 2,
+        "id" : 1064,
+        "name" : "Crispin Glover",
+        "order" : 2,
+        "profilePath" : "/imBnLpSXvg61qDDdEfvL6R4ITKt.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Lorraine Baines",
+        "creditId" : "52fe4218c3a36847f8003a1b",
+        "gender" : 1,
+        "id" : 1063,
+        "name" : "Lea Thompson",
+        "order" : 3,
+        "profilePath" : "/85E9NTEfkRdUdK4kTrrnk5of25w.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Jennifer Parker",
+        "creditId" : "52fe4218c3a36847f8003a27",
+        "gender" : 1,
+        "id" : 1066,
+        "name" : "Claudia Wells",
+        "order" : 4,
+        "profilePath" : "/2VOsPvoV2vmEUd1O2KjW3kcN8JD.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Biff Tannen",
+        "creditId" : "52fe4218c3a36847f8003a23",
+        "gender" : 2,
+        "id" : 1065,
+        "name" : "Thomas F. Wilson",
+        "order" : 5,
+        "profilePath" : "/mVhm65ZVBIRIptWGiMIvoUy0Khi.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Dave McFly",
+        "creditId" : "52fe4218c3a36847f8003a2b",
+        "gender" : 2,
+        "id" : 1067,
+        "name" : "Marc McClure",
+        "order" : 6,
+        "profilePath" : "/uscpMlkuwi3sgGJ6Hz8FhwvsrRk.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Linda McFly",
+        "creditId" : "52fe4218c3a36847f8003a2f",
+        "gender" : 1,
+        "id" : 1068,
+        "name" : "Wendie Jo Sperber",
+        "order" : 7,
+        "profilePath" : "/dufqiCvSBQUxuHmMXcH6U8fZG4k.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Sam Baines",
+        "creditId" : "52fe4218c3a36847f8003a33",
+        "gender" : 2,
+        "id" : 1069,
+        "name" : "George DiCenzo",
+        "order" : 8,
+        "profilePath" : "/8L9fr5601BbUs3UzoCEELnxEKVm.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Stella Baines",
+        "creditId" : "52fe4218c3a36847f8003a37",
+        "gender" : 1,
+        "id" : 1070,
+        "name" : "Frances Lee McCain",
+        "order" : 9,
+        "profilePath" : "/8KL73kRxsLDdrXPuMfiPET1EqH6.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Mr. Strickland",
+        "creditId" : "52fe4218c3a36847f8003a3b",
+        "gender" : 2,
+        "id" : 1072,
+        "name" : "James Tolkan",
+        "order" : 10,
+        "profilePath" : "/euEktcyVXm1pq5UBC16v3zuBq7J.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Skinhead",
+        "creditId" : "52fe4218c3a36847f8003a47",
+        "gender" : 2,
+        "id" : 11673,
+        "name" : "J.J. Cohen",
+        "order" : 11,
+        "profilePath" : "/RHjGEuSnDymcTUfjEvXb9CAQ9B.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4218c3a36847f80039c7",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 24,
+        "job" : "Director",
+        "name" : "Robert Zemeckis",
+        "profilePath" : "/lPYDQ5LYNJ12rJZENtyASmVZ1Ql.jpg"
+      },
+      {
+        "creditId" : "52fe4218c3a36847f80039cd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1058,
+        "job" : "Producer",
+        "name" : "Bob Gale",
+        "profilePath" : "/wZLj3qLrieFQzt49i981lMVijPm.jpg"
+      },
+      {
+        "creditId" : "52fe4218c3a36847f80039d3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1059,
+        "job" : "Producer",
+        "name" : "Neil Canton",
+        "profilePath" : "/gYfxHlG9RMusHFFi5gxYRm4VJrj.jpg"
+      },
+      {
+        "creditId" : "52fe4218c3a36847f80039eb",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 37,
+        "job" : "Original Music Composer",
+        "name" : "Alan Silvestri",
+        "profilePath" : "/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg"
+      },
+      {
+        "creditId" : "540078f80e0a2658e6002358",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 24,
+        "job" : "Writer",
+        "name" : "Robert Zemeckis",
+        "profilePath" : "/lPYDQ5LYNJ12rJZENtyASmVZ1Ql.jpg"
+      },
+      {
+        "creditId" : "540079060e0a2658db002351",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1058,
+        "job" : "Writer",
+        "name" : "Bob Gale",
+        "profilePath" : "/wZLj3qLrieFQzt49i981lMVijPm.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "BTTF",
+    "imdbId" : "tt0088763",
+    "instagramId" : "bttfofficial",
+    "twitterId" : "BacktotheFuture"
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "http://www.backtothefuture.com/movies/backtothefuture1",
+  "id" : 105,
+  "imdbId" : "tt0088763",
+  "keywords" : [
+    {
+      "id" : 391,
+      "name" : "flying car"
+    },
+    {
+      "id" : 4776,
+      "name" : "race against time"
+    },
+    {
+      "id" : 389,
+      "name" : "clock tower"
+    },
+    {
+      "id" : 830,
+      "name" : "car race"
+    },
+    {
+      "id" : 952,
+      "name" : "lightning"
+    },
+    {
+      "id" : 953,
+      "name" : "guitar"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Back to the Future",
+  "overview" : "A adventure film released in 1985. Synthetic fixture entry.",
+  "popularity" : 28.9899,
+  "posterPath" : "/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 56,
+      "logoPath" : "/cEaxANEisCqeEoRvODv2dO1I0iI.png",
+      "name" : "Amblin Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "sKyS8A5BZ6U",
+      "name" : "The Moment Marty Plays Johnny B Goode & Saves the Timeline",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=sKyS8A5BZ6U"
+    },
+    {
+      "key" : "UZ9MH4iw03w",
+      "name" : "Back to Hill Valley - Bonus Feature",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=UZ9MH4iw03w"
+    },
+    {
+      "key" : "ez6WQ7IX72U",
+      "name" : "40th Anniversary Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ez6WQ7IX72U"
+    }
+  ],
+  "releaseDate" : "1985-07-03",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Fathom Events",
+            "release_date" : "2023-10-21T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1985-07-03T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "40th Anniversary re-release",
+            "release_date" : "2025-10-31T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2015-10-20T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2011-08-30T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 391546852,
+  "runtime" : 116,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Back to the Future",
+  "video" : false,
+  "voteAverage" : 8.332,
+  "voteCount" : 22834,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 30,
+          "id" : 1854,
+          "logoPath" : "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png",
+          "name" : "AMC Plus Apple TV channel"
+        },
+        {
+          "displayPriority" : 34,
+          "id" : 528,
+          "logoPath" : "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png",
+          "name" : "AMC+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 36,
+          "id" : 635,
+          "logoPath" : "/xMyod7PSWlER7Q8FLDqVckKeyyB.png",
+          "name" : "AMC+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 50,
+          "id" : 80,
+          "logoPath" : "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png",
+          "name" : "AMC"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/105-back-to-the-future/watch?locale=US"
+    }
+  ]
+}

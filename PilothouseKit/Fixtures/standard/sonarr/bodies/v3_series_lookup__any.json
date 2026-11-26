@@ -1,0 +1,1454 @@
+[
+  {
+    "added" : "2025-11-02T09:06:10Z",
+    "airTime" : "21:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "strangerthings",
+    "ended" : true,
+    "firstAired" : "2015-11-08T00:00:00Z",
+    "genres" : [
+      "Action & Adventure",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ],
+    "id" : 2,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+        "url" : "/MediaCover/2/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+        "url" : "/MediaCover/2/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt4574334",
+    "languageProfileId" : 1,
+    "lastAired" : "2021-09-19T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "Netflix",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A action & adventure series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Stranger Things",
+    "previousAiring" : "2021-09-21T01:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 8.4,
+      "votes" : 563500
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 61,
+    "seasonFolder" : true,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 0,
+        "statistics" : {
+          "episodeCount" : 63,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2021-09-21T01:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 63
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 10,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2016-01-11T02:00:00Z",
+          "releaseGroups" : [
+            "QTZ"
+          ],
+          "sizeOnDisk" : 31005649714,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 2,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 10,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2017-07-31T01:00:00Z",
+          "releaseGroups" : [
+            "4QC"
+          ],
+          "sizeOnDisk" : 212521146192,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 3,
+        "statistics" : {
+          "episodeCount" : 8,
+          "episodeFileCount" : 8,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2019-06-10T01:00:00Z",
+          "releaseGroups" : [
+            "ALPiNE"
+          ],
+          "sizeOnDisk" : 14478582028,
+          "totalEpisodeCount" : 8
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 4,
+        "statistics" : {
+          "episodeCount" : 8,
+          "episodeFileCount" : 8,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2021-09-20T01:00:00Z",
+          "releaseGroups" : [
+            "ONLY"
+          ],
+          "sizeOnDisk" : 208678966268,
+          "totalEpisodeCount" : 8
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "stranger things",
+    "statistics" : {
+      "episodeCount" : 99,
+      "episodeFileCount" : 36,
+      "percentOfEpisodes" : 36.36363636363637,
+      "releaseGroups" : [
+        "QTZ",
+        "4QC",
+        "ALPiNE",
+        "ONLY"
+      ],
+      "seasonCount" : 4,
+      "sizeOnDisk" : 466684344202,
+      "totalEpisodeCount" : 99
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Stranger Things",
+    "titleSlug" : "stranger-things",
+    "tmdbId" : 66732,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 305288,
+    "useSceneNumbering" : false,
+    "year" : 2016
+  },
+  {
+    "added" : "2025-11-02T09:06:10Z",
+    "airTime" : "22:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-PG",
+    "cleanTitle" : "westworld",
+    "ended" : true,
+    "firstAired" : "2015-11-09T00:00:00Z",
+    "genres" : [
+      "Sci-Fi & Fantasy",
+      "Western"
+    ],
+    "id" : 3,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
+        "url" : "/MediaCover/3/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/rX5hvSRB2k4YoIvRg6Zky52rWk0.jpg",
+        "url" : "/MediaCover/3/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt0475784",
+    "languageProfileId" : 1,
+    "lastAired" : "2018-01-25T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A sci-fi & fantasy series that premiered in 2016 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Westworld",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 7.6,
+      "votes" : 52011
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 43,
+    "seasonFolder" : true,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 16
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 2,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 12
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "westworld",
+    "statistics" : {
+      "episodeCount" : 0,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 2,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 28
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Westworld",
+    "titleSlug" : "westworld",
+    "tmdbId" : 63247,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 296762,
+    "useSceneNumbering" : false,
+    "year" : 2016
+  },
+  {
+    "added" : "2025-11-13T15:38:36Z",
+    "airTime" : "22:30",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "gameofthrones",
+    "ended" : true,
+    "firstAired" : "2011-05-29T00:00:00Z",
+    "genres" : [
+      "Sci-Fi & Fantasy",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "id" : 4,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+        "url" : "/MediaCover/4/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+        "url" : "/MediaCover/4/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt0944947",
+    "languageProfileId" : 1,
+    "lastAired" : "2018-06-17T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A sci-fi & fantasy series that premiered in 2011 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Game of Thrones",
+    "previousAiring" : "2018-06-18T02:30:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 8.4,
+      "votes" : 73511
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 30,
+    "seasonFolder" : true,
+    "seasons" : [
+      {
+        "monitored" : false,
+        "seasonNumber" : 0,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 2
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 8
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 2,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 3,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 4,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 5,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 10,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2015-08-03T02:30:00Z",
+          "releaseGroups" : [
+            "NOGRP"
+          ],
+          "sizeOnDisk" : 68351228809,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 6,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 10,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2016-08-01T02:30:00Z",
+          "releaseGroups" : [
+            "NOGRP"
+          ],
+          "sizeOnDisk" : 74806565423,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 7,
+        "statistics" : {
+          "episodeCount" : 7,
+          "episodeFileCount" : 7,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2018-06-18T02:30:00Z",
+          "releaseGroups" : [
+            "NOGRP"
+          ],
+          "sizeOnDisk" : 40777855001,
+          "totalEpisodeCount" : 7
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "game of thrones",
+    "statistics" : {
+      "episodeCount" : 27,
+      "episodeFileCount" : 27,
+      "percentOfEpisodes" : 100,
+      "releaseGroups" : [
+        "NOGRP"
+      ],
+      "seasonCount" : 7,
+      "sizeOnDisk" : 183935649233,
+      "totalEpisodeCount" : 67
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Game of Thrones",
+    "titleSlug" : "game-of-thrones",
+    "tmdbId" : 1399,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 121361,
+    "useSceneNumbering" : false,
+    "year" : 2011
+  },
+  {
+    "added" : "2025-11-29T12:32:43Z",
+    "airTime" : "03:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-PG",
+    "cleanTitle" : "succession",
+    "ended" : true,
+    "firstAired" : "2017-05-19T00:00:00Z",
+    "genres" : [
+      "Drama",
+      "Comedy"
+    ],
+    "id" : 5,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+        "url" : "/MediaCover/5/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+        "url" : "/MediaCover/5/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt7660850",
+    "languageProfileId" : 1,
+    "lastAired" : "2021-01-06T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2018 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Succession",
+    "previousAiring" : "2019-01-29T08:00:00Z",
+    "qualityProfileId" : 4,
+    "ratings" : {
+      "value" : 7.3,
+      "votes" : 115387
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 49,
+    "seasonFolder" : true,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2017-05-19T07:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 2,
+        "statistics" : {
+          "episodeCount" : 10,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2019-01-29T08:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 3,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 8
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "succession",
+    "statistics" : {
+      "episodeCount" : 20,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 3,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 28
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Succession",
+    "titleSlug" : "succession",
+    "tmdbId" : 76331,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 338186,
+    "useSceneNumbering" : false,
+    "year" : 2018
+  },
+  {
+    "added" : "2025-11-29T12:32:44Z",
+    "airTime" : "21:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-14",
+    "cleanTitle" : "shogun",
+    "ended" : true,
+    "firstAired" : "2025-11-18T00:00:00Z",
+    "genres" : [
+      "Drama",
+      "War & Politics"
+    ],
+    "id" : 6,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg",
+        "url" : "/MediaCover/6/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+        "url" : "/MediaCover/6/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt2788316",
+    "languageProfileId" : 1,
+    "lastAired" : "2025-12-16T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "FX",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2024 on FX. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Shōgun",
+    "qualityProfileId" : 4,
+    "ratings" : {
+      "value" : 7.7,
+      "votes" : 38905
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 54,
+    "seasonFolder" : true,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 8
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "shogun",
+    "statistics" : {
+      "episodeCount" : 0,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 8
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Shōgun",
+    "titleSlug" : "shogun",
+    "tmdbId" : 126308,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 392573,
+    "useSceneNumbering" : false,
+    "year" : 2024
+  },
+  {
+    "added" : "2025-11-30T13:01:33Z",
+    "airTime" : "03:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "chernobyl",
+    "ended" : true,
+    "firstAired" : "2018-06-15T00:00:00Z",
+    "genres" : [
+      "Drama"
+    ],
+    "id" : 7,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+        "url" : "/MediaCover/7/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+        "url" : "/MediaCover/7/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt7366338",
+    "languageProfileId" : 1,
+    "lastAired" : "2018-06-15T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2019 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Chernobyl",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 7.1,
+      "votes" : 43782
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 56,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "chernobyl",
+    "statistics" : {
+      "episodeCount" : 0,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 10
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Chernobyl",
+    "titleSlug" : "chernobyl",
+    "tmdbId" : 87108,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 360893,
+    "useSceneNumbering" : false,
+    "year" : 2019
+  },
+  {
+    "added" : "2025-12-04T20:57:02Z",
+    "airTime" : "20:00",
+    "alternateTitles" : [
+
+    ],
+    "cleanTitle" : "thelastofus",
+    "ended" : false,
+    "firstAired" : "2025-12-07T00:00:00Z",
+    "genres" : [
+      "Drama"
+    ],
+    "id" : 8,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+        "url" : "/MediaCover/8/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+        "url" : "/MediaCover/8/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt3581920",
+    "languageProfileId" : 1,
+    "lastAired" : "2026-01-11T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "nextAiring" : "2026-01-04T20:00:00Z",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2023 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/The Last of Us",
+    "previousAiring" : "2025-12-28T20:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 9.3,
+      "votes" : 345
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 58,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 4,
+          "episodeFileCount" : 0,
+          "nextAiring" : "2026-01-04T20:00:00Z",
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2025-12-28T20:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 6
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "last of us",
+    "statistics" : {
+      "episodeCount" : 4,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 6
+    },
+    "status" : "continuing",
+    "tags" : [
+
+    ],
+    "title" : "The Last of Us",
+    "titleSlug" : "the-last-of-us",
+    "tmdbId" : 100088,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 392256,
+    "useSceneNumbering" : false,
+    "year" : 2023
+  },
+  {
+    "added" : "2025-12-04T20:57:02Z",
+    "airTime" : "21:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-Y",
+    "cleanTitle" : "truedetective",
+    "ended" : true,
+    "firstAired" : "2012-02-08T00:00:00Z",
+    "genres" : [
+      "Drama",
+      "Mystery"
+    ],
+    "id" : 9,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
+        "url" : "/MediaCover/9/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
+        "url" : "/MediaCover/9/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt2356777",
+    "languageProfileId" : 1,
+    "lastAired" : "2012-03-14T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2014 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/True Detective",
+    "previousAiring" : "2012-03-14T21:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 8.9,
+      "votes" : 23660
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 49,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : false,
+        "seasonNumber" : 0,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 10
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 6,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2012-03-14T21:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 6
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "true detective",
+    "statistics" : {
+      "episodeCount" : 6,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 16
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "True Detective",
+    "titleSlug" : "true-detective",
+    "tmdbId" : 46648,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 270633,
+    "useSceneNumbering" : false,
+    "year" : 2014
+  },
+  {
+    "added" : "2025-12-04T21:00:02Z",
+    "airTime" : "00:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "severance",
+    "ended" : false,
+    "firstAired" : "2025-12-19T00:00:00Z",
+    "genres" : [
+      "Drama",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ],
+    "id" : 10,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+        "url" : "/MediaCover/10/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
+        "url" : "/MediaCover/10/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt11280740",
+    "languageProfileId" : 1,
+    "lastAired" : "2026-01-30T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "Apple TV",
+    "nextAiring" : "2026-01-09T05:00:00Z",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2022 on Apple TV. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Severance",
+    "previousAiring" : "2025-12-30T05:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 5.6,
+      "votes" : 1752
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 52,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 4,
+          "episodeFileCount" : 4,
+          "nextAiring" : "2026-01-09T05:00:00Z",
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2025-12-30T05:00:00Z",
+          "releaseGroups" : [
+            "BYOR",
+            "HiggsBoson"
+          ],
+          "sizeOnDisk" : 42984518168,
+          "totalEpisodeCount" : 8
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "severance",
+    "statistics" : {
+      "episodeCount" : 4,
+      "episodeFileCount" : 4,
+      "percentOfEpisodes" : 100,
+      "releaseGroups" : [
+        "BYOR",
+        "HiggsBoson"
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 42984518168,
+      "totalEpisodeCount" : 8
+    },
+    "status" : "continuing",
+    "tags" : [
+
+    ],
+    "title" : "Severance",
+    "titleSlug" : "severance",
+    "tmdbId" : 95396,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 371980,
+    "useSceneNumbering" : false,
+    "year" : 2022
+  },
+  {
+    "added" : "2025-12-07T17:21:01Z",
+    "airTime" : "22:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "thebear",
+    "ended" : false,
+    "firstAired" : "2025-12-18T00:00:00Z",
+    "genres" : [
+      "Drama",
+      "Comedy"
+    ],
+    "id" : 11,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+        "url" : "/MediaCover/11/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+        "url" : "/MediaCover/11/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt14452776",
+    "languageProfileId" : 1,
+    "lastAired" : "2026-01-01T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "Hulu",
+    "nextAiring" : "2026-01-01T22:00:00Z",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A drama series that premiered in 2022 on Hulu. Synthetic fixture entry.",
+    "path" : "/data/media/tv/The Bear",
+    "previousAiring" : "2025-12-25T22:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 7.4,
+      "votes" : 2520
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 30,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 2,
+          "episodeFileCount" : 0,
+          "nextAiring" : "2026-01-01T22:00:00Z",
+          "percentOfEpisodes" : 0,
+          "previousAiring" : "2025-12-25T22:00:00Z",
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 3
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "bear",
+    "statistics" : {
+      "episodeCount" : 2,
+      "episodeFileCount" : 0,
+      "percentOfEpisodes" : 0,
+      "releaseGroups" : [
+
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 0,
+      "totalEpisodeCount" : 3
+    },
+    "status" : "continuing",
+    "tags" : [
+
+    ],
+    "title" : "The Bear",
+    "titleSlug" : "the-bear",
+    "tmdbId" : 136315,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 403294,
+    "useSceneNumbering" : false,
+    "year" : 2022
+  },
+  {
+    "added" : "2025-12-25T19:09:04Z",
+    "airTime" : "03:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "andor",
+    "ended" : false,
+    "firstAired" : "2023-04-27T00:00:00Z",
+    "genres" : [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "War & Politics"
+    ],
+    "id" : 12,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+        "url" : "/MediaCover/12/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
+        "url" : "/MediaCover/12/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt9253284",
+    "languageProfileId" : 1,
+    "lastAired" : "2026-02-19T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "Disney+",
+    "nextAiring" : "2026-02-19T08:00:00Z",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A sci-fi & fantasy series that premiered in 2022 on Disney+. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Andor",
+    "previousAiring" : "2023-04-27T07:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 7.5,
+      "votes" : 187839
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 55,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : false,
+        "seasonNumber" : 0,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 8
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 8,
+          "episodeFileCount" : 8,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2023-04-27T07:00:00Z",
+          "releaseGroups" : [
+            "FW"
+          ],
+          "sizeOnDisk" : 38869840945,
+          "totalEpisodeCount" : 8
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 2,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "nextAiring" : "2026-02-19T08:00:00Z",
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 6
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "andor",
+    "statistics" : {
+      "episodeCount" : 8,
+      "episodeFileCount" : 8,
+      "percentOfEpisodes" : 100,
+      "releaseGroups" : [
+        "FW"
+      ],
+      "seasonCount" : 2,
+      "sizeOnDisk" : 38869840945,
+      "totalEpisodeCount" : 22
+    },
+    "status" : "continuing",
+    "tags" : [
+
+    ],
+    "title" : "Andor",
+    "titleSlug" : "andor",
+    "tmdbId" : 83867,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 393189,
+    "useSceneNumbering" : false,
+    "year" : 2022
+  },
+  {
+    "added" : "2025-12-27T20:09:05Z",
+    "airTime" : "03:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "arcane",
+    "ended" : true,
+    "firstAired" : "2021-03-11T00:00:00Z",
+    "genres" : [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "id" : 13,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
+        "url" : "/MediaCover/13/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
+        "url" : "/MediaCover/13/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt11126994",
+    "languageProfileId" : 1,
+    "lastAired" : "2021-03-11T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "Netflix",
+    "originalLanguage" : {
+      "id" : 1,
+      "name" : "English"
+    },
+    "overview" : "A animation series that premiered in 2021 on Netflix. Synthetic fixture entry.",
+    "path" : "/data/media/tv/Arcane",
+    "previousAiring" : "2021-03-11T08:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 6.9,
+      "votes" : 16873
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 34,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : false,
+        "seasonNumber" : 0,
+        "statistics" : {
+          "episodeCount" : 0,
+          "episodeFileCount" : 0,
+          "percentOfEpisodes" : 0,
+          "releaseGroups" : [
+
+          ],
+          "sizeOnDisk" : 0,
+          "totalEpisodeCount" : 1
+        }
+      },
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 6,
+          "episodeFileCount" : 6,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2021-03-11T08:00:00Z",
+          "releaseGroups" : [
+            "BONBON"
+          ],
+          "sizeOnDisk" : 9008434125,
+          "totalEpisodeCount" : 6
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "arcane",
+    "statistics" : {
+      "episodeCount" : 6,
+      "episodeFileCount" : 6,
+      "percentOfEpisodes" : 100,
+      "releaseGroups" : [
+        "BONBON"
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 9008434125,
+      "totalEpisodeCount" : 7
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "Arcane",
+    "titleSlug" : "arcane",
+    "tmdbId" : 94605,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 371028,
+    "useSceneNumbering" : false,
+    "year" : 2021
+  },
+  {
+    "added" : "2025-12-30T17:36:02Z",
+    "airTime" : "00:00",
+    "alternateTitles" : [
+
+    ],
+    "certification" : "TV-MA",
+    "cleanTitle" : "houseofthedragon",
+    "ended" : true,
+    "firstAired" : "2024-09-18T00:00:00Z",
+    "genres" : [
+      "Sci-Fi & Fantasy",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "id" : 14,
+    "images" : [
+      {
+        "coverType" : "poster",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+        "url" : "/MediaCover/14/poster.jpg"
+      },
+      {
+        "coverType" : "fanart",
+        "remoteUrl" : "https://image.tmdb.org/t/p/original/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+        "url" : "/MediaCover/14/fanart.jpg"
+      }
+    ],
+    "imdbId" : "tt11198330",
+    "languageProfileId" : 1,
+    "lastAired" : "2024-09-18T00:00:00Z",
+    "monitorNewItems" : "all",
+    "monitored" : true,
+    "network" : "HBO",
+    "originalLanguage" : {
+      "id" : 2,
+      "name" : "French"
+    },
+    "overview" : "A sci-fi & fantasy series that premiered in 2022 on HBO. Synthetic fixture entry.",
+    "path" : "/data/media/tv/House of the Dragon",
+    "previousAiring" : "2024-09-18T04:00:00Z",
+    "qualityProfileId" : 7,
+    "ratings" : {
+      "value" : 5.9,
+      "votes" : 1126
+    },
+    "rootFolderPath" : "/data/media/tv",
+    "runtime" : 32,
+    "seasonFolder" : false,
+    "seasons" : [
+      {
+        "monitored" : true,
+        "seasonNumber" : 1,
+        "statistics" : {
+          "episodeCount" : 8,
+          "episodeFileCount" : 8,
+          "percentOfEpisodes" : 100,
+          "previousAiring" : "2024-09-18T04:00:00Z",
+          "releaseGroups" : [
+            "TFA"
+          ],
+          "sizeOnDisk" : 7674900564,
+          "totalEpisodeCount" : 8
+        }
+      }
+    ],
+    "seriesType" : "standard",
+    "sortTitle" : "house of the dragon",
+    "statistics" : {
+      "episodeCount" : 8,
+      "episodeFileCount" : 8,
+      "percentOfEpisodes" : 100,
+      "releaseGroups" : [
+        "TFA"
+      ],
+      "seasonCount" : 1,
+      "sizeOnDisk" : 7674900564,
+      "totalEpisodeCount" : 8
+    },
+    "status" : "ended",
+    "tags" : [
+
+    ],
+    "title" : "House of the Dragon",
+    "titleSlug" : "house-of-the-dragon",
+    "tmdbId" : 94997,
+    "tvMazeId" : 0,
+    "tvRageId" : 0,
+    "tvdbId" : 371572,
+    "useSceneNumbering" : false,
+    "year" : 2022
+  }
+]

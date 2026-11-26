@@ -1,0 +1,561 @@
+{
+  "adult" : false,
+  "backdropPath" : "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+  "budget" : 160000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 1,
+        "character" : "Dom Cobb",
+        "creditId" : "52fe4534c3a368484e04de03",
+        "gender" : 2,
+        "id" : 6193,
+        "name" : "Leonardo DiCaprio",
+        "order" : 0,
+        "profilePath" : "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Arthur",
+        "creditId" : "52fe4534c3a368484e04de0b",
+        "gender" : 2,
+        "id" : 24045,
+        "name" : "Joseph Gordon-Levitt",
+        "order" : 1,
+        "profilePath" : "/z2FA8js799xqtfiFjBTicFYdfk.jpg"
+      },
+      {
+        "castId" : 2,
+        "character" : "Saito",
+        "creditId" : "52fe4534c3a368484e04de07",
+        "gender" : 2,
+        "id" : 3899,
+        "name" : "Ken Watanabe",
+        "order" : 2,
+        "profilePath" : "/AqK1DSCibb8VuMO6t5qH1LVMIYG.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Eames",
+        "creditId" : "52fe4534c3a368484e04de1b",
+        "gender" : 2,
+        "id" : 2524,
+        "name" : "Tom Hardy",
+        "order" : 3,
+        "profilePath" : "/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Ariadne",
+        "creditId" : "52fe4534c3a368484e04de13",
+        "gender" : 3,
+        "id" : 27578,
+        "name" : "Elliot Page",
+        "order" : 4,
+        "profilePath" : "/eCeFgzS8dYHnMfWQT0oQitCrsSz.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Yusuf",
+        "creditId" : "52fe4534c3a368484e04de4f",
+        "gender" : 2,
+        "id" : 95697,
+        "name" : "Dileep Rao",
+        "order" : 5,
+        "profilePath" : "/jRNn8SZqFXuI5wOOlHwYsWh0hXs.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Robert Fischer, Jr.",
+        "creditId" : "52fe4534c3a368484e04de1f",
+        "gender" : 2,
+        "id" : 2037,
+        "name" : "Cillian Murphy",
+        "order" : 6,
+        "profilePath" : "/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Peter Browning",
+        "creditId" : "52fe4534c3a368484e04de23",
+        "gender" : 2,
+        "id" : 13022,
+        "name" : "Tom Berenger",
+        "order" : 7,
+        "profilePath" : "/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Mal Cobb",
+        "creditId" : "52fe4534c3a368484e04de0f",
+        "gender" : 1,
+        "id" : 8293,
+        "name" : "Marion Cotillard",
+        "order" : 8,
+        "profilePath" : "/biitzOF0GffIqFYLyOPkoiaOngQ.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Maurice Fischer",
+        "creditId" : "52fe4534c3a368484e04de59",
+        "gender" : 2,
+        "id" : 4935,
+        "name" : "Pete Postlethwaite",
+        "order" : 9,
+        "profilePath" : "/2gpa75Ci4y2OKmOc8WXnaeGgyKF.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Stephen Miles",
+        "creditId" : "52fe4534c3a368484e04de17",
+        "gender" : 2,
+        "id" : 3895,
+        "name" : "Michael Caine",
+        "order" : 10,
+        "profilePath" : "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Nash",
+        "creditId" : "52fe4534c3a368484e04de27",
+        "gender" : 2,
+        "id" : 526,
+        "name" : "Lukas Haas",
+        "order" : 11,
+        "profilePath" : "/vabZQXlAhyW2GxQfDM1PhKURA8.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4534c3a368484e04de2d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Producer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "52fe4534c3a368484e04de33",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 556,
+        "job" : "Producer",
+        "name" : "Emma Thomas",
+        "profilePath" : "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+      },
+      {
+        "creditId" : "6168e57da802360043ef85d0",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Writer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "56e8462cc3a368408400354c",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "5bcdef72c3a368287002852f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2027976,
+        "job" : "Producer",
+        "name" : "Kanjiro Sakura",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5bcdef7992514161260237d1",
+        "department" : "Production",
+        "gender" : 0,
+        "id" : 2157775,
+        "job" : "Producer",
+        "name" : "Yoshikuni Taki",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e83ac2ee33f830018359a00",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Director",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "",
+    "imdbId" : "tt1375666",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/inception",
+  "id" : 27205,
+  "imdbId" : "tt1375666",
+  "keywords" : [
+    {
+      "id" : 10364,
+      "name" : "mission"
+    },
+    {
+      "id" : 1566,
+      "name" : "dreams"
+    },
+    {
+      "id" : 1930,
+      "name" : "kidnapping"
+    },
+    {
+      "id" : 470,
+      "name" : "spy"
+    },
+    {
+      "id" : 1501,
+      "name" : "allegory"
+    },
+    {
+      "id" : 6258,
+      "name" : "intellectual"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:36:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 61,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "27205",
+    "externalServiceSlug4k" : null,
+    "id" : 65,
+    "imdbId" : "tt1375666",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+    "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "id" : 98,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:36:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 61,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "27205",
+          "externalServiceSlug4k" : null,
+          "id" : 65,
+          "imdbId" : "tt1375666",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:36:02.000Z",
+          "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/27205",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 27205,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-31T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-31T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/27205",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 27205,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-31T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Inception",
+  "overview" : "A action film released in 2010. Synthetic fixture entry.",
+  "popularity" : 53.2739,
+  "posterPath" : "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 923,
+      "logoPath" : "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name" : "Legendary Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 9996,
+      "logoPath" : "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+      "name" : "Syncopy",
+      "originCountry" : "GB"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "mpj9dL7swwk",
+      "name" : "The Dream Sequence",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=mpj9dL7swwk"
+    },
+    {
+      "key" : "cdx31ak4KbQ",
+      "name" : "35mm Theatrical Trailer #3",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=cdx31ak4KbQ"
+    },
+    {
+      "key" : "k5DTbekB86s",
+      "name" : "The Final Scene",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=k5DTbekB86s"
+    }
+  ],
+  "releaseDate" : "2010-07-15",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "2010-07-13T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2010-07-16T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "2020-08-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2010-12-07T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 839030630,
+  "runtime" : 148,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    },
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    },
+    {
+      "english_name" : "Swahili",
+      "iso_639_1" : "sw",
+      "name" : "Kiswahili"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Inception",
+  "video" : false,
+  "voteAverage" : 8.372,
+  "voteCount" : 40829,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/27205-inception/watch?locale=US"
+    }
+  ]
+}

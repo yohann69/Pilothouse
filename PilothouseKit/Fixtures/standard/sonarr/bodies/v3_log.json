@@ -1,0 +1,709 @@
+{
+  "page" : 1,
+  "pageSize" : 100,
+  "records" : [
+    {
+      "id" : 63342,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T18:01:58Z"
+    },
+    {
+      "id" : 63341,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T18:01:58Z"
+    },
+    {
+      "id" : 63340,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:57:29Z"
+    },
+    {
+      "id" : 63339,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:57:29Z"
+    },
+    {
+      "id" : 63338,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:57:28Z"
+    },
+    {
+      "id" : 63337,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:56:58Z"
+    },
+    {
+      "id" : 63336,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:56:58Z"
+    },
+    {
+      "id" : 63335,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:51:58Z"
+    },
+    {
+      "id" : 63334,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:51:58Z"
+    },
+    {
+      "id" : 63333,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:46:58Z"
+    },
+    {
+      "id" : 63332,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:46:58Z"
+    },
+    {
+      "id" : 63331,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:41:59Z"
+    },
+    {
+      "id" : 63330,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:41:59Z"
+    },
+    {
+      "id" : 63329,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:41:58Z"
+    },
+    {
+      "id" : 63328,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:41:58Z"
+    },
+    {
+      "id" : 63327,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:41:58Z"
+    },
+    {
+      "id" : 63326,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:36:58Z"
+    },
+    {
+      "id" : 63325,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:36:58Z"
+    },
+    {
+      "id" : 63324,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:31:58Z"
+    },
+    {
+      "id" : 63323,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:31:58Z"
+    },
+    {
+      "id" : 63322,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:26:58Z"
+    },
+    {
+      "id" : 63321,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:26:58Z"
+    },
+    {
+      "id" : 63320,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:26:29Z"
+    },
+    {
+      "id" : 63319,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:26:28Z"
+    },
+    {
+      "id" : 63318,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:26:28Z"
+    },
+    {
+      "id" : 63317,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:21:58Z"
+    },
+    {
+      "id" : 63316,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:21:58Z"
+    },
+    {
+      "id" : 63315,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:16:58Z"
+    },
+    {
+      "id" : 63314,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:16:58Z"
+    },
+    {
+      "id" : 63313,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:11:58Z"
+    },
+    {
+      "id" : 63312,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:11:58Z"
+    },
+    {
+      "id" : 63311,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:10:59Z"
+    },
+    {
+      "id" : 63310,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T17:10:58Z"
+    },
+    {
+      "id" : 63309,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T17:10:58Z"
+    },
+    {
+      "id" : 63308,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T17:06:58Z"
+    },
+    {
+      "id" : 63307,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T17:06:58Z"
+    },
+    {
+      "id" : 63306,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T17:01:58Z"
+    },
+    {
+      "id" : 63305,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T17:01:58Z"
+    },
+    {
+      "id" : 63304,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:56:58Z"
+    },
+    {
+      "id" : 63303,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:56:58Z"
+    },
+    {
+      "id" : 63302,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:55:28Z"
+    },
+    {
+      "id" : 63301,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:55:28Z"
+    },
+    {
+      "id" : 63300,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:55:28Z"
+    },
+    {
+      "id" : 63299,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:51:58Z"
+    },
+    {
+      "id" : 63298,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:51:58Z"
+    },
+    {
+      "id" : 63297,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:46:58Z"
+    },
+    {
+      "id" : 63296,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:46:58Z"
+    },
+    {
+      "id" : 63295,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:41:58Z"
+    },
+    {
+      "id" : 63294,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:41:58Z"
+    },
+    {
+      "id" : 63293,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:39:58Z"
+    },
+    {
+      "id" : 63292,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:39:58Z"
+    },
+    {
+      "id" : 63291,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:39:58Z"
+    },
+    {
+      "id" : 63290,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:36:58Z"
+    },
+    {
+      "id" : 63289,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:36:58Z"
+    },
+    {
+      "id" : 63288,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:31:58Z"
+    },
+    {
+      "id" : 63287,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:31:58Z"
+    },
+    {
+      "id" : 63286,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:26:58Z"
+    },
+    {
+      "id" : 63285,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:26:58Z"
+    },
+    {
+      "id" : 63284,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:24:28Z"
+    },
+    {
+      "id" : 63283,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:24:28Z"
+    },
+    {
+      "id" : 63282,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:24:28Z"
+    },
+    {
+      "id" : 63281,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:21:58Z"
+    },
+    {
+      "id" : 63280,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:21:58Z"
+    },
+    {
+      "id" : 63279,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:16:58Z"
+    },
+    {
+      "id" : 63278,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:16:58Z"
+    },
+    {
+      "id" : 63277,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:11:58Z"
+    },
+    {
+      "id" : 63276,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:11:58Z"
+    },
+    {
+      "id" : 63275,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:08:58Z"
+    },
+    {
+      "id" : 63274,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T16:08:58Z"
+    },
+    {
+      "id" : 63273,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T16:08:58Z"
+    },
+    {
+      "id" : 63272,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T16:06:58Z"
+    },
+    {
+      "id" : 63271,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T16:06:58Z"
+    },
+    {
+      "id" : 63270,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T16:01:58Z"
+    },
+    {
+      "id" : 63269,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T16:01:58Z"
+    },
+    {
+      "id" : 63268,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T15:56:58Z"
+    },
+    {
+      "id" : 63267,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T15:56:58Z"
+    },
+    {
+      "id" : 63266,
+      "level" : "info",
+      "logger" : "SceneMappingService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T15:56:28Z"
+    },
+    {
+      "id" : 63265,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:53:28Z"
+    },
+    {
+      "id" : 63264,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T15:53:28Z"
+    },
+    {
+      "id" : 63263,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T15:53:28Z"
+    },
+    {
+      "id" : 63262,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T15:51:58Z"
+    },
+    {
+      "id" : 63261,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T15:51:58Z"
+    },
+    {
+      "id" : 63260,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T15:46:58Z"
+    },
+    {
+      "id" : 63259,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:46:58Z"
+    },
+    {
+      "id" : 63258,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T15:41:28Z"
+    },
+    {
+      "id" : 63257,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T15:41:28Z"
+    },
+    {
+      "id" : 63256,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T15:41:28Z"
+    },
+    {
+      "id" : 63255,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T15:37:58Z"
+    },
+    {
+      "id" : 63254,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T15:37:58Z"
+    },
+    {
+      "id" : 63253,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:37:57Z"
+    },
+    {
+      "id" : 63252,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T15:36:27Z"
+    },
+    {
+      "id" : 63251,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T15:36:27Z"
+    },
+    {
+      "id" : 63250,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T15:31:27Z"
+    },
+    {
+      "id" : 63249,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T15:31:27Z"
+    },
+    {
+      "id" : 63248,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Episode file imported",
+      "time" : "2026-01-01T15:26:27Z"
+    },
+    {
+      "id" : 63247,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Housekeeping completed",
+      "time" : "2026-01-01T15:26:27Z"
+    },
+    {
+      "id" : 63246,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "RSS Sync Completed. Reports found: 75, Reports grabbed: 1",
+      "time" : "2026-01-01T15:22:28Z"
+    },
+    {
+      "id" : 63245,
+      "level" : "info",
+      "logger" : "DownloadDecisionMaker",
+      "message" : "Searching for missing episodes",
+      "time" : "2026-01-01T15:22:28Z"
+    },
+    {
+      "id" : 63244,
+      "level" : "info",
+      "logger" : "RssSyncService",
+      "message" : "Checking for updates",
+      "time" : "2026-01-01T15:22:27Z"
+    },
+    {
+      "id" : 63243,
+      "level" : "info",
+      "logger" : "ImportListSyncService",
+      "message" : "Refreshing series information",
+      "time" : "2026-01-01T15:21:27Z"
+    }
+  ],
+  "sortDirection" : "descending",
+  "sortKey" : "time",
+  "totalRecords" : 8584
+}
