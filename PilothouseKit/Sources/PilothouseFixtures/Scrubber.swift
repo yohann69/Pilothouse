@@ -6,7 +6,8 @@ public final class Scrubber: @unchecked Sendable {
     /// Lowercased original → replacement. Matched as whole words, case-insensitively, longest first, in one pass
     /// (so a replacement is never re-replaced).
     private var pairs: [String: String] = [:]
-    private var regex: NSRegularExpression?
+    /// Distinct key lengths (in characters), longest first.
+    private var lengths: [Int] = []
     private var dirty = true
 
     private(set) var ipMap: [String: String] = [:]
@@ -148,16 +149,38 @@ public final class Scrubber: @unchecked Sendable {
         return out
     }
 
+    /// Whole-word, case-insensitive, longest-first replacement of every registered pair in one pass.
+    /// Uses a dictionary probe per word start and key length (a regex alternation of thousands of keys is
+    /// far too slow on large recordings).
     public func replacePairs(_ s: String) -> String {
         guard !pairs.isEmpty, s.count >= 3 else { return s }
         if dirty {
-            let keys = pairs.keys.sorted { $0.count == $1.count ? $0 < $1 : $0.count > $1.count }
-            let alt = keys.map(NSRegularExpression.escapedPattern(for:)).joined(separator: "|")
-            regex = try? NSRegularExpression(pattern: "(?i)(?<![\\p{L}\\p{N}])(?:\(alt))(?![\\p{L}\\p{N}])")
+            lengths = Set(pairs.keys.map(\.count)).sorted(by: >)
             dirty = false
         }
-        guard let regex else { return s }
-        return replace(regex, in: s) { self.pairs[$0.lowercased()] ?? $0 }
+        let orig = Array(s)
+        let low = Array(s.lowercased())
+        guard orig.count == low.count else { return s } // exotic case mappings: leave as is
+        func isWord(_ c: Character) -> Bool { c.isLetter || c.isNumber }
+        var out = ""
+        var i = 0
+        var changed = false
+        let n = low.count
+        while i < n {
+            if i == 0 || !isWord(low[i - 1]) {
+                var hit: (Int, String)?
+                for l in lengths where i + l <= n {
+                    if i + l < n, isWord(low[i + l]) { continue }
+                    if let r = pairs[String(low[i..<(i + l)])] { hit = (l, r); break }
+                }
+                if let (l, r) = hit {
+                    out += r; i += l; changed = true
+                    continue
+                }
+            }
+            out.append(orig[i]); i += 1
+        }
+        return changed ? out : s
     }
 
     /// Keeps public hosts; everything else gets a synthetic host and loses its query and secret-looking path segments.

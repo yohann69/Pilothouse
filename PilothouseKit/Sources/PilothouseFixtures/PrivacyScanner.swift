@@ -79,7 +79,14 @@ public enum PrivacyScanner {
             if inString {
                 if escaped { escaped = false; cur.append(ch); continue }
                 if ch == "\\" { escaped = true; continue }
-                if ch == "\"" { inString = false; if cur.count >= 4 && cur.count <= 200 { out.insert(cur) }; cur = ""; continue }
+                if ch == "\"" {
+                    inString = false
+                    if cur.count >= 4 && cur.count <= 300 {
+                        out.insert(cur)
+                        out.insert(cur.split { !($0.isLetter || $0.isNumber) }.joined(separator: " "))
+                    }
+                    cur = ""; continue
+                }
                 cur.append(ch)
             } else if ch == "\"" { inString = true }
         }
@@ -98,7 +105,7 @@ public enum PrivacyScanner {
     /// Hash forms of a banned name: the lowercased string and its plain word form.
     public static func denylistEntries(_ name: String) -> [String] {
         let l = name.lowercased().trimmingCharacters(in: .whitespacesAndNewlines)
-        let words = l.split { !($0.isLetter || $0.isNumber) }.prefix(6).joined(separator: " ")
+        let words = l.split { !($0.isLetter || $0.isNumber) }.joined(separator: " ")
         return Array(Set([l, words].filter { $0.count >= 4 }.map(SHA256.hex)))
     }
 

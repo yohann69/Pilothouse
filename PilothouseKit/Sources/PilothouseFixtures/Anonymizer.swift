@@ -57,6 +57,11 @@ public final class Anonymizer {
 
     public private(set) var warnings: [String] = []
 
+    static let catalogTitles = Set(SyntheticCatalog.movies.map { $0.title.lowercased() } + SyntheticCatalog.series.map { $0.title.lowercased() })
+    /// Product and protocol names that are never personal, even when a user name or label contains them.
+    static let publicWords: Set<String> = ["plex", "jellyfin", "emby", "torznab", "newznab", "radarr", "sonarr", "prowlarr", "lidarr",
+                                           "readarr", "bazarr", "seerr", "overseerr", "jellyseerr", "qbittorrent", "transmission",
+                                           "deluge", "sabnzbd", "nzbget", "admin", "user", "local", "owner", "default", "movies", "series"]
     static let people = ["Alex", "Sam", "Jordan", "Taylor", "Morgan", "Casey", "Riley", "Jamie", "Robin", "Drew", "Avery", "Quinn"]
     static let safeLabels: Set<String> = ["4k", "uhd", "hd", "kids", "anime", "documentary", "favorites", "seerr", "radarr", "sonarr",
                                           "movies", "tv", "series", "music", "books", "cross-seed", "cross-seed-link", "upgrade", "french", "english"]
@@ -227,13 +232,14 @@ public final class Anonymizer {
     }
 
     private func registerTitle(_ t: String, _ new: String, year: Int?, newYear: Int?) {
-        let catalogTitles = Set(SyntheticCatalog.movies.map { $0.title.lowercased() } + SyntheticCatalog.series.map { $0.title.lowercased() })
+        let catalogTitles = Self.catalogTitles
         if let year, let newYear {
             scrubber.add("\(t) (\(year))", "\(new) (\(newYear))")
             scrubber.add("\(t) \(year)", "\(new) \(newYear)")
         }
         scrubber.add(t, new)
-        if t.count >= 5, !catalogTitles.contains(t.lowercased()) { needles.insert(t.lowercased()) }
+        // Single-word titles ("Obsession") are ordinary words that public TMDB text legitimately contains.
+        if t.count >= 5, t.contains(" "), !catalogTitles.contains(t.lowercased()) { needles.insert(t.lowercased()) }
     }
 
     private func robinIndex(_ n: Int) -> Int {
@@ -253,7 +259,7 @@ public final class Anonymizer {
             userNames[v.lowercased()] = n
             // "Name123" → "Name": stems show up in tags, folders and log lines.
             let stem = String(v.prefix { $0.isLetter })
-            if stem.count >= 4 { scrubber.add(stem, name); needles.insert(stem.lowercased()) }
+            if stem.count >= 4, !Self.publicWords.contains(stem.lowercased()) { scrubber.add(stem, name); needles.insert(stem.lowercased()) }
             if let local = v.split(separator: "@").first, v.contains("@"), local.count >= 4 {
                 scrubber.add(String(local), name.lowercased()); needles.insert(local.lowercased())
             }
@@ -974,6 +980,10 @@ public final class Anonymizer {
                 d["credits"] = .object(credits)
             }
             if let v = d["relatedVideos"]?.arrayValue { d["relatedVideos"] = .array(Array(v.prefix(3))) }
+            // Per-country lists are huge: keep the US entry only.
+            let us = { (x: JSONValue) in x["iso_3166_1"]?.stringValue == "US" }
+            if let w = d["watchProviders"]?.arrayValue { d["watchProviders"] = .array(w.filter(us)) }
+            if let r = d["releases"]?["results"]?.arrayValue { d["releases"]?["results"] = .array(r.filter(us)) }
             if let k = d["keywords"]?.arrayValue { d["keywords"] = .array(Array(k.prefix(6))) }
             if let s = d["seasons"]?.arrayValue { d["seasons"] = .array(s.map { var x = $0; if x["overview"] != nil { x["overview"] = "" }; return x }) }
             for k in ["lastEpisodeToAir", "nextEpisodeToAir"] {
@@ -1076,21 +1086,81 @@ public final class Anonymizer {
     /// Every recorded sensitive string (names, titles, torrent and indexer names…), catalog titles excluded.
     /// Only ever hashed before being written anywhere.
     public var sensitiveNames: [String] {
-        let catalogTitles = Set(SyntheticCatalog.movies.map { $0.title.lowercased() } + SyntheticCatalog.series.map { $0.title.lowercased() })
-        return needles.filter { $0.count >= 4 && !catalogTitles.contains($0) && !Self.safeLabels.contains($0) }.sorted()
+        let catalogTitles = Self.catalogTitles
+        return needles.filter { $0.count >= 4 && !catalogTitles.contains($0) && !Self.safeLabels.contains($0) && !Self.publicWords.contains($0) }.sorted()
     }
 
     /// Recorded sensitive strings that still appear in the output (should be empty).
     public func leaks(in output: [FixtureKind: Routes]) -> [String] {
-        let catalogTitles = Set(SyntheticCatalog.movies.map { $0.title.lowercased() } + SyntheticCatalog.series.map { $0.title.lowercased() })
-        let checks = needles.filter { $0.count >= 4 && !catalogTitles.contains($0) && !Self.safeLabels.contains($0) }
+        let catalogTitles = Self.catalogTitles
+        _ = catalogTitles
+        let checks = sensitiveNames
+        let matcher = MultiMatcher(checks)
         var found: [String] = []
         for (kind, routes) in output {
             for (route, data) in routes {
                 let s = String(decoding: data, as: UTF8.self).lowercased()
-                for n in checks where s.contains(n) {
+                for i in matcher.matches(in: s).sorted() {
+                    let n = checks[i]
                     found.append("\(kind.rawValue) \(route.path): \(n.prefix(3))… (\(n.count) chars)")
                 }
+            }
+        }
+        return found
+    }
+}
+
+/// Aho-Corasick over UTF-8 bytes: finds which of many patterns occur in a text in one pass.
+public struct MultiMatcher: Sendable {
+    private var next: [[UInt8: Int32]] = [[:]]
+    private var fail: [Int32] = [0]
+    private var out: [[Int]] = [[]]
+    private var lengths: [Int] = []
+
+    public init(_ patterns: [String]) {
+        lengths = patterns.map { $0.utf8.count }
+        for (i, p) in patterns.enumerated() {
+            var node = 0
+            for b in p.utf8 {
+                if let n = next[node][b] { node = Int(n); continue }
+                next.append([:]); fail.append(0); out.append([])
+                next[node][b] = Int32(next.count - 1)
+                node = next.count - 1
+            }
+            out[node].append(i)
+        }
+        var queue: [Int] = []
+        for (_, c) in next[0] { queue.append(Int(c)) }
+        var head = 0
+        while head < queue.count {
+            let u = queue[head]; head += 1
+            for (b, v) in next[u] {
+                let vi = Int(v)
+                var f = Int(fail[u])
+                while f != 0 && next[f][b] == nil { f = Int(fail[f]) }
+                let target = next[f][b].map(Int.init) ?? 0
+                fail[vi] = Int32(target == vi ? 0 : target)
+                out[vi] += out[Int(fail[vi])]
+                queue.append(vi)
+            }
+        }
+    }
+
+    /// Indices of the patterns found in `text` as whole words (not preceded or followed by an ASCII letter or digit).
+    public func matches(in text: String) -> Set<Int> {
+        var found = Set<Int>()
+        var node = 0
+        let bytes = Array(text.utf8)
+        func isWord(_ b: UInt8) -> Bool { (b >= 48 && b <= 57) || (b >= 65 && b <= 90) || (b >= 97 && b <= 122) }
+        for (i, b) in bytes.enumerated() {
+            while node != 0 && next[node][b] == nil { node = Int(fail[node]) }
+            node = next[node][b].map(Int.init) ?? 0
+            for p in out[node] where !found.contains(p) {
+                let len = lengths[p]
+                let start = i - len + 1
+                if start > 0, isWord(bytes[start - 1]), isWord(bytes[start]) { continue }
+                if i + 1 < bytes.count, isWord(bytes[i + 1]), isWord(bytes[i]) { continue }
+                found.insert(p)
             }
         }
         return found
