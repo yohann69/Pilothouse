@@ -58,3 +58,22 @@ struct ArrResourcesLiveTests {
         #expect(try await c.providers(.indexer).first { $0.id == idx.id }?.priority == original)
     }
 }
+
+extension ArrResourcesLiveTests {
+    /// Adds a public indexer from the catalog (disabled), reads it back, and deletes it.
+    @Test(.enabled(if: Live.available)) func addAndDeleteIndexerFromCatalog() async throws {
+        let p = ProwlarrClient(config: Live.configs[.prowlarr]!)
+        let schema = try await p.schema(.indexer)
+        var yts = try #require(schema.first { $0.catalogName == "YTS" })
+        yts.name = "pilothouse-test-yts"
+        yts.enable = false
+        if let first = yts.fields.first(where: { $0.name == "baseUrl" })?.options.first { yts.setValue("baseUrl", first.value) }
+        if let profile = try await p.appProfiles().first { yts["appProfileId"] = JSONValue(profile.id) }
+        let created = try await p.create(.indexer, yts, forceSave: true)
+        let id = try #require(created.id)
+        defer { Task { try? await p.delete(.indexer, id: id) } }
+        #expect(try await p.providers(.indexer).contains { $0.id == id && $0.name == "pilothouse-test-yts" && !$0.enable })
+        try await p.delete(.indexer, id: id)
+        #expect(try await !p.providers(.indexer).contains { $0.id == id })
+    }
+}

@@ -92,6 +92,15 @@ public struct ArrProvider: Sendable, Hashable, Identifiable {
         get { raw["name"]?.stringValue ?? implementationName }
         set { raw["name"] = .string(newValue) }
     }
+    /// Title for catalog entries: the definition's own name ("YTS"), else the implementation ("Transmission").
+    public var catalogName: String {
+        if let n = raw["name"]?.stringValue, !n.isEmpty { return n }
+        return implementationName
+    }
+    /// Stable identity of a schema template (indexer definitions share one implementation).
+    public var catalogKey: String {
+        [raw["definitionName"]?.stringValue, implementation, raw["name"]?.stringValue].compactMap { $0 }.joined(separator: "/")
+    }
     public var implementation: String { raw["implementation"]?.stringValue ?? "" }
     public var implementationName: String { raw["implementationName"]?.stringValue ?? raw["definitionName"]?.stringValue ?? implementation }
     public var enable: Bool {
@@ -153,6 +162,12 @@ public struct ArrAppProfile: Codable, Sendable, Hashable, Identifiable {
     public var enableAutomaticSearch: Bool
     public var enableInteractiveSearch: Bool
     public var minimumSeeders: Int
+
+    public init(id: Int, name: String, enableRss: Bool, enableAutomaticSearch: Bool, enableInteractiveSearch: Bool, minimumSeeders: Int) {
+        self.id = id; self.name = name; self.enableRss = enableRss
+        self.enableAutomaticSearch = enableAutomaticSearch; self.enableInteractiveSearch = enableInteractiveSearch
+        self.minimumSeeders = minimumSeeders
+    }
 }
 
 public extension ArrClient {
