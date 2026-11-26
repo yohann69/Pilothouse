@@ -118,7 +118,7 @@ enum JellyfinMapper {
             return MSPerson(id: p.Id ?? name, name: name, role: p.Role, thumb: imagePath(p.Id, "Primary", tag: p.PrimaryImageTag))
         }
 
-        let media = (j.MediaSources ?? []).map { media($0, item: j) }
+        let sources = (j.MediaSources ?? []).map { Self.media($0, item: j) }
         let chapterMarkers = chapters(j.Chapters ?? [], duration: duration)
         var markers = segmentMarkers(segments)
         if markers.isEmpty { markers = embyMarkers(j.Chapters ?? [], duration: duration) }
@@ -138,7 +138,7 @@ enum JellyfinMapper {
             viewedLeafCount: viewedLeaf, index: j.IndexNumber, parentIndex: j.ParentIndexNumber,
             parentID: parentID, parentTitle: parentTitle, grandparentID: grandparentID, grandparentTitle: grandparentTitle,
             grandparentThumb: grandparentThumb, grandparentArt: grandparentArt, libraryID: libraryID,
-            media: media, markers: markers, chapters: chapterMarkers)
+            media: sources, markers: markers, chapters: chapterMarkers)
     }
 
     // MARK: Media
