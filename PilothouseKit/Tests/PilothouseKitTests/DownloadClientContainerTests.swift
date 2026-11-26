@@ -80,6 +80,9 @@ struct DownloadClientContainerTests {
     }
 }
 
+#if canImport(Darwin)
+// Discovery is used by the macOS app only; its URLSession requests hang under swift-corelibs-foundation
+// in this test (seen on Linux with Swift 6.2), which would stall the Linux CI job.
 extension DownloadClientContainerTests {
     /// Network discovery recognises each running client (rTorrent has no GET fingerprint).
     @Test(.enabled(if: ContainerCI.enabled))
@@ -91,6 +94,7 @@ extension DownloadClientContainerTests {
         }
     }
 }
+#endif
 
 // MARK: - Helpers
 
