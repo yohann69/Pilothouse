@@ -24,13 +24,23 @@ struct RootView: View {
     var body: some View {
         @Bindable var app = app
         NavigationSplitView(columnVisibility: $columnVisibility) {
-            List(selection: $app.selection) {
+            List(selection: sidebarSelection) {
                 ForEach(groups, id: \.0) { group in
                     SwiftUI.Section(group.0) {
-                        ForEach(group.1) { section in
+                        ForEach(group.1.filter { $0 != .mediaLibrary }) { section in
                             Label(section.title, systemImage: section.symbol)
                                 .badge(badge(for: section))
-                                .tag(section)
+                                .tag(SidebarTag.section(section))
+                        }
+                    }
+                    if app.mode == .library && group.0 == Section.home.group {
+                        ForEach(app.allMediaServers, id: \.config.id) { server in
+                            SwiftUI.Section(app.allMediaServers.count > 1 ? server.name : "Library") {
+                                ForEach(server.libraries) { lib in
+                                    Label(lib.title, systemImage: lib.type.symbol)
+                                        .tag(SidebarTag.library(LibraryRef(server: server.config.id, library: lib.id)))
+                                }
+                            }
                         }
                     }
                 }
@@ -75,6 +85,22 @@ struct RootView: View {
         }
     }
 
+    /// Maps sidebar rows (sections and media-server libraries) to the app's selection.
+    private var sidebarSelection: Binding<SidebarTag?> {
+        Binding(
+            get: {
+                if app.selection == .mediaLibrary, let l = app.selectedLibrary { return .library(l) }
+                return app.selection.map { .section($0) }
+            },
+            set: { tag in
+                switch tag {
+                case .section(let s): app.selection = s
+                case .library(let l): app.selectedLibrary = l; app.selection = .mediaLibrary
+                case nil: break
+                }
+            })
+    }
+
     private func badge(for section: Section) -> Int {
         switch section {
         case .requests: app.seerr?.counts?.pending ?? 0
@@ -87,6 +113,9 @@ struct RootView: View {
     private func detail(for section: Section) -> some View {
         switch section {
         case .home: LibraryHomeView()
+        case .mediaLibrary:
+            if let ref = app.selectedLibrary, app.mediaServer(ref.server) != nil { MediaLibraryView(ref: ref).id(ref) }
+            else { ContentUnavailableView("Choose a Library", systemImage: "rectangle.stack", description: Text("Pick a library in the sidebar.")) }
         case .browseMovies: LibraryBrowseView(kind: .movies)
         case .browseShows: LibraryBrowseView(kind: .shows)
         case .dashboard: DashboardView()
@@ -234,5 +263,24 @@ struct ModeSwitcher: View {
             .glassEffect(.regular, in: .capsule)
         }
         .labelStyle(.titleAndIcon)
+    }
+}
+
+
+enum SidebarTag: Hashable {
+    case section(Section)
+    case library(LibraryRef)
+}
+
+extension MSLibraryType {
+    var symbol: String {
+        switch self {
+        case .movies: "film"
+        case .shows: "tv"
+        case .music: "music.note"
+        case .photos: "photo"
+        case .mixed: "rectangle.stack"
+        case .other: "folder"
+        }
     }
 }

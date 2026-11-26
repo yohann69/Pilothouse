@@ -6,7 +6,7 @@ import UserNotifications
 /// Sidebar destinations.
 enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     // Library mode
-    case home, browseMovies, browseShows
+    case home, mediaLibrary, browseMovies, browseShows
     // Manage mode
     case dashboard, calendar, activity
     case movies, series
@@ -20,6 +20,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     var title: String {
         switch self {
         case .home: "Home"
+        case .mediaLibrary: "Library"
         case .browseMovies: "Movies"
         case .browseShows: "Shows"
         case .dashboard: "Dashboard"
@@ -40,6 +41,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     var symbol: String {
         switch self {
         case .home: "house"
+        case .mediaLibrary: "rectangle.stack"
         case .browseMovies: "film"
         case .browseShows: "tv"
         case .dashboard: "square.grid.2x2"
@@ -60,7 +62,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     var group: String {
         switch self {
         case .home: "Watch"
-        case .browseMovies, .browseShows: "Library"
+        case .mediaLibrary, .browseMovies, .browseShows: "Library"
         case .dashboard, .calendar, .activity: "Overview"
         case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
@@ -73,7 +75,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     /// Service(s) required for this section to be useful.
     var requires: [ServiceKind] {
         switch self {
-        case .dashboard, .calendar, .activity, .system, .home: []
+        case .dashboard, .calendar, .activity, .system, .home, .mediaLibrary: []
         case .browseMovies: [.radarr]
         case .browseShows: [.sonarr]
         case .movies: [.radarr]
@@ -87,7 +89,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     /// Which mode the section belongs to.
     var mode: AppMode {
         switch self {
-        case .home, .browseMovies, .browseShows: .library
+        case .home, .mediaLibrary, .browseMovies, .browseShows: .library
         default: .manage
         }
     }
@@ -167,6 +169,15 @@ final class AppModel {
     private(set) var seerrStores: [UUID: SeerrStore] = [:]
     private(set) var torrentStores: [UUID: TorrentStore] = [:]
     private(set) var prowlarrStores: [UUID: ProwlarrStore] = [:]
+    private(set) var mediaServerStores: [UUID: MediaServerStore] = [:]
+    /// Selected media-server library when `selection == .mediaLibrary`.
+    var selectedLibrary: LibraryRef? {
+        didSet { if let v = selectedLibrary, let d = try? JSONEncoder().encode(v) { UserDefaults.standard.set(d, forKey: "selectedLibrary") } }
+    }
+    /// On-disk cache for instant launch.
+    let localStore: LocalStore? = try? LocalStore(url: URL.applicationSupportDirectory.appending(path: "Pilothouse/cache.sqlite"))
+    /// Cross-service identity index.
+    let graph = MediaGraph()
     /// Which instance each section shows, per service kind.
     private(set) var activeIDs: [ServiceKind: UUID] = [:]
 
@@ -176,6 +187,12 @@ final class AppModel {
     var seerr: SeerrStore? { activeStore(.seerr, seerrStores) }
     var torrents: TorrentStore? { activeStore(.qbittorrent, torrentStores) }
     var prowlarr: ProwlarrStore? { activeStore(.prowlarr, prowlarrStores) }
+    /// Every connected media server (Plex, Jellyfin, Emby), in settings order.
+    var allMediaServers: [MediaServerStore] {
+        services.filter { $0.kind.family == .mediaServer && $0.isConfigured }.compactMap { mediaServerStores[$0.id] }
+    }
+    var hasMediaServer: Bool { !allMediaServers.isEmpty }
+    func mediaServer(_ id: UUID) -> MediaServerStore? { mediaServerStores[id] }
 
     // All instances, in settings order (used by aggregate screens).
     var allRadarr: [RadarrStore] { ordered(.radarr, radarrStores) }
@@ -209,6 +226,7 @@ final class AppModel {
 
     private init() {
         selection = mode == .library ? librarySelection : manageSelection
+        if let d = UserDefaults.standard.data(forKey: "selectedLibrary") { selectedLibrary = try? JSONDecoder().decode(LibraryRef.self, from: d) }
         load()
         if let raw = UserDefaults.standard.dictionary(forKey: "activeInstances") as? [String: String] {
             for (k, v) in raw { if let kind = ServiceKind(rawValue: k), let id = UUID(uuidString: v) { activeIDs[kind] = id } }
@@ -247,7 +265,11 @@ final class AppModel {
     var hasAnyService: Bool { services.contains { $0.isConfigured } }
 
     func isAvailable(_ section: Section) -> Bool {
-        section.requires.allSatisfy(isConfigured)
+        switch section {
+        case .mediaLibrary: return hasMediaServer
+        case .browseMovies, .browseShows: return !hasMediaServer && section.requires.allSatisfy(isConfigured)
+        default: return section.requires.allSatisfy(isConfigured)
+        }
     }
 
     /// Insert or update a connection (matched by id).
@@ -314,6 +336,20 @@ final class AppModel {
         sync(.sonarr, &sonarrStores, config: { $0.config }, make: SonarrStore.init)
         sync(.seerr, &seerrStores, config: { $0.config }, make: SeerrStore.init)
         sync(.prowlarr, &prowlarrStores, config: { $0.config }, make: ProwlarrStore.init)
+        for kind in ServiceKind.kinds(in: .mediaServer) {
+            let wanted = instances(kind)
+            for (id, store) in mediaServerStores where store.config.kind == kind && !wanted.contains(where: { $0.id == id && $0 == store.config }) {
+                store.stopEvents()
+                mediaServerStores[id] = nil
+            }
+            for c in wanted where mediaServerStores[c.id] == nil {
+                if let provider = MediaServerFactory.make(c) {
+                    let store = MediaServerStore(config: c, provider: provider, cache: localStore, graph: graph)
+                    mediaServerStores[c.id] = store
+                    store.startEvents()
+                }
+            }
+        }
         sync(.qbittorrent, &torrentStores, config: { $0.config }, make: { c in
             let s = TorrentStore(config: c)
             s.startBackground()

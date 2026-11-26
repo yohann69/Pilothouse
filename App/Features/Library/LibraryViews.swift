@@ -31,6 +31,7 @@ struct LibraryItem: Identifiable, Hashable {
 enum LibraryRoute: Hashable {
     case radarr(Int)
     case sonarr(Int)
+    case media(MediaRoute)
 }
 
 @MainActor
@@ -76,6 +77,8 @@ struct LibraryDestination: View {
             if let s = app.radarr { MovieDetailView(store: s, movieId: id) }
         case .sonarr(let id):
             if let s = app.sonarr { SeriesDetailView(store: s, seriesId: id) }
+        case .media(let r):
+            MediaTitleView(route: r)
         }
     }
 }
@@ -88,27 +91,49 @@ struct LibraryHomeView: View {
     @State private var hero = HeroZoom()
     @State private var heroIndex = 0
     @State private var upcoming: [CalendarEntry] = []
+    @State private var queue: [TaggedQueueItem] = []
 
     private var recent: [LibraryItem] {
         (LibrarySource.movies(app) + LibrarySource.shows(app)).filter(\.available)
             .sorted { ($0.added ?? .distantPast) > ($1.added ?? .distantPast) }
     }
-    private var featured: [LibraryItem] { Array(recent.filter { $0.backdrops.contains { $0 != nil } }.prefix(6)) }
+    private var featured: [LibraryItem] {
+        if app.hasMediaServer {
+            var out: [LibraryItem] = []
+            for server in app.allMediaServers {
+                for hub in server.hubs where hub.style == .recentlyAdded {
+                    for i in hub.items where (i.kind == .movie || i.kind == .show) && i.art != nil {
+                        out.append(LibraryItem(id: "\(server.config.id)\(i.id)", kind: i.kind == .show ? .show : .movie, title: i.title,
+                                               sortTitle: i.sortTitle ?? i.title, year: i.year, added: i.addedAt, overview: i.summary,
+                                               posters: server.poster(i), backdrops: server.backdrop(i), available: true, progress: nil,
+                                               badges: [], route: .media(MediaRoute(server: server.config.id, itemID: i.id))))
+                    }
+                }
+            }
+            if !out.isEmpty { return Array(out.prefix(6)) }
+        }
+        return Array(recent.filter { $0.backdrops.contains { $0 != nil } }.prefix(6))
+    }
+
+    private var mediaHubs: [(MediaServerStore, MSHub)] {
+        app.allMediaServers.flatMap { s in s.hubs.map { (s, $0) } }
+    }
 
     var body: some View {
         NavigationStack(path: app.path(.home)) {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.xxl) {
                     if !featured.isEmpty { heroBanner }
-                    if !downloading.isEmpty {
-                        carousel("Downloading Now", items: downloading, landscape: false)
+                    ForEach(mediaHubs, id: \.1.id) { pair in
+                        hubRow(pair.0, pair.1)
                     }
-                    if !recent.isEmpty {
+                    if !queue.isEmpty { downloadingRow }
+                    if !app.hasMediaServer && !recent.isEmpty {
                         carousel("Recently Added", items: Array(recent.prefix(24)), landscape: false)
                     }
                     if !upcoming.isEmpty { comingSoon }
                     let missing = LibrarySource.movies(app).filter { !$0.available }
-                    if !missing.isEmpty { carousel("On Its Way", items: Array(missing.prefix(24)), landscape: false) }
+                    if !app.hasMediaServer && !missing.isEmpty { carousel("On Its Way", items: Array(missing.prefix(24)), landscape: false) }
                 }
                 .padding(.bottom, Space.xxxl)
             }
@@ -118,10 +143,11 @@ struct LibraryHomeView: View {
             .navigationDestination(for: LibraryRoute.self) { route in
                 LibraryDestination(route: route)
             }
+            .navigationDestination(for: MediaRoute.self) { MediaTitleView(route: $0) }
             .overlay {
-                if recent.isEmpty && (app.radarr?.state.isLoading ?? false || app.sonarr?.state.isLoading ?? false) {
+                if recent.isEmpty && mediaHubs.isEmpty && (app.radarr?.state.isLoading ?? false || app.sonarr?.state.isLoading ?? false) {
                     LoadingView()
-                } else if recent.isEmpty && upcoming.isEmpty && downloading.isEmpty {
+                } else if recent.isEmpty && upcoming.isEmpty && queue.isEmpty && mediaHubs.isEmpty {
                     ContentUnavailableView("Your library is empty", systemImage: "play.rectangle.on.rectangle",
                                            description: Text("Add a media server, or some movies and shows, to fill this space."))
                 }
@@ -129,8 +155,19 @@ struct LibraryHomeView: View {
         }
         .heroZoomContainer(hero)
         .task {
-            await LibrarySource.load(app)
+            let servers = app.allMediaServers
+            await withTaskGroup(of: Void.self) { g in
+                g.addTask { await LibrarySource.load(AppModel.shared) }
+                for s in servers { g.addTask { await s.load() } }
+            }
             upcoming = await loadUpcoming()
+        }
+        .task {
+            // Live "Downloading Now" while Home is visible.
+            while !Task.isCancelled {
+                queue = await loadQueue()
+                try? await Task.sleep(for: .seconds(8))
+            }
         }
         .task(id: featured.count) {
             // Gently cycle the hero; never under Reduce Motion.
@@ -143,9 +180,93 @@ struct LibraryHomeView: View {
         .focusedSceneValue(\.refreshAction) { Task { await LibrarySource.load(app) } }
     }
 
-    private var downloading: [LibraryItem] {
-        // Movies/shows with an active queue entry get a live progress bar on their poster.
-        []
+    private func loadQueue() async -> [TaggedQueueItem] {
+        var out: [TaggedQueueItem] = []
+        for s in app.allRadarr { if let r = try? await s.client.queue(pageSize: 30) { out += r.records.map { TaggedQueueItem(kind: .radarr, client: s.client, instance: s.name, item: $0) } } }
+        for s in app.allSonarr { if let r = try? await s.client.queue(pageSize: 30) { out += r.records.map { TaggedQueueItem(kind: .sonarr, client: s.client, instance: s.name, item: $0) } } }
+        // One card per title, the most advanced download first.
+        var seen = Set<String>()
+        return out.sorted { $0.item.progress > $1.item.progress }.filter { q in
+            let key = q.item.movie?.title ?? q.item.series?.title ?? q.id
+            return seen.insert(key).inserted
+        }
+    }
+
+    private var downloadingRow: some View {
+        VStack(alignment: .leading, spacing: Space.s) {
+            RowHeader("Downloading Now", subtitle: "\(queue.count)") {
+                Button("Activity") { app.selection = .activity }.buttonStyle(.glass).controlSize(.small)
+            }
+            .padding(.horizontal, Space.xxxl)
+            ScrollView(.horizontal, showsIndicators: false) {
+                LazyHStack(alignment: .top, spacing: Space.l) {
+                    ForEach(queue) { q in
+                        let (title, posters, sub) = queueVisuals(q)
+                        PosterCard(urls: posters, title: title, subtitle: sub, width: 150, progress: max(0.02, q.item.progress), progressTint: .blue) {
+                            Text(Fmt.percent(q.item.progress))
+                                .font(.system(size: 10, weight: .heavy).monospacedDigit())
+                                .contentTransition(.numericText())
+                                .padding(.horizontal, 6).padding(.vertical, 2)
+                                .glassEffect(.regular.tint(.blue.opacity(0.5)), in: .capsule)
+                        }
+                    }
+                }
+                .padding(.horizontal, Space.xxxl)
+                .padding(.vertical, Space.s)
+            }
+            .scrollClipDisabled()
+        }
+    }
+
+    private func queueVisuals(_ q: TaggedQueueItem) -> (String, [URL?], String) {
+        if let m = q.item.movie, let r = app.allRadarr.first(where: { $0.name == q.instance }) ?? app.radarr {
+            return (m.title, r.posterURLs(m, width: 300), q.item.timeleft.map { "\($0) left" } ?? (q.item.trackedDownloadState ?? "").humanized)
+        }
+        if let s = q.item.series, let st = app.allSonarr.first(where: { $0.name == q.instance }) ?? app.sonarr {
+            return (s.title, st.posterURLs(s, width: 300), q.item.episode?.code ?? (q.item.timeleft.map { "\($0) left" } ?? ""))
+        }
+        return (q.item.title ?? "Download", [], "")
+    }
+
+    // MARK: Media server hubs
+
+    @ViewBuilder
+    private func hubRow(_ server: MediaServerStore, _ hub: MSHub) -> some View {
+        VStack(alignment: .leading, spacing: Space.s) {
+            RowHeader(hub.title, subtitle: app.allMediaServers.count > 1 ? server.name : nil)
+                .padding(.horizontal, Space.xxxl)
+            ScrollView(.horizontal, showsIndicators: false) {
+                LazyHStack(alignment: .top, spacing: Space.l) {
+                    ForEach(Array(hub.items.enumerated()), id: \.element.id) { i, item in
+                        if hub.style == .continueWatching || hub.style == .upNext {
+                            ContinueCard(item: item, server: server) {
+                                app.play(item, server: server.config.id)
+                            } open: {
+                                let target = item.kind == .episode ? (item.grandparentID ?? item.id) : item.id
+                                app.paths[.home, default: NavigationPath()].append(MediaRoute(server: server.config.id, itemID: target))
+                            }
+                            .staggeredAppear(index: i)
+                        } else {
+                            HeroButton(urls: server.poster(item, width: 336), state: hero) {
+                                app.paths[.home, default: NavigationPath()].append(MediaRoute(server: server.config.id, itemID: item.kind == .episode ? (item.grandparentID ?? item.id) : item.id))
+                            } label: {
+                                PosterCard(urls: server.poster(item, width: 336), title: item.kind == .episode ? (item.grandparentTitle ?? item.title) : item.title,
+                                           subtitle: item.episodeCode ?? item.year.map(String.init), width: 168,
+                                           shape: item.kind == .album ? .square : .poster, progress: item.progress) { MediaBadges(item: item) }
+                            }
+                            .contextMenu { MediaItemMenu(server: server.config.id, item: item) { await server.load(force: true) } }
+                            .staggeredAppear(index: i)
+                            .scrollTransition(.interactive, axis: .horizontal) { content, phase in
+                                content.scaleEffect(phase.isIdentity || reduceMotion ? 1 : 0.94).opacity(phase.isIdentity ? 1 : 0.75)
+                            }
+                        }
+                    }
+                }
+                .padding(.horizontal, Space.xxxl)
+                .padding(.vertical, Space.s)
+            }
+            .scrollClipDisabled()
+        }
     }
 
     // MARK: Hero
@@ -481,5 +602,67 @@ struct AlphabetScrubber: View {
         .glassEffect(.regular, in: .capsule)
         .accessibilityElement()
         .accessibilityLabel(Text("Alphabet index"))
+    }
+}
+
+
+/// Landscape "Continue Watching" card: still, progress, time left, play on hover.
+struct ContinueCard: View {
+    let item: MSItem
+    let server: MediaServerStore
+    let play: () -> Void
+    let open: () -> Void
+    @State private var hovering = false
+
+    private var timeLeft: String? {
+        guard let d = item.duration else { return nil }
+        let left = d - (item.resumePosition ?? 0)
+        return left > 60 ? "\(Fmt.runtime(Int(left / 60)) ?? "") left" : nil
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.xs) {
+            ZStack {
+                RemoteImage(item.kind == .episode ? server.still(item) : server.backdrop(item, width: 640), pixelWidth: 640,
+                            symbol: "play.rectangle", title: item.title)
+                    .frame(width: 300, height: 169)
+                    .clipShape(.rect(cornerRadius: Radius.thumbnail, style: .continuous))
+                    .overlay(alignment: .bottom) {
+                        if let p = item.progress {
+                            GeometryReader { g in
+                                ZStack(alignment: .leading) {
+                                    Capsule().fill(.white.opacity(0.25))
+                                    Capsule().fill(.white).frame(width: g.size.width * p)
+                                }
+                            }
+                            .frame(height: 4)
+                            .padding(.horizontal, Space.s)
+                            .padding(.bottom, Space.s)
+                        }
+                    }
+                Button(action: play) {
+                    Image(systemName: "play.fill").font(.title2).foregroundStyle(.white).padding(Space.m)
+                }
+                .buttonStyle(.plain)
+                .glassEffect(.regular.interactive(), in: .circle)
+                .opacity(hovering ? 1 : 0)
+                .scaleEffect(hovering ? 1 : 0.7)
+                .help("Resume")
+            }
+            .hoverTilt(maxAngle: 3, cornerRadius: Radius.thumbnail, lift: 1.02)
+            .onHover { h in withAnimation(Motion.snappy) { hovering = h } }
+            VStack(alignment: .leading, spacing: 1) {
+                Text(item.kind == .episode ? (item.grandparentTitle ?? item.title) : item.title).font(.callout.weight(.semibold)).lineLimit(1)
+                Text([item.episodeCode, item.kind == .episode ? item.title : nil, timeLeft].compactMap { $0 }.joined(separator: " · "))
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+        }
+        .frame(width: 300)
+        .contentShape(.rect)
+        .onTapGesture(count: 2) { play() }
+        .onTapGesture { open() }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction(named: "Resume") { play() }
     }
 }
