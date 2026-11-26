@@ -10,7 +10,7 @@ import Testing
 /// Environment (written by the bootstrap script):
 /// - `PILOTHOUSE_CI_<SERVICE>_URL`
 /// - `PILOTHOUSE_CI_<SERVICE>_API_KEY` (Servarr apps, Bazarr, SABnzbd)
-/// - `PILOTHOUSE_CI_<SERVICE>_USERNAME` / `_PASSWORD` (qBittorrent, Transmission, Deluge, NZBGet)
+/// - `PILOTHOUSE_CI_<SERVICE>_USERNAME` / `_PASSWORD` (qBittorrent, Transmission, NZBGet; Deluge password only)
 enum ContainerCI {
     static let env = ProcessInfo.processInfo.environment
 
@@ -85,8 +85,9 @@ struct ContainerIntegrationTests {
         #endif
     }
 
-    // Lidarr, Bazarr, Transmission, Deluge, SABnzbd and NZBGet containers are already started
-    // by the nightly workflow; add their cases here as their providers land (ROADMAP §15).
+    // Transmission, Deluge, rTorrent, SABnzbd and NZBGet: see DownloadClientContainerTests.
+    // Lidarr and Bazarr containers are already started by the nightly workflow; add their cases
+    // here as their providers land (ROADMAP §15).
 }
 
 /// qBittorrent features that would change a personal setup (search plugins, feeds, torrent creation)

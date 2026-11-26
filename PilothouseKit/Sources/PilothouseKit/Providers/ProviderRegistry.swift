@@ -20,7 +20,11 @@ public struct ConnectionInfo: Sendable, Hashable {
 /// Central list of implemented providers and their connection tests.
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
-    public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]
+    public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr,
+                                                    .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget]
+
+    /// "4.1.4 (a6d907d9ea)" → "4.1.4".
+    static func firstWord(_ s: String) -> String { s.split(separator: " ").first.map(String.init) ?? s }
 
     public static func isImplemented(_ kind: ServiceKind) -> Bool { implemented.contains(kind) }
 
@@ -44,6 +48,33 @@ public enum ProviderRegistry {
             let v = try await c.version()
             _ = try await c.sync()
             return ConnectionInfo(product: "qBittorrent", version: v)
+        case .transmission:
+            let c = TransmissionClient(config: config)
+            let s = try await c.session()
+            _ = try await c.torrents(fields: ["id"])
+            return ConnectionInfo(product: "Transmission", version: Self.firstWord(s["version"]?.stringValue ?? ""),
+                                  detail: s["rpc-version-semver"]?.stringValue.map { "RPC \($0)" })
+        case .deluge:
+            let c = DelugeClient(config: config)
+            try await c.login()
+            let v = try await c.call("daemon.get_version").stringValue ?? ""
+            let plugins = try await c.call("core.get_enabled_plugins").arrayValue?.compactMap(\.stringValue) ?? []
+            return ConnectionInfo(product: "Deluge", version: v, detail: plugins.contains("Label") ? "Label plugin" : nil)
+        case .rtorrent:
+            let c = RTorrentClient(config: config)
+            let r = try await c.multicall([("system.client_version", []), ("system.library_version", [])])
+            return ConnectionInfo(product: "rTorrent", version: r.first?.stringValue ?? "",
+                                  detail: r[safe: 1]?.stringValue.map { "libtorrent \($0)" })
+        case .sabnzbd:
+            let c = SABnzbdClient(config: config)
+            let v = try await c.version()
+            _ = try await c.queue(limit: 1)   // `version` doesn't check the API key
+            return ConnectionInfo(product: "SABnzbd", version: v)
+        case .nzbget:
+            let c = NZBGetClient(config: config)
+            let v = try await c.call("version").stringValue ?? ""
+            _ = try await c.call("status")
+            return ConnectionInfo(product: "NZBGet", version: v)
         case .plex:
             let p = PlexProvider(config: config)
             let info = try await p.serverInfo()
