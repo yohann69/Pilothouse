@@ -2,7 +2,9 @@
 import PackageDescription
 
 var products: [Product] = [
-    .library(name: "PilothouseKit", targets: ["PilothouseKit"])
+    .library(name: "PilothouseKit", targets: ["PilothouseKit"]),
+    .library(name: "PilothouseFixtures", targets: ["PilothouseFixtures"]),
+    .executable(name: "pilothouse-fixtures", targets: ["pilothouse-fixtures"])
 ]
 
 var targets: [Target] = [
@@ -12,9 +14,22 @@ var targets: [Target] = [
         dependencies: [.product(name: "GRDB", package: "GRDB.swift")],
         swiftSettings: [.swiftLanguageMode(.v6)]
     ),
+    // Fixture recorder, anonymizer, synthetic catalog and replay server (docs: Fixtures/README.md).
+    // The HTTP server uses Network.framework and is compiled on Apple platforms only; the rest
+    // (recorder, anonymizer, generators) builds wherever PilothouseKit does.
+    .target(
+        name: "PilothouseFixtures",
+        dependencies: ["PilothouseKit"],
+        swiftSettings: [.swiftLanguageMode(.v6)]
+    ),
+    .executableTarget(
+        name: "pilothouse-fixtures",
+        dependencies: ["PilothouseFixtures", "PilothouseKit"],
+        swiftSettings: [.swiftLanguageMode(.v6)]
+    ),
     .testTarget(
         name: "PilothouseKitTests",
-        dependencies: ["PilothouseKit"],
+        dependencies: ["PilothouseKit", "PilothouseFixtures"],
         swiftSettings: [.swiftLanguageMode(.v6)]
     )
 ]
