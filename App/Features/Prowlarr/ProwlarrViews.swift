@@ -158,11 +158,8 @@ struct ProwlarrIndexerTable: View {
         .confirmationDialog("Delete \(confirmDelete?.count ?? 0) indexer(s)?", isPresented: Binding(get: { confirmDelete != nil }, set: { if !$0 { confirmDelete = nil } })) {
             Button("Delete", role: .destructive) {
                 let ids = confirmDelete ?? []
-                app.run("Deleted") {
-                    if ids.count == 1 { try await store.client.delete(.indexer, id: ids[0]) } else { try await store.client.bulkDelete(.indexer, ids: ids) }
-                    selection = []
-                    await store.load()
-                }
+                selection = []
+                app.deleteProviders(store.client, .indexer, ids: ids) { await store.load() }
             }
         } message: { Text("Linked apps lose these indexers on the next sync.") }
     }

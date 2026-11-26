@@ -171,6 +171,13 @@ struct ToastOverlay: View {
                 HStack(spacing: 10) {
                     Image(systemName: icon(toast.style)).foregroundStyle(color(toast.style))
                     Text(toast.message).lineLimit(4).textSelection(.enabled)
+                    if let title = toast.actionTitle, let action = toast.action {
+                        Button(title) {
+                            action()
+                            withAnimation(.smooth) { app.toasts.removeAll { $0.id == toast.id } }
+                        }
+                        .buttonStyle(.glass).controlSize(.small)
+                    }
                 }
                 .font(.callout)
                 .padding(.horizontal, 16)
