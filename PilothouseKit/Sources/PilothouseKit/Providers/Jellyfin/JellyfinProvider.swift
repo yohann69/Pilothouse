@@ -401,7 +401,7 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
         // transcoding is not allowed, point the player at the stream-copy media playlist itself.
         let pinned = options.allowVideoTranscode ? tu : Self.mediaPlaylist(tu)
         guard let url = absoluteURL(pinned) else { throw APIError.invalidURL(tu) }
-        return .hls(url, sessionID: psid)
+        return .hls(url, sessionID: psid, timeline: .wholeFile)
     }
 
     /// `/videos/{id}/master.m3u8?…` → `/videos/{id}/main.m3u8?…` (same parameters, single variant).

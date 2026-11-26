@@ -438,7 +438,7 @@ struct JellyfinLiveTests {
 
         // MKV HEVC + E-AC-3 + SRT → HLS remux (video copied).
         let remux = try await p.item(try #require(page.items.first { $0.title.hasPrefix("HDR Remux") }?.id))
-        guard case .hls(let hurl, let sid) = try await p.playbackURL(for: remux, options: MSStreamOptions(), capabilities: caps) else {
+        guard case .hls(let hurl, let sid, .wholeFile) = try await p.playbackURL(for: remux, options: MSStreamOptions(), capabilities: caps) else {
             Issue.record("expected HLS remux"); return
         }
         #expect(!sid.isEmpty)
@@ -458,7 +458,7 @@ struct JellyfinLiveTests {
         // to begin), so the player has to seek to `startAt` inside the stream. Locked in here; see the provider docs.
         var resume = MSStreamOptions()
         resume.startAt = 10
-        if case .hls(let rurl, let rsid) = try await p.playbackURL(for: remux, options: resume, capabilities: caps) {
+        if case .hls(let rurl, let rsid, .wholeFile) = try await p.playbackURL(for: remux, options: resume, capabilities: caps) {
             let (rv, _) = try await JFLive.firstSegment(of: rurl)
             let total = rv.split(separator: "\n").filter { $0.hasPrefix("#EXTINF:") }
                 .compactMap { Double($0.dropFirst(8).split(separator: ",").first ?? "") }.reduce(0, +)
@@ -472,7 +472,7 @@ struct JellyfinLiveTests {
         opts.audioStreamID = lossless.media.first?.parts.first?.audio.last?.id // DTS
         do {
             let r = try await p.playbackURL(for: lossless, options: opts, capabilities: caps)
-            if case .hls(let u, let s) = r {
+            if case .hls(let u, let s, .wholeFile) = r {
                 #expect(u.query?.contains("AudioStreamIndex=2") == true)
                 await p.stopTranscode(sessionID: s)
             }
