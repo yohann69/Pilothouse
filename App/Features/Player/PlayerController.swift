@@ -131,9 +131,11 @@ final class PlayerController {
         var seekTo = time
         switch target {
         case .direct(let u): url = u
-        case .hls(let u, let session):
+        case .hls(let u, let session, let timeline):
             url = u; hlsSession = session
-            seekTo = 0 // the server already started at `startAt`
+            // Offset playlists already start at `startAt`; whole-file playlists (Plex, Jellyfin, Emby)
+            // cover the entire item, so seek there (Plex also sets EXT-X-START; seeking again is harmless).
+            seekTo = timeline == .startsAtOffset ? 0 : time
         }
         let asset = AVURLAsset(url: url)
         let playerItem = AVPlayerItem(asset: asset)
@@ -149,7 +151,7 @@ final class PlayerController {
         startReporting()
     }
 
-    /// For HLS sessions started at an offset, the player's clock starts at 0.
+    /// For HLS sessions whose playlist starts at the offset, the player's clock starts at 0.
     @ObservationIgnored private var clockOffset: TimeInterval = 0
 
     private func observe(_ playerItem: AVPlayerItem, hlsOffset: TimeInterval) {

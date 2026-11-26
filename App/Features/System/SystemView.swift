@@ -33,6 +33,7 @@ struct SystemView: View {
     @State private var seerrStatus: [UUID: Result<SeerrStatus, Error>] = [:]
     @State private var logsFor: LogTarget?
     @State private var confirmRestart: ArrEndpoint?
+    @State private var settingsFor: ArrEndpoint?
     @State private var running = Set<String>()
 
     private var endpoints: [ArrEndpoint] {
@@ -61,6 +62,7 @@ struct SystemView: View {
         .task { await load() }
         .focusedSceneValue(\.refreshAction) { Task { await load() } }
         .sheet(item: $logsFor) { LogsSheet(target: $0) }
+        .sheet(item: $settingsFor) { ArrSettingsView(endpoint: $0) }
         .confirmationDialog("Restart \(confirmRestart?.name ?? "")?", isPresented: Binding(get: { confirmRestart != nil }, set: { if !$0 { confirmRestart = nil } })) {
             Button("Restart", role: .destructive) {
                 if let e = confirmRestart { app.run("\(e.name) is restarting") { try await e.client.restart() } }
@@ -125,6 +127,7 @@ struct SystemView: View {
                     KeyValueMini("Branch", s.branch ?? "—")
                     if s.isDocker == true { KeyValueMini("Runtime", "Docker") }
                     Spacer()
+                    Button("Settings…") { settingsFor = ep }.buttonStyle(.glassProminent)
                     Button("Logs") { logsFor = LogTarget(id: ep.id, kind: kind, name: ep.name, arr: ep.client) }.buttonStyle(.glass)
                     Button("Restart") { confirmRestart = ep }.buttonStyle(.glass)
                 }

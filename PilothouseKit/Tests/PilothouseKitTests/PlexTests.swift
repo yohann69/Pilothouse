@@ -724,7 +724,7 @@ struct PlexLiveTests {
         let item = try await PlexLive.movie("HDR Sample")
         var opts = MSStreamOptions()
         opts.startAt = 5
-        guard case .hls(let url, let session) = try await p.playbackURL(for: item, options: opts, capabilities: MSClientCapabilities()) else {
+        guard case .hls(let url, let session, .wholeFile) = try await p.playbackURL(for: item, options: opts, capabilities: MSClientCapabilities()) else {
             Issue.record("expected HLS for an MKV"); return
         }
         let d = try #require(p.lastDecision(sessionID: session))
@@ -745,7 +745,7 @@ struct PlexLiveTests {
 
     @Test func hlsAudioConversion() async throws {
         let item = try await PlexLive.movie("Lossless Sample")
-        guard case .hls(let url, let session) = try await p.playbackURL(for: item, options: MSStreamOptions(), capabilities: MSClientCapabilities()) else {
+        guard case .hls(let url, let session, .wholeFile) = try await p.playbackURL(for: item, options: MSStreamOptions(), capabilities: MSClientCapabilities()) else {
             Issue.record("expected HLS"); return
         }
         let d = try #require(p.lastDecision(sessionID: session))
@@ -764,7 +764,7 @@ struct PlexLiveTests {
         let season = try #require(try await p.children(of: show.id).first)
         let episode = try #require(try await p.children(of: season.id).first)
         // H.264 + FLAC in MKV: remuxed to MPEG-TS, FLAC converted to E-AC-3.
-        guard case .hls(let url, let session) = try await p.playbackURL(for: episode, options: MSStreamOptions(), capabilities: MSClientCapabilities()) else {
+        guard case .hls(let url, let session, .wholeFile) = try await p.playbackURL(for: episode, options: MSStreamOptions(), capabilities: MSClientCapabilities()) else {
             Issue.record("expected HLS"); return
         }
         let d = try #require(p.lastDecision(sessionID: session))
@@ -783,7 +783,7 @@ struct PlexLiveTests {
         let french = try #require(part.audio.first { $0.codec == "ac3" })
         var opts = MSStreamOptions()
         opts.audioStreamID = french.id
-        guard case .hls(_, let session) = try await p.playbackURL(for: item, options: opts, capabilities: MSClientCapabilities()) else {
+        guard case .hls(_, let session, .wholeFile) = try await p.playbackURL(for: item, options: opts, capabilities: MSClientCapabilities()) else {
             Issue.record("expected HLS"); return
         }
         #expect(p.lastDecision(sessionID: session)?.audioCodec == "ac3")
