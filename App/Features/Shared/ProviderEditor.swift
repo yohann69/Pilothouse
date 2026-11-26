@@ -408,14 +408,8 @@ struct ProviderEditorSheet: View {
         }
     }
 
-    /// Servarr help texts embed small HTML snippets: keep links, drop the other tags.
-    static func richText(_ html: String) -> AttributedString {
-        var md = html.replacingOccurrences(of: "<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>", with: "[$2]($1)", options: .regularExpression)
-        md = md.replacingOccurrences(of: "<br ?/?>", with: "\n", options: .regularExpression)
-        md = md.replacingOccurrences(of: "<b>(.*?)</b>", with: "**$1**", options: .regularExpression)
-        md = md.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
-        return (try? AttributedString(markdown: md, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))) ?? AttributedString(md)
-    }
+    static func richText(_ html: String) -> AttributedString { richHelpText(html) }
+
 
     private func flagLabel(_ k: String) -> String {
         var s = k
@@ -426,68 +420,13 @@ struct ProviderEditorSheet: View {
     }
 
     private func labeled<C: View>(_ title: String, help: String? = nil, @ViewBuilder _ c: () -> C) -> some View {
-        VStack(alignment: .leading, spacing: Space.xxs) {
-            Text(title).font(.callout.weight(.medium))
-            c()
-            if let help { Text(Self.richText(help)).font(.caption).foregroundStyle(.secondary) }
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
+        let v = c()
+        return SchemaLabeled(title: title, help: help) { v }
     }
 
-    @ViewBuilder
     private func fieldView(_ f: ArrField) -> some View {
-        let binding = Binding<JSONValue>(get: { provider.value(f.name) ?? f.value }, set: { provider.setValue(f.name, $0) })
-        switch f.type {
-        case "checkbox":
-            VStack(alignment: .leading, spacing: 2) {
-                Toggle(f.label, isOn: Binding(get: { binding.wrappedValue.boolValue ?? false }, set: { binding.wrappedValue = .bool($0) }))
-                if let h = f.helpText { Text(Self.richText(h)).font(.caption).foregroundStyle(.secondary) }
-            }
-        case "select":
-            labeled(f.label, help: f.helpText) {
-                Picker("", selection: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { v in
-                    binding.wrappedValue = f.options.first { $0.id == v }?.value ?? .string(v)
-                })) {
-                    if binding.wrappedValue.isNull { Text("Choose…").tag("") }
-                    ForEach(f.options) { o in Text(o.name).tag(o.id).help(o.hint ?? "") }
-                }
-                .labelsHidden()
-            }
-        case "number":
-            labeled(f.label + (f.unit.map { " (\($0))" } ?? ""), help: f.helpText) {
-                TextField("", text: Binding(get: { binding.wrappedValue.isNull ? "" : (binding.wrappedValue.stringValue ?? "") }, set: { s in
-                    let t = s.trimmingCharacters(in: .whitespaces)
-                    if t.isEmpty { binding.wrappedValue = .null } else if let d = Double(t.replacingOccurrences(of: ",", with: ".")) { binding.wrappedValue = .number(f.isFloat ? d : d.rounded()) }
-                }))
-                .frame(maxWidth: 160)
-            }
-        case _ where f.isSecret:
-            labeled(f.label, help: f.helpText) {
-                SecureField("", text: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { binding.wrappedValue = .string($0) }))
-            }
-        case "tag":
-            labeled(f.label, help: (f.helpText.map { $0 + " " } ?? "") + "Separate values with commas.") {
-                TextField("", text: Binding(get: { (binding.wrappedValue.arrayValue ?? []).compactMap(\.stringValue).joined(separator: ", ") }, set: { s in
-                    binding.wrappedValue = .array(s.split(separator: ",").map { .string($0.trimmingCharacters(in: .whitespaces)) }.filter { $0.stringValue?.isEmpty == false })
-                }))
-            }
-        case "info":
-            if let h = f.helpText ?? f.value.stringValue {
-                Label { Text(Self.richText(h)) } icon: { Image(systemName: "info.circle") }
-                    .font(.callout).foregroundStyle(.secondary).tint(.accentColor)
-            }
-        case "oAuth", "device", "cardigannCaptcha", "keyValueList", "playlist":
-            labeled(f.label, help: f.helpText) {
-                HStack {
-                    Text("This setting needs the service's web interface.").foregroundStyle(.secondary)
-                    if let base = client.http.baseURL { Button("Open Web UI") { openWeb(base.absoluteString) }.buttonStyle(.link) }
-                }
-            }
-        default: // textbox, url, path, filePath
-            labeled(f.label, help: f.helpText) {
-                TextField("", text: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { binding.wrappedValue = .string($0) }))
-            }
-        }
+        SchemaFieldView(field: f, value: Binding(get: { provider.value(f.name) ?? f.value }, set: { provider.setValue(f.name, $0) }),
+                        webUI: client.http.baseURL)
     }
 
     private func test() {
@@ -518,4 +457,91 @@ struct ProviderEditorSheet: View {
             saving = false
         }
     }
+}
+
+/// Servarr help texts embed small HTML snippets: keep links, drop the other tags.
+func richHelpText(_ html: String) -> AttributedString {
+    var md = html.replacingOccurrences(of: "<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>", with: "[$2]($1)", options: .regularExpression)
+    md = md.replacingOccurrences(of: "<br ?/?>", with: "\n", options: .regularExpression)
+    md = md.replacingOccurrences(of: "<b>(.*?)</b>", with: "**$1**", options: .regularExpression)
+    md = md.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
+    return (try? AttributedString(markdown: md, options: .init(interpretedSyntax: .inlineOnlyPreservingWhitespace))) ?? AttributedString(md)
+}
+
+struct SchemaLabeled<C: View>: View {
+    let title: String
+    var help: String? = nil
+    @ViewBuilder let content: () -> C
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.xxs) {
+            Text(title).font(.callout.weight(.medium))
+            content()
+            if let help { Text(richHelpText(help)).font(.caption).foregroundStyle(.secondary) }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+/// Renders one schema field (Servarr `fields[]`) as the right control.
+struct SchemaFieldView: View {
+    let field: ArrField
+    @Binding var value: JSONValue
+    var webUI: URL?
+
+    var body: some View {
+        let f = field
+        let binding = $value
+        switch f.type {
+        case "checkbox":
+            VStack(alignment: .leading, spacing: 2) {
+                Toggle(f.label, isOn: Binding(get: { binding.wrappedValue.boolValue ?? false }, set: { binding.wrappedValue = .bool($0) }))
+                if let h = f.helpText { Text(richHelpText(h)).font(.caption).foregroundStyle(.secondary) }
+            }
+        case "select":
+            SchemaLabeled(title: f.label, help: f.helpText) {
+                Picker("", selection: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { v in
+                    binding.wrappedValue = f.options.first { $0.id == v }?.value ?? .string(v)
+                })) {
+                    if binding.wrappedValue.isNull { Text("Choose…").tag("") }
+                    ForEach(f.options) { o in Text(o.name).tag(o.id).help(o.hint ?? "") }
+                }
+                .labelsHidden()
+            }
+        case "number":
+            SchemaLabeled(title: f.label + (f.unit.map { " (\($0))" } ?? ""), help: f.helpText) {
+                TextField("", text: Binding(get: { binding.wrappedValue.isNull ? "" : (binding.wrappedValue.stringValue ?? "") }, set: { s in
+                    let t = s.trimmingCharacters(in: .whitespaces)
+                    if t.isEmpty { binding.wrappedValue = .null } else if let d = Double(t.replacingOccurrences(of: ",", with: ".")) { binding.wrappedValue = .number(f.isFloat ? d : d.rounded()) }
+                }))
+                .frame(maxWidth: 160)
+            }
+        case _ where f.isSecret:
+            SchemaLabeled(title: f.label, help: f.helpText) {
+                SecureField("", text: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { binding.wrappedValue = .string($0) }))
+            }
+        case "tag":
+            SchemaLabeled(title: f.label, help: (f.helpText.map { $0 + " " } ?? "") + "Separate values with commas.") {
+                TextField("", text: Binding(get: { (binding.wrappedValue.arrayValue ?? []).compactMap(\.stringValue).joined(separator: ", ") }, set: { s in
+                    binding.wrappedValue = .array(s.split(separator: ",").map { .string($0.trimmingCharacters(in: .whitespaces)) }.filter { $0.stringValue?.isEmpty == false })
+                }))
+            }
+        case "info":
+            if let h = f.helpText ?? f.value.stringValue {
+                Label { Text(richHelpText(h)) } icon: { Image(systemName: "info.circle") }
+                    .font(.callout).foregroundStyle(.secondary).tint(.accentColor)
+            }
+        case "oAuth", "device", "cardigannCaptcha", "keyValueList", "playlist":
+            SchemaLabeled(title: f.label, help: f.helpText) {
+                HStack {
+                    Text("This setting needs the service's web interface.").foregroundStyle(.secondary)
+                    if let base = webUI { Button("Open Web UI") { openWeb(base.absoluteString) }.buttonStyle(.link) }
+                }
+            }
+        default: // textbox, url, path, filePath
+            SchemaLabeled(title: f.label, help: f.helpText) {
+                TextField("", text: Binding(get: { binding.wrappedValue.stringValue ?? "" }, set: { binding.wrappedValue = .string($0) }))
+            }
+        }
+    }
+
 }
