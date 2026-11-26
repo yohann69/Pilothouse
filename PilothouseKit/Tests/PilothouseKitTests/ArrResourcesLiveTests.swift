@@ -34,8 +34,11 @@ struct ArrResourcesLiveTests {
         proxy.name = "Pilothouse test proxy"
         proxy.setValue("host", host)
         proxy.tags = [tag.id]   // only applies to indexers with this tag: none
-        let created: ArrProvider
-        do { created = try await c.create(.indexerProxy, proxy, forceSave: true) } catch { try? await c.deleteTag(id: tag.id); throw error }
+        var maybeCreated: ArrProvider?
+        do {
+            try await Live.tolerateServerSideOutage { maybeCreated = try await c.create(.indexerProxy, proxy, forceSave: true) }
+        } catch { try? await c.deleteTag(id: tag.id); throw error }
+        guard let created = maybeCreated else { try await c.deleteTag(id: tag.id); return }   // proxy down on the server
         let id = try #require(created.id)
         #expect(try await c.providers(.indexerProxy).contains { $0.id == id })
         var edited = created
