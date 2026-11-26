@@ -1,0 +1,26 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "Metadata": [
+   {
+    "ratingKey": "8",
+    "key": "/library/metadata/8",
+    "type": "episode",
+    "title": "Episode 1",
+    "grandparentTitle": "Sample Show",
+    "grandparentRatingKey": "6",
+    "parentRatingKey": "7",
+    "index": 1,
+    "parentIndex": 1,
+    "duration": 20000,
+    "viewOffset": 12000,
+    "sessionKey": "17",
+    "Media": [ { "id": "8", "container": "mpegts", "videoCodec": "h264", "audioCodec": "eac3", "Part": [ { "id": "8", "decision": "transcode", "Stream": [] } ] } ],
+    "User": { "id": "1", "title": "Admin" },
+    "Player": { "title": "Studio", "product": "Pilothouse", "platform": "macOS", "state": "paused", "local": true },
+    "Session": { "id": "s-abc", "bandwidth": 2500, "location": "lan" },
+    "TranscodeSession": { "key": "/transcode/sessions/s-abc", "videoDecision": "copy", "audioDecision": "transcode", "protocol": "hls", "container": "mpegts" }
+   }
+  ]
+ }
+}

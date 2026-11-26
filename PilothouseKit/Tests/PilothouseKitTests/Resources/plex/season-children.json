@@ -1,0 +1,262 @@
+{
+ "MediaContainer": {
+  "size": 3,
+  "allowSync": true,
+  "art": "/library/metadata/6/art/1795716298",
+  "grandparentContentRating": "TV-Y",
+  "grandparentRatingKey": 6,
+  "grandparentStudio": "Skyship Entertainment",
+  "grandparentThumb": "/library/metadata/6/thumb/1795716298",
+  "grandparentTitle": "The Super Simple Show",
+  "identifier": "com.plexapp.plugins.library",
+  "key": "7",
+  "librarySectionID": 2,
+  "librarySectionTitle": "TV Shows",
+  "librarySectionUUID": "cb98faf8-6edf-4ca1-b0d9-4da1d2c9e2d2",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "nocache": true,
+  "parentIndex": 1,
+  "parentTitle": "",
+  "title1": "The Super Simple Show",
+  "title2": "Season 1",
+  "viewGroup": "episode",
+  "viewMode": 65592,
+  "Metadata": [
+   {
+    "ratingKey": "8",
+    "key": "/library/metadata/8",
+    "parentRatingKey": "7",
+    "grandparentRatingKey": "6",
+    "guid": "local://8",
+    "parentGuid": "local://7",
+    "grandparentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "grandparentSlug": "the-super-simple-show",
+    "type": "episode",
+    "title": "Episode 1",
+    "grandparentKey": "/library/metadata/6",
+    "parentKey": "/library/metadata/7",
+    "grandparentTitle": "The Super Simple Show",
+    "parentTitle": "Season 1",
+    "contentRating": "TV-Y",
+    "summary": "",
+    "index": 1,
+    "parentIndex": 1,
+    "year": 2020,
+    "thumb": "/library/metadata/8/thumb/1795716297",
+    "art": "/library/metadata/6/art/1795716298",
+    "grandparentThumb": "/library/metadata/6/thumb/1795716298",
+    "grandparentArt": "/library/metadata/6/art/1795716298",
+    "duration": 20000,
+    "addedAt": 1795716226,
+    "updatedAt": 1795716297,
+    "Media": [
+     {
+      "id": 6,
+      "duration": 20000,
+      "bitrate": 198,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "flac",
+      "videoCodec": "h264",
+      "videoResolution": "720",
+      "container": "mkv",
+      "videoFrameRate": "PAL",
+      "videoProfile": "high 4:4:4 predictive",
+      "Part": [
+       {
+        "id": 6,
+        "key": "/library/parts/6/1795716226/file.mkv",
+        "duration": 20000,
+        "file": "/data/TV Shows/Sample Show (2020)/Season 01/Sample Show - S01E01.mkv",
+        "size": 494039,
+        "container": "mkv",
+        "videoProfile": "high 4:4:4 predictive"
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Episode 1",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "snapshot",
+      "url": "/library/metadata/8/thumb/1795716297"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ]
+   },
+   {
+    "ratingKey": "9",
+    "key": "/library/metadata/9",
+    "parentRatingKey": "7",
+    "grandparentRatingKey": "6",
+    "guid": "local://9",
+    "parentGuid": "local://7",
+    "grandparentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "grandparentSlug": "the-super-simple-show",
+    "type": "episode",
+    "title": "Episode 2",
+    "grandparentKey": "/library/metadata/6",
+    "parentKey": "/library/metadata/7",
+    "grandparentTitle": "The Super Simple Show",
+    "parentTitle": "Season 1",
+    "contentRating": "TV-Y",
+    "summary": "",
+    "index": 2,
+    "parentIndex": 1,
+    "year": 2020,
+    "thumb": "/library/metadata/9/thumb/1795716297",
+    "art": "/library/metadata/6/art/1795716298",
+    "grandparentThumb": "/library/metadata/6/thumb/1795716298",
+    "grandparentArt": "/library/metadata/6/art/1795716298",
+    "duration": 20000,
+    "addedAt": 1795716227,
+    "updatedAt": 1795716297,
+    "Media": [
+     {
+      "id": 7,
+      "duration": 20000,
+      "bitrate": 198,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "flac",
+      "videoCodec": "h264",
+      "videoResolution": "720",
+      "container": "mkv",
+      "videoFrameRate": "PAL",
+      "videoProfile": "high 4:4:4 predictive",
+      "Part": [
+       {
+        "id": 7,
+        "key": "/library/parts/7/1795716227/file.mkv",
+        "duration": 20000,
+        "file": "/data/TV Shows/Sample Show (2020)/Season 01/Sample Show - S01E02.mkv",
+        "size": 494039,
+        "container": "mkv",
+        "videoProfile": "high 4:4:4 predictive"
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Episode 2",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Episode 2",
+      "type": "snapshot",
+      "url": "/library/metadata/9/thumb/1795716297"
+     },
+     {
+      "alt": "Episode 2",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Episode 2",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ]
+   },
+   {
+    "ratingKey": "10",
+    "key": "/library/metadata/10",
+    "parentRatingKey": "7",
+    "grandparentRatingKey": "6",
+    "guid": "local://10",
+    "parentGuid": "local://7",
+    "grandparentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "grandparentSlug": "the-super-simple-show",
+    "type": "episode",
+    "title": "Episode 3",
+    "grandparentKey": "/library/metadata/6",
+    "parentKey": "/library/metadata/7",
+    "grandparentTitle": "The Super Simple Show",
+    "parentTitle": "Season 1",
+    "contentRating": "TV-Y",
+    "summary": "",
+    "index": 3,
+    "parentIndex": 1,
+    "year": 2020,
+    "thumb": "/library/metadata/10/thumb/1795716297",
+    "art": "/library/metadata/6/art/1795716298",
+    "grandparentThumb": "/library/metadata/6/thumb/1795716298",
+    "grandparentArt": "/library/metadata/6/art/1795716298",
+    "duration": 20000,
+    "addedAt": 1795716227,
+    "updatedAt": 1795716297,
+    "Media": [
+     {
+      "id": 8,
+      "duration": 20000,
+      "bitrate": 198,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "flac",
+      "videoCodec": "h264",
+      "videoResolution": "720",
+      "container": "mkv",
+      "videoFrameRate": "PAL",
+      "videoProfile": "high 4:4:4 predictive",
+      "Part": [
+       {
+        "id": 8,
+        "key": "/library/parts/8/1795716227/file.mkv",
+        "duration": 20000,
+        "file": "/data/TV Shows/Sample Show (2020)/Season 01/Sample Show - S01E03.mkv",
+        "size": 494039,
+        "container": "mkv",
+        "videoProfile": "high 4:4:4 predictive"
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Episode 3",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Episode 3",
+      "type": "snapshot",
+      "url": "/library/metadata/10/thumb/1795716297"
+     },
+     {
+      "alt": "Episode 3",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Episode 3",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ]
+   }
+  ]
+ }
+}

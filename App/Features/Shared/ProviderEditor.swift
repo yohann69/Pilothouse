@@ -2,6 +2,24 @@ import SwiftUI
 import PilothouseKit
 import PilothouseUI
 
+extension AppModel {
+    /// Deletes providers and offers an Undo that re-creates them from their saved definitions.
+    func deleteProviders(_ client: ArrClient, _ resource: ArrResource, ids: [Int], reload: @escaping () async -> Void) {
+        run {
+            let saved = try await client.providers(resource).filter { ids.contains($0.id ?? -1) }
+            if ids.count == 1 { try await client.delete(resource, id: ids[0]) } else { try await client.bulkDelete(resource, ids: ids) }
+            await reload()
+            let label = saved.count == 1 ? "Deleted \(saved[0].name)" : "Deleted \(saved.count) \(resource.title.lowercased())"
+            self.flash(label, actionTitle: "Undo") {
+                self.run("Restored") {
+                    for p in saved { try await client.create(resource, p, forceSave: true) }
+                    await reload()
+                }
+            }
+        }
+    }
+}
+
 /// Lists the providers of one Servarr resource (indexers, proxies, apps, download clients,
 /// connections, import lists…) with add / edit / delete / test / bulk actions.
 struct ProviderListView: View {
@@ -86,13 +104,10 @@ struct ProviderListView: View {
         .confirmationDialog("Delete \(confirmDelete?.count ?? 0) \(resource.title.lowercased())?", isPresented: Binding(get: { confirmDelete != nil }, set: { if !$0 { confirmDelete = nil } })) {
             Button("Delete", role: .destructive) {
                 let ids = confirmDelete ?? []
-                app.run("Deleted") {
-                    if ids.count == 1 { try await client.delete(resource, id: ids[0]) } else { try await client.bulkDelete(resource, ids: ids) }
-                    selection = []
-                    await reload(); await onChange()
-                }
+                selection = []
+                app.deleteProviders(client, resource, ids: ids) { await reload(); await onChange() }
             }
-        } message: { Text("This can't be undone.") }
+        } message: { Text("You can undo this for a few seconds.") }
     }
 
     private func row(_ p: ArrProvider) -> some View {
@@ -387,7 +402,8 @@ struct ProviderEditorSheet: View {
         .confirmationDialog("Delete “\(provider.name)”?", isPresented: $confirmDelete) {
             Button("Delete", role: .destructive) {
                 guard let id = provider.id else { return }
-                app.run("Deleted \(provider.name)") { try await client.delete(resource, id: id); saved(); dismiss() }
+                app.deleteProviders(client, resource, ids: [id]) { saved() }
+                dismiss()
             }
         }
     }

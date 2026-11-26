@@ -88,3 +88,58 @@ struct ContainerIntegrationTests {
     // Lidarr, Bazarr, Transmission, Deluge, SABnzbd and NZBGet containers are already started
     // by the nightly workflow; add their cases here as their providers land (ROADMAP §15).
 }
+
+/// qBittorrent features that would change a personal setup (search plugins, feeds, torrent creation)
+/// are exercised only against the throwaway container.
+@Suite("qBittorrent extras (container)", .serialized, .enabled(if: ContainerCI.enabled && ContainerCI.has(.qbittorrent)))
+struct QBittorrentExtrasContainerTests {
+    @Test func searchPluginsLifecycle() async throws {
+        let qb = QBittorrentClient(config: ContainerCI.config(.qbittorrent))
+        try await qb.login()
+        // Official plugin repository: install one, toggle it, uninstall it.
+        let src = "https://raw.githubusercontent.com/qbittorrent/search-plugins/master/nova3/engines/eztv.py"
+        try await qb.installSearchPlugins([src])
+        var plugin: QBSearchPlugin?
+        for _ in 0..<20 where plugin == nil {
+            try await Task.sleep(for: .milliseconds(500))
+            plugin = try await qb.searchPlugins().first { $0.name == "eztv" }
+        }
+        let p = try #require(plugin, "plugin installs (needs internet + python in the container)")
+        try await qb.enableSearchPlugins([p.name], false)
+        #expect(try await qb.searchPlugins().first { $0.name == "eztv" }?.enabled == false)
+        try await qb.enableSearchPlugins([p.name], true)
+        let id = try await qb.searchStart("ubuntu", plugins: [p.name])
+        try await Task.sleep(for: .seconds(2))
+        _ = try await qb.searchResults(id)
+        try await qb.searchStop(id)
+        try await qb.searchDelete(id)
+        try await qb.uninstallSearchPlugins([p.name])
+    }
+
+    @Test func rssFeedAndCreator() async throws {
+        let qb = QBittorrentClient(config: ContainerCI.config(.qbittorrent))
+        try await qb.login()
+        try await qb.rssAddFolder(path: "ci")
+        try await qb.rssAddFeed(url: "https://distrowatch.com/news/torrents.xml", path: "ci\\Distro")
+        let tree = try await qb.rssItems()
+        let feed = try #require(tree.first { $0.path == "ci" }?.children?.first)
+        #expect(feed.url?.contains("distrowatch") == true && !feed.isFolder)
+        try await qb.rssRefresh(path: feed.path)
+        try await qb.rssRemove(path: "ci")
+
+        // Torrent creator over the container's config dir (always exists).
+        guard let id = try? await qb.createTorrent({ var c = QBTorrentCreation(sourcePath: "/config/qBittorrent/qBittorrent.conf"); c.startSeeding = false; return c }()) else {
+            print("torrent creator unavailable (qBittorrent < 5)"); return
+        }
+        var task: QBCreatorTask?
+        for _ in 0..<20 {
+            task = try await qb.creatorTasks(id).first
+            if task?.status == "Finished" || task?.status == "Failed" { break }
+            try await Task.sleep(for: .milliseconds(300))
+        }
+        #expect(task?.status == "Finished", "\(task?.errorMessage ?? "")")
+        let file = try await qb.createdTorrentFile(id)
+        #expect(file.starts(with: Array("d".utf8)))
+        try await qb.deleteCreatorTask(id)
+    }
+}

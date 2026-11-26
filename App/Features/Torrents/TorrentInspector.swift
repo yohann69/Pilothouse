@@ -64,10 +64,10 @@ struct TorrentInspector: View {
     @State private var textInput = ""
 
     enum Tab: String, CaseIterable, Identifiable {
-        case general, content, trackers, peers, sources
+        case general, activity, content, trackers, peers, sources
         var id: String { rawValue }
         var label: String {
-            switch self { case .general: "General"; case .content: "Content"; case .trackers: "Trackers"; case .peers: "Peers"; case .sources: "HTTP" }
+            switch self { case .general: "General"; case .activity: "Activity"; case .content: "Content"; case .trackers: "Trackers"; case .peers: "Peers"; case .sources: "HTTP" }
         }
     }
 
@@ -81,6 +81,7 @@ struct TorrentInspector: View {
             Group {
                 switch tab {
                 case .general: TorrentControls(store: store, torrent: torrent, props: props)
+                case .activity: TorrentActivityView(store: store, torrent: torrent)
                 case .content: filesView
                 case .trackers: trackersView
                 case .peers: peersView
@@ -167,6 +168,7 @@ struct TorrentInspector: View {
     private func refresh() async {
         let c = store.client, h = torrent.hash
         switch tab {
+        case .activity: break
         case .general: props = try? await c.properties(h)
         case .content: if let f = try? await c.files(h) { files = f }
         case .trackers: if let t = try? await c.trackers(h) { trackers = t }

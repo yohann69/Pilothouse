@@ -241,6 +241,8 @@ final class TorrentStore {
     var state: LoadState = .idle
     var version: String?
     var samples: [SpeedSample] = []
+    /// Per-torrent speed history (last 120 polls) for torrents that moved data.
+    @ObservationIgnored var torrentSamples: [String: [SpeedSample]] = [:]
     private var sampleCounter = 0
 
     @ObservationIgnored private var loop: Task<Void, Never>?
@@ -322,6 +324,12 @@ final class TorrentStore {
             sampleCounter += 1
             samples.append(SpeedSample(id: sampleCounter, date: .now, down: snap.server.dlSpeed, up: snap.server.upSpeed))
             if samples.count > 120 { samples.removeFirst(samples.count - 120) }
+            for t in snap.torrents where t.dlspeed > 0 || t.upspeed > 0 || torrentSamples[t.hash] != nil {
+                var list = torrentSamples[t.hash, default: []]
+                list.append(SpeedSample(id: sampleCounter, date: .now, down: t.dlspeed, up: t.upspeed))
+                if list.count > 120 { list.removeFirst(list.count - 120) }
+                torrentSamples[t.hash] = list
+            }
             detectCompletions(snap.torrents)
         } catch {
             if torrents.isEmpty || state != .loaded { state = .failed(error.localizedDescription) }

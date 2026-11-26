@@ -201,6 +201,9 @@ struct ConnectionEditor: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     field("Name") { TextField("", text: $config.name, prompt: Text(config.kind.displayName)) }
+                    if config.kind == .plex {
+                        field("Plex Account", help: "Finds your servers and fills in the address and token below.") { PlexSignInSection(config: $config) }
+                    }
                     field("Server URL", help: "Address and port, e.g. http://192.168.1.10:\(config.kind.defaultPort) — include a path if it's behind a reverse proxy.") {
                         HStack {
                             TextField("", text: $config.url, prompt: Text("http://192.168.1.10:\(config.kind.defaultPort)"))

@@ -71,6 +71,13 @@ struct TorrentsView: View {
         .navigationSubtitle("\(filtered.count) of \(store.torrents.count)" + (store.version.map { " · qBittorrent \($0)" } ?? ""))
         .searchable(text: $search, placement: .toolbar, prompt: "Filter torrents")
         .toolbar { toolbar }
+        .sheet(item: Binding(get: { app.torrentTool }, set: { app.torrentTool = $0 })) { tool in
+            switch tool {
+            case .rss: RSSView(store: store)
+            case .search: QBSearchView(store: store)
+            case .creator: TorrentCreatorSheet(store: store)
+            }
+        }
         .inspector(isPresented: $showInspector) {
             Group {
                 if selection.count == 1, let t = selectedTorrents.first {
@@ -269,6 +276,12 @@ struct TorrentsView: View {
             Button { showLimits.toggle() } label: { Label("Speed Limits", systemImage: "speedometer") }
                 .popover(isPresented: $showLimits, arrowEdge: .bottom) { SpeedLimitsPopover(store: store) }
             Button { showCategories = true } label: { Label("Categories", systemImage: "folder.badge.gearshape") }
+            Menu {
+                Button("RSS Feeds & Rules…", systemImage: "dot.radiowaves.up.forward") { app.torrentTool = .rss }
+                Button("Search Plugins…", systemImage: "magnifyingglass") { app.torrentTool = .search }
+                Button("Create Torrent…", systemImage: "doc.badge.plus") { app.torrentTool = .creator }
+            } label: { Label("Tools", systemImage: "wrench.and.screwdriver") }
+                .help("RSS, search plugins and torrent creator")
             Button { app.showQBOptions = true } label: { Label("qBittorrent Options", systemImage: "gearshape.2") }
                 .help("qBittorrent options: downloads, connection, speed, BitTorrent, queueing")
         }

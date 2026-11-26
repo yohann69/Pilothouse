@@ -1,0 +1,115 @@
+{
+ "MediaContainer": {
+  "size": 3,
+  "allowSync": true,
+  "art": "/library/metadata/6/art/1795716298",
+  "identifier": "com.plexapp.plugins.library",
+  "key": "6",
+  "librarySectionID": 2,
+  "librarySectionTitle": "TV Shows",
+  "librarySectionUUID": "cb98faf8-6edf-4ca1-b0d9-4da1d2c9e2d2",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "nocache": true,
+  "parentIndex": 1,
+  "parentTitle": "The Super Simple Show",
+  "parentYear": 2018,
+  "summary": "It's The Super Simple Show. Enjoy this collection of kids' songs and cartoons from Super Simple.",
+  "thumb": "/library/metadata/6/thumb/1795716298",
+  "title1": "TV Shows",
+  "title2": "The Super Simple Show",
+  "viewGroup": "season",
+  "viewMode": 65593,
+  "Directory": [
+   {
+    "leafCount": 6,
+    "thumb": "/library/metadata/6/thumb/1795716298",
+    "viewedLeafCount": 0,
+    "key": "/library/metadata/6/allLeaves",
+    "title": "All episodes"
+   }
+  ],
+  "Metadata": [
+   {
+    "ratingKey": "7",
+    "key": "/library/metadata/7/children",
+    "parentRatingKey": "6",
+    "guid": "local://7",
+    "parentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "parentSlug": "the-super-simple-show",
+    "parentStudio": "Skyship Entertainment",
+    "type": "season",
+    "title": "Season 1",
+    "parentKey": "/library/metadata/6",
+    "parentTitle": "The Super Simple Show",
+    "summary": "",
+    "index": 1,
+    "parentIndex": 1,
+    "parentYear": 2018,
+    "thumb": "/library/metadata/6/thumb/1795716298",
+    "art": "/library/metadata/6/art/1795716298",
+    "parentThumb": "/library/metadata/6/thumb/1795716298",
+    "leafCount": 3,
+    "viewedLeafCount": 0,
+    "addedAt": 1795716296,
+    "Image": [
+     {
+      "alt": "Season 1",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Season 1",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Season 1",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ]
+   },
+   {
+    "ratingKey": "11",
+    "key": "/library/metadata/11/children",
+    "parentRatingKey": "6",
+    "guid": "local://11",
+    "parentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "parentSlug": "the-super-simple-show",
+    "parentStudio": "Skyship Entertainment",
+    "type": "season",
+    "title": "Season 2",
+    "parentKey": "/library/metadata/6",
+    "parentTitle": "The Super Simple Show",
+    "summary": "",
+    "index": 2,
+    "parentIndex": 1,
+    "parentYear": 2018,
+    "thumb": "/library/metadata/6/thumb/1795716298",
+    "art": "/library/metadata/6/art/1795716298",
+    "parentThumb": "/library/metadata/6/thumb/1795716298",
+    "leafCount": 3,
+    "viewedLeafCount": 0,
+    "addedAt": 1795716297,
+    "Image": [
+     {
+      "alt": "Season 2",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Season 2",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Season 2",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ]
+   }
+  ]
+ }
+}

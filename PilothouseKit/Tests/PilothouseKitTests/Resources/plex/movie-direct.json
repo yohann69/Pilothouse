@@ -1,0 +1,164 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "allowSync": true,
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 1,
+  "librarySectionTitle": "Movies",
+  "librarySectionUUID": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "Metadata": [
+   {
+    "ratingKey": "1",
+    "key": "/library/metadata/1",
+    "guid": "local://1",
+    "type": "movie",
+    "title": "Direct Play Sample",
+    "librarySectionTitle": "Movies",
+    "librarySectionID": 1,
+    "librarySectionKey": "/library/sections/1",
+    "summary": "",
+    "year": 2001,
+    "thumb": "/library/metadata/1/thumb/1795716291",
+    "art": "/library/metadata/1/art/1795716291",
+    "duration": 20020,
+    "addedAt": 1795716216,
+    "updatedAt": 1795716291,
+    "chapterSource": "media",
+    "Media": [
+     {
+      "id": 1,
+      "duration": 20020,
+      "bitrate": 2060,
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "aac",
+      "videoCodec": "h264",
+      "videoResolution": "1080",
+      "container": "mp4",
+      "videoFrameRate": "24p",
+      "optimizedForStreaming": 1,
+      "has64bitOffsets": false,
+      "videoProfile": "high",
+      "Part": [
+       {
+        "id": 1,
+        "key": "/library/parts/1/1795716216/file.mp4",
+        "duration": 20020,
+        "file": "/data/Movies/Direct Play Sample (2001)/Direct Play Sample (2001).mp4",
+        "size": 5154482,
+        "container": "mp4",
+        "has64bitOffsets": false,
+        "indexes": "sd",
+        "optimizedForStreaming": true,
+        "videoProfile": "high",
+        "Stream": [
+         {
+          "id": 1,
+          "streamType": 1,
+          "default": true,
+          "codec": "h264",
+          "index": 0,
+          "bitrate": 1926,
+          "bitDepth": 8,
+          "chromaLocation": "left",
+          "chromaSubsampling": "4:2:0",
+          "codedHeight": 1088,
+          "codedWidth": 1920,
+          "frameRate": 23.976,
+          "hasScalingMatrix": false,
+          "height": 1080,
+          "level": 40,
+          "profile": "high",
+          "refFrames": 4,
+          "scanType": "progressive",
+          "streamIdentifier": "1",
+          "width": 1920,
+          "displayTitle": "1080p",
+          "extendedDisplayTitle": "1080p (H.264)"
+         },
+         {
+          "id": 2,
+          "streamType": 2,
+          "selected": true,
+          "default": true,
+          "codec": "aac",
+          "index": 1,
+          "channels": 1,
+          "bitrate": 128,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "samplingRate": 48000,
+          "streamIdentifier": "2",
+          "displayTitle": "English (AAC Mono)",
+          "extendedDisplayTitle": "English (AAC Mono)"
+         },
+         {
+          "id": 36,
+          "key": "/library/streams/36",
+          "streamType": 3,
+          "codec": "srt",
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "format": "srt",
+          "displayTitle": "English",
+          "extendedDisplayTitle": "English (SRT External)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Direct Play Sample",
+      "type": "coverPoster",
+      "url": "/library/metadata/1/thumb/1795716291"
+     },
+     {
+      "alt": "Direct Play Sample",
+      "type": "background",
+      "url": "/library/metadata/1/art/1795716291"
+     }
+    ],
+    "Chapter": [
+     {
+      "id": 4,
+      "filter": "thumb=4",
+      "tag": "Opening",
+      "index": 1,
+      "startTimeOffset": 0,
+      "endTimeOffset": 6666,
+      "thumb": "/library/media/1/chapterImages/1"
+     },
+     {
+      "id": 5,
+      "filter": "thumb=5",
+      "tag": "Middle",
+      "index": 2,
+      "startTimeOffset": 6666,
+      "endTimeOffset": 13333,
+      "thumb": "/library/media/1/chapterImages/2"
+     },
+     {
+      "id": 6,
+      "filter": "thumb=6",
+      "tag": "Ending",
+      "index": 3,
+      "startTimeOffset": 13333,
+      "endTimeOffset": 20000,
+      "thumb": "/library/media/1/chapterImages/3"
+     }
+    ],
+    "Extras": {
+     "size": 0
+    }
+   }
+  ]
+ }
+}

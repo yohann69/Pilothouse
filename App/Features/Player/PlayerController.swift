@@ -131,9 +131,10 @@ final class PlayerController {
         var seekTo = time
         switch target {
         case .direct(let u): url = u
-        case .hls(let u, let session):
+        case .hls(let u, let session, let timeline):
             url = u; hlsSession = session
-            seekTo = 0 // the server already started at `startAt`
+            // Offset playlists already start at `startAt`; whole-file playlists start there via EXT-X-START.
+            seekTo = timeline == .startsAtOffset ? 0 : time
         }
         let asset = AVURLAsset(url: url)
         let playerItem = AVPlayerItem(asset: asset)
@@ -141,7 +142,7 @@ final class PlayerController {
         if case .hls = target { playerItem.preferredPeakBitRate = 0 }
         observe(playerItem, hlsOffset: time - seekTo)
         player.replaceCurrentItem(with: playerItem)
-        if seekTo > 1 { await player.seek(to: CMTime(seconds: seekTo, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero) }
+        if seekTo > 1, !(target.isWholeFileHLS) { await player.seek(to: CMTime(seconds: seekTo, preferredTimescale: 600), toleranceBefore: .zero, toleranceAfter: .zero) }
         await loadSubtitle()
         player.rate = rate
         player.play()
@@ -149,7 +150,7 @@ final class PlayerController {
         startReporting()
     }
 
-    /// For HLS sessions started at an offset, the player's clock starts at 0.
+    /// For HLS sessions whose playlist starts at the offset, the player's clock starts at 0.
     @ObservationIgnored private var clockOffset: TimeInterval = 0
 
     private func observe(_ playerItem: AVPlayerItem, hlsOffset: TimeInterval) {
@@ -464,4 +465,8 @@ enum TrackPreferenceStore {
         return global()
     }
     static func save(_ p: TrackPreferences, show: String) { AppModel.shared.localStore?.setPreference(p, for: "tracks.show.\(show)") }
+}
+
+private extension MSPlaybackURL {
+    var isWholeFileHLS: Bool { if case .hls(_, _, .wholeFile) = self { return true }; return false }
 }

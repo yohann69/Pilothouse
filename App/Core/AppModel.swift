@@ -120,6 +120,10 @@ struct Toast: Identifiable, Equatable {
     let id = UUID()
     var message: String
     var style: Style
+    /// Optional inline action, e.g. "Undo".
+    var actionTitle: String?
+    var action: (() -> Void)?
+    static func == (a: Toast, b: Toast) -> Bool { a.id == b.id && a.message == b.message }
 }
 
 /// Root application state: service configuration, per-service stores, toasts and navigation.
@@ -160,6 +164,8 @@ final class AppModel {
     var pendingTorrentFiles: [URL] = []
     var showAddTorrent = false
     var showQBOptions = false
+    /// RSS reader, search plugins or torrent creator sheet on the Torrents screen.
+    var torrentTool: TorrentTool?
     var globalSearchText = ""
     var showCommandPalette = false
 
@@ -231,6 +237,7 @@ final class AppModel {
         if let raw = UserDefaults.standard.dictionary(forKey: "activeInstances") as? [String: String] {
             for (k, v) in raw { if let kind = ServiceKind(rawValue: k), let id = UUID(uuidString: v) { activeIDs[kind] = id } }
         }
+        ProviderSetup.registerMediaServers()
         rebuildStores()
     }
 
@@ -359,11 +366,11 @@ final class AppModel {
 
     // MARK: Toasts
 
-    func flash(_ message: String, _ style: Toast.Style = .success) {
-        let toast = Toast(message: message, style: style)
+    func flash(_ message: String, _ style: Toast.Style = .success, actionTitle: String? = nil, action: (() -> Void)? = nil) {
+        let toast = Toast(message: message, style: style, actionTitle: actionTitle, action: action)
         withAnimation(.snappy) { toasts.append(toast) }
         Task {
-            try? await Task.sleep(for: .seconds(style == .error ? 6 : 2.8))
+            try? await Task.sleep(for: .seconds(action != nil ? 8 : style == .error ? 6 : 2.8))
             withAnimation(.smooth) { self.toasts.removeAll { $0.id == toast.id } }
         }
     }
