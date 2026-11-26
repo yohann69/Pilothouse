@@ -20,7 +20,7 @@ public struct ConnectionInfo: Sendable, Hashable {
 /// Central list of implemented providers and their connection tests.
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
-    public static let implemented: [ServiceKind] = [.radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]
+    public static let implemented: [ServiceKind] = [.jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]
 
     public static func isImplemented(_ kind: ServiceKind) -> Bool { implemented.contains(kind) }
 
@@ -44,6 +44,8 @@ public enum ProviderRegistry {
             let v = try await c.version()
             _ = try await c.sync()
             return ConnectionInfo(product: "qBittorrent", version: v)
+        case .jellyfin, .emby:
+            return try await JellyfinProvider(config: config).serverInfo()
         default:
             throw APIError.notConfigured("\(config.kind.displayName) support")
         }
