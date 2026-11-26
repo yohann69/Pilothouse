@@ -58,10 +58,13 @@ enum QueryEncoding {
 final class InsecureTrustDelegate: NSObject, URLSessionDelegate, Sendable {
     func urlSession(_ session: URLSession, didReceive challenge: URLAuthenticationChallenge) async
         -> (URLSession.AuthChallengeDisposition, URLCredential?) {
+        #if canImport(Darwin)
         if challenge.protectionSpace.authenticationMethod == NSURLAuthenticationMethodServerTrust,
            let trust = challenge.protectionSpace.serverTrust {
             return (.useCredential, URLCredential(trust: trust))
         }
+        #endif
+        // swift-corelibs-foundation (Linux) has no server-trust challenges; certificates are always validated there.
         return (.performDefaultHandling, nil)
     }
 }
@@ -83,7 +86,9 @@ public final class HTTPClient: Sendable {
         cfg.httpMaximumConnectionsPerHost = 6
         cfg.requestCachePolicy = .reloadIgnoringLocalCacheData
         cfg.urlCache = nil
-        cfg.waitsForConnectivity = false
+        #if canImport(Darwin)
+        cfg.waitsForConnectivity = false // read-only on Linux, where it is always false
+        #endif
         if ephemeralCookies {
             cfg.httpShouldSetCookies = true
             cfg.httpCookieAcceptPolicy = .always

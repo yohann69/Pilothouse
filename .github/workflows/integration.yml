@@ -1,0 +1,82 @@
+name: Integration
+
+# Runs the API clients against fresh service containers (linuxserver.io images), nightly
+# against the latest images to catch upstream API changes early (ROADMAP §14.4).
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+    inputs:
+      services:
+        description: Space-separated services to start (empty = all)
+        required: false
+        default: ""
+      image_tag:
+        description: Image tag for every service
+        required: false
+        default: latest
+
+permissions:
+  contents: read
+
+concurrency:
+  group: integration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  containers:
+    name: Containers (${{ inputs.image_tag || 'latest' }})
+    # Runs on the host (not in a Swift container) so the tests reach the containers'
+    # published ports on 127.0.0.1 and the bootstrap script can use `docker exec`.
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PILOTHOUSE_CI_IMAGE_TAG: ${{ inputs.image_tag || 'latest' }}
+      # radarr sonarr prowlarr qbittorrent have tests today; lidarr bazarr transmission deluge
+      # sabnzbd nzbget are started and bootstrapped so their providers can add tests (ROADMAP §15).
+      PILOTHOUSE_CI_SERVICES: ${{ inputs.services || 'radarr sonarr prowlarr qbittorrent lidarr bazarr transmission deluge sabnzbd nzbget' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Swift 6.2
+        uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.2"
+
+      - name: Install system libraries
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libsqlite3-dev
+
+      - name: Cache SwiftPM
+        uses: actions/cache@v4
+        with:
+          path: PilothouseKit/.build
+          key: spm-integration-${{ hashFiles('PilothouseKit/Package.swift', 'PilothouseKit/Package.resolved') }}
+          restore-keys: spm-integration-
+
+      - name: Pull images
+        run: |
+          for svc in $PILOTHOUSE_CI_SERVICES; do
+            docker pull -q "lscr.io/linuxserver/$svc:$PILOTHOUSE_CI_IMAGE_TAG" &
+          done
+          wait
+
+      - name: Build tests
+        working-directory: PilothouseKit
+        run: swift build --build-tests
+
+      # Starts the containers, waits for each one, extracts or sets credentials and appends
+      # PILOTHOUSE_CI_* variables (keys masked) to $GITHUB_ENV for the next step.
+      - name: Start and bootstrap containers
+        run: Scripts/ci/bootstrap-services.sh start
+
+      - name: Run container integration tests
+        working-directory: PilothouseKit
+        run: swift test --skip-build --filter Integration
+
+      - name: Container logs
+        if: failure()
+        run: Scripts/ci/bootstrap-services.sh logs
+
+      - name: Remove containers
+        if: always()
+        run: Scripts/ci/bootstrap-services.sh stop

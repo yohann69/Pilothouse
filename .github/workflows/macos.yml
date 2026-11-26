@@ -1,0 +1,69 @@
+name: macOS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build-and-test:
+    name: Build app and test PilothouseKit
+    # macOS 26 (Tahoe) is required for the SDK (Liquid Glass). If the image is unavailable for
+    # this repository, switch to `macos-latest` once it points to macOS 26.
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select the latest Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Cache SwiftPM
+        uses: actions/cache@v4
+        with:
+          path: |
+            PilothouseKit/.build
+            ~/Library/Caches/org.swift.swiftpm
+          key: spm-macos-${{ hashFiles('PilothouseKit/Package.swift', 'PilothouseKit/Package.resolved') }}
+          restore-keys: spm-macos-
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build app (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Pilothouse.xcodeproj \
+            -scheme Pilothouse \
+            -configuration Debug \
+            -destination 'platform=macOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      # Live suites skip themselves without an nzb360 backup (PILOTHOUSE_BACKUP), and the
+      # container suite without PILOTHOUSE_CI_CONTAINERS=1, so this runs the offline suites only.
+      - name: Test PilothouseKit
+        working-directory: PilothouseKit
+        run: swift test

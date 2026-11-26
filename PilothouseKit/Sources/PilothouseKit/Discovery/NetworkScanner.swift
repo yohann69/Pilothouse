@@ -45,11 +45,17 @@ public enum NetworkScanner {
         guard getifaddrs(&ifaddr) == 0, let first = ifaddr else { return [] }
         defer { freeifaddrs(ifaddr) }
         for ptr in sequence(first: first, next: { $0.pointee.ifa_next }) {
-            let flags = Int32(ptr.pointee.ifa_flags)
-            guard (flags & IFF_UP) != 0, (flags & IFF_LOOPBACK) == 0,
-                  let sa = ptr.pointee.ifa_addr, sa.pointee.sa_family == UInt8(AF_INET) else { continue }
+            // Integer widths differ between Darwin and Glibc; normalise so this also builds on Linux (CI).
+            let flags = Int32(truncatingIfNeeded: ptr.pointee.ifa_flags)
+            guard (flags & Int32(IFF_UP)) != 0, (flags & Int32(IFF_LOOPBACK)) == 0,
+                  let sa = ptr.pointee.ifa_addr, Int32(sa.pointee.sa_family) == AF_INET else { continue }
+            #if canImport(Darwin)
+            let saLen = socklen_t(sa.pointee.sa_len)
+            #else
+            let saLen = socklen_t(MemoryLayout<sockaddr_in>.size)
+            #endif
             var host = [CChar](repeating: 0, count: Int(NI_MAXHOST))
-            guard getnameinfo(sa, socklen_t(sa.pointee.sa_len), &host, socklen_t(host.count), nil, 0, NI_NUMERICHOST) == 0 else { continue }
+            guard getnameinfo(sa, saLen, &host, socklen_t(host.count), nil, 0, NI_NUMERICHOST) == 0 else { continue }
             let ip = String(decoding: host.prefix { $0 != 0 }.map { UInt8(bitPattern: $0) }, as: UTF8.self)
             let parts = ip.split(separator: ".").compactMap { Int($0) }
             guard parts.count == 4 else { continue }

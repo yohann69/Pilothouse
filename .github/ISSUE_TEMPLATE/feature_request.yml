@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an improvement or a new feature for a service Pilothouse already knows about.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Many features are already planned in the [roadmap](../blob/main/docs/ROADMAP.md), each with a stable ID
+        (for example `PLAY-A3`, `STACK-4`, `VIZ-17`). If yours is there, link its ID so we can track it.
+        Want support for a product Pilothouse doesn't know yet? Use the **New service request** template instead.
+
+  - type: input
+    id: roadmap-id
+    attributes:
+      label: Roadmap ID
+      description: The user-story ID from docs/ROADMAP.md, if one matches. Leave empty if it's a new idea.
+      placeholder: "PLAY-S5"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Library (watch, listen, discover)
+        - Manage (run, fix, automate)
+        - Both
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: Written as "I want … so that …".
+      placeholder: I want to shift subtitle timing with G/H while playing so that out-of-sync subtitles are watchable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and current workaround
+      description: What are you doing today instead? Which services and versions are involved?
+    validations:
+      required: false
+
+  - type: textarea
+    id: design
+    attributes:
+      label: Ideas for the design
+      description: Sketches, screenshots of the service's own web UI, or references from other Mac apps are welcome.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues, discussions and the roadmap.
+          required: true
