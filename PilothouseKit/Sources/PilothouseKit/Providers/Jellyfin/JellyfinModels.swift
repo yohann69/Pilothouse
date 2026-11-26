@@ -42,8 +42,16 @@ public struct JFPublicSystemInfo: Codable, Sendable, Hashable {
     public var OperatingSystem: String?
     public var Id: String?
     public var StartupWizardCompleted: Bool?
+    /// Emby only (Jellyfin sends a single `LocalAddress`).
+    public var LocalAddresses: [String]?
+    public var RemoteAddresses: [String]?
 
-    public var flavor: JellyfinFlavor? { JellyfinFlavor(productName: ProductName) }
+    /// Jellyfin always sends `ProductName` ("Jellyfin Server"); Emby 4.x omits it and sends `LocalAddresses` instead.
+    public var flavor: JellyfinFlavor? {
+        if let f = JellyfinFlavor(productName: ProductName) { return f }
+        if ProductName == nil, LocalAddresses != nil || RemoteAddresses != nil, Id != nil { return .emby }
+        return nil
+    }
 }
 
 struct JFQueryResult<T: Decodable & Sendable>: Decodable, Sendable {

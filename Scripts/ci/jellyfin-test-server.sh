@@ -81,8 +81,15 @@ up() {
     api POST /Startup/RemoteAccess '{"EnableRemoteAccess":true,"EnableAutomaticPortMapping":false}' >/dev/null
     api POST /Startup/Complete >/dev/null
   else
-    # Emby: the wizard is the same /Startup API (on the /emby prefix).
-    api GET /Startup/Configuration >/dev/null
+    # Emby: older servers expose the same /Startup API under /emby. Emby 4.10 answers 401 to every /Startup call
+    # (even from inside the container), so its wizard cannot be scripted there: the container is left running for
+    # a manual setup and the Emby live suite stays skipped (unit tests cover the Emby mapping).
+    for _ in $(seq 1 60); do curl -fsS -o /dev/null "$BASE$PREFIX/Users/Public" 2>/dev/null && break; sleep 1; done
+    if ! api GET /Startup/Configuration >/dev/null 2>&1; then
+      echo "Emby's startup wizard is not scriptable on this version. Finish it at $BASE/web with user" >&2
+      echo "'$TEST_USER' / '$TEST_PASSWORD' (test-only) and add the libraries, or run '$0 down emby'." >&2
+      exit 3
+    fi
     api POST /Startup/Configuration '{"UICulture":"en-US","MetadataCountryCode":"US","PreferredMetadataLanguage":"en"}' >/dev/null
     api GET /Startup/User >/dev/null
     api POST /Startup/User "{\"Name\":\"$TEST_USER\",\"Password\":\"$TEST_PASSWORD\"}" >/dev/null

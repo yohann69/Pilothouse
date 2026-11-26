@@ -33,6 +33,8 @@ struct JellyfinMappingTests {
         #expect(info.flavor == .jellyfin)
         #expect(info.Version == "12.4.0")
         #expect(JellyfinFlavor(productName: "Emby Server") == .emby)
+        // Captured from emby/embyserver 4.10.2 (no ProductName).
+        #expect(try JFFixture.decode(JFPublicSystemInfo.self, "emby_system_info_public").flavor == .emby)
         #expect(JellyfinFlavor(productName: "Plex Media Server") == nil)
     }
 
