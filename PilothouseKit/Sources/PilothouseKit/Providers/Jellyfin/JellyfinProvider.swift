@@ -333,6 +333,14 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
 
     // MARK: Playback
 
+    /// `POST /Items/{id}/PlaybackInfo` with a device profile built from `capabilities`.
+    ///
+    /// - Direct play → `.direct(/Videos/{id}/stream?static=true&MediaSourceId=…&ApiKey=…)`.
+    /// - Otherwise → `.hls(TranscodingUrl, PlaySessionId)`.
+    ///
+    /// Unlike Plex, Jellyfin/Emby HLS playlists are VOD playlists spanning the **whole** item: `StartTimeTicks` does not
+    /// shift the timeline, so a player resuming at `startAt` must seek to `startAt` inside the stream (verified live
+    /// against Jellyfin 12.4).
     public func playbackURL(for item: MSItem, options: MSStreamOptions, capabilities: MSClientCapabilities) async throws -> MSPlaybackURL {
         let user = try await uid()
         let mediaSourceID = options.mediaID ?? item.media.first?.id ?? item.id
@@ -388,8 +396,18 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
         register(psid, PlaySession(itemID: item.id, mediaSourceID: sourceID,
                                    playMethod: reasons.isEmpty ? "DirectStream" : "Transcode",
                                    audioIndex: audioIndex, subtitleIndex: subtitleIndex))
-        guard let url = absoluteURL(tu) else { throw APIError.invalidURL(tu) }
+        // Jellyfin's master playlist adds an H.264 SDR fallback variant (`AllowVideoStreamCopy=false`) next to the
+        // stream-copied one, and AVPlayer may pick it (e.g. on SDR displays), which re-encodes the video. When video
+        // transcoding is not allowed, point the player at the stream-copy media playlist itself.
+        let pinned = options.allowVideoTranscode ? tu : Self.mediaPlaylist(tu)
+        guard let url = absoluteURL(pinned) else { throw APIError.invalidURL(tu) }
         return .hls(url, sessionID: psid)
+    }
+
+    /// `/videos/{id}/master.m3u8?…` → `/videos/{id}/main.m3u8?…` (same parameters, single variant).
+    static func mediaPlaylist(_ transcodingURL: String) -> String {
+        guard let r = transcodingURL.range(of: "/master.m3u8", options: .caseInsensitive) else { return transcodingURL }
+        return transcodingURL.replacingCharacters(in: r, with: "/main.m3u8")
     }
 
     private func register(_ psid: String, _ s: PlaySession) {

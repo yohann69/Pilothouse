@@ -227,6 +227,8 @@ struct JellyfinProviderOfflineTests {
         #expect(p.absoluteURL("/videos/x/master.m3u8?a=b")?.absoluteString == "http://jf.test:8096/videos/x/master.m3u8?a=b&ApiKey=tok123")
         #expect(p.socketURL()?.absoluteString == "ws://jf.test:8096/socket?deviceId=\(p.deviceID)&ApiKey=tok123")
         #expect(emby.socketURL()?.path == "/emby/embywebsocket")
+        #expect(JellyfinProvider.mediaPlaylist("/videos/x/master.m3u8?a=1") == "/videos/x/main.m3u8?a=1")
+        #expect(JellyfinProvider.mediaPlaylist("/Videos/x/stream.mp4?a=1") == "/Videos/x/stream.mp4?a=1")
     }
 
     @Test func itemsQuery() {
@@ -304,11 +306,15 @@ enum JFLive {
         #expect(mr.statusCode == 200)
         let mText = String(decoding: m, as: UTF8.self)
         #expect(mText.hasPrefix("#EXTM3U"))
-        let variantLine = try #require(mText.split(separator: "\n").first { !$0.hasPrefix("#") && !$0.isEmpty })
-        let variantURL = try #require(URL(string: String(variantLine), relativeTo: master)?.absoluteURL)
-        let (v, vr) = try await fetch(variantURL)
-        #expect(vr.statusCode == 200)
-        let vText = String(decoding: v, as: UTF8.self)
+        var variantURL = master
+        var vText = mText
+        if mText.contains("#EXT-X-STREAM-INF") {
+            let variantLine = try #require(mText.split(separator: "\n").first { !$0.hasPrefix("#") && !$0.isEmpty })
+            variantURL = try #require(URL(string: String(variantLine), relativeTo: master)?.absoluteURL)
+            let (v, vr) = try await fetch(variantURL)
+            #expect(vr.statusCode == 200)
+            vText = String(decoding: v, as: UTF8.self)
+        }
         var lines = vText.split(separator: "\n").map(String.init)
         // fMP4: fetch the init segment first when present.
         if let mapLine = lines.first(where: { $0.hasPrefix("#EXT-X-MAP:") }),
@@ -438,9 +444,25 @@ struct JellyfinLiveTests {
         #expect(q.contains("ApiKey=") || q.contains("api_key="))
         let (variant, segment) = try await JFLive.firstSegment(of: hurl)
         #expect(segment.count > 1000)
-        print("Jellyfin remux URL params: \(q.split(separator: "&").filter { !$0.lowercased().hasPrefix("apikey") }.joined(separator: "&"))")
-        print("Jellyfin variant playlist head: \(variant.prefix(400))")
+        #expect(hurl.path.hasSuffix("/main.m3u8"), "video transcoding not allowed: pinned to the stream-copy playlist")
+        #expect(variant.contains("#EXT-X-MAP"), "fMP4 segments")
+        try await p.reportProgress(item: remux, state: .playing, position: 0, sessionID: sid)
+        let live = try #require(try await p.sessions().first { $0.item.id == remux.id })
+        #expect(live.decision == "copy", "server should copy the video stream (TranscodingInfo.IsVideoDirect)")
+        try await p.reportProgress(item: remux, state: .stopped, position: 1, sessionID: sid)
         await p.stopTranscode(sessionID: sid)
+
+        // Resuming at 10 s: Jellyfin's VOD playlists always span the whole item (StartTimeTicks only tells ffmpeg where
+        // to begin), so the player has to seek to `startAt` inside the stream. Locked in here; see the provider docs.
+        var resume = MSStreamOptions()
+        resume.startAt = 10
+        if case .hls(let rurl, let rsid) = try await p.playbackURL(for: remux, options: resume, capabilities: caps) {
+            let (rv, _) = try await JFLive.firstSegment(of: rurl)
+            let total = rv.split(separator: "\n").filter { $0.hasPrefix("#EXTINF:") }
+                .compactMap { Double($0.dropFirst(8).split(separator: ",").first ?? "") }.reduce(0, +)
+            #expect(abs(total - (remux.duration ?? 0)) < 1, "playlist covers the whole item")
+            await p.stopTranscode(sessionID: rsid)
+        }
 
         // TrueHD + DTS + 4K HEVC with no video transcode allowed: remux with converted audio (or a clear error).
         let lossless = try await p.item(try #require(page.items.first { $0.title.hasPrefix("Lossless") }?.id))
@@ -478,25 +500,22 @@ struct JellyfinLiveTests {
         }
         try await p.reportProgress(item: item, state: .playing, position: 2, sessionID: "client-session")
         try await p.reportProgress(item: item, state: .paused, position: 6, sessionID: "client-session")
-        let sessions = try await p.sessions()
-        #expect(sessions.contains { $0.item.id == item.id })
+        let playing = try #require(try await p.sessions().first { $0.item.id == item.id })
+        #expect(playing.state == "paused" && abs(playing.position - 6) < 0.5 && playing.decision == "directplay")
         try await p.reportProgress(item: item, state: .stopped, position: 7, sessionID: "client-session")
-        let after = try await p.item(item.id)
-        #expect(abs((after.resumePosition ?? 0) - 7) < 0.5)
-        try await p.setWatched(item.id, watched: false) // clears the resume point
+        // Jellyfin keeps no resume point for items shorter than MinResumeDurationSeconds (300 s), so check the session ended.
+        #expect(try await !p.sessions().contains { $0.item.id == item.id })
     }
 
     @Test func websocketEventAfterRefresh() async throws {
         let p = try await JFLive.provider(.jellyfin)
         let movies = try #require(try await p.libraries().first { $0.type == .movies })
-        let target = try #require(try await p.items(in: movies.id, query: MSQuery()).items.first)
+        // An item no earlier test touched, so the event can only come from this test's change.
+        let target = try #require(try await p.items(in: movies.id, query: MSQuery()).items.first { $0.title.hasPrefix("Lossless") })
         let received = await withTaskGroup(of: MSEvent?.self) { group in
             group.addTask {
                 for await e in p.events() {
-                    switch e {
-                    case .itemUpdated, .libraryUpdated, .itemAdded: return e
-                    default: continue
-                    }
+                    if e == .itemUpdated(id: target.id) { return e }
                 }
                 return nil
             }
