@@ -338,7 +338,9 @@ struct PlexPlaybackTests {
         #expect(q["X-Plex-Platform"] == "macOS")
         #expect(q["X-Plex-Token"] == "t")
         let extra = try #require(q["X-Plex-Client-Profile-Extra"])
-        #expect(extra.contains("add-transcode-target(type=videoProfile&context=streaming&protocol=hls&container=mpegts&videoCodec=hevc,h264&audioCodec=eac3)"))
+        #expect(extra.contains("add-transcode-target(type=videoProfile&context=streaming&protocol=hls&container=mp4&videoCodec=hevc,h264&audioCodec=eac3)"))
+        #expect(PlexPlayback.hlsContainer(sourceVideoCodec: "hevc", capabilities: caps) == "mp4")
+        #expect(PlexPlayback.hlsContainer(sourceVideoCodec: "h264", capabilities: caps) == "mpegts")
         #expect(extra.contains("name=video.width&value=3840"))
         #expect(extra.contains("name=video.height&value=2160"))
 
@@ -730,9 +732,12 @@ struct PlexLiveTests {
         #expect(d.videoDecision == "copy")
         #expect(d.audioDecision == "copy")
         #expect(d.audioCodec == "eac3")
+        #expect(d.container == "mp4")
         let (playlist, segment) = try await fetchFirstSegment(url)
         #expect(segment.count > 10_000)
-        #expect(segment.first == 0x47) // MPEG-TS sync byte
+        // HEVC travels as fragmented MP4 (AVPlayer drops HEVC video in MPEG-TS).
+        #expect(playlist.contains("#EXT-X-MAP:URI="))
+        #expect(segment.range(of: Data("moof".utf8)) != nil)
         // The playlist covers the whole file (timeline from 0) and asks the player to start at the offset.
         #expect(playlist.contains("#EXT-X-START:TIME-OFFSET=5"))
         await p.stopTranscode(sessionID: session)
@@ -748,7 +753,26 @@ struct PlexLiveTests {
         #expect(d.audioDecision == "transcode")
         #expect(d.audioCodec == "eac3") // TrueHD → E-AC-3, not AAC
         let segment = try await fetchFirstSegment(url).segment
-        #expect(segment.first == 0x47)
+        #expect(segment.range(of: Data("moof".utf8)) != nil)
+        await p.stopTranscode(sessionID: session)
+    }
+
+    @Test func hlsTransportStream() async throws {
+        let libs = try await p.libraries()
+        let shows = try #require(libs.first { $0.type == .shows })
+        let show = try #require(try await p.items(in: shows.id, query: MSQuery()).items.first)
+        let season = try #require(try await p.children(of: show.id).first)
+        let episode = try #require(try await p.children(of: season.id).first)
+        // H.264 + FLAC in MKV: remuxed to MPEG-TS, FLAC converted to E-AC-3.
+        guard case .hls(let url, let session) = try await p.playbackURL(for: episode, options: MSStreamOptions(), capabilities: MSClientCapabilities()) else {
+            Issue.record("expected HLS"); return
+        }
+        let d = try #require(p.lastDecision(sessionID: session))
+        #expect(d.container == "mpegts")
+        #expect(d.videoDecision == "copy")
+        #expect(d.audioCodec == "eac3")
+        let segment = try await fetchFirstSegment(url).segment
+        #expect(segment.first == 0x47) // MPEG-TS sync byte
         await p.stopTranscode(sessionID: session)
     }
 

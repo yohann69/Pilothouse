@@ -160,15 +160,21 @@ public enum PlexPlayback {
         return out
     }
 
-    /// `X-Plex-Client-Profile-Extra`: what the Mac takes over HLS, so Plex copies the video instead of re-encoding it.
+    /// HLS segment container for a source video codec.
     ///
-    /// The segments are MPEG-TS: PMS ignores `container=fmp4` for HLS (it still writes TS segments, with an empty
-    /// `EXT-X-MAP` header), so TS is declared explicitly.
-    public static func profileExtra(capabilities caps: MSClientCapabilities, sourceAudio: String?) -> String {
+    /// AVPlayer drops HEVC video carried in MPEG-TS (verified: audio-only playback), so HEVC goes out as fragmented
+    /// MP4 — PMS writes fMP4 segments with an `EXT-X-MAP` init header (`hvc1`) for `container=mp4`, while
+    /// `container=fmp4` is ignored and still yields TS. H.264 keeps MPEG-TS, the container Plex's own Apple profiles use.
+    public static func hlsContainer(sourceVideoCodec: String?, capabilities caps: MSClientCapabilities) -> String {
+        PlaybackPlanner.normalize(sourceVideoCodec ?? "") == "hevc" && caps.videoCodecs.contains("hevc") ? "mp4" : "mpegts"
+    }
+
+    /// `X-Plex-Client-Profile-Extra`: what the Mac takes over HLS, so Plex copies the video instead of re-encoding it.
+    public static func profileExtra(capabilities caps: MSClientCapabilities, sourceAudio: String?, container: String = "mpegts") -> String {
         let videoCodecs = ["hevc", "h264"].filter { $0 == "h264" || caps.videoCodecs.contains($0) }
         let audioCodecs = hlsAudioTargets(sourceAudio: sourceAudio, capabilities: caps).joined(separator: ",")
         var parts = [
-            "add-transcode-target(type=videoProfile&context=streaming&protocol=hls&container=mpegts"
+            "add-transcode-target(type=videoProfile&context=streaming&protocol=hls&container=\(container)"
                 + "&videoCodec=\(videoCodecs.joined(separator: ","))&audioCodec=\(audioCodecs))",
             "add-transcode-target-audio-codec(type=videoProfile&context=streaming&protocol=hls&audioCodec=\(audioCodecs))",
             "add-limitation(scope=videoCodec&scopeName=*&type=upperBound&name=video.width&value=\(caps.maxWidth))",
@@ -216,7 +222,8 @@ public enum PlexPlayback {
         q.append(("subtitleStreamID", burn ? subtitle!.id : "0"))
         q += client.parameters
         q.append(("X-Plex-Client-Profile-Name", "Generic"))
-        q.append(("X-Plex-Client-Profile-Extra", profileExtra(capabilities: caps, sourceAudio: audio?.codec)))
+        q.append(("X-Plex-Client-Profile-Extra", profileExtra(capabilities: caps, sourceAudio: audio?.codec,
+                                                                     container: hlsContainer(sourceVideoCodec: part.video?.codec, capabilities: caps))))
         if !token.isEmpty { q.append(("X-Plex-Token", token)) }
         return q
     }
