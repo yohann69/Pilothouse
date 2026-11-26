@@ -1,0 +1,154 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "allowSync": true,
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 2,
+  "librarySectionTitle": "TV Shows",
+  "librarySectionUUID": "cb98faf8-6edf-4ca1-b0d9-4da1d2c9e2d2",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "Metadata": [
+   {
+    "ratingKey": "8",
+    "key": "/library/metadata/8",
+    "parentRatingKey": "7",
+    "grandparentRatingKey": "6",
+    "guid": "local://8",
+    "parentGuid": "local://7",
+    "grandparentGuid": "plex://show/606ef48daf97d0002de6961a",
+    "grandparentSlug": "the-super-simple-show",
+    "type": "episode",
+    "title": "Episode 1",
+    "grandparentKey": "/library/metadata/6",
+    "parentKey": "/library/metadata/7",
+    "librarySectionTitle": "TV Shows",
+    "librarySectionID": 2,
+    "librarySectionKey": "/library/sections/2",
+    "grandparentTitle": "The Super Simple Show",
+    "parentTitle": "Season 1",
+    "contentRating": "TV-Y",
+    "summary": "",
+    "index": 1,
+    "parentIndex": 1,
+    "year": 2020,
+    "thumb": "/library/metadata/8/thumb/1795716297",
+    "art": "/library/metadata/6/art/1795716298",
+    "grandparentThumb": "/library/metadata/6/thumb/1795716298",
+    "grandparentArt": "/library/metadata/6/art/1795716298",
+    "duration": 20000,
+    "addedAt": 1795716226,
+    "updatedAt": 1795716297,
+    "Media": [
+     {
+      "id": 6,
+      "duration": 20000,
+      "bitrate": 198,
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "flac",
+      "videoCodec": "h264",
+      "videoResolution": "720",
+      "container": "mkv",
+      "videoFrameRate": "PAL",
+      "videoProfile": "high 4:4:4 predictive",
+      "Part": [
+       {
+        "id": 6,
+        "key": "/library/parts/6/1795716226/file.mkv",
+        "duration": 20000,
+        "file": "/data/TV Shows/Sample Show (2020)/Season 01/Sample Show - S01E01.mkv",
+        "size": 494039,
+        "container": "mkv",
+        "videoProfile": "high 4:4:4 predictive",
+        "Stream": [
+         {
+          "id": 15,
+          "streamType": 1,
+          "codec": "h264",
+          "index": 0,
+          "bitrate": 198,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "bitDepth": 8,
+          "chromaLocation": "left",
+          "chromaSubsampling": "4:4:4",
+          "codedHeight": 720,
+          "codedWidth": 1280,
+          "colorRange": "tv",
+          "frameRate": 25.0,
+          "hasScalingMatrix": false,
+          "height": 720,
+          "level": 31,
+          "profile": "high 4:4:4 predictive",
+          "refFrames": 4,
+          "scanType": "progressive",
+          "width": 1280,
+          "displayTitle": "720p",
+          "extendedDisplayTitle": "720p (H.264 High 4:4:4 Predictive)"
+         },
+         {
+          "id": 16,
+          "streamType": 2,
+          "selected": true,
+          "codec": "flac",
+          "index": 1,
+          "channels": 1,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "audioChannelLayout": "mono",
+          "bitDepth": 16,
+          "samplingRate": 48000,
+          "displayTitle": "English (FLAC Mono)",
+          "extendedDisplayTitle": "English (FLAC Mono)"
+         },
+         {
+          "id": 17,
+          "streamType": 3,
+          "forced": true,
+          "codec": "srt",
+          "index": 2,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "displayTitle": "English Forced",
+          "extendedDisplayTitle": "English Forced (SRT)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Episode 1",
+      "type": "coverPoster",
+      "url": "/library/metadata/6/thumb/1795716298"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "snapshot",
+      "url": "/library/metadata/8/thumb/1795716297"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "background",
+      "url": "/library/metadata/6/art/1795716298"
+     },
+     {
+      "alt": "Episode 1",
+      "type": "backgroundSquare",
+      "url": "/library/metadata/6/squareArt/1795716298"
+     }
+    ],
+    "Extras": {
+     "size": 0
+    }
+   }
+  ]
+ }
+}

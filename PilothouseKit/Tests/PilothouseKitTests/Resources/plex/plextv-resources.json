@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Living Room PMS",
+  "product": "Plex Media Server",
+  "productVersion": "1.43.5.11079-b3b13e506",
+  "platform": "Linux",
+  "clientIdentifier": "0123456789abcdef0123456789abcdef01234567",
+  "provides": "server",
+  "owned": true,
+  "accessToken": "server-token-owned",
+  "httpsRequired": false,
+  "presence": true,
+  "connections": [
+   { "protocol": "https", "address": "203.0.113.7", "port": 32400, "uri": "https://203-0-113-7.0123456789abcdef.plex.direct:32400", "local": false, "relay": false, "IPv6": false },
+   { "protocol": "http", "address": "192.0.2.10", "port": 32400, "uri": "http://192.0.2.10:32400", "local": true, "relay": false, "IPv6": false },
+   { "protocol": "https", "address": "192.0.2.10", "port": 32400, "uri": "https://192-0-2-10.0123456789abcdef.plex.direct:32400", "local": true, "relay": false, "IPv6": false },
+   { "protocol": "https", "address": "198.51.100.3", "port": 8443, "uri": "https://198-51-100-3.0123456789abcdef.plex.direct:8443", "local": false, "relay": true, "IPv6": false }
+  ]
+ },
+ {
+  "name": "Friend's server",
+  "product": "Plex Media Server",
+  "productVersion": "1.42.0.0",
+  "clientIdentifier": "fedcba9876543210fedcba9876543210fedcba98",
+  "provides": "server",
+  "owned": false,
+  "accessToken": "server-token-shared",
+  "presence": false,
+  "connections": [
+   { "protocol": "https", "address": "198.51.100.20", "port": 32400, "uri": "https://198-51-100-20.fedcba9876543210.plex.direct:32400", "local": false, "relay": false, "IPv6": false }
+  ]
+ },
+ {
+  "name": "Pilothouse on a Mac",
+  "product": "Pilothouse",
+  "clientIdentifier": "client-1",
+  "provides": "client,player",
+  "connections": []
+ }
+]

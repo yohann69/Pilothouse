@@ -1,0 +1,134 @@
+{
+ "MediaContainer": {
+  "size": 2,
+  "totalSize": 5,
+  "offset": 1,
+  "allowSync": true,
+  "art": "/:/resources/movie-fanart.jpg",
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 1,
+  "librarySectionTitle": "Movies",
+  "librarySectionUUID": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "thumb": "/:/resources/movie.png",
+  "title1": "Movies",
+  "title2": "All Movies",
+  "viewGroup": "movie",
+  "viewMode": 65592,
+  "Metadata": [
+   {
+    "ratingKey": "4",
+    "key": "/library/metadata/4",
+    "guid": "local://4",
+    "type": "movie",
+    "title": "Two Versions Sample",
+    "summary": "",
+    "year": 2004,
+    "thumb": "/library/metadata/4/thumb/1795716292",
+    "art": "/library/metadata/4/art/1795716292",
+    "duration": 20000,
+    "addedAt": 1795716225,
+    "updatedAt": 1795716292,
+    "Media": [
+     {
+      "id": 4,
+      "duration": 20000,
+      "bitrate": 1679,
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.78,
+      "audioChannels": 1,
+      "audioCodec": "aac",
+      "videoCodec": "h264",
+      "videoResolution": "1080",
+      "container": "mp4",
+      "videoFrameRate": "PAL",
+      "optimizedForStreaming": 1,
+      "has64bitOffsets": false,
+      "videoProfile": "high",
+      "Part": [
+       {
+        "id": 4,
+        "key": "/library/parts/4/1795716225/file.mp4",
+        "duration": 20000,
+        "file": "/data/Movies/Two Versions Sample (2004)/Two Versions Sample (2004) - 1080p.mp4",
+        "size": 4198579,
+        "container": "mp4",
+        "has64bitOffsets": false,
+        "optimizedForStreaming": true,
+        "videoProfile": "high"
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Two Versions Sample",
+      "type": "coverPoster",
+      "url": "/library/metadata/4/thumb/1795716292"
+     },
+     {
+      "alt": "Two Versions Sample",
+      "type": "background",
+      "url": "/library/metadata/4/art/1795716292"
+     }
+    ]
+   },
+   {
+    "ratingKey": "3",
+    "key": "/library/metadata/3",
+    "guid": "local://3",
+    "type": "movie",
+    "title": "Lossless Sample",
+    "summary": "",
+    "year": 2003,
+    "thumb": "/library/metadata/3/thumb/1795716292",
+    "art": "/library/metadata/3/art/1795716292",
+    "duration": 20020,
+    "addedAt": 1795716224,
+    "updatedAt": 1795716292,
+    "Media": [
+     {
+      "id": 3,
+      "duration": 20020,
+      "bitrate": 6698,
+      "width": 3840,
+      "height": 2160,
+      "aspectRatio": 1.78,
+      "audioChannels": 6,
+      "audioCodec": "truehd",
+      "videoCodec": "hevc",
+      "videoResolution": "4k",
+      "container": "mkv",
+      "videoFrameRate": "24p",
+      "videoProfile": "main 10",
+      "Part": [
+       {
+        "id": 3,
+        "key": "/library/parts/3/1795716224/file.mkv",
+        "duration": 20020,
+        "file": "/data/Movies/Lossless Sample (2003)/Lossless Sample (2003).mkv",
+        "size": 16761572,
+        "container": "mkv",
+        "videoProfile": "main 10"
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Lossless Sample",
+      "type": "coverPoster",
+      "url": "/library/metadata/3/thumb/1795716292"
+     },
+     {
+      "alt": "Lossless Sample",
+      "type": "background",
+      "url": "/library/metadata/3/art/1795716292"
+     }
+    ]
+   }
+  ]
+ }
+}

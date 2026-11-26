@@ -117,6 +117,14 @@ struct AppCommands: Commands {
             Button("Toggle Alternative Speed Limits") { app.torrents?.perform { try await $0.toggleAltSpeed() } }
                 .keyboardShortcut("l", modifiers: [.command, .shift])
             Divider()
+            Button("RSS Feeds & Rules…") { app.selection = .torrents; app.torrentTool = .rss }
+                .disabled(!app.isConfigured(.qbittorrent))
+            Button("Search Plugins…") { app.selection = .torrents; app.torrentTool = .search }
+                .keyboardShortcut("f", modifiers: [.command, .option])
+                .disabled(!app.isConfigured(.qbittorrent))
+            Button("Create Torrent…") { app.selection = .torrents; app.torrentTool = .creator }
+                .disabled(!app.isConfigured(.qbittorrent))
+            Divider()
             Button("qBittorrent Options…") {
                 app.selection = .torrents
                 app.showQBOptions = true

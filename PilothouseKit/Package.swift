@@ -30,6 +30,7 @@ var targets: [Target] = [
     .testTarget(
         name: "PilothouseKitTests",
         dependencies: ["PilothouseKit", "PilothouseFixtures"],
+        resources: [.copy("Resources")],
         swiftSettings: [.swiftLanguageMode(.v6)]
     )
 ]

@@ -42,7 +42,7 @@ struct BackupTests {
     @Test(.enabled(if: Live.available)) func importsAllServices() throws {
         let backup = try NZB360Backup.load(from: Live.backupURL)
         let kinds = Set(backup.serviceConfigs().map(\.kind))
-        #expect(kinds == Set(ServiceKind.allCases))
+        #expect(kinds.isSuperset(of: [.radarr, .sonarr, .seerr, .qbittorrent, .prowlarr]))
         let radarr = try #require(backup.serviceConfigs().first { $0.kind == .radarr })
         #expect(radarr.url.hasPrefix("http://"))
         #expect(radarr.apiKey.count == 32)
@@ -393,8 +393,10 @@ struct QBittorrentLiveTests {
 struct DiscoveryLiveTests {
     @Test func fingerprintsKnownServer() async throws {
         let host = try #require(Live.configs[.radarr].flatMap { URL(string: $0.url)?.host() })
-        for kind in ServiceKind.allCases {
-            let port = NetworkScanner.ports(for: kind)[0]
+        // Only the services that run on the maintainer's server (the backup's kinds).
+        for kind in Live.configs.keys.sorted(by: { $0.rawValue < $1.rawValue }) {
+            guard let configured = Live.configs[kind].flatMap({ URL(string: $0.url)?.port }) else { continue }
+            let port = configured
             let found = await NetworkScanner.fingerprint(host: host, port: port)
             #expect(found.first?.kind == kind, "\(kind) on \(port)")
             if kind == .radarr || kind == .sonarr || kind == .prowlarr {

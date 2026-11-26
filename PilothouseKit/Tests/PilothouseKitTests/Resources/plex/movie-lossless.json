@@ -1,0 +1,144 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "allowSync": true,
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 1,
+  "librarySectionTitle": "Movies",
+  "librarySectionUUID": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": 1792751779,
+  "Metadata": [
+   {
+    "ratingKey": "3",
+    "key": "/library/metadata/3",
+    "guid": "local://3",
+    "type": "movie",
+    "title": "Lossless Sample",
+    "librarySectionTitle": "Movies",
+    "librarySectionID": 1,
+    "librarySectionKey": "/library/sections/1",
+    "summary": "",
+    "year": 2003,
+    "thumb": "/library/metadata/3/thumb/1795716292",
+    "art": "/library/metadata/3/art/1795716292",
+    "duration": 20020,
+    "addedAt": 1795716224,
+    "updatedAt": 1795716292,
+    "Media": [
+     {
+      "id": 3,
+      "duration": 20020,
+      "bitrate": 6698,
+      "width": 3840,
+      "height": 2160,
+      "aspectRatio": 1.78,
+      "audioChannels": 6,
+      "audioCodec": "truehd",
+      "videoCodec": "hevc",
+      "videoResolution": "4k",
+      "container": "mkv",
+      "videoFrameRate": "24p",
+      "videoProfile": "main 10",
+      "Part": [
+       {
+        "id": 3,
+        "key": "/library/parts/3/1795716224/file.mkv",
+        "duration": 20020,
+        "file": "/data/Movies/Lossless Sample (2003)/Lossless Sample (2003).mkv",
+        "size": 16761572,
+        "container": "mkv",
+        "videoProfile": "main 10",
+        "Stream": [
+         {
+          "id": 7,
+          "streamType": 1,
+          "codec": "hevc",
+          "index": 0,
+          "bitrate": 6698,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "bitDepth": 10,
+          "chromaLocation": "left",
+          "chromaSubsampling": "4:2:0",
+          "codedHeight": 2160,
+          "codedWidth": 3840,
+          "colorRange": "tv",
+          "frameRate": 23.976,
+          "height": 2160,
+          "level": 150,
+          "profile": "main 10",
+          "refFrames": 1,
+          "scanType": "progressive",
+          "width": 3840,
+          "displayTitle": "4K",
+          "extendedDisplayTitle": "4K (HEVC Main 10)"
+         },
+         {
+          "id": 8,
+          "streamType": 2,
+          "selected": true,
+          "default": true,
+          "codec": "truehd",
+          "index": 1,
+          "channels": 6,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "audioChannelLayout": "5.1(side)",
+          "bitDepth": 24,
+          "samplingRate": 48000,
+          "title": "TrueHD 5.1",
+          "displayTitle": "English (TRUEHD 5.1)",
+          "extendedDisplayTitle": "TrueHD 5.1 (English)"
+         },
+         {
+          "id": 9,
+          "streamType": 2,
+          "codec": "dca",
+          "index": 2,
+          "channels": 1,
+          "language": "日本語",
+          "languageTag": "ja",
+          "languageCode": "jpn",
+          "profile": "dts",
+          "samplingRate": 48000,
+          "displayTitle": "日本語 (DTS Mono)",
+          "extendedDisplayTitle": "日本語 (DTS Mono)"
+         },
+         {
+          "id": 10,
+          "streamType": 3,
+          "codec": "ass",
+          "index": 3,
+          "language": "English",
+          "languageTag": "en",
+          "languageCode": "eng",
+          "displayTitle": "English",
+          "extendedDisplayTitle": "English (ASS)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "Image": [
+     {
+      "alt": "Lossless Sample",
+      "type": "coverPoster",
+      "url": "/library/metadata/3/thumb/1795716292"
+     },
+     {
+      "alt": "Lossless Sample",
+      "type": "background",
+      "url": "/library/metadata/3/art/1795716292"
+     }
+    ],
+    "Extras": {
+     "size": 0
+    }
+   }
+  ]
+ }
+}

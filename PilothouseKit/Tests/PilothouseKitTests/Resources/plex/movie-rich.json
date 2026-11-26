@@ -1,0 +1,115 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": 1,
+  "Metadata": [
+   {
+    "ratingKey": "4242",
+    "key": "/library/metadata/4242",
+    "guid": "plex://movie/5d7768ba96b655001fdc0408",
+    "type": "movie",
+    "title": "Inception",
+    "titleSort": "Inception",
+    "originalTitle": "Inception",
+    "contentRating": "PG-13",
+    "summary": "A thief who steals corporate secrets through dream-sharing technology.",
+    "tagline": "Your mind is the scene of the crime.",
+    "rating": 8.7,
+    "audienceRating": 9.1,
+    "userRating": 8,
+    "viewOffset": 1234567,
+    "viewCount": 2,
+    "lastViewedAt": 1700000000,
+    "year": 2010,
+    "studio": "Warner Bros. Pictures",
+    "thumb": "/library/metadata/4242/thumb/1700000001",
+    "art": "/library/metadata/4242/art/1700000001",
+    "duration": 8880000,
+    "originallyAvailableAt": "2010-07-15",
+    "addedAt": 1600000000,
+    "librarySectionID": 1,
+    "Image": [
+     { "type": "coverPoster", "url": "/library/metadata/4242/thumb/1700000001" },
+     { "type": "background", "url": "/library/metadata/4242/art/1700000001" },
+     { "type": "clearLogo", "url": "/library/metadata/4242/clearLogo/1700000001" }
+    ],
+    "Media": [
+     {
+      "id": 501,
+      "duration": 8880000,
+      "bitrate": 62000,
+      "width": 3840,
+      "height": 2160,
+      "audioChannels": 8,
+      "audioCodec": "truehd",
+      "videoCodec": "hevc",
+      "container": "mkv",
+      "editionTitle": "4K Remux",
+      "Part": [
+       {
+        "id": 601,
+        "key": "/library/parts/601/1600000000/file.mkv",
+        "duration": 8880000,
+        "file": "/movies/Inception (2010)/Inception (2010).mkv",
+        "size": 68719476736,
+        "container": "mkv",
+        "indexes": "sd",
+        "Stream": [
+         {
+          "id": 701, "streamType": 1, "codec": "hevc", "index": 0, "bitrate": 58000, "bitDepth": 10,
+          "colorTrc": "smpte2084", "DOVIPresent": true, "DOVIProfile": 8, "DOVILevel": 6,
+          "frameRate": 23.976, "height": 2160, "width": 3840, "profile": "main 10",
+          "displayTitle": "4K DoVi/HDR10 (HEVC Main 10)", "extendedDisplayTitle": "4K DoVi/HDR10 (HEVC Main 10)"
+         },
+         {
+          "id": 702, "streamType": 2, "selected": true, "default": true, "codec": "truehd", "index": 1, "channels": 8,
+          "language": "English", "languageCode": "eng", "title": "TrueHD Atmos 7.1", "audioChannelLayout": "7.1",
+          "displayTitle": "English (TRUEHD 7.1)", "extendedDisplayTitle": "TrueHD Atmos 7.1 (English)"
+         },
+         {
+          "id": 703, "streamType": 2, "codec": "dca", "profile": "ma", "index": 2, "channels": 6, "bitrate": 3500,
+          "language": "Français", "languageCode": "fra", "displayTitle": "Français (DTS-HD MA 5.1)",
+          "extendedDisplayTitle": "Français (DTS-HD MA 5.1)"
+         },
+         {
+          "id": 704, "streamType": 2, "codec": "eac3", "index": 3, "channels": 6, "bitrate": 768,
+          "language": "English", "languageCode": "eng", "title": "Commentary",
+          "displayTitle": "English (EAC3 5.1)", "extendedDisplayTitle": "Commentary (English EAC3 5.1)"
+         },
+         {
+          "id": 705, "streamType": 3, "codec": "pgs", "index": 4, "forced": true,
+          "language": "English", "languageCode": "eng", "displayTitle": "English Forced (PGS)"
+         },
+         {
+          "id": 706, "streamType": 3, "codec": "srt", "key": "/library/streams/706", "hearingImpaired": true, "selected": true,
+          "language": "English", "languageCode": "eng", "format": "srt", "displayTitle": "English SDH (SRT External)"
+         },
+         {
+          "id": 707, "streamType": 3, "codec": "ass", "index": 5,
+          "language": "Japanese", "languageCode": "jpn", "displayTitle": "日本語 (ASS)"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "Genre": [ { "id": 1, "tag": "Science Fiction" }, { "id": 2, "tag": "Action" } ],
+    "Director": [ { "id": 10, "tag": "Christopher Nolan" } ],
+    "Role": [
+     { "id": 20, "tag": "Leonardo DiCaprio", "role": "Cobb", "thumb": "https://metadata-static.plex.tv/people/leo.jpg" },
+     { "id": 21, "tag": "Elliot Page", "role": "Ariadne" }
+    ],
+    "Guid": [ { "id": "imdb://tt1375666" }, { "id": "tmdb://27205" }, { "id": "tvdb://1234" } ],
+    "Marker": [
+     { "id": 1, "type": "intro", "startTimeOffset": 30000, "endTimeOffset": 95500 },
+     { "id": 2, "type": "credits", "startTimeOffset": 8500000, "endTimeOffset": 8880000, "final": true }
+    ],
+    "Chapter": [
+     { "id": 1, "tag": "Chapter 1", "index": 1, "startTimeOffset": 0, "endTimeOffset": 600000 },
+     { "id": 2, "tag": "Chapter 2", "index": 2, "startTimeOffset": 600000, "endTimeOffset": 1200000 }
+    ]
+   }
+  ]
+ }
+}
