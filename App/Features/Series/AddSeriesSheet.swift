@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct AddSeriesSheet: View {
     @Bindable var store: SonarrStore

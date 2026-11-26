@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 import UniformTypeIdentifiers
 
 @main
@@ -87,7 +88,10 @@ struct AppCommands: Commands {
             Divider()
         }
         CommandMenu("Go") {
-            ForEach(Section.allCases) { section in
+            Button(app.mode == .library ? "Switch to Manage" : "Switch to Library") { app.toggleMode() }
+                .keyboardShortcut("m", modifiers: [.command, .shift])
+            Divider()
+            ForEach(Section.sections(in: app.mode)) { section in
                 if let key = section.shortcut {
                     Button(section.title) { app.selection = section }
                         .keyboardShortcut(key, modifiers: [.command])

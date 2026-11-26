@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct SeerrRoute: Hashable {
     let tmdbId: Int
@@ -11,14 +12,14 @@ struct SeerrCategoryRoute: Hashable {
 }
 
 struct DiscoverView: View {
+    @Environment(AppModel.self) private var app
     let store: SeerrStore
-    @State private var path = NavigationPath()
     @State private var search = ""
     @State private var rows: [SeerrDiscoverCategory: [SeerrMediaResult]] = [:]
     @State private var errors: [SeerrDiscoverCategory: String] = [:]
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.discover)) {
             Group {
                 if !search.trimmingCharacters(in: .whitespaces).isEmpty {
                     SeerrGrid(store: store, loader: { page in try await store.client.search(search, page: page) }, key: "search:\(search)")

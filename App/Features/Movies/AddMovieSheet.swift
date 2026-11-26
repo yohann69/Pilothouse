@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Search TMDB through Radarr's lookup and add a movie with full options.
 struct AddMovieSheet: View {

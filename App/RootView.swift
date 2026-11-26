@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct RootView: View {
     @Environment(AppModel.self) private var app
@@ -9,7 +10,7 @@ struct RootView: View {
 
     private var visibleSections: [Section] {
         let ordered = order.items + Section.allCases.filter { !order.items.contains($0) }
-        return ordered.filter { !hidden.items.contains($0) && app.isAvailable($0) }
+        return ordered.filter { $0.mode == app.mode && !hidden.items.contains($0) && app.isAvailable($0) }
     }
 
     private var groups: [(String, [Section])] {
@@ -35,7 +36,9 @@ struct RootView: View {
                 }
             }
             .navigationSplitViewColumnWidth(min: 190, ideal: 220, max: 300)
+            .safeAreaInset(edge: .top) { ModeSwitcher().padding(.horizontal, 10).padding(.bottom, 6) }
             .safeAreaInset(edge: .bottom) { SidebarFooter() }
+            .animation(Motion.bold, value: app.mode)
         } detail: {
             Group {
                 if !app.hasAnyService {
@@ -83,6 +86,9 @@ struct RootView: View {
     @ViewBuilder
     private func detail(for section: Section) -> some View {
         switch section {
+        case .home: LibraryHomeView()
+        case .browseMovies: LibraryBrowseView(kind: .movies)
+        case .browseShows: LibraryBrowseView(kind: .shows)
         case .dashboard: DashboardView()
         case .calendar: CalendarView()
         case .activity: ActivityView()
@@ -186,5 +192,47 @@ struct InstancePicker: View {
         .menuStyle(.button)
         .fixedSize()
         .help("Choose which \(kind.displayName) server to show")
+    }
+}
+
+
+/// Glass segmented control switching between Library and Manage (⌘⇧M).
+/// The selection pill morphs between the two segments.
+struct ModeSwitcher: View {
+    @Environment(AppModel.self) private var app
+    @Namespace private var glass
+
+    var body: some View {
+        GlassEffectContainer(spacing: 0) {
+            HStack(spacing: 0) {
+                ForEach(AppMode.allCases) { mode in
+                    let selected = app.mode == mode
+                    Button {
+                        guard !selected else { return }
+                        app.toggleMode()
+                    } label: {
+                        Label(mode.title, systemImage: mode.symbol)
+                            .font(.callout.weight(selected ? .semibold : .regular))
+                            .foregroundStyle(selected ? .primary : .secondary)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 7)
+                            .contentShape(.capsule)
+                    }
+                    .buttonStyle(.plain)
+                    .background {
+                        if selected {
+                            Capsule().fill(.clear)
+                                .glassEffect(.regular.tint(.accentColor.opacity(0.25)).interactive(), in: .capsule)
+                                .glassEffectID("mode-pill", in: glass)
+                        }
+                    }
+                    .help(mode == .library ? "Watch and browse (⌘⇧M)" : "Manage your services (⌘⇧M)")
+                    .accessibilityAddTraits(selected ? .isSelected : [])
+                }
+            }
+            .padding(3)
+            .glassEffect(.regular, in: .capsule)
+        }
+        .labelStyle(.titleAndIcon)
     }
 }

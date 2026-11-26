@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct IndexerSearchView: View {
     let store: ProwlarrStore

@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 import UniformTypeIdentifiers
 
 /// Folder/file tree built from qBittorrent's flat file list.

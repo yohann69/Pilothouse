@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 enum SeriesFilter: String, CaseIterable, Identifiable {
     case all, monitored, unmonitored, continuing, ended, missing, complete
@@ -60,7 +61,6 @@ struct SeriesListView: View {
     @AppStorage(Prefs.seriesFilter) private var filter = SeriesFilter.all
     @AppStorage(Prefs.posterSize) private var posterSize = PosterSize.medium
     @State private var search = ""
-    @State private var path = NavigationPath()
     @State private var showAdd = false
     @State private var deleting: SonarrSeries?
     @State private var tableSelection = Set<SonarrSeries.ID>()
@@ -87,7 +87,7 @@ struct SeriesListView: View {
     }
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.series)) {
             StateSwitch(state: store.state, isEmpty: store.series.isEmpty, retry: { Task { await store.load(force: true) } }) {
                 let items = list
                 if items.isEmpty {
@@ -206,7 +206,7 @@ struct SeriesListView: View {
         .contextMenu(forSelectionType: SonarrSeries.ID.self) { ids in
             if let id = ids.first ?? nil, let s = store.series(id: id) { contextMenu(s) }
         } primaryAction: { ids in
-            if let id = ids.first ?? nil { path.append(SeriesRoute(id: id)) }
+            if let id = ids.first ?? nil { app.paths[.series, default: NavigationPath()].append(SeriesRoute(id: id)) }
         }
     }
 

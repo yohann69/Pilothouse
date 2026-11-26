@@ -1,6 +1,7 @@
 import Foundation
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 enum Fmt {
     static func eta(_ seconds: Int) -> String {

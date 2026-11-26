@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct MenuBarLabel: View {
     @Environment(AppModel.self) private var app

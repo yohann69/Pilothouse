@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct DashboardView: View {
     @Environment(AppModel.self) private var app
@@ -11,7 +12,6 @@ struct DashboardView: View {
     @State private var health: [(ServiceKind, ArrHealth)] = []
     @State private var disks: [ArrDiskSpace] = []
     @State private var pending: [SeerrRequest] = []
-    @State private var path = NavigationPath()
 
     private var cards: [DashboardCard] {
         let all = order.items + DashboardCard.allCases.filter { !order.items.contains($0) }
@@ -29,7 +29,7 @@ struct DashboardView: View {
     }
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.dashboard)) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     greeting

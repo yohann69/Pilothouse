@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 import UniformTypeIdentifiers
 
 struct SettingsView: View {

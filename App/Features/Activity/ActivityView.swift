@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Queue item tagged with the service it came from.
 struct TaggedQueueItem: Identifiable {

@@ -1,7 +1,9 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct RequestsView: View {
+    @Environment(AppModel.self) private var app
     let store: SeerrStore
     @State private var filter = SeerrRequestFilter.all
     @State private var sort = "added"
@@ -9,10 +11,9 @@ struct RequestsView: View {
     @State private var total = 0
     @State private var state: LoadState = .idle
     @State private var loadingMore = false
-    @State private var path = NavigationPath()
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.requests)) {
             StateSwitch(state: state, isEmpty: requests.isEmpty && state != .loaded, retry: { Task { await reload() } }) {
                 if requests.isEmpty {
                     ContentUnavailableView("No Requests", systemImage: "tray", description: Text("Nothing matches the “\(filter.label)” filter."))

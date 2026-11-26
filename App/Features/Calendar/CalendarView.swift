@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct CalendarEntry: Identifiable, Hashable {
     enum Kind: Hashable { case movie(Int), episode(seriesId: Int) }
@@ -30,7 +31,6 @@ struct CalendarView: View {
     @State private var month = Calendar.current.dateInterval(of: .month, for: .now)!.start
     @State private var entries: [CalendarEntry] = []
     @State private var state: LoadState = .idle
-    @State private var path = NavigationPath()
 
     private var range: (Date, Date) {
         let cal = Calendar.current
@@ -43,7 +43,7 @@ struct CalendarView: View {
     }
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.calendar)) {
             StateSwitch(state: state, isEmpty: entries.isEmpty && state != .loaded, retry: { Task { await load() } }) {
                 if mode == 0 { agenda } else { monthGrid }
             }

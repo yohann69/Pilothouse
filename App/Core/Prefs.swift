@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// User-customizable preferences (AppStorage keys).
 enum Prefs {

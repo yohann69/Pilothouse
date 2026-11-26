@@ -20,13 +20,14 @@
 		504BE8ED3AE97D8B6859B521 /* RequestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E2DB0E5C441E11C270AA93 /* RequestsView.swift */; };
 		57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B33E19317AB5F1E2929BB8B /* Formatting.swift */; };
 		6222BC6B614C2E59E786F0BD /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D1542BB3F534F61A426FBC /* CalendarView.swift */; };
+		62E08077C253088CECE38398 /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A71C72FD3350CFEE2F17143 /* LibraryViews.swift */; };
 		6D3B4F9C81943B00884B20E4 /* DebugSelfTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504120D94615C1BCBADA491D /* DebugSelfTest.swift */; };
 		6E5E3D2F9FCD4F39E81E21D9 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6EDBC3BFC4F77F20F5268F /* Stores.swift */; };
 		7474D28BBDBD8C4F9AC93041 /* TorrentInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C89B58A387F8496056F42B0 /* TorrentInspector.swift */; };
+		84DCBFE2DFF949C42239F0D5 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF3E1C77B99F0105E18E8B34 /* Router.swift */; };
 		9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E3BEC22DECE23D9B8446B5 /* IndexerSearchView.swift */; };
 		9D4EB9FAEE2E3E58043E3D67 /* MoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069366F7F9145BB898B59415 /* MoviesView.swift */; };
 		AA5EE319AB946A788904ACFB /* PilothouseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 14885345B1764B3DA8ECBE7B /* PilothouseKit */; };
-		ABB1DB213E220909F8F96834 /* ImagePipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 408F3AC405B1A9FC06BA320F /* ImagePipeline.swift */; };
 		B4C0FF73E19B4AF90923F721 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B58772EF685F2CA40F43AC /* MenuBarView.swift */; };
 		BD09E586EFB1E1C1E3FEB8B7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6473623EC27DE28D56EEB14 /* RootView.swift */; };
 		C165C52FA79A4245A8064222 /* ArrShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B0293360E97A6B136C74E9 /* ArrShared.swift */; };
@@ -53,8 +54,8 @@
 		212D8FE444B189DA69DB5F07 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		2BA37B8AE9BF5A6C59E1FFCF /* TorrentSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentSheets.swift; sourceTree = "<group>"; };
 		3A63642BD45932ABA131674D /* AddMovieSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMovieSheet.swift; sourceTree = "<group>"; };
+		3A71C72FD3350CFEE2F17143 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
 		40220782E4AD7E416DD3A6F3 /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
-		408F3AC405B1A9FC06BA320F /* ImagePipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePipeline.swift; sourceTree = "<group>"; };
 		45814FFBA54AB84A9E2AD471 /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
 		504120D94615C1BCBADA491D /* DebugSelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSelfTest.swift; sourceTree = "<group>"; };
 		5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
@@ -78,6 +79,7 @@
 		D080F57524F56260F737DC23 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		DD0B815C64D418BB7328F443 /* AddSeriesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSeriesSheet.swift; sourceTree = "<group>"; };
 		E297B75B60E98725B28C267A /* Pilothouse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pilothouse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF3E1C77B99F0105E18E8B34 /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
 		FA5B1607ECFB3A84B64D76E0 /* SeriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -235,6 +237,7 @@
 				4914A8D2A364BBB409805D20 /* Activity */,
 				0BBB62E838A96F98398E753C /* Calendar */,
 				B1CBCD96EACD9752B608E063 /* Dashboard */,
+				FCC17D99D3DC8A4D5DF5DA85 /* Library */,
 				C9F72EF65EF2CA3DEF87FB06 /* MenuBar */,
 				1DA27899E256006DBE4D0465 /* Movies */,
 				A82741309AF0E86EF43A184E /* Search */,
@@ -272,11 +275,19 @@
 			children = (
 				1EE4F846AF73956CABAC3525 /* AppModel.swift */,
 				504120D94615C1BCBADA491D /* DebugSelfTest.swift */,
-				408F3AC405B1A9FC06BA320F /* ImagePipeline.swift */,
 				B0332A3376A54F2BB78DFF96 /* Prefs.swift */,
+				EF3E1C77B99F0105E18E8B34 /* Router.swift */,
 				CC6EDBC3BFC4F77F20F5268F /* Stores.swift */,
 			);
 			path = Core;
+			sourceTree = "<group>";
+		};
+		FCC17D99D3DC8A4D5DF5DA85 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				3A71C72FD3350CFEE2F17143 /* LibraryViews.swift */,
+			);
+			path = Library;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -368,8 +379,8 @@
 				6D3B4F9C81943B00884B20E4 /* DebugSelfTest.swift in Sources */,
 				2D3F4EF3DDDFCB709951062D /* DiscoverView.swift in Sources */,
 				57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */,
-				ABB1DB213E220909F8F96834 /* ImagePipeline.swift in Sources */,
 				9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */,
+				62E08077C253088CECE38398 /* LibraryViews.swift in Sources */,
 				B4C0FF73E19B4AF90923F721 /* MenuBarView.swift in Sources */,
 				FC145B699FAD465ABFFCF987 /* MovieDetailView.swift in Sources */,
 				9D4EB9FAEE2E3E58043E3D67 /* MoviesView.swift in Sources */,
@@ -378,6 +389,7 @@
 				14F2E02ED54171C4C19EE5A3 /* QBPreferencesSheet.swift in Sources */,
 				504BE8ED3AE97D8B6859B521 /* RequestsView.swift in Sources */,
 				BD09E586EFB1E1C1E3FEB8B7 /* RootView.swift in Sources */,
+				84DCBFE2DFF949C42239F0D5 /* Router.swift in Sources */,
 				DE7ACD1BFF060B57210DE037 /* SeerrMediaDetailView.swift in Sources */,
 				0B5001F94491E0B255021705 /* SeriesDetailView.swift in Sources */,
 				1E0B931CB596414D11FCB905 /* SeriesListView.swift in Sources */,

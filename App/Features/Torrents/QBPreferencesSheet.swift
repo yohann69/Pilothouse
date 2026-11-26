@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Edits qBittorrent's own preferences (the "Options" dialog of the desktop app).
 struct QBPreferencesSheet: View {

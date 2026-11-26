@@ -1,6 +1,7 @@
 #if DEBUG
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Debug-only: PILOTHOUSE_SELFTEST=1 loads every store the UI uses and prints what each screen would show, then quits.
 enum DebugSelfTest {

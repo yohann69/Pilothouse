@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 struct MovieDetailView: View {
     @Bindable var store: RadarrStore

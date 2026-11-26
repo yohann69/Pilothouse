@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Interactive search: lists releases from all indexers and lets the user grab one.
 struct ReleasesSheet: View {

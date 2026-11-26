@@ -1,9 +1,13 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 import UserNotifications
 
 /// Sidebar destinations.
 enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
+    // Library mode
+    case home, browseMovies, browseShows
+    // Manage mode
     case dashboard, calendar, activity
     case movies, series
     case discover, requests, issues
@@ -15,6 +19,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var title: String {
         switch self {
+        case .home: "Home"
+        case .browseMovies: "Movies"
+        case .browseShows: "Shows"
         case .dashboard: "Dashboard"
         case .calendar: "Calendar"
         case .activity: "Activity"
@@ -32,6 +39,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var symbol: String {
         switch self {
+        case .home: "house"
+        case .browseMovies: "film"
+        case .browseShows: "tv"
         case .dashboard: "square.grid.2x2"
         case .calendar: "calendar"
         case .activity: "arrow.down.circle.dotted"
@@ -49,8 +59,10 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var group: String {
         switch self {
+        case .home: "Watch"
+        case .browseMovies, .browseShows: "Library"
         case .dashboard, .calendar, .activity: "Overview"
-        case .movies, .series: "Library"
+        case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
         case .torrents: "Downloads"
         case .search, .indexers: "Prowlarr"
@@ -61,7 +73,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     /// Service(s) required for this section to be useful.
     var requires: [ServiceKind] {
         switch self {
-        case .dashboard, .calendar, .activity, .system: []
+        case .dashboard, .calendar, .activity, .system, .home: []
+        case .browseMovies: [.radarr]
+        case .browseShows: [.sonarr]
         case .movies: [.radarr]
         case .series: [.sonarr]
         case .discover, .requests, .issues: [.seerr]
@@ -70,8 +84,21 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         }
     }
 
+    /// Which mode the section belongs to.
+    var mode: AppMode {
+        switch self {
+        case .home, .browseMovies, .browseShows: .library
+        default: .manage
+        }
+    }
+
+    static func sections(in mode: AppMode) -> [Section] { allCases.filter { $0.mode == mode } }
+
     var shortcut: KeyEquivalent? {
         switch self {
+        case .home: "1"
+        case .browseMovies: "2"
+        case .browseShows: "3"
         case .dashboard: "1"
         case .movies: "2"
         case .series: "3"
@@ -99,13 +126,40 @@ final class AppModel {
     static let shared = AppModel()
 
     private(set) var services: [ServiceConfig] = []
-    var selection: Section? = .dashboard
+    /// Current mode; each mode remembers its own selection.
+    var mode: AppMode = AppMode(rawValue: UserDefaults.standard.string(forKey: "appMode") ?? "") ?? .manage {
+        didSet {
+            UserDefaults.standard.set(mode.rawValue, forKey: "appMode")
+            selection = mode == .library ? librarySelection : manageSelection
+        }
+    }
+    private var librarySelection: Section = Section(rawValue: UserDefaults.standard.string(forKey: "librarySelection") ?? "") ?? .home
+    private var manageSelection: Section = Section(rawValue: UserDefaults.standard.string(forKey: "manageSelection") ?? "") ?? .dashboard
+    var selection: Section? {
+        didSet {
+            guard let s = selection else { return }
+            if s.mode != mode { mode = s.mode; return }
+            if s.mode == .library { librarySelection = s } else { manageSelection = s }
+            UserDefaults.standard.set(s.rawValue, forKey: s.mode == .library ? "librarySelection" : "manageSelection")
+        }
+    }
+    /// Navigation stacks per section, owned here so deep links and restoration can drive them.
+    var paths: [Section: NavigationPath] = [:]
+    /// Torrent to reveal in the Torrents section (set by deep links / cross-links).
+    var focusedTorrent: String?
+
+    func path(_ section: Section) -> Binding<NavigationPath> {
+        Binding(get: { self.paths[section] ?? NavigationPath() }, set: { self.paths[section] = $0 })
+    }
+
+    func toggleMode() { withAnimation(.spring(response: 0.55, dampingFraction: 0.78)) { mode = mode == .library ? .manage : .library } }
     var toasts: [Toast] = []
     var pendingMagnet: String?
     var pendingTorrentFiles: [URL] = []
     var showAddTorrent = false
     var showQBOptions = false
     var globalSearchText = ""
+    var showCommandPalette = false
 
     /// Every configured instance's store, keyed by config id.
     private(set) var radarrStores: [UUID: RadarrStore] = [:]
@@ -154,6 +208,7 @@ final class AppModel {
     }()
 
     private init() {
+        selection = mode == .library ? librarySelection : manageSelection
         load()
         if let raw = UserDefaults.standard.dictionary(forKey: "activeInstances") as? [String: String] {
             for (k, v) in raw { if let kind = ServiceKind(rawValue: k), let id = UUID(uuidString: v) { activeIDs[kind] = id } }
@@ -293,7 +348,9 @@ final class AppModel {
     // MARK: Incoming torrents
 
     func handle(url: URL) {
-        if url.scheme?.lowercased() == "magnet" {
+        if let link = DeepLink(url: url) {
+            open(link)
+        } else if url.scheme?.lowercased() == "magnet" {
             pendingMagnet = url.absoluteString
             pendingTorrentFiles = []
             selection = .torrents

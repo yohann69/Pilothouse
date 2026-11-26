@@ -23,6 +23,11 @@
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>
+			<key>CFBundleURLName</key><string>Pilothouse Link</string>
+			<key>CFBundleURLSchemes</key><array><string>pilothouse</string></array>
+			<key>CFBundleTypeRole</key><string>Viewer</string>
+		</dict>
+		<dict>
 			<key>CFBundleURLName</key><string>Magnet Link</string>
 			<key>CFBundleURLSchemes</key><array><string>magnet</string></array>
 			<key>CFBundleTypeRole</key><string>Viewer</string>

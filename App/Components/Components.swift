@@ -1,6 +1,7 @@
 import SwiftUI
 import Charts
 import PilothouseKit
+import PilothouseUI
 
 // MARK: - Glass containers
 
@@ -293,25 +294,12 @@ struct PosterTile<Badge: View>: View {
     var width: CGFloat
     var symbol: String = "film"
     var dimmed = false
+    var progress: Double? = nil
     @ViewBuilder var badge: () -> Badge
-    @State private var hovering = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            RemoteImage(urls, pixelWidth: Int(width * 2), symbol: symbol)
-                .frame(width: width, height: width * 1.5)
-                .clipShape(.rect(cornerRadius: 12))
-                .overlay(alignment: .topTrailing) { badge().padding(6) }
-                .overlay { RoundedRectangle(cornerRadius: 12).strokeBorder(.white.opacity(hovering ? 0.35 : 0.08), lineWidth: 1) }
-                .opacity(dimmed ? 0.55 : 1)
-                .shadow(color: .black.opacity(hovering ? 0.35 : 0.18), radius: hovering ? 12 : 5, y: hovering ? 6 : 2)
-                .scaleEffect(hovering ? 1.03 : 1)
-            Text(title).font(.callout.weight(.medium)).lineLimit(1)
-            if let subtitle { Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1) }
-        }
-        .frame(width: width)
-        .contentShape(.rect)
-        .onHover { h in withAnimation(.snappy(duration: 0.18)) { hovering = h } }
+        PosterCard(urls: urls, title: title, subtitle: subtitle, width: width, symbol: symbol,
+                   progress: progress, dimmed: dimmed, badge: badge)
     }
 }
 

@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 import UniformTypeIdentifiers
 
 /// Sheets for torrent actions that need input.

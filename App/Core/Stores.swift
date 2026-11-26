@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 enum LoadState: Equatable {
     case idle, loading, loaded, failed(String)

@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 enum MovieFilter: String, CaseIterable, Identifiable {
     case all, monitored, unmonitored, missing, downloaded, upcoming, cutoffUnmet
@@ -53,7 +54,6 @@ struct MoviesView: View {
     @AppStorage(Prefs.movieFilter) private var filter = MovieFilter.all
     @AppStorage(Prefs.posterSize) private var posterSize = PosterSize.medium
     @State private var search = ""
-    @State private var path = NavigationPath()
     @State private var showAdd = false
     @State private var deleting: RadarrMovie?
     @State private var tableSelection = Set<RadarrMovie.ID>()
@@ -82,7 +82,7 @@ struct MoviesView: View {
     }
 
     var body: some View {
-        NavigationStack(path: $path) {
+        NavigationStack(path: app.path(.movies)) {
             StateSwitch(state: store.state, isEmpty: store.movies.isEmpty, retry: { Task { await store.load(force: true) } }) {
                 let list = movies
                 Group {
@@ -219,7 +219,7 @@ struct MoviesView: View {
         .contextMenu(forSelectionType: RadarrMovie.ID.self) { ids in
             if let id = ids.first ?? nil, let m = store.movie(id: id) { contextMenu(m) }
         } primaryAction: { ids in
-            if let id = ids.first ?? nil { path.append(MovieRoute(id: id)) }
+            if let id = ids.first ?? nil { app.paths[.movies, default: NavigationPath()].append(MovieRoute(id: id)) }
         }
     }
 
