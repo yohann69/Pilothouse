@@ -1,0 +1,48 @@
+name: Linux
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linux-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  pilothousekit:
+    name: PilothouseKit (Swift 6.2, Linux)
+    runs-on: ubuntu-latest
+    container: swift:6.2
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: PilothouseKit
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install system libraries
+        run: apt-get update && apt-get install -y --no-install-recommends libsqlite3-dev
+
+      - name: Cache SwiftPM
+        uses: actions/cache@v4
+        with:
+          path: PilothouseKit/.build
+          key: spm-linux-${{ hashFiles('PilothouseKit/Package.swift', 'PilothouseKit/Package.resolved') }}
+          restore-keys: spm-linux-
+
+      - name: Show toolchain
+        run: swift --version
+
+      # PilothouseUI (SwiftUI) is excluded from the package on Linux; see Package.swift.
+      - name: Build PilothouseKit
+        run: swift build --target PilothouseKit
+
+      # Offline suites only: MediaGraph, LocalStore and the Backup import helpers that need no backup.
+      # Live suites need a real server and skip themselves anyway.
+      - name: Test (offline suites)
+        run: swift test --filter "MediaGraphTests|LocalStoreTests|BackupTests"
