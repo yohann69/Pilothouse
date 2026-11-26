@@ -10,7 +10,7 @@ enum DebugSelfTest {
         Task { @MainActor in
             let app = AppModel.shared
             func log(_ s: String) { FileHandle.standardOutput.write(Data((s + "\n").utf8)) }
-            log("configured: " + ServiceKind.allCases.map { "\($0.rawValue)=\(app.isConfigured($0))" }.joined(separator: " "))
+            log("configured: " + ServiceKind.supported.map { "\($0.rawValue)=\(app.isConfigured($0))" }.joined(separator: " "))
             log("sidebar: " + Section.allCases.filter(app.isAvailable).map(\.title).joined(separator: ", "))
             if let r = app.radarr {
                 await r.load(force: true)

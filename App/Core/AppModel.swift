@@ -228,8 +228,9 @@ final class AppModel {
 
     private func load() {
         guard let data = try? Data(contentsOf: fileURL),
-              let list = try? JSONDecoder().decode([ServiceConfig].self, from: data) else { return }
-        services = list
+              let raw = try? JSONDecoder().decode([JSONValue].self, from: data) else { return }
+        // Decode each connection on its own so an unknown product (newer version) doesn't wipe the rest.
+        services = raw.compactMap { try? $0.decode(ServiceConfig.self) }
     }
 
     private func save() {

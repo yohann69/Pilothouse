@@ -57,7 +57,7 @@ struct ConnectionsSettings: View {
                             .buttonStyle(.glass)
                         ImportBackupButton().buttonStyle(.glass)
                         Menu {
-                            ForEach(ServiceKind.allCases) { k in
+                            ForEach(ServiceKind.supported) { k in
                                 Button { add(k) } label: { Label(k.displayName, systemImage: k.symbol) }
                             }
                         } label: { Label("Add", systemImage: "plus") }
@@ -68,7 +68,7 @@ struct ConnectionsSettings: View {
             .padding(20)
             Divider()
             List {
-                ForEach(ServiceKind.allCases) { kind in
+                ForEach(ServiceKind.supported) { kind in
                     SwiftUI.Section {
                         let list = app.connections(kind)
                         if list.isEmpty {
@@ -102,7 +102,7 @@ struct ConnectionsSettings: View {
                 status.test(saved)
             }
         }
-        .sheet(isPresented: $showDiscovery) { DiscoverySheet(kinds: ServiceKind.allCases) }
+        .sheet(isPresented: $showDiscovery) { DiscoverySheet(kinds: ServiceKind.supported) }
         .confirmationDialog("Delete “\(deleting?.name ?? "")”?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
             Button("Delete", role: .destructive) { if let d = deleting { app.remove(id: d.id) } }
         }

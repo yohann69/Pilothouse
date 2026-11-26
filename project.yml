@@ -15,6 +15,9 @@ targets:
       - path: App
     dependencies:
       - package: PilothouseKit
+        product: PilothouseKit
+      - package: PilothouseKit
+        product: PilothouseUI
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.yohann69.pilothouse

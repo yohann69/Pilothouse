@@ -3,30 +3,9 @@ import PilothouseKit
 import UniformTypeIdentifiers
 
 enum ConnectionTester {
-    /// Returns a description (e.g. "Radarr 7.0.3") or throws.
+    /// Returns a description (e.g. "Radarr v7.0.3") or throws.
     static func test(_ config: ServiceConfig) async throws -> String {
-        switch config.kind {
-        case .radarr:
-            let s = try await RadarrClient(config: config).systemStatus()
-            return "\(s.appName ?? "Radarr") \(s.version)"
-        case .sonarr:
-            let s = try await SonarrClient(config: config).systemStatus()
-            return "\(s.appName ?? "Sonarr") \(s.version)"
-        case .prowlarr:
-            let s = try await ProwlarrClient(config: config).systemStatus()
-            return "\(s.appName ?? "Prowlarr") \(s.version)"
-        case .seerr:
-            let c = SeerrClient(config: config)
-            let s = try await c.status()
-            let me = try await c.me()
-            return "Seerr \(s.version) · \(me.name)"
-        case .qbittorrent:
-            let c = QBittorrentClient(config: config)
-            if !config.username.isEmpty { try await c.login() }
-            let v = try await c.version()
-            _ = try await c.sync()
-            return "qBittorrent \(v)"
-        }
+        try await ProviderRegistry.test(config).summary
     }
 }
 

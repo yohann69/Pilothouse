@@ -1,34 +1,5 @@
 import Foundation
 
-public enum ServiceKind: String, Codable, Sendable, CaseIterable, Identifiable, Hashable {
-    case radarr, sonarr, seerr, qbittorrent, prowlarr
-
-    public var id: String { rawValue }
-
-    public var displayName: String {
-        switch self {
-        case .radarr: "Radarr"
-        case .sonarr: "Sonarr"
-        case .seerr: "Seerr"
-        case .qbittorrent: "qBittorrent"
-        case .prowlarr: "Prowlarr"
-        }
-    }
-
-    public var defaultPort: Int {
-        switch self {
-        case .radarr: 7878
-        case .sonarr: 8989
-        case .seerr: 5055
-        case .qbittorrent: 8080
-        case .prowlarr: 9696
-        }
-    }
-
-    public var usesAPIKey: Bool { self != .qbittorrent }
-    public var usesLogin: Bool { self == .qbittorrent }
-}
-
 /// Connection settings for a single service instance.
 public struct ServiceConfig: Codable, Sendable, Hashable, Identifiable {
     public var id: UUID
@@ -47,6 +18,10 @@ public struct ServiceConfig: Codable, Sendable, Hashable, Identifiable {
     public var customHeaders: [Header]
     public var allowInvalidCertificates: Bool
     public var timeout: Double
+    /// Session token obtained by a sign-in flow (Plex PIN, Jellyfin/Emby login). Kept separate from `apiKey`.
+    public var token: String
+    /// Server-side user/account identifier tied to the token (Jellyfin/Emby user id, Plex machine id…).
+    public var userID: String
 
     public struct Header: Codable, Sendable, Hashable, Identifiable {
         public var id: UUID
@@ -60,7 +35,7 @@ public struct ServiceConfig: Codable, Sendable, Hashable, Identifiable {
     public init(id: UUID = UUID(), kind: ServiceKind, name: String? = nil, enabled: Bool = true,
                 url: String = "", fallbackURL: String = "", apiKey: String = "",
                 username: String = "", password: String = "", customHeaders: [Header] = [],
-                allowInvalidCertificates: Bool = false, timeout: Double = 20) {
+                allowInvalidCertificates: Bool = false, timeout: Double = 20, token: String = "", userID: String = "") {
         self.id = id
         self.kind = kind
         self.name = name ?? kind.displayName
@@ -73,6 +48,8 @@ public struct ServiceConfig: Codable, Sendable, Hashable, Identifiable {
         self.customHeaders = customHeaders
         self.allowInvalidCertificates = allowInvalidCertificates
         self.timeout = timeout
+        self.token = token
+        self.userID = userID
     }
 
     public init(from decoder: Decoder) throws {
@@ -89,10 +66,12 @@ public struct ServiceConfig: Codable, Sendable, Hashable, Identifiable {
         customHeaders = try c.decodeIfPresent([Header].self, forKey: .customHeaders) ?? []
         allowInvalidCertificates = try c.decodeIfPresent(Bool.self, forKey: .allowInvalidCertificates) ?? false
         timeout = try c.decodeIfPresent(Double.self, forKey: .timeout) ?? 20
+        token = try c.decodeIfPresent(String.self, forKey: .token) ?? ""
+        userID = try c.decodeIfPresent(String.self, forKey: .userID) ?? ""
     }
 
     public var isConfigured: Bool {
-        enabled && !url.trimmingCharacters(in: .whitespaces).isEmpty && (!kind.usesAPIKey || !apiKey.isEmpty)
+        enabled && !url.trimmingCharacters(in: .whitespaces).isEmpty && kind.credentialsSatisfied(self)
     }
 
     /// Normalized candidate base URLs (primary first).

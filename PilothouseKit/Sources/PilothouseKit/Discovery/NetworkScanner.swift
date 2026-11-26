@@ -1,5 +1,10 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
+#if canImport(Network)
 import Network
+#endif
 
 /// A service found on the network.
 public struct DiscoveredService: Sendable, Hashable, Identifiable {
@@ -18,15 +23,8 @@ public struct DiscoveredService: Sendable, Hashable, Identifiable {
 /// a fast TCP probe over likely hosts and ports, then an HTTP fingerprint of each open port.
 public enum NetworkScanner {
     /// Ports each service commonly listens on (defaults first).
-    public static func ports(for kind: ServiceKind) -> [Int] {
-        switch kind {
-        case .radarr: [7878, 7879]
-        case .sonarr: [8989, 8990]
-        case .prowlarr: [9696, 9697]
-        case .seerr: [5055, 5056]
-        case .qbittorrent: [8080, 8081, 8090, 8085, 9080, 8888]
-        }
-    }
+    /// Ports each service commonly listens on (defaults first).
+    public static func ports(for kind: ServiceKind) -> [Int] { kind.discoveryPorts }
 
     /// Hosts to scan: localhost, hosts already in use, and every address of the Mac's private /24 networks.
     public static func candidateHosts(extra: [String] = []) -> [String] {
@@ -98,6 +96,7 @@ public enum NetworkScanner {
 
     /// TCP connect check with a hard timeout.
     public static func isOpen(host: String, port: Int, timeout: Double) async -> Bool {
+        #if canImport(Network)
         guard let nwPort = NWEndpoint.Port(rawValue: UInt16(port)) else { return false }
         let conn = NWConnection(host: NWEndpoint.Host(host), port: nwPort, using: .tcp)
         let gate = OnceGate()
@@ -114,6 +113,13 @@ public enum NetworkScanner {
                 if gate.claim() { conn.cancel(); c.resume(returning: false) }
             }
         }
+        #else
+        // Linux (CI): any HTTP answer means the port is open.
+        guard let url = URL(string: "http://\(host):\(port)/") else { return false }
+        var req = URLRequest(url: url, timeoutInterval: timeout)
+        req.httpMethod = "HEAD"
+        return (try? await session.data(for: req)) != nil
+        #endif
     }
 
     private static let session: URLSession = {

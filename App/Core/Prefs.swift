@@ -93,22 +93,62 @@ struct StoredList<T: Codable & Hashable>: RawRepresentable {
 }
 
 extension ServiceKind {
+    /// Products with a working provider in this build. Extended as providers land.
+    static var supported: [ServiceKind] { ProviderRegistry.implemented }
+
+    var isSupported: Bool { Self.supported.contains(self) }
+
     var symbol: String {
         switch self {
+        case .plex: "play.rectangle.on.rectangle"
+        case .jellyfin: "play.square.stack"
+        case .emby: "play.tv.fill"
         case .radarr: "film.stack"
         case .sonarr: "play.tv"
+        case .lidarr: "music.note.list"
+        case .readarr: "books.vertical"
+        case .bazarr: "captions.bubble"
         case .seerr: "sparkles.tv"
-        case .qbittorrent: "arrow.up.arrow.down.circle"
+        case .ombi: "tray.full"
         case .prowlarr: "antenna.radiowaves.left.and.right"
+        case .jackett: "antenna.radiowaves.left.and.right.circle"
+        case .qbittorrent: "arrow.up.arrow.down.circle"
+        case .transmission: "arrow.down.forward.and.arrow.up.backward.circle"
+        case .deluge: "drop.circle"
+        case .rtorrent: "arrow.triangle.2.circlepath.circle"
+        case .sabnzbd: "newspaper"
+        case .nzbget: "newspaper.circle"
+        case .maintainerr: "trash.circle"
+        case .tautulli: "chart.bar.xaxis"
+        case .jellystat: "chart.line.uptrend.xyaxis"
+        case .portainer: "shippingbox"
         }
     }
+
     var tint: Color {
         switch self {
+        case .plex: .orange
+        case .jellyfin: .purple
+        case .emby: .green
         case .radarr: .yellow
         case .sonarr: .cyan
+        case .lidarr: .green
+        case .readarr: .red
+        case .bazarr: .mint
         case .seerr: .indigo
-        case .qbittorrent: .blue
+        case .ombi: .gray
         case .prowlarr: .orange
+        case .jackett: .brown
+        case .qbittorrent: .blue
+        case .transmission: .red
+        case .deluge: .teal
+        case .rtorrent: .gray
+        case .sabnzbd: .yellow
+        case .nzbget: .green
+        case .maintainerr: .pink
+        case .tautulli: .orange
+        case .jellystat: .purple
+        case .portainer: .blue
         }
     }
 }

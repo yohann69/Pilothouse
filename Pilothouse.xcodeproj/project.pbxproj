@@ -10,6 +10,7 @@
 		0B5001F94491E0B255021705 /* SeriesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0FEE0EBC87239773A9880F /* SeriesDetailView.swift */; };
 		0EF408DAB9703E717D7D6FF4 /* ConnectionsSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDEBD887ACAD4677EC947924 /* ConnectionsSettings.swift */; };
 		14F2E02ED54171C4C19EE5A3 /* QBPreferencesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6FB359DBFBAEB87ED57376 /* QBPreferencesSheet.swift */; };
+		1DF9E2C99A28CD07F769FF78 /* PilothouseUI in Frameworks */ = {isa = PBXBuildFile; productRef = BD637D90C0CCC36989A592DE /* PilothouseUI */; };
 		1E0B931CB596414D11FCB905 /* SeriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5B1607ECFB3A84B64D76E0 /* SeriesListView.swift */; };
 		22F4A868DEE5ABD8F59AF65D /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EE4F846AF73956CABAC3525 /* AppModel.swift */; };
 		2636BEF5622FF09861DDB11A /* SystemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68DB896906294EB4363C8A40 /* SystemView.swift */; };
@@ -86,6 +87,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA5EE319AB946A788904ACFB /* PilothouseKit in Frameworks */,
+				1DF9E2C99A28CD07F769FF78 /* PilothouseUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -295,6 +297,7 @@
 			name = Pilothouse;
 			packageProductDependencies = (
 				14885345B1764B3DA8ECBE7B /* PilothouseKit */,
+				BD637D90C0CCC36989A592DE /* PilothouseUI */,
 			);
 			productName = Pilothouse;
 			productReference = E297B75B60E98725B28C267A /* Pilothouse.app */;
@@ -600,6 +603,10 @@
 		14885345B1764B3DA8ECBE7B /* PilothouseKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = PilothouseKit;
+		};
+		BD637D90C0CCC36989A592DE /* PilothouseUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PilothouseUI;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
