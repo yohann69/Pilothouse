@@ -321,7 +321,15 @@ public enum MSPlaybackURL: Sendable, Hashable {
     /// Original file, playable as-is (path A/C).
     case direct(URL)
     /// Server-remuxed (or transcoded) HLS stream (path B / fallback).
-    case hls(URL, sessionID: String)
+    /// `timeline` tells whether the playlist's clock starts at the requested offset or at 0 (whole file).
+    case hls(URL, sessionID: String, timeline: MSHLSTimeline = .startsAtOffset)
+}
+
+public enum MSHLSTimeline: Sendable, Hashable {
+    /// Playlist time 0 is the requested `startAt` (Jellyfin/Emby style): add the offset to the player clock.
+    case startsAtOffset
+    /// Playlist covers the whole file and begins playback with EXT-X-START (Plex): player time is media time.
+    case wholeFile
 }
 
 public struct MSStreamOptions: Sendable, Hashable {

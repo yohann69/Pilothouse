@@ -366,7 +366,7 @@ public final class PlexProvider: MediaServerProvider, Sendable {
                 throw PlexPlaybackError.videoTranscodeRequired(d)
             }
         }
-        return .hls(try hlsURL(for: item, options: options, capabilities: capabilities, sessionID: session), sessionID: session)
+        return .hls(try hlsURL(for: item, options: options, capabilities: capabilities, sessionID: session), sessionID: session, timeline: .wholeFile)
     }
 
     /// `PUT /library/parts/{id}` with only the given choices (nil leaves that kind unchanged, "0" = no subtitle).
