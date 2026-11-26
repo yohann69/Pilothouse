@@ -62,12 +62,17 @@ let radarr = RadarrClient(config: ServiceConfig(kind: .radarr, url: cluster.url(
 `FixtureContractTests` does exactly this for `standard`, `empty`, `errors` and `huge` with the real clients.
 The server needs Network.framework (macOS); the recorder, anonymizer, generators and `FixtureEngine` build on Linux too.
 
-### In the app (planned)
+### In the app
 
-The app is meant to read `PILOTHOUSE_FIXTURES=<dataset>` (for example `PILOTHOUSE_FIXTURES=standard`) at launch: it would
-start the fixture cluster in-process on free ports and use an in-memory set of connections pointing at it, ignoring the
-user's saved connections, so screenshots and UI tests never touch a real library. This is documented here only; the
-app does not implement it yet.
+Run the server, then launch the app with `PILOTHOUSE_FIXTURES=<base port>`:
+
+```sh
+swift run --package-path PilothouseKit pilothouse-fixtures serve --dataset PilothouseKit/Fixtures/standard --base-port 27000
+open --env PILOTHOUSE_FIXTURES=27000 build/DD/Build/Products/Debug/Pilothouse.app
+```
+
+The app then uses in-memory connections to 127.0.0.1:27000…27004 (Radarr, Sonarr, Prowlarr, Seerr, qBittorrent) and
+never reads or writes your saved connections, so screenshots and UI tests never touch a real library.
 
 ## Record
 
