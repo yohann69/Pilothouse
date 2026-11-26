@@ -1,0 +1,109 @@
+{
+  "kind" : "prowlarr",
+  "routes" : [
+    {
+      "body" : "v1_applications.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/applications",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_command.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/command",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_downloadclient.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/downloadclient",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_health.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/health",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_history.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/history",
+      "query" : "page=1&pageSize=50&sortDirection=descending&sortKey=date",
+      "status" : 200
+    },
+    {
+      "body" : "v1_indexer.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/indexer",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_indexerstats.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/indexerstats",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_indexerstatus.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/indexerstatus",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_log.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/log",
+      "query" : "page=1&pageSize=100&sortDirection=descending&sortKey=time",
+      "status" : 200
+    },
+    {
+      "body" : "v1_search__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/search",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_system_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/system/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_system_task.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/system/task",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tag.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tag",
+      "query" : "",
+      "status" : 200
+    }
+  ]
+}

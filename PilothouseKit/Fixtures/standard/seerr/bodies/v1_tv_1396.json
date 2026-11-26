@@ -1,0 +1,636 @@
+{
+  "backdropPath" : "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "N-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "12AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SE",
+        "rating" : "Från 15 år"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "14+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "15"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "52542286760ee31328001a7b",
+      "gender" : 2,
+      "id" : 66633,
+      "name" : "Vince Gilligan",
+      "original_name" : "Vince Gilligan",
+      "profile_path" : "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Walter White",
+        "creditId" : "52542282760ee313280017f9",
+        "gender" : 2,
+        "id" : 17419,
+        "name" : "Bryan Cranston",
+        "order" : 0,
+        "profilePath" : "/7Jahy5LZX2Fo8fGJltMreAI49hC.jpg"
+      },
+      {
+        "character" : "Jesse Pinkman",
+        "creditId" : "52542282760ee31328001845",
+        "gender" : 2,
+        "id" : 84497,
+        "name" : "Aaron Paul",
+        "order" : 1,
+        "profilePath" : "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
+      },
+      {
+        "character" : "Skyler White",
+        "creditId" : "52542282760ee3132800181b",
+        "gender" : 1,
+        "id" : 134531,
+        "name" : "Anna Gunn",
+        "order" : 2,
+        "profilePath" : "/adppyeu1a4REN3khtgmXusrapFi.jpg"
+      },
+      {
+        "character" : "Walter White Jr.",
+        "creditId" : "52542284760ee313280018a9",
+        "gender" : 2,
+        "id" : 209674,
+        "name" : "RJ Mitte",
+        "order" : 3,
+        "profilePath" : "/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
+      },
+      {
+        "character" : "Hank Schrader",
+        "creditId" : "52542283760ee3132800187b",
+        "gender" : 2,
+        "id" : 14329,
+        "name" : "Dean Norris",
+        "order" : 4,
+        "profilePath" : "/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
+      },
+      {
+        "character" : "Marie Schrader",
+        "creditId" : "52542283760ee31328001891",
+        "gender" : 1,
+        "id" : 1217934,
+        "name" : "Betsy Brandt",
+        "order" : 5,
+        "profilePath" : "/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
+      },
+      {
+        "character" : "Saul Goodman",
+        "creditId" : "5271b180760ee35afc09bb8d",
+        "gender" : 2,
+        "id" : 59410,
+        "name" : "Bob Odenkirk",
+        "order" : 7,
+        "profilePath" : "/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
+      },
+      {
+        "character" : "Mike Ehrmantraut",
+        "creditId" : "5271b1e6760ee35af60941ad",
+        "gender" : 2,
+        "id" : 783,
+        "name" : "Jonathan Banks",
+        "order" : 9,
+        "profilePath" : "/lIZZPQLEstz7DkETN4Q9fHp7jjV.jpg"
+      },
+      {
+        "character" : "Steven Gomez",
+        "creditId" : "5271b489760ee35b3e0881a7",
+        "gender" : 2,
+        "id" : 61535,
+        "name" : "Steven Michael Quezada",
+        "order" : 8,
+        "profilePath" : "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
+      },
+      {
+        "character" : "Gustavo Fring",
+        "creditId" : "5271b1a7760ee35afc09c4e5",
+        "gender" : 2,
+        "id" : 4808,
+        "name" : "Giancarlo Esposito",
+        "order" : 6,
+        "profilePath" : "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
+      },
+      {
+        "character" : "Skinny Pete",
+        "creditId" : "52744007760ee356f6076365",
+        "gender" : 2,
+        "id" : 82945,
+        "name" : "Charles Baker",
+        "order" : 656,
+        "profilePath" : "/l2plWtvYRcLX4CXf8azXIyANq.jpg"
+      },
+      {
+        "character" : "Ted Beneke",
+        "creditId" : "527504f6760ee347c912980c",
+        "gender" : 2,
+        "id" : 20379,
+        "name" : "Christopher Cousins",
+        "order" : 604,
+        "profilePath" : "/9fmoeZLGbJfiYU6mIbrUkjF9wsR.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "67ac74429ed73a4324b0952e",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1223202,
+        "job" : "Producer",
+        "name" : "Diane Mercer",
+        "profilePath" : "/giIfRTqeWPIS5n63DOHLz2z9k41.jpg"
+      },
+      {
+        "creditId" : "5254228d760ee31328001cc7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 17419,
+        "job" : "Producer",
+        "name" : "Bryan Cranston",
+        "profilePath" : "/7Jahy5LZX2Fo8fGJltMreAI49hC.jpg"
+      },
+      {
+        "creditId" : "64189d12310325010151b7b7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1223200,
+        "job" : "Producer",
+        "name" : "Stewart Lyons",
+        "profilePath" : "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
+      },
+      {
+        "creditId" : "52b7008819c29559eb03dd72",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1280070,
+        "job" : "Original Music Composer",
+        "name" : "Dave Porter",
+        "profilePath" : "/flRW9QknVtU8HG7lLjMvflbhl2a.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "BreakingBad",
+    "freebaseId" : "/en/breaking_bad",
+    "freebaseMid" : "/m/03d34x8",
+    "imdbId" : "tt0903747",
+    "instagramId" : "breakingbad",
+    "tvdbId" : 81189,
+    "tvrageId" : 18164,
+    "twitterId" : "BreakingBad"
+  },
+  "firstAirDate" : "2008-01-20",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    }
+  ],
+  "homepage" : "https://www.sonypictures.com/tv/breakingbad",
+  "id" : 1396,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 1508,
+      "name" : "new mexico"
+    },
+    {
+      "id" : 2231,
+      "name" : "drug dealer"
+    },
+    {
+      "id" : 5857,
+      "name" : "narcissism"
+    },
+    {
+      "id" : 6259,
+      "name" : "psychopath"
+    },
+    {
+      "id" : 6564,
+      "name" : "terminal illness"
+    },
+    {
+      "id" : 9503,
+      "name" : "outlaw"
+    }
+  ],
+  "languages" : [
+    "en",
+    "de",
+    "es"
+  ],
+  "lastAirDate" : "2013-09-29",
+  "lastEpisodeToAir" : {
+    "airDate" : "2013-09-29",
+    "episodeNumber" : 16,
+    "id" : 62161,
+    "name" : "Episode 16",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 5,
+    "showId" : 1396,
+    "stillPath" : "/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg",
+    "voteAverage" : 9.262,
+    "voteCount" : 340
+  },
+  "name" : "Breaking Bad",
+  "networks" : [
+    {
+      "id" : 174,
+      "logoPath" : "/pmvRmATOCaDykE6JrVoeYxlFHw3.png",
+      "name" : "AMC",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 62,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Breaking Bad",
+  "overview" : "A drama series that premiered in 2008 on AMC. Synthetic fixture entry.",
+  "popularity" : 152.2153,
+  "posterPath" : "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 11073,
+      "logoPath" : "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name" : "Sony Pictures Television",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 33742,
+      "logoPath" : "/2jdh2sEa0R6y6uT0F7g0IgA2WO8.png",
+      "name" : "High Bridge Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2605,
+      "logoPath" : null,
+      "name" : "Gran Via Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "VFkjBy2b50Q",
+      "name" : "Breaking Bad - Full Series Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=VFkjBy2b50Q"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2009-02-17",
+      "episodeCount" : 9,
+      "id" : 3577,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/4RaIvSQgHHHPfaI1jFqaMR8UJWM.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2008-01-20",
+      "episodeCount" : 7,
+      "id" : 3572,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/1BP4xYv9ZG4ZVHkL7ocOziBbSYH.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2009-03-08",
+      "episodeCount" : 13,
+      "id" : 3573,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/e3oGYpoTUhOFK0BJfloru5ZmGV.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2010-03-21",
+      "episodeCount" : 13,
+      "id" : 3575,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/ffP8Q8ew048YofHRnFVM18B2fPG.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2011-07-17",
+      "episodeCount" : 13,
+      "id" : 3576,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/5ewrnKp4TboU4hTLT5cWO350mHj.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2012-07-15",
+      "episodeCount" : 16,
+      "id" : 3578,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/r3z70vunihrAkjILQKWHX0G2xzO.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "englishName" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "englishName" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.96,
+  "voteCount" : 19186,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1396-breaking-bad/watch?locale=US"
+    }
+  ]
+}

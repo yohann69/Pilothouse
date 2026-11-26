@@ -1,0 +1,582 @@
+{
+  "adult" : false,
+  "backdropPath" : "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+  "budget" : 356000000,
+  "collection" : {
+    "backdropPath" : "/2UNUv4NJdC36E5myDHACBJ99EwL.jpg",
+    "id" : 86311,
+    "name" : "The Avengers Collection",
+    "posterPath" : "/yFSIUVTCvgYrpalUktulvk3Gi5Y.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 493,
+        "character" : "Tony Stark / Iron Man",
+        "creditId" : "5e85cd735294e700134abf26",
+        "gender" : 2,
+        "id" : 3223,
+        "name" : "Robert Downey Jr.",
+        "order" : 0,
+        "profilePath" : "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+      },
+      {
+        "castId" : 494,
+        "character" : "Steve Rogers / Captain America",
+        "creditId" : "5e85cd84691cd50018593984",
+        "gender" : 2,
+        "id" : 16828,
+        "name" : "Chris Evans",
+        "order" : 1,
+        "profilePath" : "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+      },
+      {
+        "castId" : 594,
+        "character" : "Bruce Banner / Hulk",
+        "creditId" : "5e85e1ab0c3ec800135aabd6",
+        "gender" : 2,
+        "id" : 103,
+        "name" : "Mark Ruffalo",
+        "order" : 2,
+        "profilePath" : "/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg"
+      },
+      {
+        "castId" : 496,
+        "character" : "Thor",
+        "creditId" : "5e85ce145294e700154ac43f",
+        "gender" : 2,
+        "id" : 74568,
+        "name" : "Chris Hemsworth",
+        "order" : 3,
+        "profilePath" : "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+      },
+      {
+        "castId" : 497,
+        "character" : "Natasha Romanoff / Black Widow",
+        "creditId" : "5e85ce255aba320018e7595e",
+        "gender" : 1,
+        "id" : 1245,
+        "name" : "Scarlett Johansson",
+        "order" : 4,
+        "profilePath" : "/TiJIJGNWk0r1Y4bYuB50clneUd.jpg"
+      },
+      {
+        "castId" : 498,
+        "character" : "Clint Barton / Hawkeye",
+        "creditId" : "5e85ce35e38bd80016adac1a",
+        "gender" : 2,
+        "id" : 17604,
+        "name" : "Jeremy Renner",
+        "order" : 5,
+        "profilePath" : "/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg"
+      },
+      {
+        "castId" : 536,
+        "character" : "Thanos",
+        "creditId" : "5e85d74be38bd80011ad84a9",
+        "gender" : 2,
+        "id" : 16851,
+        "name" : "Josh Brolin",
+        "order" : 6,
+        "profilePath" : "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "castId" : 499,
+        "character" : "James Rhodes / War Machine",
+        "creditId" : "5e85ce4598f1f10014ab1a9e",
+        "gender" : 2,
+        "id" : 1896,
+        "name" : "Don Cheadle",
+        "order" : 7,
+        "profilePath" : "/umhTmcVF26qZKEpSfG1ZNpcbs9D.jpg"
+      },
+      {
+        "castId" : 500,
+        "character" : "Scott Lang / Ant-Man",
+        "creditId" : "5e85ce543344c6001340eb29",
+        "gender" : 2,
+        "id" : 22226,
+        "name" : "Paul Rudd",
+        "order" : 8,
+        "profilePath" : "/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+      },
+      {
+        "castId" : 502,
+        "character" : "Doctor Strange",
+        "creditId" : "5e85ce7998f1f10016aaec05",
+        "gender" : 2,
+        "id" : 71580,
+        "name" : "Benedict Cumberbatch",
+        "order" : 9,
+        "profilePath" : "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+      },
+      {
+        "castId" : 501,
+        "character" : "T'Challa / Black Panther",
+        "creditId" : "5e85ce67691cd5001259536b",
+        "gender" : 2,
+        "id" : 172069,
+        "name" : "Chadwick Boseman",
+        "order" : 10,
+        "profilePath" : "/nL16SKfyP1b7Hk6LsuWiqMfbdb8.jpg"
+      },
+      {
+        "castId" : 503,
+        "character" : "Carol Danvers / Captain Marvel",
+        "creditId" : "5e85ce895aba320016e702d9",
+        "gender" : 1,
+        "id" : 60073,
+        "name" : "Brie Larson",
+        "order" : 11,
+        "profilePath" : "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "544fe892c3a36802360024e1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 10850,
+        "job" : "Producer",
+        "name" : "Kevin Feige",
+        "profilePath" : "/cQJJ24S5gAIC21ewye4Zu1oJsIi.jpg"
+      },
+      {
+        "creditId" : "57564fe09251416e3600172a",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 37,
+        "job" : "Original Music Composer",
+        "name" : "Alan Silvestri",
+        "profilePath" : "/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg"
+      },
+      {
+        "creditId" : "585d568592514123c800bd65",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5552,
+        "job" : "Screenplay",
+        "name" : "Stephen McFeely",
+        "profilePath" : "/hkn9D5L8TguJUmv8fXy5sHyMEtq.jpg"
+      },
+      {
+        "creditId" : "585d5675c3a368409600dccf",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5551,
+        "job" : "Screenplay",
+        "name" : "Christopher Markus",
+        "profilePath" : "/7ooPNp0gnURxYkSSKF2etH7wpZP.jpg"
+      },
+      {
+        "creditId" : "5e862c92326ec1001719deec",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 19271,
+        "job" : "Director",
+        "name" : "Anthony Russo",
+        "profilePath" : "/xbINBnWn28YygYWUJ1aSAw0xPRv.jpg"
+      },
+      {
+        "creditId" : "5e862ca1a5743d00180f9366",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 19272,
+        "job" : "Director",
+        "name" : "Joe Russo",
+        "profilePath" : "/o0OXjFzL10jCy89iAs7UzzSbyoK.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "avengers",
+    "imdbId" : "tt4154796",
+    "instagramId" : "avengers",
+    "twitterId" : "Avengers"
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    }
+  ],
+  "homepage" : "https://www.marvel.com/movies/avengers-endgame",
+  "id" : 299534,
+  "imdbId" : "tt4154796",
+  "keywords" : [
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    },
+    {
+      "id" : 4379,
+      "name" : "time travel"
+    },
+    {
+      "id" : 3801,
+      "name" : "space travel"
+    },
+    {
+      "id" : 5455,
+      "name" : "time machine"
+    },
+    {
+      "id" : 9717,
+      "name" : "based on comic"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-27T20:09:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 53,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "299534",
+    "externalServiceSlug4k" : null,
+    "id" : 55,
+    "imdbId" : "tt4154796",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-27T20:09:01.000Z",
+    "mediaAddedAt" : "2025-12-27T20:09:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-27T20:09:01.000Z",
+        "id" : 88,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-27T20:09:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 53,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "299534",
+          "externalServiceSlug4k" : null,
+          "id" : 55,
+          "imdbId" : "tt4154796",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-27T20:09:01.000Z",
+          "mediaAddedAt" : "2025-12-27T20:09:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/299534",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 299534,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/299534",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 299534,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Avengers: Endgame",
+  "overview" : "A adventure film released in 2019. Synthetic fixture entry.",
+  "popularity" : 64.014,
+  "posterPath" : "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 420,
+      "logoPath" : "/mIkZDuulwMPzESbzF9lg3rD8CcO.png",
+      "name" : "Marvel Studios",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "sieV5FBL98Q",
+      "name" : "Anthony Russo Breaks Down Iconic Scenes",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=sieV5FBL98Q"
+    },
+    {
+      "key" : "yT94rWnvi2s",
+      "name" : "Avengers Endgame: Encore is the #1 movie in the world.",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=yT94rWnvi2s"
+    },
+    {
+      "key" : "rlnsR53bVZQ",
+      "name" : "tfw you hear \"On your left\" back on the big screen.....",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=rlnsR53bVZQ"
+    }
+  ],
+  "releaseDate" : "2019-04-24",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2019-04-22T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-04-26T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release with exclusive footage",
+            "release_date" : "2019-06-28T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Avengers Endgame: Encore",
+            "release_date" : "2026-09-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-07-30T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2019-11-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+ (Avengers Endgame: Encore)",
+            "release_date" : "2026-11-13T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2019-08-13T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 2942661253,
+  "runtime" : 181,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    },
+    {
+      "english_name" : "Xhosa",
+      "iso_639_1" : "xh",
+      "name" : ""
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Avengers: Endgame",
+  "video" : false,
+  "voteAverage" : 8.246,
+  "voteCount" : 29514,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=US"
+    }
+  ]
+}

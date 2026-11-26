@@ -1,0 +1,598 @@
+{
+  "adult" : false,
+  "backdropPath" : "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+  "budget" : 45000000,
+  "collection" : {
+    "backdropPath" : "/A9IEaj9cPAwEgFnTmteB70oxgJY.jpg",
+    "id" : 94032,
+    "name" : "The Lion King Collection",
+    "posterPath" : "/oG1heUs503GV6xBnFhgyYTGWm05.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 9,
+        "character" : "Simba (voice)",
+        "creditId" : "52fe44b0c3a36847f80a453b",
+        "gender" : 2,
+        "id" : 4756,
+        "name" : "Matthew Broderick",
+        "order" : 0,
+        "profilePath" : "/papqFgpyroZJEqd7WvuNGN8ti2k.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Nala (voice)",
+        "creditId" : "52fe44b0c3a36847f80a4547",
+        "gender" : 1,
+        "id" : 20005,
+        "name" : "Moira Kelly",
+        "order" : 1,
+        "profilePath" : "/3yQRnGSfbPWQDInZHTzzXsrAhUR.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Scar (voice)",
+        "creditId" : "52fe44b0c3a36847f80a454b",
+        "gender" : 2,
+        "id" : 16940,
+        "name" : "Jeremy Irons",
+        "order" : 2,
+        "profilePath" : "/w8Ct1q02Ht3sWdOSqfp3B85TzT.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Timon (voice)",
+        "creditId" : "52fe44b0c3a36847f80a455b",
+        "gender" : 2,
+        "id" : 78729,
+        "name" : "Nathan Lane",
+        "order" : 3,
+        "profilePath" : "/jLPp3RoDhwOpLimKj3NhhBofPfT.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Pumbaa (voice)",
+        "creditId" : "52fe44b0c3a36847f80a455f",
+        "gender" : 2,
+        "id" : 69415,
+        "name" : "Ernie Sabella",
+        "order" : 4,
+        "profilePath" : "/rALAxs5zUfQS3bZrEcns86gCHwI.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Mufasa (voice)",
+        "creditId" : "52fe44b0c3a36847f80a453f",
+        "gender" : 2,
+        "id" : 15152,
+        "name" : "James Earl Jones",
+        "order" : 5,
+        "profilePath" : "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Rafiki (voice)",
+        "creditId" : "52fe44b0c3a36847f80a4563",
+        "gender" : 2,
+        "id" : 8294,
+        "name" : "Robert Guillaume",
+        "order" : 6,
+        "profilePath" : "/prqxpeFeyyarRxxfaMHrqCKVyhV.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Zazu (voice)",
+        "creditId" : "52fe44b0c3a36847f80a454f",
+        "gender" : 2,
+        "id" : 10730,
+        "name" : "Rowan Atkinson",
+        "order" : 7,
+        "profilePath" : "/gdiN2zLjC3Mnfrp7hM3TXVJjWJv.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Shenzi (voice)",
+        "creditId" : "52fe44b0c3a36847f80a4553",
+        "gender" : 1,
+        "id" : 2395,
+        "name" : "Whoopi Goldberg",
+        "order" : 8,
+        "profilePath" : "/78LZMMzNUJVfLI1MObxejScwZz5.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Banzai (voice)",
+        "creditId" : "52fe44b0c3a36847f80a456b",
+        "gender" : 2,
+        "id" : 11159,
+        "name" : "Cheech Marin",
+        "order" : 9,
+        "profilePath" : "/eecHDNRn9K80ZcuSocsMhQb2G1i.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Ed (voice)",
+        "creditId" : "52fe44b0c3a36847f80a4557",
+        "gender" : 2,
+        "id" : 12077,
+        "name" : "Jim Cummings",
+        "order" : 10,
+        "profilePath" : "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Young Simba (voice)",
+        "creditId" : "52fe44b0c3a36847f80a4537",
+        "gender" : 2,
+        "id" : 53283,
+        "name" : "Jonathan Taylor Thomas",
+        "order" : 11,
+        "profilePath" : "/lv1ZNrdFGMa8lYjwQyJqePONaDY.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe44afc3a36847f80a450f",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 15812,
+        "job" : "Director",
+        "name" : "Roger Allers",
+        "profilePath" : "/sdFyM5FNcJuMv7knrz6swaIHXIJ.jpg"
+      },
+      {
+        "creditId" : "52fe44afc3a36847f80a4515",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 18898,
+        "job" : "Director",
+        "name" : "Rob Minkoff",
+        "profilePath" : "/fn5QA0bqJn6tk4Wt1QonjojFPjd.jpg"
+      },
+      {
+        "creditId" : "52fe44afc3a36847f80a451b",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 38792,
+        "job" : "Screenplay",
+        "name" : "Linda Woolverton",
+        "profilePath" : "/1G0vn2o5iclEX7Hs7GWAJNQt585.jpg"
+      },
+      {
+        "creditId" : "52fe44afc3a36847f80a4521",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7933,
+        "job" : "Screenplay",
+        "name" : "Jonathan Roberts",
+        "profilePath" : "/4x3REenCc3mYVopLFBgfBgCdDCz.jpg"
+      },
+      {
+        "creditId" : "52fe44afc3a36847f80a4527",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 56041,
+        "job" : "Screenplay",
+        "name" : "Irene Mecchi",
+        "profilePath" : "/jIbMogFe2J1Sd4OE54YQNChj7yR.jpg"
+      },
+      {
+        "creditId" : "52fe44afc3a36847f80a452d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "5ab7b9ad925141395201b131",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 12824,
+        "job" : "Producer",
+        "name" : "Don Hahn",
+        "profilePath" : "/rOUyA2JG3yN2Sh4ICZoGYShU5ox.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "",
+    "imdbId" : "tt0110357",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "http://movies.disney.com/the-lion-king",
+  "id" : 8587,
+  "imdbId" : "tt0110357",
+  "keywords" : [
+    {
+      "id" : 2123,
+      "name" : "father murder"
+    },
+    {
+      "id" : 697,
+      "name" : "loss of loved one"
+    },
+    {
+      "id" : 409,
+      "name" : "africa"
+    },
+    {
+      "id" : 2043,
+      "name" : "lion"
+    },
+    {
+      "id" : 6513,
+      "name" : "cartoon"
+    },
+    {
+      "id" : 2887,
+      "name" : "manipulation"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Lion King",
+  "overview" : "A animation film released in 1994. Synthetic fixture entry.",
+  "popularity" : 29.2571,
+  "posterPath" : "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 2,
+      "logoPath" : "/wdrCwmRnLFJhEoH8GSfymY85KHT.png",
+      "name" : "Walt Disney Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 171656,
+      "logoPath" : "/4UBohOtIr9DtxylH48Qsg6aDow6.png",
+      "name" : "Walt Disney Feature Animation",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ZqsJ2Hi-YJU",
+      "name" : "Scar Character Breakdown - Notes on a Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=ZqsJ2Hi-YJU"
+    },
+    {
+      "key" : "ZUZBPwM5An0",
+      "name" : "Simba and Nala Reunite",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ZUZBPwM5An0"
+    },
+    {
+      "key" : "DlFV7PQCmMk",
+      "name" : "Meet Simba",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=DlFV7PQCmMk"
+    }
+  ],
+  "releaseDate" : "1994-06-15",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1994-06-12T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "1994-06-11T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California (3D)",
+            "release_date" : "2011-08-27T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California / New York City, New York ",
+            "release_date" : "1994-06-15T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1994-06-24T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "1994-11-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX (Special Edition)",
+            "release_date" : "2002-12-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D",
+            "release_date" : "2011-09-16T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney's 100th Anniversary Re-Release",
+            "release_date" : "2023-09-29T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "30th Anniversary Re-Release",
+            "release_date" : "2024-07-12T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Walt Disney Signature Collection",
+            "release_date" : "2017-08-15T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD (Walt Disney Signature Collection)",
+            "release_date" : "2018-12-04T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2019-11-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / VHS (Platinum Edition)",
+            "release_date" : "2003-10-07T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc (Standard & Deluxe CAV Letterbox Edition)",
+            "release_date" : "1995-09-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS (Standard & Deluxe Edition)",
+            "release_date" : "1995-03-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D Blu-ray / Blu-ray (Diamond Edition)",
+            "release_date" : "2011-10-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD (Diamond Edition)",
+            "release_date" : "2011-11-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD (Walt Disney Signature Collection)",
+            "release_date" : "2017-08-29T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2018-12-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "ABC",
+            "release_date" : "1996-11-03T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "The Disney Channel",
+            "release_date" : "1996-09-08T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 763455561,
+  "runtime" : 89,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Lion King",
+  "video" : false,
+  "voteAverage" : 8.25,
+  "voteCount" : 20462,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/8587-the-lion-king/watch?locale=US"
+    }
+  ]
+}

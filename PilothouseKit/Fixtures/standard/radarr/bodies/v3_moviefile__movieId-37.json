@@ -1,0 +1,143 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-06T13:08:00Z",
+    "edition" : "",
+    "id" : 19,
+    "indexerFlags" : 1,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "EAC3",
+      "audioLanguages" : "fre/fre/eng/eng",
+      "audioStreamCount" : 4,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "European"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "fre",
+          "title" : "Canadian"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "eng",
+          "title" : "British (VO)"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "EAC3",
+          "language" : "eng",
+          "title" : "British (Descriptive) (VO)"
+        }
+      ],
+      "resolution" : "3840x1600",
+      "runTime" : "2:00:52",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Canadian (Forced)"
+        },
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "European (Forced)"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "Canadian"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "European"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "eng",
+          "title" : "British (SDH)"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 14405852,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "HDR10Plus",
+      "videoFps" : 24
+    },
+    "movieId" : 37,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Dune (2021)/Dune (2021) WEBDL-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Dune (2021) WEBDL-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "Dune.2021.MULTi.VF2.2160p.AMZN.WEB.HDR10Plus.H265-SAMPLE",
+    "size" : 15383916821
+  }
+]

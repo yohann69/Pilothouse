@@ -1,0 +1,653 @@
+{
+  "adult" : false,
+  "backdropPath" : "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+  "budget" : 165000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 9,
+        "character" : "Cooper",
+        "creditId" : "52fe4bbf9251416c910e47cb",
+        "gender" : 2,
+        "id" : 10297,
+        "name" : "Matthew McConaughey",
+        "order" : 0,
+        "profilePath" : "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+      },
+      {
+        "castId" : 169,
+        "character" : "Brand",
+        "creditId" : "57fe146fc3a368504a00261e",
+        "gender" : 1,
+        "id" : 1813,
+        "name" : "Anne Hathaway",
+        "order" : 1,
+        "profilePath" : "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Professor Brand",
+        "creditId" : "52fe4bbf9251416c910e47f5",
+        "gender" : 2,
+        "id" : 3895,
+        "name" : "Michael Caine",
+        "order" : 2,
+        "profilePath" : "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Murph",
+        "creditId" : "52fe4bbf9251416c910e47f1",
+        "gender" : 1,
+        "id" : 83002,
+        "name" : "Jessica Chastain",
+        "order" : 3,
+        "profilePath" : "/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Tom",
+        "creditId" : "52fe4bbf9251416c910e4805",
+        "gender" : 2,
+        "id" : 1893,
+        "name" : "Casey Affleck",
+        "order" : 4,
+        "profilePath" : "/304ilSygaCRWykoBWAL67TOw8g9.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Doyle",
+        "creditId" : "52fe4bbf9251416c910e4821",
+        "gender" : 2,
+        "id" : 8210,
+        "name" : "Wes Bentley",
+        "order" : 5,
+        "profilePath" : "/voD93lzFZrr9xfAggwFcPRBi84i.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Getty",
+        "creditId" : "52fe4bbf9251416c910e481d",
+        "gender" : 2,
+        "id" : 17052,
+        "name" : "Topher Grace",
+        "order" : 6,
+        "profilePath" : "/89sF57Br5lq8nrepS7HLzJ41QD1.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Murph (10 Yrs.)",
+        "creditId" : "52fe4bbf9251416c910e4811",
+        "gender" : 1,
+        "id" : 851784,
+        "name" : "Mackenzie Foy",
+        "order" : 7,
+        "profilePath" : "/gW9BdiA9eooBWa5bzHWkV7rbTa8.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Murph (older)",
+        "creditId" : "52fe4bbf9251416c910e4809",
+        "gender" : 1,
+        "id" : 9560,
+        "name" : "Ellen Burstyn",
+        "order" : 8,
+        "profilePath" : "/zGihSIVRzwmCqilnA4PmNM4C2RT.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Donald",
+        "creditId" : "52fe4bbf9251416c910e4815",
+        "gender" : 2,
+        "id" : 12074,
+        "name" : "John Lithgow",
+        "order" : 9,
+        "profilePath" : "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "TARS (voice)",
+        "creditId" : "52fe4bbf9251416c910e4819",
+        "gender" : 2,
+        "id" : 58549,
+        "name" : "Bill Irwin",
+        "order" : 10,
+        "profilePath" : "/bAV5qsljgiHQkn3QluB5clVYC13.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Romilly",
+        "creditId" : "52fe4bbf9251416c910e4829",
+        "gender" : 2,
+        "id" : 55411,
+        "name" : "David Gyasi",
+        "order" : 11,
+        "profilePath" : "/1382u2e4jiGhuDKgeK9UZtXXqfh.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4bbf9251416c910e47ed",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Producer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "52fe4bbf9251416c910e4801",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "52fe4bbf9251416c910e47e7",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2162,
+        "job" : "Producer",
+        "name" : "Lynda Obst",
+        "profilePath" : "/kw59o6SjXbkhQCHcEDMcQrvI2k8.jpg"
+      },
+      {
+        "creditId" : "5319bc8592514177c20025a7",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 556,
+        "job" : "Producer",
+        "name" : "Emma Thomas",
+        "profilePath" : "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+      },
+      {
+        "creditId" : "5505e4cb92514179fb000a9a",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 527,
+        "job" : "Writer",
+        "name" : "Jonathan Nolan",
+        "profilePath" : "/qgTOwfg2B4C0ZFGAP4EnRZ7domo.jpg"
+      },
+      {
+        "creditId" : "5505e4dac3a36862e900346c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Writer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "5e83abfad236e60017fd99ed",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Director",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "Interstellarmovie",
+    "imdbId" : "tt0816692",
+    "instagramId" : "interstellarmovie",
+    "twitterId" : "Interstellar"
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "http://www.interstellarmovie.net/",
+  "id" : 157336,
+  "imdbId" : "tt0816692",
+  "keywords" : [
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 4776,
+      "name" : "race against time"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 1432,
+      "name" : "nasa"
+    },
+    {
+      "id" : 1521,
+      "name" : "time warp"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-07T22:01:18.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 41,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "157336",
+    "externalServiceSlug4k" : null,
+    "id" : 42,
+    "imdbId" : "tt0816692",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-07T22:01:18.000Z",
+    "mediaAddedAt" : "2025-12-07T22:01:18.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-07T22:01:18.000Z",
+        "id" : 74,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : false,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-07T22:01:18.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 41,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "157336",
+          "externalServiceSlug4k" : null,
+          "id" : 42,
+          "imdbId" : "tt0816692",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-07T22:01:18.000Z",
+          "mediaAddedAt" : "2025-12-07T22:01:18.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/157336",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 157336,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-08T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : 1,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : "/data/media/movies",
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : 0,
+        "status" : 5,
+        "tags" : [
+
+        ],
+        "type" : "movie",
+        "updatedAt" : "2025-12-08T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/157336",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 157336,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-08T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Interstellar",
+  "overview" : "A adventure film released in 2014. Synthetic fixture entry.",
+  "popularity" : 61.3826,
+  "posterPath" : "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 923,
+      "logoPath" : "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+      "name" : "Legendary Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 9996,
+      "logoPath" : "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+      "name" : "Syncopy",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 13769,
+      "logoPath" : null,
+      "name" : "Lynda Obst Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "0srwuYOgXsk",
+      "name" : "DON’T LET ME LEAVE MURPH",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=0srwuYOgXsk"
+    },
+    {
+      "key" : "DVmckc2kIrs",
+      "name" : "A young Timothée Chalamet stars alongside Matthew McConaughey in Interstellar.",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=DVmckc2kIrs"
+    },
+    {
+      "key" : "xGrbLfi1VJ8",
+      "name" : "Cooper Watches Back All His Messages from 23 years",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=xGrbLfi1VJ8"
+    }
+  ],
+  "releaseDate" : "2014-11-04",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2014-10-26T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "TCL Chinese Theatre / California Science Center",
+            "release_date" : "2014-10-22T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Manhattan, New York",
+            "release_date" : "2014-10-19T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-11-04T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX 10th anniversary re-release",
+            "release_date" : "2024-12-06T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-11-05T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2014-11-07T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Prime Video",
+            "release_date" : "2026-08-03T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2015-03-31T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2015-03-31T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2017-12-29T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 746606706,
+  "runtime" : 169,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Interstellar",
+  "video" : false,
+  "voteAverage" : 8.494,
+  "voteCount" : 42026,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/157336-interstellar/watch?locale=US"
+    }
+  ]
+}

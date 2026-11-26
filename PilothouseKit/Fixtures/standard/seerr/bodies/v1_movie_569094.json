@@ -1,0 +1,667 @@
+{
+  "adult" : false,
+  "backdropPath" : "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+  "budget" : 100000000,
+  "collection" : {
+    "backdropPath" : "/xLg6LRJ6VqwJX3ZiB6mRhLYAg3I.jpg",
+    "id" : 573436,
+    "name" : "Spider-Man: Spider-Verse Collection",
+    "posterPath" : "/eD4bGQNfmqExIAzKdvX5gDHhI2.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 705,
+        "character" : "Miles Morales (voice)",
+        "creditId" : "6489a4f8e375c000e251ab48",
+        "gender" : 2,
+        "id" : 587506,
+        "name" : "Shameik Moore",
+        "order" : 0,
+        "profilePath" : "/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
+      },
+      {
+        "castId" : 706,
+        "character" : "Gwen Stacy (voice)",
+        "creditId" : "6489a502d2b209010c1b8eda",
+        "gender" : 1,
+        "id" : 130640,
+        "name" : "Hailee Steinfeld",
+        "order" : 1,
+        "profilePath" : "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+      },
+      {
+        "castId" : 709,
+        "character" : "Miguel O'Hara (voice)",
+        "creditId" : "6489a527e2726001287c06d5",
+        "gender" : 2,
+        "id" : 25072,
+        "name" : "Oscar Isaac",
+        "order" : 2,
+        "profilePath" : "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Jeff Morales (voice)",
+        "creditId" : "6271f53b89d97f005085abd7",
+        "gender" : 2,
+        "id" : 226366,
+        "name" : "Brian Tyree Henry",
+        "order" : 3,
+        "profilePath" : "/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
+      },
+      {
+        "castId" : 707,
+        "character" : "Rio Morales (voice)",
+        "creditId" : "6489a50dbf31f2505708a397",
+        "gender" : 1,
+        "id" : 141610,
+        "name" : "Luna Lauren Vélez",
+        "order" : 4,
+        "profilePath" : "/98BvmTJCZHx0jPv0oNcv04Jkmfb.jpg"
+      },
+      {
+        "castId" : 708,
+        "character" : "Peter B. Parker (voice)",
+        "creditId" : "6489a51ae375c0011c8201e0",
+        "gender" : 2,
+        "id" : 543505,
+        "name" : "Jake Johnson",
+        "order" : 5,
+        "profilePath" : "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+      },
+      {
+        "castId" : 710,
+        "character" : "Spot (voice)",
+        "creditId" : "6489a530e2726000e8c320c7",
+        "gender" : 2,
+        "id" : 17881,
+        "name" : "Jason Schwartzman",
+        "order" : 6,
+        "profilePath" : "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+      },
+      {
+        "castId" : 711,
+        "character" : "Jessica Drew (voice)",
+        "creditId" : "6489a538e375c000c52a3cae",
+        "gender" : 1,
+        "id" : 1455336,
+        "name" : "Issa Rae",
+        "order" : 7,
+        "profilePath" : "/uFjimuDgBv8kckApr19t8DykxPH.jpg"
+      },
+      {
+        "castId" : 712,
+        "character" : "Hobie Brown (voice)",
+        "creditId" : "6489a53f99259c00accf0de2",
+        "gender" : 2,
+        "id" : 206919,
+        "name" : "Daniel Kaluuya",
+        "order" : 8,
+        "profilePath" : "/jj2kZqJobjom36wlhlYhc38nTwN.jpg"
+      },
+      {
+        "castId" : 713,
+        "character" : "Pavitr Prabhakar (voice)",
+        "creditId" : "6489a549e2726000c932c67d",
+        "gender" : 2,
+        "id" : 1109702,
+        "name" : "Karan Soni",
+        "order" : 9,
+        "profilePath" : "/t3eNrzRKy3wTVCUiEp002UXbjxX.jpg"
+      },
+      {
+        "castId" : 714,
+        "character" : "George Stacy (voice)",
+        "creditId" : "6489a55b6f8d95011f2435e3",
+        "gender" : 2,
+        "id" : 74242,
+        "name" : "Shea Whigham",
+        "order" : 10,
+        "profilePath" : "/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg"
+      },
+      {
+        "castId" : 38,
+        "character" : "LYLA (voice)",
+        "creditId" : "63695b7d1684f7007a9bf5d7",
+        "gender" : 1,
+        "id" : 1260481,
+        "name" : "Greta Lee",
+        "order" : 11,
+        "profilePath" : "/6SydTis4XUcovlwIGskT59JowLX.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "607e08761b1f3c006eb33d8c",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2451598,
+        "job" : "Director",
+        "name" : "Kemp Powers",
+        "profilePath" : "/oE4TcENMQw25t4UTAjrnl0m4JyH.jpg"
+      },
+      {
+        "creditId" : "607e088a01b1ca0041e6957a",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1046497,
+        "job" : "Director",
+        "name" : "Justin K. Thompson",
+        "profilePath" : "/mRMi8Q2fmlfbDYkE7A63gzFtGsZ.jpg"
+      },
+      {
+        "creditId" : "608357872da84600297f2281",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 35666,
+        "job" : "Producer",
+        "name" : "Christina Steinberg",
+        "profilePath" : "/5o9DnKyNJVVi8TkKDvLmk65JGxQ.jpg"
+      },
+      {
+        "creditId" : "60835778e8601700294f11de",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 7626,
+        "job" : "Producer",
+        "name" : "Avi Arad",
+        "profilePath" : "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg"
+      },
+      {
+        "creditId" : "6093a50b54508d002aedfe2a",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 582922,
+        "job" : "Original Music Composer",
+        "name" : "Daniel Pemberton",
+        "profilePath" : "/dPcjpSoCg1nraqCUD4tvRK3QtHQ.jpg"
+      },
+      {
+        "creditId" : "63ec32821b729400aab4ec63",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 107446,
+        "job" : "Writer",
+        "name" : "Phil Lord",
+        "profilePath" : "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
+      },
+      {
+        "creditId" : "63ec32948e870200a9896b34",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 155267,
+        "job" : "Writer",
+        "name" : "Christopher Miller",
+        "profilePath" : "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
+      },
+      {
+        "creditId" : "63ec32a78e870200823b1007",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 57264,
+        "job" : "Writer",
+        "name" : "David Callaham",
+        "profilePath" : "/mbppbv25p2o2W6FAtPbFNSUeGLj.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "SpiderVerseMovie",
+    "imdbId" : "tt9362722",
+    "instagramId" : "spiderversemovie",
+    "twitterId" : "SpiderVerse"
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.sonypictures.com/movies/spidermanacrossthespiderverse",
+  "id" : 569094,
+  "imdbId" : "tt9362722",
+  "keywords" : [
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 1701,
+      "name" : "hero"
+    },
+    {
+      "id" : 848,
+      "name" : "double life"
+    },
+    {
+      "id" : 2858,
+      "name" : "sacrifice"
+    },
+    {
+      "id" : 1308,
+      "name" : "secret identity"
+    },
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-28T10:18:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 57,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "569094",
+    "externalServiceSlug4k" : null,
+    "id" : 60,
+    "imdbId" : "tt9362722",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-28T10:18:01.000Z",
+    "mediaAddedAt" : "2025-12-28T10:18:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-28T10:18:01.000Z",
+        "id" : 93,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-28T10:18:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 57,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "569094",
+          "externalServiceSlug4k" : null,
+          "id" : 60,
+          "imdbId" : "tt9362722",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-28T10:18:01.000Z",
+          "mediaAddedAt" : "2025-12-28T10:18:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/569094",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 569094,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-28T10:18:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-28T10:18:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/569094",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 569094,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-28T10:18:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Spider-Man: Across the Spider-Verse",
+  "overview" : "A animation film released in 2023. Synthetic fixture entry.",
+  "popularity" : 29.1239,
+  "posterPath" : "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 5,
+      "logoPath" : "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+      "name" : "Columbia Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2251,
+      "logoPath" : "/5ilV5mH3gxTEU7p5wjxptHvXkyr.png",
+      "name" : "Sony Pictures Animation",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 77973,
+      "logoPath" : "/fAajboa3w8LNvweN0hNZ4K0z03L.png",
+      "name" : "Lord Miller",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 84041,
+      "logoPath" : "/nw4kyc29QRpNtFbdsBHkRSFavvt.png",
+      "name" : "Pascal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 14439,
+      "logoPath" : null,
+      "name" : "Arad Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7505,
+      "logoPath" : "/837VMM4wOkODc1idNxGT0KQJlej.png",
+      "name" : "Marvel Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "UjU95JdjfVY",
+      "name" : "Miles is the Prowler",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=UjU95JdjfVY"
+    },
+    {
+      "key" : "WmDgi50D2bg",
+      "name" : "Escape from New York",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=WmDgi50D2bg"
+    },
+    {
+      "key" : "8k6W5enErm4",
+      "name" : "Peter B. Parker has a Baby?",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=8k6W5enErm4"
+    }
+  ],
+  "releaseDate" : "2023-05-31",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2023-05-30T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2024-01-19T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-08-06T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-06-02T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-08-08T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Netflix",
+            "release_date" : "2023-10-31T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2025-05-01T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Prime Video",
+            "release_date" : "2026-12-01T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2023-09-05T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 690897910,
+  "runtime" : 140,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Hindi",
+      "iso_639_1" : "hi",
+      "name" : "हिंदी"
+    },
+    {
+      "english_name" : "Italian",
+      "iso_639_1" : "it",
+      "name" : "Italiano"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Spider-Man: Across the Spider-Verse",
+  "video" : false,
+  "voteAverage" : 8.3,
+  "voteCount" : 9595,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 48,
+          "id" : 123,
+          "logoPath" : "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png",
+          "name" : "FXNow"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/569094-spider-man-across-the-spider-verse/watch?locale=US"
+    }
+  ]
+}

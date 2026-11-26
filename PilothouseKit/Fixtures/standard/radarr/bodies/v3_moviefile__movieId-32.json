@@ -1,0 +1,145 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "dateAdded" : "2025-12-04T21:01:00Z",
+    "edition" : "",
+    "id" : 14,
+    "indexerFlags" : 1,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 640000,
+      "audioChannels" : 5.1,
+      "audioCodec" : "AC3",
+      "audioLanguages" : "fre/fre/eng/eng",
+      "audioStreamCount" : 4,
+      "audioStreams" : [
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "AC3",
+          "language" : "fre",
+          "title" : "FR VFF AC3 5.1"
+        },
+        {
+          "bitrate" : 2290760,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "DTS-HD MA",
+          "language" : "fre",
+          "profile" : "DTS-HD MA",
+          "title" : "FR VFF DTS-HD Master Audio 5.1"
+        },
+        {
+          "bitrate" : 640000,
+          "channelPositions" : "5.1(side)",
+          "channels" : 5.1,
+          "codec" : "AC3",
+          "language" : "eng",
+          "title" : "ENG AC3 5.1-EX (Compatibility Track)"
+        },
+        {
+          "bitrate" : 4432321,
+          "channelPositions" : "7.1",
+          "channels" : 7.1,
+          "codec" : "TrueHD Atmos",
+          "language" : "eng",
+          "profile" : "Dolby TrueHD + Dolby Atmos",
+          "title" : "ENG TrueHD Atmos 7.1"
+        }
+      ],
+      "resolution" : "3840x1600",
+      "runTime" : "1:35:03",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+        {
+          "forced" : true,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "SRT FR Forcés"
+        },
+        {
+          "forced" : false,
+          "format" : "subrip",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "SRT FR Complets"
+        },
+        {
+          "forced" : true,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "PGS FR Forcés"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "fre",
+          "title" : "PGS FR Complets"
+        },
+        {
+          "forced" : false,
+          "format" : "hdmv_pgs_subtitle",
+          "hearingImpaired" : false,
+          "language" : "eng",
+          "title" : "PGS ENG Full"
+        }
+      ],
+      "subtitles" : "fre/fre/fre/fre/eng",
+      "videoBitDepth" : 10,
+      "videoBitrate" : 3335934,
+      "videoCodec" : "x265",
+      "videoDynamicRange" : "HDR",
+      "videoDynamicRangeType" : "DV HDR10",
+      "videoFps" : 23.976
+    },
+    "movieId" : 32,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/No Country for Old Men (2007)/No Country for Old Men (2007) Bluray-2160p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "No Country for Old Men (2007) Bluray-2160p.mkv",
+    "releaseGroup" : "SYNTH",
+    "sceneName" : "No Country for Old Men (2007) MULTi VFF 2160p 10bit DV HDR BluRay x265 TrueHD 7.1 Atmos-SAMPLE",
+    "size" : 8151720759
+  }
+]

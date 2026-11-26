@@ -1,0 +1,663 @@
+{
+  "backdropPath" : "/8VXhcrl5z2I1zEU9X3pkkNrZlD.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "13"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "AP"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "56b1297fc3a3686209000cff",
+      "gender" : 2,
+      "id" : 15730,
+      "name" : "Peter Morgan",
+      "original_name" : "Peter Morgan",
+      "profile_path" : "/vk80yEw6cxiKQugrN9J90qE1x6r.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Young Queen Elizabeth II (archive footage)",
+        "creditId" : "67c5f930a3277ab4a1e78982",
+        "gender" : 1,
+        "id" : 120932,
+        "name" : "Claire Foy",
+        "order" : 564,
+        "profilePath" : "/pI1lOswQWZRhc8TKu0MESulw9uF.jpg"
+      },
+      {
+        "character" : "Queen Elizabeth II",
+        "creditId" : "5b8f04500e0a267f6800125c",
+        "gender" : 1,
+        "id" : 39187,
+        "name" : "Olivia Colman",
+        "order" : 3,
+        "profilePath" : "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+      },
+      {
+        "character" : "Young Princess Margaret (archive footage)",
+        "creditId" : "67c5f938db0508248a7a9e2a",
+        "gender" : 1,
+        "id" : 556356,
+        "name" : "Vanessa Kirby",
+        "order" : 480,
+        "profilePath" : "/5fbvIkZ02RdcXfZHUUk4cQ9kILK.jpg"
+      },
+      {
+        "character" : "Queen Elizabeth II",
+        "creditId" : "64099d7e54f6eb00796a009f",
+        "gender" : 1,
+        "id" : 11356,
+        "name" : "Imelda Staunton",
+        "order" : 1,
+        "profilePath" : "/tABRYOHUQeaUCAqrelJV5ZHjl1W.jpg"
+      },
+      {
+        "character" : "Prince Philip, Duke of Edinburgh",
+        "creditId" : "615148c9a5d849006264dcd6",
+        "gender" : 2,
+        "id" : 378,
+        "name" : "Jonathan Pryce",
+        "order" : 2,
+        "profilePath" : "/3nQ01F9WPNPzzLblY7XyaihT9JT.jpg"
+      },
+      {
+        "character" : "Princess Margaret",
+        "creditId" : "615148ede18b97002c3657f9",
+        "gender" : 1,
+        "id" : 72305,
+        "name" : "Lesley Manville",
+        "order" : 4,
+        "profilePath" : "/tioPlSoypjdME3oMu3g7XmgIIKS.jpg"
+      },
+      {
+        "character" : "Prince Charles",
+        "creditId" : "6151495418b751008ba17764",
+        "gender" : 2,
+        "id" : 17287,
+        "name" : "Dominic West",
+        "order" : 5,
+        "profilePath" : "/6y2M3EWslBPwPlugEFg8XDHfSJ0.jpg"
+      },
+      {
+        "character" : "Prince Philip, Duke of Edinburgh",
+        "creditId" : "56b128fc9251414074000bd4",
+        "gender" : 2,
+        "id" : 136532,
+        "name" : "Matt Smith",
+        "order" : 6,
+        "profilePath" : "/wxMdHj4UA6LgIU5MiA7CKySZeVU.jpg"
+      },
+      {
+        "character" : "Princess Anne",
+        "creditId" : "64c843e9258823011dafdb5e",
+        "gender" : 1,
+        "id" : 79127,
+        "name" : "Claudia Harrison",
+        "order" : 8,
+        "profilePath" : "/5OrmaPj4iw9NmeqdLHOIzGqdscb.jpg"
+      },
+      {
+        "character" : "Prince Philip, Duke of Edinburgh",
+        "creditId" : "5b8f046b0e0a267f5300130a",
+        "gender" : 2,
+        "id" : 10920,
+        "name" : "Tobias Menzies",
+        "order" : 9,
+        "profilePath" : "/hGhAw2obMEOu1K0ed9b3jds9thf.jpg"
+      },
+      {
+        "character" : "Queen Elizabeth the Queen Mother",
+        "creditId" : "64c843d0c048a90139dbd3d4",
+        "gender" : 1,
+        "id" : 1212145,
+        "name" : "Marcia Warren",
+        "order" : 10,
+        "profilePath" : "/nhpbQcoogi3uAdgmOW9A0FqdIxz.jpg"
+      },
+      {
+        "character" : "Princess Margaret",
+        "creditId" : "5b8f0497c3a36837fe001345",
+        "gender" : 1,
+        "id" : 1283,
+        "name" : "Helena Bonham Carter",
+        "order" : 13,
+        "profilePath" : "/hJMbNSPJ2PCahsP3rNEU39C8GWU.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5dd1839157d3780015da0471",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 139904,
+        "job" : "Original Music Composer",
+        "name" : "Martin Phipps",
+        "profilePath" : "/krUVpk99MQr1vUFbTkMURtzr0k6.jpg"
+      },
+      {
+        "creditId" : "5dd18c0bfd6fa100147f8334",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2460628,
+        "job" : "Producer",
+        "name" : "Oona O'Beirn",
+        "profilePath" : "/3JDKKWkfJvadJEj1fVoOmxgX7J1.jpg"
+      },
+      {
+        "creditId" : "5dd17e2efd6fa100127f7570",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1120753,
+        "job" : "Producer",
+        "name" : "Andy Stebbing",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5b8f06aac3a36837fa0012cc",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 73114,
+        "job" : "Producer",
+        "name" : "Michael Casey",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5b8f070292514173b20010f7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 30340,
+        "job" : "Producer",
+        "name" : "Martin Harrison",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheCrownNetflix",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt4786824",
+    "instagramId" : "thecrownnetflix",
+    "tvdbId" : 305574,
+    "tvrageId" : 42736,
+    "twitterId" : "TheCrownNetflix"
+  },
+  "firstAirDate" : "2016-11-04",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.netflix.com/title/80025678",
+  "id" : 65494,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 392,
+      "name" : "england"
+    },
+    {
+      "id" : 2011,
+      "name" : "queen"
+    },
+    {
+      "id" : 3071,
+      "name" : "prince"
+    },
+    {
+      "id" : 3996,
+      "name" : "dynasty"
+    },
+    {
+      "id" : 4833,
+      "name" : "royal family"
+    },
+    {
+      "id" : 7376,
+      "name" : "princess"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2023-12-14",
+  "lastEpisodeToAir" : {
+    "airDate" : "2023-12-14",
+    "episodeNumber" : 10,
+    "id" : 4803986,
+    "name" : "Episode 10",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 6,
+    "showId" : 65494,
+    "stillPath" : "/cKUtTSSWzL1rJ75m60oB1QJLpk7.jpg",
+    "voteAverage" : 7.7,
+    "voteCount" : 19
+  },
+  "name" : "The Crown",
+  "networks" : [
+    {
+      "id" : 213,
+      "logoPath" : "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name" : "Netflix",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 60,
+  "numberOfSeasons" : 6,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "GB",
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Crown",
+  "overview" : "A drama series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+  "popularity" : 1156.2163,
+  "posterPath" : "/1M876KPjulVwppEpldhdc8V4o68.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 5340,
+      "logoPath" : "/zHQ48Hg1In6SJB7WWCqVBfWsSwv.png",
+      "name" : "Left Bank Pictures",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 11073,
+      "logoPath" : "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name" : "Sony Pictures Television",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "7DbSyhXLTGQ",
+      "name" : "Featurette: Fashion",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=7DbSyhXLTGQ"
+    },
+    {
+      "key" : "CjNZO1sHNyI",
+      "name" : "Featurette: The Weight of the Crown",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=CjNZO1sHNyI"
+    },
+    {
+      "key" : "JWtnJjn6ng0",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=JWtnJjn6ng0"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2016-11-04",
+      "episodeCount" : 10,
+      "id" : 74331,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/e5A813ljVyH2kwhwNAHfYoHHBQv.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2017-12-08",
+      "episodeCount" : 10,
+      "id" : 85133,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/rfk6TVvnUo4JKOoBwijrsTuHuIu.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2019-11-17",
+      "episodeCount" : 10,
+      "id" : 108815,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/uEkb5df5lYf1xCZPAe1IzcvoPfx.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2020-11-15",
+      "episodeCount" : 10,
+      "id" : 142451,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/A6Dhp96j3wFa5OkbkRyFK6V62KI.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2022-11-09",
+      "episodeCount" : 10,
+      "id" : 213012,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/qwKjtVV7ybJdUOwV58BJFn25tmp.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "2023-11-16",
+      "episodeCount" : 10,
+      "id" : 355963,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/AeU4KANJ1H4Tlpg8duav9BBn3hs.jpg",
+      "seasonNumber" : 6
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.18,
+  "voteCount" : 2488,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/65494-the-crown/watch?locale=US"
+    }
+  ]
+}

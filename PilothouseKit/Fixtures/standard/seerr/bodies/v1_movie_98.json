@@ -1,0 +1,499 @@
+{
+  "adult" : false,
+  "backdropPath" : "/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
+  "budget" : 103000000,
+  "collection" : {
+    "backdropPath" : "/j36t8sTYJfxH0WDsyqL0LF0eyDT.jpg",
+    "id" : 1069584,
+    "name" : "Gladiator Collection",
+    "posterPath" : "/41RyTMtScaSYJ5ZHwOrkv3NJKEv.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 8,
+        "character" : "Maximus",
+        "creditId" : "52fe4217c3a36847f8003435",
+        "gender" : 2,
+        "id" : 934,
+        "name" : "Russell Crowe",
+        "order" : 0,
+        "profilePath" : "/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Commodus",
+        "creditId" : "52fe4217c3a36847f8003439",
+        "gender" : 2,
+        "id" : 73421,
+        "name" : "Joaquin Phoenix",
+        "order" : 1,
+        "profilePath" : "/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Lucilla",
+        "creditId" : "52fe4217c3a36847f800343d",
+        "gender" : 1,
+        "id" : 935,
+        "name" : "Connie Nielsen",
+        "order" : 2,
+        "profilePath" : "/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Proximo",
+        "creditId" : "52fe4217c3a36847f8003441",
+        "gender" : 2,
+        "id" : 936,
+        "name" : "Oliver Reed",
+        "order" : 3,
+        "profilePath" : "/dWfotc1X71wNCGyPO9hXpv8U9Gw.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Marcus Aurelius",
+        "creditId" : "52fe4217c3a36847f8003445",
+        "gender" : 2,
+        "id" : 194,
+        "name" : "Richard Harris",
+        "order" : 4,
+        "profilePath" : "/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Gracchus",
+        "creditId" : "52fe4217c3a36847f8003449",
+        "gender" : 2,
+        "id" : 937,
+        "name" : "Derek Jacobi",
+        "order" : 5,
+        "profilePath" : "/yHENzHZSVpnNrqsoATuDSMiQflf.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Juba",
+        "creditId" : "52fe4217c3a36847f800344d",
+        "gender" : 2,
+        "id" : 938,
+        "name" : "Djimon Hounsou",
+        "order" : 6,
+        "profilePath" : "/tpvtxxvCx2Mb5DV632hmuYlHoiY.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Falco",
+        "creditId" : "52fe4217c3a36847f8003451",
+        "gender" : 2,
+        "id" : 939,
+        "name" : "David Schofield",
+        "order" : 7,
+        "profilePath" : "/2Dlxu9pqbjKA0dbfy4yMUFjiqeW.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Gaius",
+        "creditId" : "52fe4217c3a36847f8003455",
+        "gender" : 2,
+        "id" : 940,
+        "name" : "John Shrapnel",
+        "order" : 8,
+        "profilePath" : "/A4Wmltbkz3sz79GcBkLeTqwfkvE.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Quintus",
+        "creditId" : "52fe4217c3a36847f8003459",
+        "gender" : 2,
+        "id" : 941,
+        "name" : "Tomas Arana",
+        "order" : 9,
+        "profilePath" : "/qMuQWxUQ2sXDiN2d9EDVT5VXHo2.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Hagen",
+        "creditId" : "52fe4217c3a36847f800345d",
+        "gender" : 2,
+        "id" : 942,
+        "name" : "Ralf Moeller",
+        "order" : 10,
+        "profilePath" : "/lfx7pAL0einahCePvn10SmMCfoU.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Lucius",
+        "creditId" : "52fe4217c3a36847f8003495",
+        "gender" : 2,
+        "id" : 4012,
+        "name" : "Spencer Treat Clark",
+        "order" : 11,
+        "profilePath" : "/8qb2Unu2907rU7k6UxmF9PFamau.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4217c3a36847f800340d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 578,
+        "job" : "Director",
+        "name" : "Ridley Scott",
+        "profilePath" : "/zABJmN9opmqD4orWl3KSdCaSo7Q.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f8003475",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 947,
+        "job" : "Original Music Composer",
+        "name" : "Hans Zimmer",
+        "profilePath" : "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f8003431",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 933,
+        "job" : "Screenplay",
+        "name" : "William Nicholson",
+        "profilePath" : "/szH7cvOglYQn2pOeuorbQOtoiAO.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f8003419",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 930,
+        "job" : "Producer",
+        "name" : "Branko Lustig",
+        "profilePath" : "/yHRAgKCRESvnLN72L32BUwXLHIT.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f800341f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 931,
+        "job" : "Producer",
+        "name" : "Douglas Wick",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52fe4217c3a36847f800342b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 932,
+        "job" : "Screenplay",
+        "name" : "John Logan",
+        "profilePath" : "/vmbTV6vbI5wyDlZL7bneC6QhDCb.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f8003413",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 929,
+        "job" : "Producer",
+        "name" : "David Franzoni",
+        "profilePath" : "/uNDu3nnt5HCxuSxWAlDWrzQfWSz.jpg"
+      },
+      {
+        "creditId" : "52fe4217c3a36847f8003425",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 929,
+        "job" : "Screenplay",
+        "name" : "David Franzoni",
+        "profilePath" : "/uNDu3nnt5HCxuSxWAlDWrzQfWSz.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0172495",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "",
+  "id" : 98,
+  "imdbId" : "tt0172495",
+  "keywords" : [
+    {
+      "id" : 1394,
+      "name" : "gladiator"
+    },
+    {
+      "id" : 588,
+      "name" : "rome, italy"
+    },
+    {
+      "id" : 1395,
+      "name" : "arena"
+    },
+    {
+      "id" : 1399,
+      "name" : "senate"
+    },
+    {
+      "id" : 1405,
+      "name" : "roman empire"
+    },
+    {
+      "id" : 970,
+      "name" : "parent child relationship"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Gladiator",
+  "overview" : "A action film released in 2000. Synthetic fixture entry.",
+  "popularity" : 25.7316,
+  "posterPath" : "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1645,
+      "logoPath" : "/6Ry6uNBaa0IbbSs1XYIgX5DkA9r.png",
+      "name" : "Scott Free Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 14440,
+      "logoPath" : "/gk9zllyMFnaVBWTdZpm7VcfQrHC.png",
+      "name" : "Red Wagon Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 21904,
+      "logoPath" : null,
+      "name" : "Mill Film",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 7,
+      "logoPath" : "/zcKhWbxFJ4CohZ9dLBMxmOArTVn.png",
+      "name" : "DreamWorks Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "64DXB0R4bIA",
+      "name" : "Adam Savage Reacts to the Original Concept Designs Behind 'Gladiator'",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=64DXB0R4bIA"
+    },
+    {
+      "key" : "mtGvNfvR3UY",
+      "name" : "Maximus Reveals His Identity to the Emperor",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=mtGvNfvR3UY"
+    },
+    {
+      "key" : "aFdxBKvXWy8",
+      "name" : "Maximus' First Colosseum Battle!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=aFdxBKvXWy8"
+    }
+  ],
+  "releaseDate" : "2000-05-04",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2000-05-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2000-05-05T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2000-11-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "2-Disc Signature Selection",
+            "release_date" : "2000-11-21T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2017-01-24T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2018-05-15T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 465516248,
+  "runtime" : 155,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Gladiator",
+  "video" : false,
+  "voteAverage" : 8.235,
+  "voteCount" : 21943,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 41,
+          "id" : 191,
+          "logoPath" : "/cltb8XKan9ierp23ItPmCOcVLRa.png",
+          "name" : "Kanopy"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/98-gladiator/watch?locale=US"
+    }
+  ]
+}

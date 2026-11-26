@@ -1,0 +1,120 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Conclave.2024.MULTi.1080p.WEB.H264-DEMO",
+      "fileId" : "28",
+      "importedPath" : "/data/media/Conclave.2024.MULTi.1080p.WEB.H264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "10574750581"
+    },
+    "date" : "2025-12-25T19:21:00Z",
+    "downloadId" : "97DCE4F605E6299CB46A3FFD8E8C59F75F804FA3",
+    "eventType" : "downloadFolderImported",
+    "id" : 89,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      }
+    ],
+    "movieId" : 45,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Conclave.2024.MULTi.1080p.WEB.H264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "35",
+      "ageHours" : "852.3564088185",
+      "ageMinutes" : "51141.384529191666",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/68",
+      "guid" : "fixture-guid-69",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/68",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-20T06:44:51Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "10574754945",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "97DCE4F605E6299CB46A3FFD8E8C59F75F804FA3"
+    },
+    "date" : "2025-12-25T19:06:14Z",
+    "downloadId" : "97DCE4F605E6299CB46A3FFD8E8C59F75F804FA3",
+    "eventType" : "grabbed",
+    "id" : 86,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      }
+    ],
+    "movieId" : 45,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Conclave.2024.MULTi.1080p.WEB.EAC3.5.1.H264-FIXTURE"
+  }
+]

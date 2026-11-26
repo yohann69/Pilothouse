@@ -1,0 +1,6633 @@
+[
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1255801681"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 312,
+    "eventType" : "episodeFileDeleted",
+    "id" : 647,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E01 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "989437027"
+    },
+    "date" : "2025-12-20T23:00:07Z",
+    "episodeId" : 313,
+    "eventType" : "episodeFileDeleted",
+    "id" : 646,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E02 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1036636258"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 314,
+    "eventType" : "episodeFileDeleted",
+    "id" : 645,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E03 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "982806097"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 315,
+    "eventType" : "episodeFileDeleted",
+    "id" : 644,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E04 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1005038103"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 316,
+    "eventType" : "episodeFileDeleted",
+    "id" : 643,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E05 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "990235585"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 317,
+    "eventType" : "episodeFileDeleted",
+    "id" : 642,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E06 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1051973286"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 318,
+    "eventType" : "episodeFileDeleted",
+    "id" : 641,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E07 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "871829092"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 319,
+    "eventType" : "episodeFileDeleted",
+    "id" : 640,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E08 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1008759596"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 320,
+    "eventType" : "episodeFileDeleted",
+    "id" : 639,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E09 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "933623046"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 321,
+    "eventType" : "episodeFileDeleted",
+    "id" : 638,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E10 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "987077241"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 322,
+    "eventType" : "episodeFileDeleted",
+    "id" : 637,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E11 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "998410199"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 323,
+    "eventType" : "episodeFileDeleted",
+    "id" : 636,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E12 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "916165249"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 324,
+    "eventType" : "episodeFileDeleted",
+    "id" : 635,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E13 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "743268837"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 325,
+    "eventType" : "episodeFileDeleted",
+    "id" : 634,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E14 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "835751386"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 326,
+    "eventType" : "episodeFileDeleted",
+    "id" : 633,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E15 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "839309683"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 327,
+    "eventType" : "episodeFileDeleted",
+    "id" : 632,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01E16 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "994542386"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 328,
+    "eventType" : "episodeFileDeleted",
+    "id" : 631,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E01 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1306360638"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 329,
+    "eventType" : "episodeFileDeleted",
+    "id" : 630,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E02 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1148892754"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 330,
+    "eventType" : "episodeFileDeleted",
+    "id" : 629,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E03 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "856065037"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 331,
+    "eventType" : "episodeFileDeleted",
+    "id" : 628,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E04 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1053978603"
+    },
+    "date" : "2025-12-20T23:00:06Z",
+    "episodeId" : 332,
+    "eventType" : "episodeFileDeleted",
+    "id" : 627,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E05 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1197892130"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 333,
+    "eventType" : "episodeFileDeleted",
+    "id" : 626,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E06 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "990073125"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 334,
+    "eventType" : "episodeFileDeleted",
+    "id" : 625,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E07 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1200229088"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 335,
+    "eventType" : "episodeFileDeleted",
+    "id" : 624,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E08 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1131440275"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 336,
+    "eventType" : "episodeFileDeleted",
+    "id" : 623,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E09 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "934000340"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 337,
+    "eventType" : "episodeFileDeleted",
+    "id" : 622,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E10 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1081394565"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 338,
+    "eventType" : "episodeFileDeleted",
+    "id" : 621,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E11 MULTi 1080p WEB H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "0",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1080592638"
+    },
+    "date" : "2025-12-20T23:00:05Z",
+    "episodeId" : 339,
+    "eventType" : "episodeFileDeleted",
+    "id" : 620,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E12 MULTi 1080p WEB H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E16.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "64",
+      "importedPath" : "/data/media/Westworld.S01E16.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "839309683"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 327,
+    "eventType" : "downloadFolderImported",
+    "id" : 306,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E16.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E15.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "63",
+      "importedPath" : "/data/media/Westworld.S01E15.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "835751386"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 326,
+    "eventType" : "downloadFolderImported",
+    "id" : 305,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E15.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E14.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "62",
+      "importedPath" : "/data/media/Westworld.S01E14.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "743268837"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 325,
+    "eventType" : "downloadFolderImported",
+    "id" : 304,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E14.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E13.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "61",
+      "importedPath" : "/data/media/Westworld.S01E13.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "916165249"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 324,
+    "eventType" : "downloadFolderImported",
+    "id" : 303,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E13.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E12.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "60",
+      "importedPath" : "/data/media/Westworld.S01E12.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "998410199"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 323,
+    "eventType" : "downloadFolderImported",
+    "id" : 302,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E12.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E11.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "59",
+      "importedPath" : "/data/media/Westworld.S01E11.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "987077241"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 322,
+    "eventType" : "downloadFolderImported",
+    "id" : 301,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E11.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E10.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "58",
+      "importedPath" : "/data/media/Westworld.S01E10.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "933623046"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 321,
+    "eventType" : "downloadFolderImported",
+    "id" : 300,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E10.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E09.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "57",
+      "importedPath" : "/data/media/Westworld.S01E09.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1008759596"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 320,
+    "eventType" : "downloadFolderImported",
+    "id" : 299,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E09.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E08.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "56",
+      "importedPath" : "/data/media/Westworld.S01E08.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "871829092"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 319,
+    "eventType" : "downloadFolderImported",
+    "id" : 298,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E08.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E07.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "55",
+      "importedPath" : "/data/media/Westworld.S01E07.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1051973286"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 318,
+    "eventType" : "downloadFolderImported",
+    "id" : 297,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E07.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E06.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "54",
+      "importedPath" : "/data/media/Westworld.S01E06.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "990235585"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 317,
+    "eventType" : "downloadFolderImported",
+    "id" : 296,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E06.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E05.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "53",
+      "importedPath" : "/data/media/Westworld.S01E05.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1005038103"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 316,
+    "eventType" : "downloadFolderImported",
+    "id" : 295,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E05.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E04.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "52",
+      "importedPath" : "/data/media/Westworld.S01E04.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "982806097"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 315,
+    "eventType" : "downloadFolderImported",
+    "id" : 294,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E04.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E03.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "51",
+      "importedPath" : "/data/media/Westworld.S01E03.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1036636258"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 314,
+    "eventType" : "downloadFolderImported",
+    "id" : 293,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E03.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E02.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "50",
+      "importedPath" : "/data/media/Westworld.S01E02.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "989437027"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 313,
+    "eventType" : "downloadFolderImported",
+    "id" : 292,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S01E01.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "49",
+      "importedPath" : "/data/media/Westworld.S01E01.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1255801681"
+    },
+    "date" : "2025-11-02T20:04:13Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 312,
+    "eventType" : "downloadFolderImported",
+    "id" : 291,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01E01.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E12.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "48",
+      "importedPath" : "/data/media/Westworld.S02E12.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1080592638"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 339,
+    "eventType" : "downloadFolderImported",
+    "id" : 290,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E12.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E11.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "47",
+      "importedPath" : "/data/media/Westworld.S02E11.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1081394565"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 338,
+    "eventType" : "downloadFolderImported",
+    "id" : 289,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E11.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E10.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "46",
+      "importedPath" : "/data/media/Westworld.S02E10.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "934000340"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 337,
+    "eventType" : "downloadFolderImported",
+    "id" : 288,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E10.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E09.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "45",
+      "importedPath" : "/data/media/Westworld.S02E09.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1131440275"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 336,
+    "eventType" : "downloadFolderImported",
+    "id" : 287,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E09.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E08.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "44",
+      "importedPath" : "/data/media/Westworld.S02E08.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1200229088"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 335,
+    "eventType" : "downloadFolderImported",
+    "id" : 286,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E08.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E07.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "43",
+      "importedPath" : "/data/media/Westworld.S02E07.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "990073125"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 334,
+    "eventType" : "downloadFolderImported",
+    "id" : 285,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E07.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E06.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "42",
+      "importedPath" : "/data/media/Westworld.S02E06.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1197892130"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 333,
+    "eventType" : "downloadFolderImported",
+    "id" : 284,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E06.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E05.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "41",
+      "importedPath" : "/data/media/Westworld.S02E05.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1053978603"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 332,
+    "eventType" : "downloadFolderImported",
+    "id" : 283,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E05.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E04.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "40",
+      "importedPath" : "/data/media/Westworld.S02E04.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "856065037"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 331,
+    "eventType" : "downloadFolderImported",
+    "id" : 282,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E04.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E03.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "39",
+      "importedPath" : "/data/media/Westworld.S02E03.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1148892754"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 330,
+    "eventType" : "downloadFolderImported",
+    "id" : 281,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E03.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E02.MULTi.1080p.WEB.H264-SAMPLE",
+      "fileId" : "38",
+      "importedPath" : "/data/media/Westworld.S02E02.MULTi.1080p.WEB.H264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1306360638"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 329,
+    "eventType" : "downloadFolderImported",
+    "id" : 280,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Westworld.S02E01.MULTi.1080p.WEB.H264-FIXTURE",
+      "fileId" : "37",
+      "importedPath" : "/data/media/Westworld.S02E01.MULTi.1080p.WEB.H264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "994542386"
+    },
+    "date" : "2025-11-02T14:53:40Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 328,
+    "eventType" : "downloadFolderImported",
+    "id" : 279,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E01.MULTi.1080p.WEB.H264-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467891771389",
+      "ageMinutes" : "154288.07350629332",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/279",
+      "guid" : "fixture-guid-279",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/278",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 339,
+    "eventType" : "grabbed",
+    "id" : 242,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678915341665",
+      "ageMinutes" : "154288.07349206167",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/279",
+      "guid" : "fixture-guid-280",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/279",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 338,
+    "eventType" : "grabbed",
+    "id" : 241,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678913853613",
+      "ageMinutes" : "154288.07348313666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/281",
+      "guid" : "fixture-guid-281",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/281",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 337,
+    "eventType" : "grabbed",
+    "id" : 240,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467891234833",
+      "ageMinutes" : "154288.07347411168",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/282",
+      "guid" : "fixture-guid-282",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/281",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 336,
+    "eventType" : "grabbed",
+    "id" : 239,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467891048",
+      "ageMinutes" : "154288.07346290833",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/283",
+      "guid" : "fixture-guid-283",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/283",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 335,
+    "eventType" : "grabbed",
+    "id" : 238,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678908124442",
+      "ageMinutes" : "154288.07344876166",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/284",
+      "guid" : "fixture-guid-284",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/284",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 334,
+    "eventType" : "grabbed",
+    "id" : 237,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678905901947",
+      "ageMinutes" : "154288.07343544334",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/284",
+      "guid" : "fixture-guid-285",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/285",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 333,
+    "eventType" : "grabbed",
+    "id" : 236,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467890300889",
+      "ageMinutes" : "154288.07341808334",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/286",
+      "guid" : "fixture-guid-286",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/286",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 332,
+    "eventType" : "grabbed",
+    "id" : 235,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467890006139",
+      "ageMinutes" : "154288.07340043667",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/286",
+      "guid" : "fixture-guid-287",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/287",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 331,
+    "eventType" : "grabbed",
+    "id" : 234,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678897005",
+      "ageMinutes" : "154288.07338208833",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/287",
+      "guid" : "fixture-guid-288",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/287",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 330,
+    "eventType" : "grabbed",
+    "id" : 233,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.4678891558056",
+      "ageMinutes" : "154288.07334942833",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/289",
+      "guid" : "fixture-guid-289",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/289",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 329,
+    "eventType" : "grabbed",
+    "id" : 232,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.467888831361",
+      "ageMinutes" : "154288.073329925",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/290",
+      "guid" : "fixture-guid-290",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/290",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:15:49Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "12975461579",
+      "torrentInfoHash" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:53Z",
+    "downloadId" : "07731EE8A6F406853D1310E8386FBD709C22ECC6",
+    "episodeId" : 328,
+    "eventType" : "grabbed",
+    "id" : 231,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02.MULTi.1080p.WEB.H264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.531913255389",
+      "ageMinutes" : "154291.91479533334",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/290",
+      "guid" : "fixture-guid-291",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/290",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 327,
+    "eventType" : "grabbed",
+    "id" : 222,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.531913137",
+      "ageMinutes" : "154291.91478823833",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/291",
+      "guid" : "fixture-guid-292",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/291",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 326,
+    "eventType" : "grabbed",
+    "id" : 221,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319130277776",
+      "ageMinutes" : "154291.91478167666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/292",
+      "guid" : "fixture-guid-293",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/292",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 325,
+    "eventType" : "grabbed",
+    "id" : 220,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319129033887",
+      "ageMinutes" : "154291.91477422166",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/293",
+      "guid" : "fixture-guid-294",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/293",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 324,
+    "eventType" : "grabbed",
+    "id" : 219,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319128013057",
+      "ageMinutes" : "154291.91476809332",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/295",
+      "guid" : "fixture-guid-295",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/295",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 323,
+    "eventType" : "grabbed",
+    "id" : 218,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319126790278",
+      "ageMinutes" : "154291.91476075666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/296",
+      "guid" : "fixture-guid-296",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/295",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 322,
+    "eventType" : "grabbed",
+    "id" : 217,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319124968887",
+      "ageMinutes" : "154291.91474987665",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/296",
+      "guid" : "fixture-guid-297",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/297",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 321,
+    "eventType" : "grabbed",
+    "id" : 216,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319121940834",
+      "ageMinutes" : "154291.91473172666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/298",
+      "guid" : "fixture-guid-298",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/297",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 320,
+    "eventType" : "grabbed",
+    "id" : 215,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.531912067833",
+      "ageMinutes" : "154291.91472408833",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/298",
+      "guid" : "fixture-guid-299",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/299",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 319,
+    "eventType" : "grabbed",
+    "id" : 214,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319119436667",
+      "ageMinutes" : "154291.91471664",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/300",
+      "guid" : "fixture-guid-300",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/299",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 318,
+    "eventType" : "grabbed",
+    "id" : 213,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.531911829778",
+      "ageMinutes" : "154291.91470979666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/300",
+      "guid" : "fixture-guid-301",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/300",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 317,
+    "eventType" : "grabbed",
+    "id" : 212,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319116918054",
+      "ageMinutes" : "154291.91470151834",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/302",
+      "guid" : "fixture-guid-302",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/302",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 316,
+    "eventType" : "grabbed",
+    "id" : 211,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319115285834",
+      "ageMinutes" : "154291.914691735",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/303",
+      "guid" : "fixture-guid-303",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/303",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 315,
+    "eventType" : "grabbed",
+    "id" : 210,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.531911241583",
+      "ageMinutes" : "154291.91467454666",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/303",
+      "guid" : "fixture-guid-304",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/303",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 314,
+    "eventType" : "grabbed",
+    "id" : 209,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319109786387",
+      "ageMinutes" : "154291.91465876834",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/304",
+      "guid" : "fixture-guid-305",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/305",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 313,
+    "eventType" : "grabbed",
+    "id" : 208,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "107",
+      "ageHours" : "2571.5319103485836",
+      "ageMinutes" : "154291.914621045",
+      "customFormatScore" : "100",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/306",
+      "guid" : "fixture-guid-306",
+      "imdbId" : "tt0475784",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/306",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-18T07:11:57Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "15446122366",
+      "torrentInfoHash" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T10:43:51Z",
+    "downloadId" : "0F638D0E772AB4687A7DE61B71B857C30C70D770",
+    "episodeId" : 312,
+    "eventType" : "grabbed",
+    "id" : 207,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S01.MULTi.1080p.WEB.H264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.0075532667222222225",
+      "ageMinutes" : "0.45319612",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/307",
+      "guid" : "fixture-guid-307",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/307",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:54:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "365722337",
+      "torrentInfoHash" : "40cb4271d1fbbe4e2947d4df2bfa2c71d319ffe6",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:37Z",
+    "downloadId" : "40CB4271D1FBBE4E2947D4DF2BFA2C71D319FFE6",
+    "episodeId" : 338,
+    "eventType" : "grabbed",
+    "id" : 28,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 1,
+        "name" : "SDTV",
+        "resolution" : 480,
+        "source" : "television"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E11.HDTV.480p.x264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "2920",
+      "ageHours" : "70080.00644408075",
+      "ageMinutes" : "4204800.386644923",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/307",
+      "guid" : "fixture-guid-308",
+      "imdbId" : "",
+      "indexer" : "Tracker D (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/308",
+      "protocol" : "2",
+      "publishedDate" : "2017-11-04T09:54:12Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "188093562",
+      "torrentInfoHash" : "daad2deef22e455346551ddc72f295aa1acb358c",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:35Z",
+    "downloadId" : "DAAD2DEEF22E455346551DDC72F295AA1ACB358C",
+    "episodeId" : 331,
+    "eventType" : "grabbed",
+    "id" : 27,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 1,
+        "name" : "SDTV",
+        "resolution" : 480,
+        "source" : "television"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E04 HDTV x264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "2920",
+      "ageHours" : "70080.00588810227",
+      "ageMinutes" : "4204800.35328622",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/309",
+      "guid" : "fixture-guid-309",
+      "imdbId" : "",
+      "indexer" : "Tracker D (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/309",
+      "protocol" : "2",
+      "publishedDate" : "2017-11-04T09:54:12Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "233171845",
+      "torrentInfoHash" : "7f0412ca28496e7a324b65b56e1e8f34bc4a6343",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:33Z",
+    "downloadId" : "7F0412CA28496E7A324B65B56E1E8F34BC4A6343",
+    "episodeId" : 328,
+    "eventType" : "grabbed",
+    "id" : 26,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 1,
+        "name" : "SDTV",
+        "resolution" : 480,
+        "source" : "television"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E01 HDTV x264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005887271194444444",
+      "ageMinutes" : "0.3532363966666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/310",
+      "guid" : "fixture-guid-310",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/309",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:54:10Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "434645237",
+      "torrentInfoHash" : "ad27c832eb1e761efd84e589eb83ca6ea064ffea",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:31Z",
+    "downloadId" : "AD27C832EB1E761EFD84E589EB83CA6EA064FFEA",
+    "episodeId" : 339,
+    "eventType" : "grabbed",
+    "id" : 25,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 12,
+        "name" : "WEBRip-480p",
+        "resolution" : 480,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E12.WEBRip.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.004875666611",
+      "ageMinutes" : "525600.292540135",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/311",
+      "guid" : "fixture-guid-311",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/311",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-02T09:54:12Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "367033057",
+      "torrentInfoHash" : "89197DC24F541CCEA49D87ED5FE10C40939AB3EE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:29Z",
+    "downloadId" : "89197DC24F541CCEA49D87ED5FE10C40939AB3EE",
+    "episodeId" : 330,
+    "eventType" : "grabbed",
+    "id" : 24,
+    "languages" : [
+      {
+        "id" : 5,
+        "name" : "Italian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 12,
+        "name" : "WEBRip-480p",
+        "resolution" : 480,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld x264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.004301300722",
+      "ageMinutes" : "525600.2580781817",
+      "customFormatScore" : "40",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/312",
+      "guid" : "fixture-guid-312",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/312",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-02T09:54:12Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Title",
+      "size" : "367588802",
+      "torrentInfoHash" : "10C5191823FA676FAF778432DFC9B403F6E35028",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:27Z",
+    "downloadId" : "10C5191823FA676FAF778432DFC9B403F6E35028",
+    "episodeId" : 332,
+    "eventType" : "grabbed",
+    "id" : 23,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 8,
+        "name" : "WEBDL-480p",
+        "resolution" : 480,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E05 FRENCH WEB-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "3058",
+      "ageHours" : "73403.90699853755",
+      "ageMinutes" : "4404234.419912362",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/312",
+      "guid" : "fixture-guid-313",
+      "imdbId" : "",
+      "indexer" : "Tracker F (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/312",
+      "protocol" : "2",
+      "publishedDate" : "2017-06-18T22:00:00Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "MultiEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "514032926",
+      "torrentInfoHash" : "BAE24622203D1B9AAE1139CE9121B9BA045AC0A3",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:25Z",
+    "downloadId" : "BAE24622203D1B9AAE1139CE9121B9BA045AC0A3",
+    "episodeId" : 337,
+    "eventType" : "grabbed",
+    "id" : 22,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E09-E10.1080p.WEB-DL.x264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "3058",
+      "ageHours" : "73403.90699800014",
+      "ageMinutes" : "4404234.419880112",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/314",
+      "guid" : "fixture-guid-314",
+      "imdbId" : "",
+      "indexer" : "Tracker F (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/314",
+      "protocol" : "2",
+      "publishedDate" : "2017-06-18T22:00:00Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "MultiEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "514032926",
+      "torrentInfoHash" : "BAE24622203D1B9AAE1139CE9121B9BA045AC0A3",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:25Z",
+    "downloadId" : "BAE24622203D1B9AAE1139CE9121B9BA045AC0A3",
+    "episodeId" : 336,
+    "eventType" : "grabbed",
+    "id" : 21,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E09-E10.1080p.WEB-DL.x264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "3065",
+      "ageHours" : "73571.90644326666",
+      "ageMinutes" : "4414314.386596099",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/314",
+      "guid" : "fixture-guid-315",
+      "imdbId" : "",
+      "indexer" : "Tracker F (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/314",
+      "protocol" : "2",
+      "publishedDate" : "2017-06-11T22:00:00Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "293244764",
+      "torrentInfoHash" : "EC317F7F7951BB72042361500A7DE2F618EFCF13",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:23Z",
+    "downloadId" : "EC317F7F7951BB72042361500A7DE2F618EFCF13",
+    "episodeId" : 335,
+    "eventType" : "grabbed",
+    "id" : 20,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld.S02E08.1080p.WEB-DL.x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "2555",
+      "ageHours" : "61320.002554788305",
+      "ageMinutes" : "3679200.153287417",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/315",
+      "guid" : "fixture-guid-316",
+      "imdbId" : "",
+      "indexer" : "Tracker D (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/315",
+      "protocol" : "2",
+      "publishedDate" : "2018-11-04T09:54:12Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "323590553",
+      "torrentInfoHash" : "F4362E64738784933F5D0B5C2D1CF3329FAAE4E5",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:21Z",
+    "downloadId" : "F4362E64738784933F5D0B5C2D1CF3329FAAE4E5",
+    "episodeId" : 334,
+    "eventType" : "grabbed",
+    "id" : 19,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E07 1080p WEB-DL x264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "2555",
+      "ageHours" : "61320.00200206255",
+      "ageMinutes" : "3679200.1201238665",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/317",
+      "guid" : "fixture-guid-317",
+      "imdbId" : "",
+      "indexer" : "Tracker D (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/316",
+      "protocol" : "2",
+      "publishedDate" : "2018-11-04T09:54:12Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "260675993",
+      "torrentInfoHash" : "CCFFFF0254FE40E3D96FA4E8271A4C111437CDF2",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:19Z",
+    "downloadId" : "CCFFFF0254FE40E3D96FA4E8271A4C111437CDF2",
+    "episodeId" : 333,
+    "eventType" : "grabbed",
+    "id" : 18,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E06 iNTERNAL-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "age" : "2920",
+      "ageHours" : "70080.00143868683",
+      "ageMinutes" : "4204800.086321255",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/317",
+      "guid" : "fixture-guid-318",
+      "imdbId" : "",
+      "indexer" : "Tracker D (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/318",
+      "protocol" : "2",
+      "publishedDate" : "2017-11-04T09:54:12Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SingleEpisode",
+      "seriesMatchType" : "Alias",
+      "size" : "349804953",
+      "torrentInfoHash" : "7FBBB269F05A5A006D482791956DAA6031009BCD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:17Z",
+    "downloadId" : "7FBBB269F05A5A006D482791956DAA6031009BCD",
+    "episodeId" : 329,
+    "eventType" : "grabbed",
+    "id" : 17,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S02E02 1080p WEB-DL x264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005242090916666667",
+      "ageMinutes" : "0.3145254616666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/319",
+      "guid" : "fixture-guid-319",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/319",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 327,
+    "eventType" : "grabbed",
+    "id" : 16,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.00524192025",
+      "ageMinutes" : "0.3145152233333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/319",
+      "guid" : "fixture-guid-320",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/319",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 326,
+    "eventType" : "grabbed",
+    "id" : 15,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005241719722222222",
+      "ageMinutes" : "0.3145032016666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/320",
+      "guid" : "fixture-guid-321",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/320",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 325,
+    "eventType" : "grabbed",
+    "id" : 14,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.0052415437222222225",
+      "ageMinutes" : "0.3144926316666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/321",
+      "guid" : "fixture-guid-322",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/321",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 324,
+    "eventType" : "grabbed",
+    "id" : 13,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005241347027777778",
+      "ageMinutes" : "0.31448083",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/323",
+      "guid" : "fixture-guid-323",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/322",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 323,
+    "eventType" : "grabbed",
+    "id" : 12,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005241176888888889",
+      "ageMinutes" : "0.314470625",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/324",
+      "guid" : "fixture-guid-324",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/324",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 322,
+    "eventType" : "grabbed",
+    "id" : 11,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005240982416666666",
+      "ageMinutes" : "0.3144589666666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/325",
+      "guid" : "fixture-guid-325",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/324",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 321,
+    "eventType" : "grabbed",
+    "id" : 10,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.0052408463333333336",
+      "ageMinutes" : "0.31445080166666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/325",
+      "guid" : "fixture-guid-326",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/325",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 320,
+    "eventType" : "grabbed",
+    "id" : 9,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005240644305555556",
+      "ageMinutes" : "0.314438665",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/326",
+      "guid" : "fixture-guid-327",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/327",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 319,
+    "eventType" : "grabbed",
+    "id" : 8,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005240479694444445",
+      "ageMinutes" : "0.31442879",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/328",
+      "guid" : "fixture-guid-328",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/327",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 318,
+    "eventType" : "grabbed",
+    "id" : 7,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005240279333333334",
+      "ageMinutes" : "0.3144167683333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/328",
+      "guid" : "fixture-guid-329",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/328",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 317,
+    "eventType" : "grabbed",
+    "id" : 6,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005240113777777778",
+      "ageMinutes" : "0.3144068383333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/330",
+      "guid" : "fixture-guid-330",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/330",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 316,
+    "eventType" : "grabbed",
+    "id" : 5,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.0052399103888888885",
+      "ageMinutes" : "0.314394635",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/331",
+      "guid" : "fixture-guid-331",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/331",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 315,
+    "eventType" : "grabbed",
+    "id" : 4,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005239780777777777",
+      "ageMinutes" : "0.31438686833333335",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/331",
+      "guid" : "fixture-guid-332",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/331",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 314,
+    "eventType" : "grabbed",
+    "id" : 3,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.00523959075",
+      "ageMinutes" : "0.31437547666666665",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/333",
+      "guid" : "fixture-guid-333",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/332",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 313,
+    "eventType" : "grabbed",
+    "id" : 2,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.005238433472222222",
+      "ageMinutes" : "0.3143060616666667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/334",
+      "guid" : "fixture-guid-334",
+      "imdbId" : "",
+      "indexer" : "Tracker P (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/334",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-02T09:53:51Z",
+      "releaseGroup" : "",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Alias",
+      "size" : "8493297827",
+      "torrentInfoHash" : "b0d28588247f28f5c924e75b5b31947e772b1e7d",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-02T09:54:09Z",
+    "downloadId" : "B0D28588247F28F5C924E75B5B31947E772B1E7D",
+    "episodeId" : 312,
+    "eventType" : "grabbed",
+    "id" : 1,
+    "languages" : [
+      {
+        "id" : 28,
+        "name" : "Bulgarian"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 0,
+        "name" : "Unknown",
+        "resolution" : 0,
+        "source" : "unknown"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 3,
+    "sourceTitle" : "Westworld S01 1080p WEB-DL x264-SAMPLE"
+  }
+]

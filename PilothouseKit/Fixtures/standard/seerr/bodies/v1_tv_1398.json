@@ -1,0 +1,616 @@
+{
+  "backdropPath" : "/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DK",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PH",
+        "rating" : "SPG"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5256c88b19c2956ff6046812",
+      "gender" : 2,
+      "id" : 99898,
+      "name" : "David Chase",
+      "original_name" : "David Chase",
+      "profile_path" : "/jv6o40ugYcutRRMYDVJxvaqQ9aj.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Tony Soprano",
+        "creditId" : "5256c88b19c2956ff604659e",
+        "gender" : 2,
+        "id" : 4691,
+        "name" : "James Gandolfini",
+        "order" : 0,
+        "profilePath" : "/vhtsFJZcfHdeDkFBoWMDzOS6xrP.jpg"
+      },
+      {
+        "character" : "Carmela Soprano",
+        "creditId" : "5256c88b19c2956ff60465e6",
+        "gender" : 1,
+        "id" : 36190,
+        "name" : "Edie Falco",
+        "order" : 1,
+        "profilePath" : "/jS2Hnr5OmntpX0J7EpH70zAG0mz.jpg"
+      },
+      {
+        "character" : "Meadow Soprano",
+        "creditId" : "5256c88a19c2956ff604647c",
+        "gender" : 1,
+        "id" : 99241,
+        "name" : "Jamie-Lynn Sigler",
+        "order" : 2,
+        "profilePath" : "/Aur8H7qOzDUr9cRaqqOsCE5kLJp.jpg"
+      },
+      {
+        "character" : "A.J. Soprano",
+        "creditId" : "563df8289251414c7000a60e",
+        "gender" : 2,
+        "id" : 1218240,
+        "name" : "Robert Iler",
+        "order" : 3,
+        "profilePath" : "/vfTbVoV1Bp2fcDVHaGOIiQppk3J.jpg"
+      },
+      {
+        "character" : "Jennifer Melfi",
+        "creditId" : "5256c88b19c2956ff60466b0",
+        "gender" : 1,
+        "id" : 11478,
+        "name" : "Lorraine Bracco",
+        "order" : 4,
+        "profilePath" : "/tAtpCzN4sTOy1RHpMpJj52zTO4S.jpg"
+      },
+      {
+        "character" : "Christopher Moltisanti",
+        "creditId" : "5256c88b19c2956ff604651c",
+        "gender" : 2,
+        "id" : 11486,
+        "name" : "Michael Imperioli",
+        "order" : 5,
+        "profilePath" : "/jfoEHR6BRMg8emtujXdM3G4JHIm.jpg"
+      },
+      {
+        "character" : "Silvio Dante",
+        "creditId" : "5256c88a19c2956ff60463fe",
+        "gender" : 2,
+        "id" : 107622,
+        "name" : "Steven Van Zandt",
+        "order" : 6,
+        "profilePath" : "/okh4QNQrGG647y5HnGSXAFFoIlp.jpg"
+      },
+      {
+        "character" : "Paulie Gualtieri",
+        "creditId" : "5256c88a19c2956ff604643c",
+        "gender" : 2,
+        "id" : 21385,
+        "name" : "Tony Sirico",
+        "order" : 7,
+        "profilePath" : "/yiTvFhaPlVIWETNObwqB72hgNeI.jpg"
+      },
+      {
+        "character" : "Corrado 'Junior' Soprano",
+        "creditId" : "5256c88a19c2956ff60464bc",
+        "gender" : 2,
+        "id" : 68186,
+        "name" : "Dominic Chianese",
+        "order" : 8,
+        "profilePath" : "/9OCAByYHjY6yO0s5ipBH3roaQpy.jpg"
+      },
+      {
+        "character" : "Janice Soprano",
+        "creditId" : "5256c88a19c2956ff604639c",
+        "gender" : 1,
+        "id" : 106791,
+        "name" : "Aida Turturro",
+        "order" : 9,
+        "profilePath" : "/kEPpV3eHXOKXGWGtsxUUV6k1hai.jpg"
+      },
+      {
+        "character" : "Bobby 'Bacala' Baccalieri",
+        "creditId" : "5256c88a19c2956ff6046306",
+        "gender" : 2,
+        "id" : 97188,
+        "name" : "Steve Schirripa",
+        "order" : 12,
+        "profilePath" : "/2Nd2Hd4zIBCv4ZoXFhSkrJCx6wB.jpg"
+      },
+      {
+        "character" : "Adriana La Cerva",
+        "creditId" : "5256c88a19c2956ff6046352",
+        "gender" : 1,
+        "id" : 70767,
+        "name" : "Drea de Matteo",
+        "order" : 14,
+        "profilePath" : "/9GTHIR3MjZYstqVLDdEgJSQUyw8.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "69fa8b39dc53d12a31cd0aab",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1223782,
+        "job" : "Producer",
+        "name" : "Gianna Maria Smart",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5256c88e19c2956ff6046a3c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1223738,
+        "job" : "Producer",
+        "name" : "Martin Bruestle",
+        "profilePath" : "/cr0UcvPcVcDWTt6JxV7QYQoHIMR.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheSopranos",
+    "freebaseId" : "/en/the_sopranos",
+    "freebaseMid" : "/m/0kfv9",
+    "imdbId" : "tt0141842",
+    "instagramId" : null,
+    "tvdbId" : 75299,
+    "tvrageId" : 6206,
+    "twitterId" : null
+  },
+  "firstAirDate" : "1999-01-10",
+  "genres" : [
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/the-sopranos",
+  "id" : 1398,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 586,
+      "name" : "new jersey"
+    },
+    {
+      "id" : 700,
+      "name" : "italian american"
+    },
+    {
+      "id" : 2231,
+      "name" : "drug dealer"
+    },
+    {
+      "id" : 3688,
+      "name" : "strip club"
+    },
+    {
+      "id" : 6220,
+      "name" : "mafia boss"
+    },
+    {
+      "id" : 10041,
+      "name" : "dysfunctional family"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2007-06-10",
+  "lastEpisodeToAir" : {
+    "airDate" : "2007-06-10",
+    "episodeNumber" : 21,
+    "id" : 63055,
+    "name" : "Episode 21",
+    "overview" : "",
+    "productionCode" : "621",
+    "seasonNumber" : 6,
+    "showId" : 1398,
+    "stillPath" : "/lEK5XIJiY5BuaeICRHySLbP46iN.jpg",
+    "voteAverage" : 8.6,
+    "voteCount" : 58
+  },
+  "name" : "The Sopranos",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 86,
+  "numberOfSeasons" : 6,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Sopranos",
+  "overview" : "A crime series that premiered in 1999 on HBO. Synthetic fixture entry.",
+  "popularity" : 108.5859,
+  "posterPath" : "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 129036,
+      "logoPath" : null,
+      "name" : "Chase Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 56394,
+      "logoPath" : null,
+      "name" : "Brad Grey Television",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Q8cBFvpqmH0",
+      "name" : "The Sopranos - Official Trailer | HBO Series",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=Q8cBFvpqmH0"
+    },
+    {
+      "key" : "hCDv1pHWPe0",
+      "name" : "The Sopranos Dictionary | HBO",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=hCDv1pHWPe0"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2009-08-03",
+      "episodeCount" : 14,
+      "id" : 3623,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/kvasNmTeZd6YwjhZASAHlijeVi9.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "1999-01-10",
+      "episodeCount" : 13,
+      "id" : 3617,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/3NsJzafk0Sp7yE9yShzQsybHw4x.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2000-01-16",
+      "episodeCount" : 13,
+      "id" : 3618,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/wvCOKWM1abB5CfuWKqDYeMRV3lN.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2001-03-04",
+      "episodeCount" : 13,
+      "id" : 3619,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/zFuz2PgkHDr9Lx5YAEmiWbXKCio.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2002-09-15",
+      "episodeCount" : 13,
+      "id" : 3620,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/q01fVFY7rQEMMnexa9Urv7NOdKO.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2004-03-07",
+      "episodeCount" : 13,
+      "id" : 3621,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/p651eYM0Vd0CWDvndbMyaS0lDeD.jpg",
+      "seasonNumber" : 5
+    },
+    {
+      "airDate" : "2006-03-12",
+      "episodeCount" : 21,
+      "id" : 3622,
+      "name" : "Season 6",
+      "overview" : "",
+      "posterPath" : "/b1P9PAUI18mb62N0DtHOd71L3CT.jpg",
+      "seasonNumber" : 6
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.679,
+  "voteCount" : 3822,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1398-the-sopranos/watch?locale=US"
+    }
+  ]
+}

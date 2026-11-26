@@ -1,0 +1,770 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E06.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH",
+      "fileId" : "209",
+      "importedPath" : "/data/media/Arcane.S01E06.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1773964293"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 628,
+    "eventType" : "downloadFolderImported",
+    "id" : 841,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E06.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E05.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE",
+      "fileId" : "208",
+      "importedPath" : "/data/media/Arcane.S01E05.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "663567395"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 627,
+    "eventType" : "downloadFolderImported",
+    "id" : 840,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E05.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E04.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO",
+      "fileId" : "207",
+      "importedPath" : "/data/media/Arcane.S01E04.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1410085549"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 626,
+    "eventType" : "downloadFolderImported",
+    "id" : 839,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E04.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E03.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE",
+      "fileId" : "206",
+      "importedPath" : "/data/media/Arcane.S01E03.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1882153637"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 625,
+    "eventType" : "downloadFolderImported",
+    "id" : 838,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E03.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E02.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH",
+      "fileId" : "205",
+      "importedPath" : "/data/media/Arcane.S01E02.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1309273780"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 624,
+    "eventType" : "downloadFolderImported",
+    "id" : 837,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E02.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Arcane.S01E01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE",
+      "fileId" : "204",
+      "importedPath" : "/data/media/Arcane.S01E01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "1969389471"
+    },
+    "date" : "2025-12-30T03:18:00Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 623,
+    "eventType" : "downloadFolderImported",
+    "id" : 836,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01E01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.071618990639",
+      "ageMinutes" : "247324.29713945667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/120",
+      "guid" : "fixture-guid-121",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/120",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 628,
+    "eventType" : "grabbed",
+    "id" : 805,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.071618889139",
+      "ageMinutes" : "247324.29713336166",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/122",
+      "guid" : "fixture-guid-122",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/121",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 627,
+    "eventType" : "grabbed",
+    "id" : 804,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.071618777667",
+      "ageMinutes" : "247324.29712668",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/123",
+      "guid" : "fixture-guid-123",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/123",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 626,
+    "eventType" : "grabbed",
+    "id" : 803,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.0716186265",
+      "ageMinutes" : "247324.29711760834",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/123",
+      "guid" : "fixture-guid-124",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/123",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 625,
+    "eventType" : "grabbed",
+    "id" : 802,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.071618464194",
+      "ageMinutes" : "247324.29710788667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/125",
+      "guid" : "fixture-guid-125",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/124",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 624,
+    "eventType" : "grabbed",
+    "id" : 801,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      },
+      {
+        "id" : 9,
+        "name" : "VO / English"
+      },
+      {
+        "id" : 6,
+        "name" : "VO / Original"
+      },
+      {
+        "id" : 2,
+        "name" : "VOSTFR"
+      }
+    ],
+    "data" : {
+      "age" : "171",
+      "ageHours" : "4122.071617975528",
+      "ageMinutes" : "247324.29707872332",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/125",
+      "guid" : "fixture-guid-126",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/125",
+      "protocol" : "2",
+      "publishedDate" : "2025-07-09T02:04:56Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "9008434125",
+      "torrentInfoHash" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-27T20:09:13Z",
+    "downloadId" : "A59EA90A064CF696E2AEAA04AACD07A386D09E60",
+    "episodeId" : 623,
+    "eventType" : "grabbed",
+    "id" : 800,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 13,
+    "sourceTitle" : "Arcane.S01.VOSTFR.1080p.NF.WEB-DL.DDP5.1.H.264-DEMO"
+  }
+]

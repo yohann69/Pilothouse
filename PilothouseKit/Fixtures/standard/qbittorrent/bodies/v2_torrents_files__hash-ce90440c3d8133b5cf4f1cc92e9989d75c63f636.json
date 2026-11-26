@@ -1,0 +1,15 @@
+[
+  {
+    "availability" : -1,
+    "index" : 0,
+    "is_seed" : true,
+    "name" : "Inception.2010.1080p.WEB-DL.x264-FIXTURE.mkv",
+    "piece_range" : [
+      0,
+      6347
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 6655824579
+  }
+]

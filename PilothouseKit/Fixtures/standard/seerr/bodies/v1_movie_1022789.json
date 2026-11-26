@@ -1,0 +1,537 @@
+{
+  "adult" : false,
+  "backdropPath" : "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+  "budget" : 200000000,
+  "collection" : {
+    "backdropPath" : "/7hYG0v6BEErqqwnU7vWJjWgYJJp.jpg",
+    "id" : 1022790,
+    "name" : "Inside Out Collection",
+    "posterPath" : "/kvJqs0vm29U0xJa373wlzHb3FRh.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Joy (voice)",
+        "creditId" : "631bd7450bb076007b78d023",
+        "gender" : 1,
+        "id" : 56322,
+        "name" : "Amy Poehler",
+        "order" : 0,
+        "profilePath" : "/rwmvRonpluV6dCPiQissYrchvSD.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Anxiety (voice)",
+        "creditId" : "654ce72cd4653700c4e31b8c",
+        "gender" : 1,
+        "id" : 1903874,
+        "name" : "Maya Hawke",
+        "order" : 1,
+        "profilePath" : "/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
+      },
+      {
+        "castId" : 51,
+        "character" : "Riley (voice)",
+        "creditId" : "65eae45d5aba320186731060",
+        "gender" : 1,
+        "id" : 3020876,
+        "name" : "Kensington Tallman",
+        "order" : 2,
+        "profilePath" : "/aS3xM79dmg6bxw9uNqTxRdoze5H.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Disgust (voice)",
+        "creditId" : "654ce92b5a5ed001003fff7d",
+        "gender" : 1,
+        "id" : 51998,
+        "name" : "Liza Lapira",
+        "order" : 3,
+        "profilePath" : "/o3jvQAGWtxi5rEycslhC6CY8BWX.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Fear (voice)",
+        "creditId" : "654ce91567b61300e5dd0954",
+        "gender" : 2,
+        "id" : 25147,
+        "name" : "Tony Hale",
+        "order" : 4,
+        "profilePath" : "/3dEyZgTye0Ec17VGKp0mJ3aU6ty.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Anger (voice)",
+        "creditId" : "654ce9001ac2927b2dd002bf",
+        "gender" : 2,
+        "id" : 59258,
+        "name" : "Lewis Black",
+        "order" : 5,
+        "profilePath" : "/f6660RU8eG10Rrk0Fnfih90b0ME.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Sadness (voice)",
+        "creditId" : "654ce8c72866fa10928b746d",
+        "gender" : 1,
+        "id" : 169200,
+        "name" : "Phyllis Smith",
+        "order" : 6,
+        "profilePath" : "/h9w9pQbiderRWAC2mi7spjzuIGz.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Envy (voice)",
+        "creditId" : "65e9f9393d7454017dba07e7",
+        "gender" : 1,
+        "id" : 2195140,
+        "name" : "Ayo Edebiri",
+        "order" : 7,
+        "profilePath" : "/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
+      },
+      {
+        "castId" : 37,
+        "character" : "Valentina (voice)",
+        "creditId" : "65ea226224b3330163b3316d",
+        "gender" : 1,
+        "id" : 1469135,
+        "name" : "Lilimar",
+        "order" : 8,
+        "profilePath" : "/cRerzbUsq0TiWe6z0VGtLHz4JOa.jpg"
+      },
+      {
+        "castId" : 39,
+        "character" : "Grace (voice)",
+        "creditId" : "65ea22866beaea01867acfb1",
+        "gender" : 1,
+        "id" : 3264370,
+        "name" : "Grace Lu",
+        "order" : 9,
+        "profilePath" : "/uq7aFgt9CiYxGTjXsy3xsaXV4aq.jpg"
+      },
+      {
+        "castId" : 38,
+        "character" : "Bree (voice)",
+        "creditId" : "65ea22837c6de30163086af1",
+        "gender" : 1,
+        "id" : 4578518,
+        "name" : "Sumayyah Nuriddin-Green",
+        "order" : 10,
+        "profilePath" : "/9yTDK4xUSAsC5fVY2bvgCaTnZ7L.jpg"
+      },
+      {
+        "castId" : 54,
+        "character" : "Ennui (voice)",
+        "creditId" : "663653e59590e3012cbc2db6",
+        "gender" : 1,
+        "id" : 586757,
+        "name" : "Adèle Exarchopoulos",
+        "order" : 11,
+        "profilePath" : "/5I98lvcCH7T6KlTp9pqupMXa4Pi.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "631bd6ad0d2f53007f5c9c41",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 182001,
+        "job" : "Director",
+        "name" : "Kelsey Mann",
+        "profilePath" : "/jT77axUOdirHG85uXkgSiNT3qff.jpg"
+      },
+      {
+        "creditId" : "631bd73351c01f007dcf1b97",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 8103,
+        "job" : "Producer",
+        "name" : "Mark Nielsen",
+        "profilePath" : "/bqojcGtjzHDiUWgcpjbgY1KEyOx.jpg"
+      },
+      {
+        "creditId" : "65ea029d6a2227018696bf38",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 1565455,
+        "job" : "Original Music Composer",
+        "name" : "Andrea Datzman",
+        "profilePath" : "/nUVly6mPNhHGJ2YEL0kHdI2n0Si.jpg"
+      },
+      {
+        "creditId" : "6652b8008fed3c505353c24a",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 1457025,
+        "job" : "Screenplay",
+        "name" : "Meg LeFauve",
+        "profilePath" : "/EUoBoQfRaVZrOmMUMKkOKCnqDn.jpg"
+      },
+      {
+        "creditId" : "6652b807b4b81f8985530fb4",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1888448,
+        "job" : "Screenplay",
+        "name" : "Dave Holstein",
+        "profilePath" : "/cahOZfIPtjdcDNZu2qiXZs6zQtE.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "",
+    "imdbId" : "tt22022452",
+    "instagramId" : "",
+    "twitterId" : ""
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    }
+  ],
+  "homepage" : "https://movies.disney.com/inside-out-2",
+  "id" : 1022789,
+  "imdbId" : "tt22022452",
+  "keywords" : [
+    {
+      "id" : 1647,
+      "name" : "sadness"
+    },
+    {
+      "id" : 3444,
+      "name" : "disgust"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    },
+    {
+      "id" : 10159,
+      "name" : "computer animation"
+    },
+    {
+      "id" : 10809,
+      "name" : "teenage girl"
+    },
+    {
+      "id" : 13073,
+      "name" : "fear"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T20:54:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 33,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "1022789",
+    "externalServiceSlug4k" : null,
+    "id" : 30,
+    "imdbId" : "tt22022452",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T20:54:01.000Z",
+    "mediaAddedAt" : "2025-12-04T20:54:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T20:54:01.000Z",
+        "id" : 62,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T20:54:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 33,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "1022789",
+          "externalServiceSlug4k" : null,
+          "id" : 30,
+          "imdbId" : "tt22022452",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T20:54:01.000Z",
+          "mediaAddedAt" : "2025-12-04T20:54:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/1022789",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 1022789,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-05T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-05T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/1022789",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 1022789,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-05T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Inside Out 2",
+  "overview" : "A animation film released in 2024. Synthetic fixture entry.",
+  "popularity" : 22.5064,
+  "posterPath" : "/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3,
+      "logoPath" : "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name" : "Pixar",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "xo2swVa5KPc",
+      "name" : "Animation Motivation: Thread the Needle",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=xo2swVa5KPc"
+    },
+    {
+      "key" : "AjILG76-txs",
+      "name" : "Scene at The Academy",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=AjILG76-txs"
+    },
+    {
+      "key" : "QGFELnpig2M",
+      "name" : "Available September 25 on Disney+",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=QGFELnpig2M"
+    }
+  ],
+  "releaseDate" : "2024-06-11",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2024-06-10T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-06-14T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-08-20T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2024-09-25T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2024-09-10T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1698863816,
+  "runtime" : 97,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Inside Out 2",
+  "video" : false,
+  "voteAverage" : 7.538,
+  "voteCount" : 7195,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1022789-inside-out-2/watch?locale=US"
+    }
+  ]
+}

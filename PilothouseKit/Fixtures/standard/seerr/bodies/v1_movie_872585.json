@@ -1,0 +1,611 @@
+{
+  "adult" : false,
+  "backdropPath" : "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+  "budget" : 100000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "J. Robert Oppenheimer",
+        "creditId" : "613a940d9653f60043e380df",
+        "gender" : 2,
+        "id" : 2037,
+        "name" : "Cillian Murphy",
+        "order" : 0,
+        "profilePath" : "/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
+      },
+      {
+        "castId" : 161,
+        "character" : "Kitty Oppenheimer",
+        "creditId" : "6328c918524978007e9f1a7f",
+        "gender" : 1,
+        "id" : 5081,
+        "name" : "Emily Blunt",
+        "order" : 1,
+        "profilePath" : "/5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg"
+      },
+      {
+        "castId" : 108,
+        "character" : "Leslie Groves",
+        "creditId" : "6328ad9843250f00830efdca",
+        "gender" : 2,
+        "id" : 1892,
+        "name" : "Matt Damon",
+        "order" : 2,
+        "profilePath" : "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+      },
+      {
+        "castId" : 109,
+        "character" : "Lewis Strauss",
+        "creditId" : "6328adb143250f00830efdd6",
+        "gender" : 2,
+        "id" : 3223,
+        "name" : "Robert Downey Jr.",
+        "order" : 3,
+        "profilePath" : "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+      },
+      {
+        "castId" : 110,
+        "character" : "Jean Tatlock",
+        "creditId" : "6328adc8229ae2007e7a4fbc",
+        "gender" : 1,
+        "id" : 1373737,
+        "name" : "Florence Pugh",
+        "order" : 4,
+        "profilePath" : "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      },
+      {
+        "castId" : 113,
+        "character" : "Ernest Lawrence",
+        "creditId" : "6328adf543250f007e8c215e",
+        "gender" : 2,
+        "id" : 2299,
+        "name" : "Josh Hartnett",
+        "order" : 5,
+        "profilePath" : "/5eMo8D7h1XrSu6ZN4UXhPcS6YNG.jpg"
+      },
+      {
+        "castId" : 129,
+        "character" : "Boris Pash",
+        "creditId" : "6328af3691b530007d0c4cff",
+        "gender" : 2,
+        "id" : 1893,
+        "name" : "Casey Affleck",
+        "order" : 6,
+        "profilePath" : "/304ilSygaCRWykoBWAL67TOw8g9.jpg"
+      },
+      {
+        "castId" : 111,
+        "character" : "David Hill",
+        "creditId" : "6328add420af7700998bc29b",
+        "gender" : 2,
+        "id" : 17838,
+        "name" : "Rami Malek",
+        "order" : 7,
+        "profilePath" : "/8ykTeTRSYd2MKF5uLBvD93X5KMJ.jpg"
+      },
+      {
+        "castId" : 121,
+        "character" : "Niels Bohr",
+        "creditId" : "6328aeb0124c8d007d63c035",
+        "gender" : 2,
+        "id" : 11181,
+        "name" : "Kenneth Branagh",
+        "order" : 8,
+        "profilePath" : "/AbCqqFxNi5w3nDUFdQt0DGMFh5H.jpg"
+      },
+      {
+        "castId" : 112,
+        "character" : "Edward Teller",
+        "creditId" : "6328ade55cea18009106ac6f",
+        "gender" : 2,
+        "id" : 227564,
+        "name" : "Benny Safdie",
+        "order" : 9,
+        "profilePath" : "/u10A5DpUYRB1zMF7YoGYcyvhois.jpg"
+      },
+      {
+        "castId" : 123,
+        "character" : "Roger Robb",
+        "creditId" : "6328aed1b18f32007b7c4823",
+        "gender" : 2,
+        "id" : 76512,
+        "name" : "Jason Clarke",
+        "order" : 10,
+        "profilePath" : "/quH4y2dto3UAgZOfaM0QriyRLPN.jpg"
+      },
+      {
+        "castId" : 117,
+        "character" : "Frank Oppenheimer",
+        "creditId" : "6328ae3b124c8d007d63c00e",
+        "gender" : 2,
+        "id" : 1039523,
+        "name" : "Dylan Arnold",
+        "order" : 11,
+        "profilePath" : "/aeEErE7FcRbGkpxRRkGVdObB7j1.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "613a93cbd38b58005f6a1964",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Director",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "6140dd58aaf89700421a6dd1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Producer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "6140ddd260c7510062e112f8",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 556,
+        "job" : "Producer",
+        "name" : "Emma Thomas",
+        "profilePath" : "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+      },
+      {
+        "creditId" : "62e2e919fe077a005f06af53",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 525,
+        "job" : "Writer",
+        "name" : "Christopher Nolan",
+        "profilePath" : "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+      },
+      {
+        "creditId" : "6162d88a18b75100298fcb24",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 282,
+        "job" : "Producer",
+        "name" : "Charles Roven",
+        "profilePath" : "/5fxOnoI6jKicdLBtbeumKxxV9Jp.jpg"
+      },
+      {
+        "creditId" : "6180db87a097dc0092299505",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 928158,
+        "job" : "Original Music Composer",
+        "name" : "Ludwig Göransson",
+        "profilePath" : "/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "OppenheimerMovie",
+    "imdbId" : "tt15398776",
+    "instagramId" : "oppenheimermovie",
+    "twitterId" : "OppenheimerFilm"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 36,
+      "name" : "History"
+    },
+    {
+      "id" : 10752,
+      "name" : "War"
+    }
+  ],
+  "homepage" : "https://www.universalpictures.com/movies/oppenheimer",
+  "id" : 872585,
+  "imdbId" : "tt15398776",
+  "keywords" : [
+    {
+      "id" : 1157,
+      "name" : "husband wife relationship"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1815,
+      "name" : "atomic bomb"
+    },
+    {
+      "id" : 1627,
+      "name" : "patriotism"
+    },
+    {
+      "id" : 1508,
+      "name" : "new mexico"
+    },
+    {
+      "id" : 1956,
+      "name" : "world war ii"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-25T19:06:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 48,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "872585",
+    "externalServiceSlug4k" : null,
+    "id" : 48,
+    "imdbId" : "tt15398776",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+    "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "id" : 81,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-25T19:06:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 48,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "872585",
+          "externalServiceSlug4k" : null,
+          "id" : 48,
+          "imdbId" : "tt15398776",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+          "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/872585",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 872585,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-29T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-29T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/872585",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 872585,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-29T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Oppenheimer",
+  "overview" : "A drama film released in 2023. Synthetic fixture entry.",
+  "popularity" : 35.6741,
+  "posterPath" : "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 9996,
+      "logoPath" : "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+      "name" : "Syncopy",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 33,
+      "logoPath" : "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+      "name" : "Universal Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 507,
+      "logoPath" : "/aRmHe6GWxYMRCQljF75rn2B9Gv8.png",
+      "name" : "Atlas Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 15123,
+      "logoPath" : null,
+      "name" : "Breakheart Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 239215,
+      "logoPath" : null,
+      "name" : "Peters Creek Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "O_hKC3gRvzw",
+      "name" : "Wins Best Cinematography | 96th Oscars (2024)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=O_hKC3gRvzw"
+    },
+    {
+      "key" : "YkPvQ2hqnMY",
+      "name" : "Wins Best Film Editing | 96th Oscars (2024)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=YkPvQ2hqnMY"
+    },
+    {
+      "key" : "EJdFH02RnFQ",
+      "name" : "Cillian Murphy | Best Actor in a Leading Role | Oscars 2024 Press Room Speech",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=EJdFH02RnFQ"
+    }
+  ],
+  "releaseDate" : "2023-07-19",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2023-07-17T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "70mm IMAX Re-Release",
+            "release_date" : "2024-01-12T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-07-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2023-11-03T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-02-28T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2023-11-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Peacock",
+            "release_date" : "2024-02-16T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2023-11-21T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 952000000,
+  "runtime" : 181,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Dutch; Flemish",
+      "iso_639_1" : "nl",
+      "name" : "Nederlands"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Oppenheimer",
+  "video" : false,
+  "voteAverage" : 8,
+  "voteCount" : 12976,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 22,
+          "id" : 386,
+          "logoPath" : "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+          "name" : "Peacock Premium"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 216,
+          "id" : 387,
+          "logoPath" : "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+          "name" : "Peacock Premium Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/872585-oppenheimer/watch?locale=US"
+    }
+  ]
+}

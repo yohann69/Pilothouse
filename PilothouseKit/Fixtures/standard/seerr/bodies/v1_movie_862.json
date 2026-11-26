@@ -1,0 +1,509 @@
+{
+  "adult" : false,
+  "backdropPath" : "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+  "budget" : 30000000,
+  "collection" : {
+    "backdropPath" : "/hApclyB9NEZEQujAVajzi5iWE4a.jpg",
+    "id" : 10194,
+    "name" : "Toy Story Collection",
+    "posterPath" : "/rki5qLuwb0xnnE9seehxO9TlLhW.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 14,
+        "character" : "Woody (voice)",
+        "creditId" : "52fe4284c3a36847f8024f95",
+        "gender" : 2,
+        "id" : 31,
+        "name" : "Tom Hanks",
+        "order" : 0,
+        "profilePath" : "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Buzz Lightyear (voice)",
+        "creditId" : "52fe4284c3a36847f8024f99",
+        "gender" : 2,
+        "id" : 12898,
+        "name" : "Tim Allen",
+        "order" : 1,
+        "profilePath" : "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Mr. Potato Head (voice)",
+        "creditId" : "52fe4284c3a36847f8024f9d",
+        "gender" : 2,
+        "id" : 7167,
+        "name" : "Don Rickles",
+        "order" : 2,
+        "profilePath" : "/iGMOVxIQoTPepRvqSCtRulfpx7u.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Slinky Dog (voice)",
+        "creditId" : "52fe4284c3a36847f8024fa1",
+        "gender" : 2,
+        "id" : 12899,
+        "name" : "Jim Varney",
+        "order" : 3,
+        "profilePath" : "/zvBFmvKUrPvE6FW35O3RP4i1ZPp.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Rex (voice)",
+        "creditId" : "52fe4284c3a36847f8024fa5",
+        "gender" : 2,
+        "id" : 12900,
+        "name" : "Wallace Shawn",
+        "order" : 4,
+        "profilePath" : "/wVaM1WlFKDce4esThwL4XtNLhOe.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Hamm (voice)",
+        "creditId" : "52fe4284c3a36847f8024fa9",
+        "gender" : 2,
+        "id" : 7907,
+        "name" : "John Ratzenberger",
+        "order" : 5,
+        "profilePath" : "/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Bo Peep (voice)",
+        "creditId" : "52fe4284c3a36847f8024fad",
+        "gender" : 1,
+        "id" : 8873,
+        "name" : "Annie Potts",
+        "order" : 6,
+        "profilePath" : "/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Andy (voice)",
+        "creditId" : "52fe4284c3a36847f8024fc1",
+        "gender" : 2,
+        "id" : 1116442,
+        "name" : "John Morris",
+        "order" : 7,
+        "profilePath" : "/lSdNMhN3DoXEQJ37IeOD5mTMUQK.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Sid (voice)",
+        "creditId" : "52fe4284c3a36847f8024fb1",
+        "gender" : 2,
+        "id" : 12901,
+        "name" : "Erik von Detten",
+        "order" : 8,
+        "profilePath" : "/v0ruIqUUZqXRWTsuui5irfsHMJe.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Mrs. Davis (voice)",
+        "creditId" : "52fe4284c3a36847f8024fb5",
+        "gender" : 1,
+        "id" : 12133,
+        "name" : "Laurie Metcalf",
+        "order" : 9,
+        "profilePath" : "/ypAppMZ1Q99cBjtX4BAnZmWjVXe.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Sergeant (voice)",
+        "creditId" : "52fe4284c3a36847f8024fb9",
+        "gender" : 2,
+        "id" : 8655,
+        "name" : "R. Lee Ermey",
+        "order" : 10,
+        "profilePath" : "/aXFJlEGHlQT7bwxkKwq6Sx7PeEp.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Hannah (voice)",
+        "creditId" : "52fe4284c3a36847f8024fbd",
+        "gender" : 1,
+        "id" : 12903,
+        "name" : "Sarah Rayne",
+        "order" : 11,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4284c3a36847f8024f49",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 7879,
+        "job" : "Director",
+        "name" : "John Lasseter",
+        "profilePath" : "/xlrE4VD2VbZCDpaNdWCpH1ZihPS.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f4f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12891,
+        "job" : "Screenplay",
+        "name" : "Joss Whedon",
+        "profilePath" : "/tAcIXWQWgGzoSsw2BUBuDbCGgii.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f55",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7,
+        "job" : "Screenplay",
+        "name" : "Andrew Stanton",
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f5b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12892,
+        "job" : "Screenplay",
+        "name" : "Joel Cohen",
+        "profilePath" : "/5cDxA7JhOpv6p0joavNMnmUCzMX.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f61",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 12893,
+        "job" : "Screenplay",
+        "name" : "Alec Sokolow",
+        "profilePath" : "/ybsb65XLyziKqXwWN3DcqSaquJx.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f67",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 12894,
+        "job" : "Producer",
+        "name" : "Bonnie Arnold",
+        "profilePath" : "/fFU68wkvil1w8gOjwCzzHysKJP0.jpg"
+      },
+      {
+        "creditId" : "52fe4284c3a36847f8024f73",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 12896,
+        "job" : "Producer",
+        "name" : "Ralph Guggenheim",
+        "profilePath" : "/3XhuBjcdE9hRZGQ4GyJ6h0mObig.jpg"
+      },
+      {
+        "creditId" : "5aa728a50e0a263dc4015a07",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 7885,
+        "job" : "Original Music Composer",
+        "name" : "Randy Newman",
+        "profilePath" : "/4tdkQXQEHY4B9V3RobHqpfQAKSg.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "pixartoystory",
+    "imdbId" : "tt0114709",
+    "instagramId" : "toystory",
+    "twitterId" : "toystory"
+  },
+  "genres" : [
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "http://toystory.disney.com/toy-story",
+  "id" : 862,
+  "imdbId" : "tt0114709",
+  "keywords" : [
+    {
+      "id" : 10084,
+      "name" : "rescue"
+    },
+    {
+      "id" : 6054,
+      "name" : "friendship"
+    },
+    {
+      "id" : 10364,
+      "name" : "mission"
+    },
+    {
+      "id" : 931,
+      "name" : "jealousy"
+    },
+    {
+      "id" : 3289,
+      "name" : "villain"
+    },
+    {
+      "id" : 6733,
+      "name" : "bullying"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Toy Story",
+  "overview" : "A family film released in 1995. Synthetic fixture entry.",
+  "popularity" : 32.2171,
+  "posterPath" : "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3,
+      "logoPath" : "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name" : "Pixar",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "aTCzKnXuixg",
+      "name" : "Why Disney Nearly Pulled the Plug on 'Toy Story'!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=aTCzKnXuixg"
+    },
+    {
+      "key" : "fjbwYttZYiY",
+      "name" : "The Story Before Toy Story | Pixar Archives",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=fjbwYttZYiY"
+    },
+    {
+      "key" : "_hIfuYVgBrY",
+      "name" : "Brad Garrett on why TOY STORY still reigns as one of the greatest animated films of all time.",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=_hIfuYVgBrY"
+    }
+  ],
+  "releaseDate" : "1995-11-22",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hollywood, California",
+            "release_date" : "1995-11-19T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "San Francisco, California",
+            "release_date" : "1995-11-20T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney100",
+            "release_date" : "2023-07-21T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1995-11-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D re-release",
+            "release_date" : "2009-10-02T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "30th Anniversary",
+            "release_date" : "2025-09-12T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2019-11-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1996-10-29T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1996-10-30T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "2000-10-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2010-03-23T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray 3D",
+            "release_date" : "2011-11-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "ABC",
+            "release_date" : "1997-09-28T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 401157969,
+  "runtime" : 81,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Toy Story",
+  "video" : false,
+  "voteAverage" : 7.99,
+  "voteCount" : 20881,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/862-toy-story/watch?locale=US"
+    }
+  ]
+}

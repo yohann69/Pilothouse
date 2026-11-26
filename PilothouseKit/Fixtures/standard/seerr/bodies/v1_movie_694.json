@@ -1,0 +1,440 @@
+{
+  "adult" : false,
+  "backdropPath" : "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+  "budget" : 19000000,
+  "collection" : {
+    "backdropPath" : "/8L2bt7OWxrVhZPrFPkyZW4rEXzq.jpg",
+    "id" : 530064,
+    "name" : "The Shining Collection",
+    "posterPath" : "/iic9YD6zyz2mWIoHVaFy34N0MxX.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 18,
+        "character" : "Jack Torrance",
+        "creditId" : "52fe426bc3a36847f801d3ff",
+        "gender" : 2,
+        "id" : 514,
+        "name" : "Jack Nicholson",
+        "order" : 0,
+        "profilePath" : "/6h12pZsgj3WWjMtykUgfLkLEBWz.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Wendy Torrance",
+        "creditId" : "52fe426bc3a36847f801d403",
+        "gender" : 1,
+        "id" : 10409,
+        "name" : "Shelley Duvall",
+        "order" : 1,
+        "profilePath" : "/zwscEWl7QLiOsfsvzGXFjAQCVp3.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Danny",
+        "creditId" : "52fe426bc3a36847f801d407",
+        "gender" : 2,
+        "id" : 10410,
+        "name" : "Danny Lloyd",
+        "order" : 2,
+        "profilePath" : "/5pEmugZ6m25RB0cXbL4t5D4kZAO.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Hallorann",
+        "creditId" : "52fe426bc3a36847f801d40b",
+        "gender" : 2,
+        "id" : 7077,
+        "name" : "Scatman Crothers",
+        "order" : 3,
+        "profilePath" : "/ughfThqQuuoPLSsC9HfkxwX370w.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Ullman",
+        "creditId" : "52fe426bc3a36847f801d40f",
+        "gender" : 2,
+        "id" : 10411,
+        "name" : "Barry Nelson",
+        "order" : 4,
+        "profilePath" : "/fSrHmvOxZJbeKpNM0uWGvha1aK9.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Grady",
+        "creditId" : "52fe426bc3a36847f801d413",
+        "gender" : 2,
+        "id" : 694,
+        "name" : "Philip Stone",
+        "order" : 5,
+        "profilePath" : "/l9riEGDgSK1NkVDUN6fn1TaXdpy.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Lloyd",
+        "creditId" : "52fe426bc3a36847f801d417",
+        "gender" : 2,
+        "id" : 592,
+        "name" : "Joe Turkel",
+        "order" : 6,
+        "profilePath" : "/rqpNzjLFCoMrvGSf6SIL5JnWwMT.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Doctor",
+        "creditId" : "52fe426bc3a36847f801d41b",
+        "gender" : 1,
+        "id" : 10412,
+        "name" : "Anne Jackson",
+        "order" : 7,
+        "profilePath" : "/tRXdd8JVhClmM0LsuyD7lWbbw4a.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Durkin",
+        "creditId" : "52fe426bc3a36847f801d41f",
+        "gender" : 2,
+        "id" : 16504,
+        "name" : "Tony Burton",
+        "order" : 8,
+        "profilePath" : "/iG51d1Ck1doZNGseRMqGTnNC8t8.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Young Woman in Bath",
+        "creditId" : "54b7e3299251411d6a0025ec",
+        "gender" : 1,
+        "id" : 1413939,
+        "name" : "Lia Beldam",
+        "order" : 9,
+        "profilePath" : "/cMqC8geIBmTnKRN2AhBtYbA5fT4.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Old Woman in Bath",
+        "creditId" : "54b7e3489251411d6600239f",
+        "gender" : 1,
+        "id" : 1413940,
+        "name" : "Billie Gibson",
+        "order" : 10,
+        "profilePath" : null
+      },
+      {
+        "castId" : 27,
+        "character" : "Watson",
+        "creditId" : "52fe426bc3a36847f801d423",
+        "gender" : 2,
+        "id" : 72742,
+        "name" : "Barry Dennen",
+        "order" : 11,
+        "profilePath" : "/6m6LMpQZlHLYDuMxbPU4R5gr75l.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe426bc3a36847f801d3ad",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 10404,
+        "job" : "Screenplay",
+        "name" : "Diane Johnson",
+        "profilePath" : "/8k3ZWYwBYeCAZQdkn9i0ObgeURX.jpg"
+      },
+      {
+        "creditId" : "52fe426bc3a36847f801d3a1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Screenplay",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe426bc3a36847f801d3b3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Producer",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      },
+      {
+        "creditId" : "52fe426bc3a36847f801d3bf",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 2284,
+        "job" : "Original Music Composer",
+        "name" : "Wendy Carlos",
+        "profilePath" : "/dgLL2IzOp8Qb6V5ZtMeaQ3NAkzb.jpg"
+      },
+      {
+        "creditId" : "52fe426bc3a36847f801d3c5",
+        "department" : "Sound",
+        "gender" : 1,
+        "id" : 2285,
+        "job" : "Original Music Composer",
+        "name" : "Rachel Elkind",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e6586c6d35dea00110142e6",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 240,
+        "job" : "Director",
+        "name" : "Stanley Kubrick",
+        "profilePath" : "/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "KubrickShining",
+    "imdbId" : "tt0081505",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/shining",
+  "id" : 694,
+  "imdbId" : "tt0081505",
+  "keywords" : [
+    {
+      "id" : 612,
+      "name" : "hotel"
+    },
+    {
+      "id" : 516,
+      "name" : "child abuse"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 1533,
+      "name" : "isolation"
+    },
+    {
+      "id" : 1475,
+      "name" : "telepathy"
+    },
+    {
+      "id" : 6262,
+      "name" : "delusion"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Shining",
+  "overview" : "A horror film released in 1980. Synthetic fixture entry.",
+  "popularity" : 25.0553,
+  "posterPath" : "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11272,
+      "logoPath" : null,
+      "name" : "Peregrine",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 88,
+      "logoPath" : null,
+      "name" : "Hawk Films",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 734,
+      "logoPath" : "/nJ9FtMXQZ0zoP8VEzxGJNvWPRZb.png",
+      "name" : "The Producer Circle Co.",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "XudRTV2KqXs",
+      "name" : "Ghosts in the Overlook Pantry",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=XudRTV2KqXs"
+    },
+    {
+      "key" : "aY62swC8KuI",
+      "name" : "Directors on The Shining",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=aY62swC8KuI"
+    },
+    {
+      "key" : "mJW-VbGya9Y",
+      "name" : "Wendy & The Doctor",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=mJW-VbGya9Y"
+    }
+  ],
+  "releaseDate" : "1980-05-23",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Moonlit Matines Film Festival",
+            "release_date" : "2012-06-14T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Palm Springs International Film Festival",
+            "release_date" : "2013-01-05T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1980-05-23T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-release",
+            "release_date" : "2021-11-03T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2025-12-12T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1980-06-13T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1999-06-26T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 50312025,
+  "runtime" : 144,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Shining",
+  "video" : false,
+  "voteAverage" : 8.2,
+  "voteCount" : 19746,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/694-the-shining/watch?locale=US"
+    }
+  ]
+}

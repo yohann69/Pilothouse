@@ -1,0 +1,69 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "15",
+      "ageHours" : "374.95946682975",
+      "ageMinutes" : "22497.568010676667",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/40",
+      "guid" : "fixture-guid-41",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/40",
+      "protocol" : "2",
+      "publishedDate" : "2025-11-13T21:39:18Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "size" : "28972254049",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB"
+    },
+    "date" : "2025-11-29T12:36:52Z",
+    "downloadId" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB",
+    "eventType" : "grabbed",
+    "id" : 32,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 23,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "F1.2025.MULTi.VF2.2160p.WEB.DV.HDR10.EAC3.5.1.H265-SYNTH"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "activeDirectory" : "/data/media/tv",
+    "activeProfileId" : 7,
+    "activeTags" : [
+
+    ],
+    "id" : 0,
+    "is4k" : false,
+    "isDefault" : true,
+    "name" : "sonarr-mac-mini"
+  }
+]

@@ -1,0 +1,738 @@
+{
+  "backdropPath" : "/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "NC16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IL",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "62965a8b7e403d006682157d",
+      "gender" : 2,
+      "id" : 1057655,
+      "name" : "Christopher Storer",
+      "original_name" : "Christopher Storer",
+      "profile_path" : "/kG6I1GlaUtENJoJzrP7uxiJovy9.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Carmen 'Carmy' Berzatto",
+        "creditId" : "61673937b865eb00254041e9",
+        "gender" : 2,
+        "id" : 206905,
+        "name" : "Jeremy Allen White",
+        "order" : 0,
+        "profilePath" : "/pXRADDRhprgaQ4Bri44NH3bYeu6.jpg"
+      },
+      {
+        "character" : "Richard 'Richie' Jerimovich",
+        "creditId" : "616739b377e1f600446c159b",
+        "gender" : 2,
+        "id" : 21042,
+        "name" : "Ebon Moss-Bachrach",
+        "order" : 1,
+        "profilePath" : "/xD8GVNayMpiTZxLfahy2DseYcQq.jpg"
+      },
+      {
+        "character" : "Sydney Adamu",
+        "creditId" : "61914486bfeb8b008a7924d2",
+        "gender" : 1,
+        "id" : 2195140,
+        "name" : "Ayo Edebiri",
+        "order" : 2,
+        "profilePath" : "/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
+      },
+      {
+        "character" : "Marcus Brooks",
+        "creditId" : "6191456d724de1002beb8027",
+        "gender" : 2,
+        "id" : 2320708,
+        "name" : "Lionel Boyce",
+        "order" : 3,
+        "profilePath" : "/hpIxX5nkfA3pWCW8rYkEUCSBVyS.jpg"
+      },
+      {
+        "character" : "Natalie 'Sugar' Berzatto",
+        "creditId" : "6191447453866e004452bf55",
+        "gender" : 1,
+        "id" : 1240486,
+        "name" : "Abby Elliott",
+        "order" : 4,
+        "profilePath" : "/v7h08EsTce2pLHkZiaFe1QRuYbU.jpg"
+      },
+      {
+        "character" : "Bettina 'Tina' Marrero",
+        "creditId" : "6191432cb6cff1009181ed0f",
+        "gender" : 1,
+        "id" : 59693,
+        "name" : "Liza Colón-Zayas",
+        "order" : 6,
+        "profilePath" : "/q2gHcef0wckji0AS8ZEO6cYx065.jpg"
+      },
+      {
+        "character" : "Neil Fak",
+        "creditId" : "645a5b28156cc700ffa80be0",
+        "gender" : 2,
+        "id" : 1646864,
+        "name" : "Matty Matheson",
+        "order" : 5,
+        "profilePath" : "/p1H19bBP5ePOxNpfOXIYpMgRfS7.jpg"
+      },
+      {
+        "character" : "Ebraheim",
+        "creditId" : "6495594ed236e600e473946c",
+        "gender" : 2,
+        "id" : 1472895,
+        "name" : "Edwin Lee Gibson",
+        "order" : 8,
+        "profilePath" : "/wyDPu35soTnBi4VClpS8fv2atkE.jpg"
+      },
+      {
+        "character" : "Gary 'Sweeps' Woods",
+        "creditId" : "649559bdd236e600c7793db2",
+        "gender" : 2,
+        "id" : 1531587,
+        "name" : "Corey Hendrix",
+        "order" : 536,
+        "profilePath" : "/jurlf1Ot0mofDsoFTqIBrezx68t.jpg"
+      },
+      {
+        "character" : "Uncle Jimmy 'Cicero' Kalinowski",
+        "creditId" : "62d158afaf4324004c8b1094",
+        "gender" : 2,
+        "id" : 17485,
+        "name" : "Oliver Platt",
+        "order" : 500,
+        "profilePath" : "/ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg"
+      },
+      {
+        "character" : "Theodore Fak",
+        "creditId" : "6497115ceb79c200c56d5d6a",
+        "gender" : 2,
+        "id" : 2999327,
+        "name" : "Ricky Staffieri",
+        "order" : 548,
+        "profilePath" : "/yYyvZSV4mQxqesIZLUdcvyyhG9D.jpg"
+      },
+      {
+        "character" : "Angel",
+        "creditId" : "649559f797eab400cae9b98a",
+        "gender" : 2,
+        "id" : 3739374,
+        "name" : "Jose M. Cervantes",
+        "order" : 537,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "6a3e2937eba95a773573d050",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 3755696,
+        "job" : "Producer",
+        "name" : "Catherine Schetina",
+        "profilePath" : "/fpy7cZpFsiWeoUROmhJtEPd1OUb.jpg"
+      },
+      {
+        "creditId" : "6a3e2992a7fcb5100be17c77",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2205884,
+        "job" : "Producer",
+        "name" : "Duccio Fabbri",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "6a3e8c1ca6923224c8e6e9ac",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2035014,
+        "job" : "Original Music Composer",
+        "name" : "Christian Lundberg",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "667d4674032655aba1794359",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1778201,
+        "job" : "Producer",
+        "name" : "David Woods",
+        "profilePath" : "/yO72tdOUARJCnUiqBdJSslKlJNB.jpg"
+      },
+      {
+        "creditId" : "667d466e3f458099c60920fa",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1544341,
+        "job" : "Producer",
+        "name" : "Carrie Holt de Lama",
+        "profilePath" : "/bXTwvdIAwJWkJ4PjSBD7E4VNXlo.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "TheBearFX",
+    "freebaseId" : null,
+    "freebaseMid" : null,
+    "imdbId" : "tt14452776",
+    "instagramId" : "thebearfx",
+    "tvdbId" : 403294,
+    "tvrageId" : null,
+    "twitterId" : "TheBearFX"
+  },
+  "firstAirDate" : "2022-06-23",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://www.fxnetworks.com/shows/the-bear",
+  "id" : 136315,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 236,
+      "name" : "suicide"
+    },
+    {
+      "id" : 520,
+      "name" : "chicago, illinois"
+    },
+    {
+      "id" : 1946,
+      "name" : "restaurant"
+    },
+    {
+      "id" : 2655,
+      "name" : "group therapy"
+    },
+    {
+      "id" : 5683,
+      "name" : "family business "
+    },
+    {
+      "id" : 5890,
+      "name" : "community"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2026-06-25",
+  "lastEpisodeToAir" : {
+    "airDate" : "2026-06-25",
+    "episodeNumber" : 8,
+    "id" : 7239776,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "XCBV5008",
+    "seasonNumber" : 5,
+    "showId" : 136315,
+    "stillPath" : "/sOcD9c7I4vBckT5jaqCvU8ySDW2.jpg",
+    "voteAverage" : 7.2,
+    "voteCount" : 36
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-12-07T17:21:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 11,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "the-bear",
+    "externalServiceSlug4k" : null,
+    "id" : 40,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-07T17:21:01.000Z",
+    "mediaAddedAt" : "2025-12-07T17:21:01.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-07T17:21:01.000Z",
+        "id" : 72,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-07T17:21:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 11,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "the-bear",
+          "externalServiceSlug4k" : null,
+          "id" : 40,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-07T17:21:01.000Z",
+          "mediaAddedAt" : "2025-12-07T17:21:01.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/the-bear",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 136315,
+          "tvdbId" : 403294,
+          "updatedAt" : "2025-12-07T17:21:01.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-07T17:21:01.000Z",
+            "id" : 58,
+            "seasonNumber" : 1,
+            "status" : 2,
+            "updatedAt" : "2025-12-07T17:21:01.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-07T17:21:01.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-08T03:30:00.000Z",
+        "id" : 22,
+        "seasonNumber" : 1,
+        "status" : 3,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-08T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/the-bear",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 136315,
+    "tvdbId" : 403294,
+    "updatedAt" : "2025-12-07T17:21:01.000Z"
+  },
+  "name" : "The Bear",
+  "networks" : [
+    {
+      "id" : 453,
+      "logoPath" : "/pqUTCleNUiTLAVlelGxUgWn1ELh.png",
+      "name" : "Hulu",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 46,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "The Bear",
+  "overview" : "A drama series that premiered in 2022 on Hulu. Synthetic fixture entry.",
+  "popularity" : 51.8013,
+  "posterPath" : "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 15990,
+      "logoPath" : "/5cT4zwHA66uNAr2p3CcBDLddXu2.png",
+      "name" : "FX Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "OeynEqKx5og",
+      "name" : "Teaser - Doughnut",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=OeynEqKx5og"
+    },
+    {
+      "key" : "0epknMyBj1I",
+      "name" : "Teaser - Chicago",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=0epknMyBj1I"
+    },
+    {
+      "key" : "WBlIUsFEnsw",
+      "name" : "Official Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=WBlIUsFEnsw"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2022-06-23",
+      "episodeCount" : 8,
+      "id" : 215540,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/i6sJI3O1874FBdDtM0jn6fpPE0x.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2023-06-22",
+      "episodeCount" : 10,
+      "id" : 332307,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/3MVHF64rlvH1eofKefIoazXwOK0.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2024-06-26",
+      "episodeCount" : 10,
+      "id" : 392941,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/kmKOXOC6txne2tXjcnZPHNtsY9E.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2025-06-25",
+      "episodeCount" : 10,
+      "id" : 456296,
+      "name" : "Season 4",
+      "overview" : "",
+      "posterPath" : "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2026-06-25",
+      "episodeCount" : 8,
+      "id" : 515011,
+      "name" : "Season 5",
+      "overview" : "",
+      "posterPath" : "/slheIKz2Xxw6ISUhRqlaT7q1Tpn.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.152,
+  "voteCount" : 2063,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/136315-the-bear/watch?locale=US"
+    }
+  ]
+}

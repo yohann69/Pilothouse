@@ -1,0 +1,450 @@
+{
+  "backdropPath" : "/te4VJNMipsFQofCkiytuyswGDlV.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "M"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BE",
+        "rating" : "12"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "12"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5256f0e619c2956ff6111124",
+      "gender" : 2,
+      "id" : 12891,
+      "name" : "Joss Whedon",
+      "original_name" : "Joss Whedon",
+      "profile_path" : "/tAcIXWQWgGzoSsw2BUBuDbCGgii.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Mal Reynolds",
+        "creditId" : "62032facba131b0114278ae5",
+        "gender" : 2,
+        "id" : 51797,
+        "name" : "Nathan Fillion",
+        "order" : 0,
+        "profilePath" : "/aW6vCxkUZtwb6iH2Wf88Uq0XNVv.jpg"
+      },
+      {
+        "character" : "Zoë Washburne",
+        "creditId" : "62032fe762fcd300690c443a",
+        "gender" : 1,
+        "id" : 9576,
+        "name" : "Gina Torres",
+        "order" : 1,
+        "profilePath" : "/ukDNHgvEgdU95eaw6pngiAPucv4.jpg"
+      },
+      {
+        "character" : "Hoban Washburne",
+        "creditId" : "62033002ba131b0114278bb8",
+        "gender" : 2,
+        "id" : 21088,
+        "name" : "Alan Tudyk",
+        "order" : 2,
+        "profilePath" : "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+      },
+      {
+        "character" : "Inara Serra",
+        "creditId" : "620330115b12400106ef0626",
+        "gender" : 1,
+        "id" : 54882,
+        "name" : "Morena Baccarin",
+        "order" : 3,
+        "profilePath" : "/4gyHyg6FJ1oFczOm5pmMkdEEo2J.jpg"
+      },
+      {
+        "character" : "Jayne Cobb",
+        "creditId" : "62032fce158c8500b87a2509",
+        "gender" : 2,
+        "id" : 2059,
+        "name" : "Adam Baldwin",
+        "order" : 4,
+        "profilePath" : "/lfbyJWNWGbiYfU0Yr1tjn6Trd2V.jpg"
+      },
+      {
+        "character" : "Kaylee Frye",
+        "creditId" : "62033024ba131b00dbd81f67",
+        "gender" : 1,
+        "id" : 72092,
+        "name" : "Jewel Staite",
+        "order" : 5,
+        "profilePath" : "/ztxDIZvuPreUixO6ZPxwkCg2UlO.jpg"
+      },
+      {
+        "character" : "Simon Tam",
+        "creditId" : "620330364df291009c1869a4",
+        "gender" : 2,
+        "id" : 55148,
+        "name" : "Sean Maher",
+        "order" : 6,
+        "profilePath" : "/o7splcOIVAdbHnwohJOUAvXWVlk.jpg"
+      },
+      {
+        "character" : "River Tam",
+        "creditId" : "620330470792e1010a472023",
+        "gender" : 1,
+        "id" : 54881,
+        "name" : "Summer Glau",
+        "order" : 8,
+        "profilePath" : "/fWnAHoLiH6qERs8nPcV1gVbHSLl.jpg"
+      },
+      {
+        "character" : "Derrial Book",
+        "creditId" : "6203305ae323f30042a702b0",
+        "gender" : 2,
+        "id" : 74570,
+        "name" : "Ron Glass",
+        "order" : 9,
+        "profilePath" : "/wXkS9e8VZPWlc7jK3AaMXZ2OTUx.jpg"
+      },
+      {
+        "character" : "Adelai Niska",
+        "creditId" : "5877ff13c3a36850f500e85b",
+        "gender" : 2,
+        "id" : 84707,
+        "name" : "Michael Fairman",
+        "order" : 7,
+        "profilePath" : "/zFLOZiKJJxhSTwgKgAGZyexOyUm.jpg"
+      },
+      {
+        "character" : "Blue Glove Man #1",
+        "creditId" : "587a091dc3a3684a27000fdf",
+        "gender" : 2,
+        "id" : 149640,
+        "name" : "Jeff Ricketts",
+        "order" : 540,
+        "profilePath" : "/khiwfKygqFILzpvUNlu55EqQjFm.jpg"
+      },
+      {
+        "character" : "Other Man",
+        "creditId" : "5acc55280e0a2631cc0254b6",
+        "gender" : 2,
+        "id" : 155825,
+        "name" : "Dennis Cockrum",
+        "order" : 541,
+        "profilePath" : "/A3Or26SK7GFf9nv9OVd2X5DpLuO.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5256f0e619c2956ff61111a6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 12891,
+        "job" : "Producer",
+        "name" : "Joss Whedon",
+        "profilePath" : "/tAcIXWQWgGzoSsw2BUBuDbCGgii.jpg"
+      },
+      {
+        "creditId" : "5256f0e619c2956ff61111bc",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 202100,
+        "job" : "Producer",
+        "name" : "Tim Minear",
+        "profilePath" : "/zOnOJmM0sShVbLgW2jB0j0r6D6U.jpg"
+      },
+      {
+        "creditId" : "5256f0e719c2956ff61111d2",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1215761,
+        "job" : "Producer",
+        "name" : "Ben Edlund",
+        "profilePath" : null
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : null,
+    "freebaseId" : null,
+    "freebaseMid" : "/m/014v3t",
+    "imdbId" : "tt0303461",
+    "instagramId" : null,
+    "tvdbId" : 78874,
+    "tvrageId" : 3548,
+    "twitterId" : null
+  },
+  "firstAirDate" : "2002-09-20",
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    },
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    }
+  ],
+  "homepage" : "",
+  "id" : 1437,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 1612,
+      "name" : "spacecraft"
+    },
+    {
+      "id" : 2964,
+      "name" : "future"
+    },
+    {
+      "id" : 9503,
+      "name" : "outlaw"
+    },
+    {
+      "id" : 9882,
+      "name" : "space"
+    },
+    {
+      "id" : 10051,
+      "name" : "heist"
+    },
+    {
+      "id" : 11606,
+      "name" : "space western"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2002-12-20",
+  "lastEpisodeToAir" : {
+    "airDate" : "2002-12-20",
+    "episodeNumber" : 11,
+    "id" : 1048593,
+    "name" : "Episode 11",
+    "overview" : "",
+    "productionCode" : "1AGE79",
+    "seasonNumber" : 1,
+    "showId" : 1437,
+    "stillPath" : "/uNpt7V0a94xlgp7sdgUJK9GOOSe.jpg",
+    "voteAverage" : 7.907,
+    "voteCount" : 75
+  },
+  "name" : "Firefly",
+  "networks" : [
+    {
+      "id" : 19,
+      "logoPath" : "/1DSpHrWyOORkL9N2QHX7Adt31mQ.png",
+      "name" : "FOX",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 11,
+  "numberOfSeasons" : 1,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Firefly",
+  "overview" : "A drama series that premiered in 2002 on FOX. Synthetic fixture entry.",
+  "popularity" : 25.4578,
+  "posterPath" : "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 10567,
+      "logoPath" : "/kbZu62C3ZwNfOtao1ECIFTzL40Q.png",
+      "name" : "Mutant Enemy Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1556,
+      "logoPath" : "/31h94rG9hzjprXoYNy3L1ErUya2.png",
+      "name" : "20th Century Fox Television",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "oBZrZij2-g8",
+      "name" : "Firefly Season One Trailer",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=oBZrZij2-g8"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2003-06-28",
+      "episodeCount" : 12,
+      "id" : 3847,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/6GgGAyMB7KVocw6QoLi2Ke4kJZE.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2002-09-20",
+      "episodeCount" : 11,
+      "id" : 3846,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/qpjgUjjj3gQTzkQgcHXVBaP51Qf.jpg",
+      "seasonNumber" : 1
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Canceled",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.352,
+  "voteCount" : 2575,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/1437-firefly/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "adult" : false,
+  "backdropPath" : "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+  "budget" : 397751,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 57,
+        "character" : "Juror 1",
+        "creditId" : "5e93b065cedac40016ebbd44",
+        "gender" : 2,
+        "id" : 1936,
+        "name" : "Martin Balsam",
+        "order" : 0,
+        "profilePath" : "/2q7xs6j6vGll3pc9Mm6TUEvvwBf.jpg"
+      },
+      {
+        "castId" : 58,
+        "character" : "Juror 2",
+        "creditId" : "5e93b09a8e87020013cd34eb",
+        "gender" : 2,
+        "id" : 5247,
+        "name" : "John Fiedler",
+        "order" : 1,
+        "profilePath" : "/27sXisLWQJQ49PD40j89miNhL73.jpg"
+      },
+      {
+        "castId" : 59,
+        "character" : "Juror 3",
+        "creditId" : "5e93b0a584448e0014910883",
+        "gender" : 2,
+        "id" : 5248,
+        "name" : "Lee J. Cobb",
+        "order" : 2,
+        "profilePath" : "/yxMxBvM0PZwu7YXQamG0kFwt9DZ.jpg"
+      },
+      {
+        "castId" : 60,
+        "character" : "Juror 4",
+        "creditId" : "5e93b0ae7a97ab00120dd261",
+        "gender" : 2,
+        "id" : 5249,
+        "name" : "E.G. Marshall",
+        "order" : 3,
+        "profilePath" : "/psimeVoRk64DV7UNm4cLQylRFy2.jpg"
+      },
+      {
+        "castId" : 61,
+        "character" : "Juror 5",
+        "creditId" : "5e93b0bd84448e001291147f",
+        "gender" : 2,
+        "id" : 5250,
+        "name" : "Jack Klugman",
+        "order" : 4,
+        "profilePath" : "/oJxveOxlunD8C9OczqKeryU0k6D.jpg"
+      },
+      {
+        "castId" : 62,
+        "character" : "Juror 6",
+        "creditId" : "5e93b0c8ccb15f00136fd2a4",
+        "gender" : 2,
+        "id" : 2651,
+        "name" : "Edward Binns",
+        "order" : 5,
+        "profilePath" : "/s3fk0d0fwuj6bDVP9AcPUXFsGmK.jpg"
+      },
+      {
+        "castId" : 63,
+        "character" : "Juror 7",
+        "creditId" : "5e93b0d3875d1a001444ade1",
+        "gender" : 2,
+        "id" : 5251,
+        "name" : "Jack Warden",
+        "order" : 6,
+        "profilePath" : "/hSShXiYMfRpMByaB5euZ59qCKN.jpg"
+      },
+      {
+        "castId" : 64,
+        "character" : "Juror 8",
+        "creditId" : "5e93b0e254508d001a177bde",
+        "gender" : 2,
+        "id" : 4958,
+        "name" : "Henry Fonda",
+        "order" : 7,
+        "profilePath" : "/6wXWsqSXF3wCsGcwVqiszy6RX9X.jpg"
+      },
+      {
+        "castId" : 65,
+        "character" : "Juror 9",
+        "creditId" : "5e93b0ec54508d0015176f37",
+        "gender" : 2,
+        "id" : 5252,
+        "name" : "Joseph Sweeney",
+        "order" : 8,
+        "profilePath" : "/yUDYdj0yk9dvDAR4dKHvK9zRpDv.jpg"
+      },
+      {
+        "castId" : 66,
+        "character" : "Juror 10",
+        "creditId" : "5e93b0f7ca4f6700148145ab",
+        "gender" : 2,
+        "id" : 39816,
+        "name" : "Ed Begley",
+        "order" : 9,
+        "profilePath" : "/AuPwjGgPphtfQOShb8pTtp5W7Ft.jpg"
+      },
+      {
+        "castId" : 67,
+        "character" : "Juror 11",
+        "creditId" : "5e93b10684448e0012911546",
+        "gender" : 2,
+        "id" : 5254,
+        "name" : "George Voskovec",
+        "order" : 10,
+        "profilePath" : "/nxW7pLtG8xLo4J3QHXzLxt8fd8P.jpg"
+      },
+      {
+        "castId" : 68,
+        "character" : "Juror 12",
+        "creditId" : "5e93b11184448e001a90eb37",
+        "gender" : 2,
+        "id" : 5255,
+        "name" : "Robert Webber",
+        "order" : 11,
+        "profilePath" : "/1RlhCcfCkaSz0cWRSowsj5FiKXg.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe423dc3a36847f800ec4f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5246,
+        "job" : "Screenplay",
+        "name" : "Reginald Rose",
+        "profilePath" : "/ki4Y7g8RY3kGV6BbNiP3ZllVab4.jpg"
+      },
+      {
+        "creditId" : "52fe423dc3a36847f800ec55",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 4958,
+        "job" : "Producer",
+        "name" : "Henry Fonda",
+        "profilePath" : "/6wXWsqSXF3wCsGcwVqiszy6RX9X.jpg"
+      },
+      {
+        "creditId" : "52fe423dc3a36847f800ec61",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5246,
+        "job" : "Producer",
+        "name" : "Reginald Rose",
+        "profilePath" : "/ki4Y7g8RY3kGV6BbNiP3ZllVab4.jpg"
+      },
+      {
+        "creditId" : "52fe423dc3a36847f800ec67",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 5260,
+        "job" : "Original Music Composer",
+        "name" : "Kenyon Hopkins",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e8e3c2f62e86f00159ba2f3",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 39996,
+        "job" : "Director",
+        "name" : "Sidney Lumet",
+        "profilePath" : "/hjj3V2DkPJ46zo5uz9bsZQzAk6R.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0050083",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "",
+  "id" : 389,
+  "imdbId" : "tt0050083",
+  "keywords" : [
+    {
+      "id" : 2122,
+      "name" : "death penalty"
+    },
+    {
+      "id" : 2142,
+      "name" : "anonymity"
+    },
+    {
+      "id" : 3012,
+      "name" : "court case"
+    },
+    {
+      "id" : 934,
+      "name" : "judge"
+    },
+    {
+      "id" : 1417,
+      "name" : "jurors"
+    },
+    {
+      "id" : 6139,
+      "name" : "innocence"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "12 Angry Men",
+  "overview" : "A drama film released in 1957. Synthetic fixture entry.",
+  "popularity" : 23.8817,
+  "posterPath" : "/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 10212,
+      "logoPath" : null,
+      "name" : "Orion-Nova Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "lW92Gwvod8E",
+      "name" : "We ❤️ 12 ANGRY MEN | Criterion Closet Picks Edition",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=lW92Gwvod8E"
+    },
+    {
+      "key" : "KhnmAwiHtzo",
+      "name" : "Henry Fonda Calls For a Secret Ballot | 12 Angry Men (1957) | TCM",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=KhnmAwiHtzo"
+    },
+    {
+      "key" : "4_q_IA6LeUw",
+      "name" : "Knife Scene",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=4_q_IA6LeUw"
+    }
+  ],
+  "releaseDate" : "1957-04-10",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1957-04-10T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 4360000,
+  "runtime" : 97,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "12 Angry Men",
+  "video" : false,
+  "voteAverage" : 8.6,
+  "voteCount" : 10637,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 19,
+          "id" : 583,
+          "logoPath" : "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "name" : "MGM+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 38,
+          "id" : 636,
+          "logoPath" : "/surh9i8VYeeq9186fKHnUg5Q5dg.png",
+          "name" : "MGM Plus Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 55,
+          "id" : 34,
+          "logoPath" : "/q63Uzpu7JAs566vA2G23Lk7LcID.png",
+          "name" : "MGM Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/389-12-angry-men/watch?locale=US"
+    }
+  ]
+}

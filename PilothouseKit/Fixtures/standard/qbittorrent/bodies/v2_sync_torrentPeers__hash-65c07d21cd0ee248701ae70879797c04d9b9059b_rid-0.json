@@ -1,0 +1,45 @@
+{
+  "full_update" : true,
+  "peers" : {
+    "203.0.113.58:63026" : {
+      "client" : "",
+      "connection" : "BT",
+      "country" : "Netherlands",
+      "country_code" : "nl",
+      "dl_speed" : 0,
+      "downloaded" : 0,
+      "files" : "",
+      "flags" : "",
+      "flags_desc" : "",
+      "host_name" : "",
+      "ip" : "203.0.113.60",
+      "peer_id_client" : "",
+      "port" : 63026,
+      "progress" : 0,
+      "relevance" : 0,
+      "up_speed" : 0,
+      "uploaded" : 233351168
+    },
+    "203.0.113.59:6883" : {
+      "client" : "",
+      "connection" : "BT",
+      "country" : "Philippines",
+      "country_code" : "ph",
+      "dl_speed" : 0,
+      "downloaded" : 884736,
+      "files" : "",
+      "flags" : "",
+      "flags_desc" : "",
+      "host_name" : "",
+      "ip" : "203.0.113.61",
+      "peer_id_client" : "",
+      "port" : 6883,
+      "progress" : 0,
+      "relevance" : 0,
+      "up_speed" : 0,
+      "uploaded" : 276348928
+    }
+  },
+  "rid" : 1,
+  "show_flags" : true
+}

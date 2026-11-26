@@ -1,0 +1,425 @@
+{
+  "adult" : false,
+  "backdropPath" : "/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+  "budget" : 806947,
+  "collection" : {
+    "backdropPath" : "/qawcCCyJNcdOpDRuXo5aJJycecY.jpg",
+    "id" : 119674,
+    "name" : "Psycho Collection",
+    "posterPath" : "/2cFhmOImIv5VPbc2ieLRPCFacAh.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 4,
+        "character" : "Norman Bates",
+        "creditId" : "52fe424fc3a36847f8014213",
+        "gender" : 2,
+        "id" : 7301,
+        "name" : "Anthony Perkins",
+        "order" : 0,
+        "profilePath" : "/7FipKwmg2woHNvt5ATeXLBirHXs.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Marion Crane",
+        "creditId" : "52fe424fc3a36847f8014217",
+        "gender" : 1,
+        "id" : 7302,
+        "name" : "Janet Leigh",
+        "order" : 1,
+        "profilePath" : "/2dv9IqJEx31RSoH7xAHlJZXF5uB.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Lila Crane",
+        "creditId" : "52fe424fc3a36847f801421b",
+        "gender" : 1,
+        "id" : 7303,
+        "name" : "Vera Miles",
+        "order" : 2,
+        "profilePath" : "/9PDTsJnBfrAlvVPOBBFS3ehN8lD.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Sam Loomis",
+        "creditId" : "52fe424fc3a36847f801421f",
+        "gender" : 2,
+        "id" : 7304,
+        "name" : "John Gavin",
+        "order" : 3,
+        "profilePath" : "/n8vlG1PRtNzv6vlwjTNK7UnoKr0.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Milton Arbogast",
+        "creditId" : "52fe424fc3a36847f8014265",
+        "gender" : 2,
+        "id" : 1936,
+        "name" : "Martin Balsam",
+        "order" : 4,
+        "profilePath" : "/2q7xs6j6vGll3pc9Mm6TUEvvwBf.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Al Chambers",
+        "creditId" : "52fe424fc3a36847f8014269",
+        "gender" : 2,
+        "id" : 53010,
+        "name" : "John McIntire",
+        "order" : 5,
+        "profilePath" : "/6t1VIejDVkfyspgrwlvgyrbDwWk.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Fred Richman",
+        "creditId" : "52fe424fc3a36847f801426d",
+        "gender" : 2,
+        "id" : 14063,
+        "name" : "Simon Oakland",
+        "order" : 6,
+        "profilePath" : "/wDytzjcJNp1P39mZ1hcRb8mcvvl.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Tom Cassidy",
+        "creditId" : "52fe424fc3a36847f8014271",
+        "gender" : 2,
+        "id" : 78902,
+        "name" : "Frank Albertson",
+        "order" : 7,
+        "profilePath" : "/sT9JZ8GgHgunZS4PWIDX6wMoIS7.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Caroline",
+        "creditId" : "52fe424fc3a36847f8014275",
+        "gender" : 1,
+        "id" : 12500,
+        "name" : "Patricia Hitchcock",
+        "order" : 8,
+        "profilePath" : "/bgMYy4SJLFcFex91an1D593pBY9.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "George Lowery",
+        "creditId" : "52fe424fc3a36847f8014279",
+        "gender" : 2,
+        "id" : 3641,
+        "name" : "Vaughn Taylor",
+        "order" : 9,
+        "profilePath" : "/qX7jGnLyveGDBRy9nRgzBJFMqTH.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Mrs. Chambers",
+        "creditId" : "52fe424fc3a36847f801427d",
+        "gender" : 1,
+        "id" : 19781,
+        "name" : "Lurene Tuttle",
+        "order" : 10,
+        "profilePath" : "/t0dLpAfrSECNGjtGsGiO4SQquVW.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "California Charlie",
+        "creditId" : "52fe424fc3a36847f8014285",
+        "gender" : 2,
+        "id" : 19111,
+        "name" : "John Anderson",
+        "order" : 11,
+        "profilePath" : "/wcliAvgKHkwUmxkMUIGETp9tk1d.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe424ec3a36847f8014203",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2636,
+        "job" : "Director",
+        "name" : "Alfred Hitchcock",
+        "profilePath" : "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
+      },
+      {
+        "creditId" : "52fe424fc3a36847f801420f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7300,
+        "job" : "Screenplay",
+        "name" : "Joseph Stefano",
+        "profilePath" : "/3j1nGIqgxnIT29LNKfSYurXYVtd.jpg"
+      },
+      {
+        "creditId" : "52fe424fc3a36847f8014225",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2636,
+        "job" : "Producer",
+        "name" : "Alfred Hitchcock",
+        "profilePath" : "/osE39XteDT85B6sML8uTXFFv1sb.jpg"
+      },
+      {
+        "creditId" : "52fe424fc3a36847f801422b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1045,
+        "job" : "Original Music Composer",
+        "name" : "Bernard Herrmann",
+        "profilePath" : "/vpIPFhUpHBqDrbgbnaQnDCYekDI.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0054215",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "",
+  "id" : 539,
+  "imdbId" : "tt0054215",
+  "keywords" : [
+    {
+      "id" : 612,
+      "name" : "hotel"
+    },
+    {
+      "id" : 1443,
+      "name" : "clerk"
+    },
+    {
+      "id" : 703,
+      "name" : "detective"
+    },
+    {
+      "id" : 1879,
+      "name" : "shower"
+    },
+    {
+      "id" : 1859,
+      "name" : "arizona"
+    },
+    {
+      "id" : 2669,
+      "name" : "motel"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Psycho",
+  "overview" : "A horror film released in 1960. Synthetic fixture entry.",
+  "popularity" : 17.8594,
+  "posterPath" : "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 10717,
+      "logoPath" : null,
+      "name" : "Shamley Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "qGjbVLFBoUI",
+      "name" : "John Carpenter on Psycho",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=qGjbVLFBoUI"
+    },
+    {
+      "key" : "EB7mONv81fE",
+      "name" : "Norman Bates and Marion's Chilling Dinner Conversation",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=EB7mONv81fE"
+    },
+    {
+      "key" : "eXdQxdxyKSk",
+      "name" : "\"Thank You Mr. Bates.\" - Extended Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=eXdQxdxyKSk"
+    }
+  ],
+  "releaseDate" : "1960-06-22",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "1960-06-16T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1960-06-22T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "TCM Presents",
+            "release_date" : "2015-09-20T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1960-09-08T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2014-11-04T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2021-05-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2010-10-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "WABC-TV",
+            "release_date" : "1967-06-24T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 50000000,
+  "runtime" : 109,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Psycho",
+  "video" : false,
+  "voteAverage" : 8.405,
+  "voteCount" : 11485,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/539-psycho/watch?locale=US"
+    }
+  ]
+}

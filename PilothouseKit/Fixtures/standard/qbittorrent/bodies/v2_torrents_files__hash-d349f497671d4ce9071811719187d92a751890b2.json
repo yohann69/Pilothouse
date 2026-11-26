@@ -1,0 +1,99 @@
+[
+  {
+    "availability" : -1,
+    "index" : 0,
+    "is_seed" : true,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E01.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      0,
+      237
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1991338557
+  },
+  {
+    "availability" : -1,
+    "index" : 1,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E02.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      237,
+      441
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1716097731
+  },
+  {
+    "availability" : -1,
+    "index" : 2,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      441,
+      645
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1705387099
+  },
+  {
+    "availability" : -1,
+    "index" : 3,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E04.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      645,
+      849
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1714066691
+  },
+  {
+    "availability" : -1,
+    "index" : 4,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E05.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      849,
+      1052
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1704461265
+  },
+  {
+    "availability" : -1,
+    "index" : 5,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E06.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      1052,
+      1255
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1703308882
+  },
+  {
+    "availability" : -1,
+    "index" : 6,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E07.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      1255,
+      1460
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 1714858744
+  },
+  {
+    "availability" : -1,
+    "index" : 7,
+    "name" : "Stranger.Things.S03.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH/Stranger.Things.S03E08.MULTi.VFi.1080p.HDLight.BluRay.x264.AC3-SYNTH.mkv",
+    "piece_range" : [
+      1460,
+      1725
+    ],
+    "priority" : 1,
+    "progress" : 1,
+    "size" : 2229063059
+  }
+]

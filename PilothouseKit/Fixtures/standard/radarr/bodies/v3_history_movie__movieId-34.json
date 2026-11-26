@@ -1,0 +1,299 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.AMZN.WEB-DL.DV.H.265-FIXTURE",
+      "fileId" : "17",
+      "importedPath" : "/data/media/Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.AMZN.WEB-DL.DV.H.265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "11997154346"
+    },
+    "date" : "2025-12-05T10:19:00Z",
+    "downloadId" : "8DB1A329DEA3538381249DC6CDC41E67A3ABBD5E",
+    "eventType" : "downloadFolderImported",
+    "id" : 62,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 34,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.AMZN.WEB-DL.DV.H.265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "G_Freeleech",
+      "reason" : "Upgrade",
+      "releaseGroup" : "SYNTH",
+      "size" : "2950740123"
+    },
+    "date" : "2025-12-05T10:19:00Z",
+    "eventType" : "movieFileDeleted",
+    "id" : 61,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 34,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Furiosa: A Mad Max Saga (2024) MULTi VF2 1080p WEB H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.41730293272222224",
+      "ageMinutes" : "25.0381772",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/55",
+      "guid" : "fixture-guid-56",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/55",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-05T09:33:34Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "size" : "11997154346",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "FF826A5B2DC5654794757B31758EB37B0FABEE0A"
+    },
+    "date" : "2025-12-05T09:58:36Z",
+    "downloadId" : "FF826A5B2DC5654794757B31758EB37B0FABEE0A",
+    "eventType" : "grabbed",
+    "id" : 60,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      }
+    ],
+    "movieId" : 34,
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "modifier" : "none",
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.2160p.WEB-DL.DV.HDR10+.EAC3.5.1.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Furiosa.A.Mad.Max.Saga.2024.MULTi.VF2.1080p.WEB.H265-DEMO",
+      "fileId" : "16",
+      "importedPath" : "/data/media/Furiosa.A.Mad.Max.Saga.2024.MULTi.VF2.1080p.WEB.H265-DEMO",
+      "indexerFlags" : "G_Freeleech",
+      "releaseGroup" : "SYNTH",
+      "size" : "2950740123"
+    },
+    "date" : "2025-12-05T07:32:00Z",
+    "downloadId" : "7EFF4F5C3521A59D047609176DED5C8A3FFD3F88",
+    "eventType" : "downloadFolderImported",
+    "id" : 59,
+    "languages" : [
+      {
+        "id" : 3,
+        "name" : "Spanish"
+      },
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 34,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.VF2.1080p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "0",
+      "ageHours" : "0.08869765422222223",
+      "ageMinutes" : "5.321860298333333",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/57",
+      "guid" : "fixture-guid-57",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/56",
+      "protocol" : "2",
+      "publishedDate" : "2025-12-05T07:20:46Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Rss",
+      "size" : "2950740123",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "7EFF4F5C3521A59D047609176DED5C8A3FFD3F88"
+    },
+    "date" : "2025-12-05T07:26:05Z",
+    "downloadId" : "7EFF4F5C3521A59D047609176DED5C8A3FFD3F88",
+    "eventType" : "grabbed",
+    "id" : 58,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 34,
+    "quality" : {
+      "quality" : {
+        "id" : 3,
+        "modifier" : "none",
+        "name" : "WEBDL-1080p",
+        "resolution" : 1080,
+        "source" : "webdl"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Furiosa.A.Mad.Max.Saga.2024.MULTi.VF2.1080p.WEB.EAC3.5.1.H265-SAMPLE"
+  }
+]

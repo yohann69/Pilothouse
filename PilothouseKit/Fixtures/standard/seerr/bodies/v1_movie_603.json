@@ -1,0 +1,421 @@
+{
+  "adult" : false,
+  "backdropPath" : "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+  "budget" : 63000000,
+  "collection" : {
+    "backdropPath" : "/bRm2DEgUiYciDw3myHuYFInD7la.jpg",
+    "id" : 2344,
+    "name" : "The Matrix Collection",
+    "posterPath" : "/bV9qTVHTVf0gkW0j7p7M0ILD4pG.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 34,
+        "character" : "Neo",
+        "creditId" : "52fe425bc3a36847f80181c1",
+        "gender" : 2,
+        "id" : 6384,
+        "name" : "Keanu Reeves",
+        "order" : 0,
+        "profilePath" : "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Morpheus",
+        "creditId" : "52fe425bc3a36847f801818d",
+        "gender" : 2,
+        "id" : 2975,
+        "name" : "Laurence Fishburne",
+        "order" : 1,
+        "profilePath" : "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Trinity",
+        "creditId" : "52fe425bc3a36847f8018191",
+        "gender" : 1,
+        "id" : 530,
+        "name" : "Carrie-Anne Moss",
+        "order" : 2,
+        "profilePath" : "/9zya72vRZYBQILfetACsnmCBgdj.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Agent Smith",
+        "creditId" : "52fe425bc3a36847f8018195",
+        "gender" : 2,
+        "id" : 1331,
+        "name" : "Hugo Weaving",
+        "order" : 3,
+        "profilePath" : "/lSC8Et0PYi5zeQb3IpPkFje7hgR.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Oracle",
+        "creditId" : "52fe425bc3a36847f8018199",
+        "gender" : 1,
+        "id" : 9364,
+        "name" : "Gloria Foster",
+        "order" : 4,
+        "profilePath" : "/AriGXtC9fjBOia9Zr8CZjn4o3rx.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Cypher",
+        "creditId" : "52fe425bc3a36847f801819d",
+        "gender" : 2,
+        "id" : 532,
+        "name" : "Joe Pantoliano",
+        "order" : 5,
+        "profilePath" : "/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Tank",
+        "creditId" : "52fe425bc3a36847f80181a1",
+        "gender" : 2,
+        "id" : 9372,
+        "name" : "Marcus Chong",
+        "order" : 6,
+        "profilePath" : "/q9HQttibTj2MoXVtLjq2kKqmPrE.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Apoc",
+        "creditId" : "52fe425bc3a36847f80181a5",
+        "gender" : 2,
+        "id" : 7244,
+        "name" : "Julian Arahanga",
+        "order" : 7,
+        "profilePath" : "/g2YkF3PWSJU1vTKuURBH0DOMblm.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Mouse",
+        "creditId" : "52fe425bc3a36847f80181a9",
+        "gender" : 2,
+        "id" : 9374,
+        "name" : "Matt Doran",
+        "order" : 8,
+        "profilePath" : "/4HtMShAbsZ2AyFtq5z3bOVrvw2s.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Switch",
+        "creditId" : "52fe425bc3a36847f80181ad",
+        "gender" : 1,
+        "id" : 9376,
+        "name" : "Belinda McClory",
+        "order" : 9,
+        "profilePath" : "/wfTCwkIDJjH5k5DtuvcjP52PrLc.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Dozer",
+        "creditId" : "52fe425bc3a36847f80181b1",
+        "gender" : 2,
+        "id" : 9378,
+        "name" : "Anthony Ray Parker",
+        "order" : 10,
+        "profilePath" : "/k03O1ClFvGRSedUnK0sAjTkrogX.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Agent Brown",
+        "creditId" : "52fe425bc3a36847f80181b5",
+        "gender" : 2,
+        "id" : 9380,
+        "name" : "Paul Goddard",
+        "order" : 11,
+        "profilePath" : "/z6XP6Xhkh5ZE88gBOz2FnVQaKuf.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe425bc3a36847f801812f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1091,
+        "job" : "Producer",
+        "name" : "Joel Silver",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "52fe425bc3a36847f8018135",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 4949,
+        "job" : "Original Music Composer",
+        "name" : "Don Davis",
+        "profilePath" : "/39dDBsvnw05JCw1Qft9h6wMgVB2.jpg"
+      },
+      {
+        "creditId" : "6969712e4643f373c87f1c5f",
+        "department" : "Directing",
+        "gender" : 1,
+        "id" : 9340,
+        "job" : "Director",
+        "name" : "Lana Wachowski",
+        "profilePath" : "/4nE4ttPQBuw1virOz0LYT08c1Vm.jpg"
+      },
+      {
+        "creditId" : "6969718ca1d897ce25d6657e",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 9340,
+        "job" : "Writer",
+        "name" : "Lana Wachowski",
+        "profilePath" : "/4nE4ttPQBuw1virOz0LYT08c1Vm.jpg"
+      },
+      {
+        "creditId" : "696ab513963c17f6a3094d04",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 9339,
+        "job" : "Writer",
+        "name" : "Lilly Wachowski",
+        "profilePath" : "/rCScAjSpeKA19BLNR07MqNNeeTT.jpg"
+      },
+      {
+        "creditId" : "696ab52c7f6c9ab39b5a1110",
+        "department" : "Directing",
+        "gender" : 1,
+        "id" : 9339,
+        "job" : "Director",
+        "name" : "Lilly Wachowski",
+        "profilePath" : "/rCScAjSpeKA19BLNR07MqNNeeTT.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "TheMatrixMovie",
+    "imdbId" : "tt0133093",
+    "instagramId" : "thematrixmovie",
+    "twitterId" : "thematrixmovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "http://www.warnerbros.com/matrix",
+  "id" : 603,
+  "imdbId" : "tt0133093",
+  "keywords" : [
+    {
+      "id" : 312,
+      "name" : "man vs machine"
+    },
+    {
+      "id" : 779,
+      "name" : "martial arts"
+    },
+    {
+      "id" : 663,
+      "name" : "fortune teller"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 83,
+      "name" : "saving the world"
+    },
+    {
+      "id" : 530,
+      "name" : "prophecy"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Matrix",
+  "overview" : "A action film released in 1999. Synthetic fixture entry.",
+  "popularity" : 40.6185,
+  "posterPath" : "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 79,
+      "logoPath" : "/at4uYdwAAgNRKhZuuFX8ShKSybw.png",
+      "name" : "Village Roadshow Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 372,
+      "logoPath" : null,
+      "name" : "Groucho II Film Partnership",
+      "originCountry" : ""
+    },
+    {
+      "id" : 1885,
+      "logoPath" : "/xlvoOZr4s1PygosrwZyolIFe5xs.png",
+      "name" : "Silver Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 174,
+      "logoPath" : "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "name" : "Warner Bros. Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "w-efbYj1YHA",
+      "name" : "How KEANU REEVES prepared for THE MATRIX",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=w-efbYj1YHA"
+    },
+    {
+      "key" : "CF5bBZ2t130",
+      "name" : "Why The Wachowskis Invented \"Bullet Time” for 'The Matrix'",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=CF5bBZ2t130"
+    },
+    {
+      "key" : "-_Rup7zDPGc",
+      "name" : "How ‘The Matrix’ Almost Didn’t Get Made!",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=-_Rup7zDPGc"
+    }
+  ],
+  "releaseDate" : "1999-03-31",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Westwood, California",
+            "release_date" : "1999-03-24T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1999-03-31T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Dolby Cinema Re-Release",
+            "release_date" : "2024-03-20T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Peacock",
+            "release_date" : "2020-07-15T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K UHD",
+            "release_date" : "2018-05-22T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 463517383,
+  "runtime" : 136,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Matrix",
+  "video" : false,
+  "voteAverage" : 8.264,
+  "voteCount" : 29346,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/603-the-matrix/watch?locale=US"
+    }
+  ]
+}

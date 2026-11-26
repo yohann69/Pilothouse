@@ -1,0 +1,628 @@
+{
+  "adult" : false,
+  "backdropPath" : "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
+  "budget" : 310000000,
+  "collection" : {
+    "backdropPath" : "/j36t8sTYJfxH0WDsyqL0LF0eyDT.jpg",
+    "id" : 1069584,
+    "name" : "Gladiator Collection",
+    "posterPath" : "/41RyTMtScaSYJ5ZHwOrkv3NJKEv.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 10,
+        "character" : "Lucius",
+        "creditId" : "63b8777a1cfe3a00894541ec",
+        "gender" : 2,
+        "id" : 2326151,
+        "name" : "Paul Mescal",
+        "order" : 0,
+        "profilePath" : "/vrzZ41TGNAFgfmZjC2sOJySzBLd.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Macrinus",
+        "creditId" : "641493c3ede1b028c599148f",
+        "gender" : 2,
+        "id" : 5292,
+        "name" : "Denzel Washington",
+        "order" : 1,
+        "profilePath" : "/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "General Acacius",
+        "creditId" : "64501ad035039802e7d5a111",
+        "gender" : 2,
+        "id" : 1253360,
+        "name" : "Pedro Pascal",
+        "order" : 2,
+        "profilePath" : "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Lucilla",
+        "creditId" : "644bfc03336e0105177379a2",
+        "gender" : 1,
+        "id" : 935,
+        "name" : "Connie Nielsen",
+        "order" : 3,
+        "profilePath" : "/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Emperor Geta",
+        "creditId" : "644bfc0e596a91054d57f2f8",
+        "gender" : 2,
+        "id" : 1597365,
+        "name" : "Joseph Quinn",
+        "order" : 4,
+        "profilePath" : "/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+      },
+      {
+        "castId" : 64,
+        "character" : "Emperor Caracalla",
+        "creditId" : "6466aa282bcf67015581afa6",
+        "gender" : 2,
+        "id" : 2099497,
+        "name" : "Fred Hechinger",
+        "order" : 5,
+        "profilePath" : "/nxQfwTWev2VzQJDdKHixPvwXiZS.jpg"
+      },
+      {
+        "castId" : 60,
+        "character" : "Viggo",
+        "creditId" : "6466952033a37600e6796f6d",
+        "gender" : 2,
+        "id" : 1259880,
+        "name" : "Lior Raz",
+        "order" : 6,
+        "profilePath" : "/6uHFnt0iZtcdTOXAXThqfQhuG5T.jpg"
+      },
+      {
+        "castId" : 61,
+        "character" : "Gracchus",
+        "creditId" : "6466952ba5046e012466c6a7",
+        "gender" : 2,
+        "id" : 937,
+        "name" : "Derek Jacobi",
+        "order" : 7,
+        "profilePath" : "/yHENzHZSVpnNrqsoATuDSMiQflf.jpg"
+      },
+      {
+        "castId" : 62,
+        "character" : "Jugurtha",
+        "creditId" : "64669537a5046e01474be4cb",
+        "gender" : 2,
+        "id" : 68278,
+        "name" : "Peter Mensah",
+        "order" : 8,
+        "profilePath" : "/72L6LbeF5ZqRdLmhibNqysQNQRg.jpg"
+      },
+      {
+        "castId" : 63,
+        "character" : "Master of Ceremonies",
+        "creditId" : "64669541c3514c00e5dc2eb4",
+        "gender" : 2,
+        "id" : 26209,
+        "name" : "Matt Lucas",
+        "order" : 9,
+        "profilePath" : "/2OhGLJqiknaWlbTkG2KDwT935km.jpg"
+      },
+      {
+        "castId" : 399,
+        "character" : "Ravi",
+        "creditId" : "665515bc7ff452fc6e63ce60",
+        "gender" : 2,
+        "id" : 115737,
+        "name" : "Alexander Karim",
+        "order" : 10,
+        "profilePath" : "/weqb7jkGhNfdEJsGArbvAqqhuXD.jpg"
+      },
+      {
+        "castId" : 431,
+        "character" : "Arishat",
+        "creditId" : "6733817e02c49392f1e82101",
+        "gender" : 1,
+        "id" : 2672815,
+        "name" : "Yuval Gonen",
+        "order" : 11,
+        "profilePath" : "/8yJ0nJa27AYx0MPSER6Cln1pHLE.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "659831c1d7a70a128f6a5d40",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 5553,
+        "job" : "Original Music Composer",
+        "name" : "Harry Gregson-Williams",
+        "profilePath" : "/xLuIAM22zCffnzPyKOSRQQYh03C.jpg"
+      },
+      {
+        "creditId" : "63dd4b3ece5d82008e0829b1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1527474,
+        "job" : "Producer",
+        "name" : "Michael Pruss",
+        "profilePath" : "/ltRvU08XwZXWtsBuDVljaOgg1Lt.jpg"
+      },
+      {
+        "creditId" : "668dfa5dd512e9d9610a49e4",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 929,
+        "job" : "Producer",
+        "name" : "David Franzoni",
+        "profilePath" : "/uNDu3nnt5HCxuSxWAlDWrzQfWSz.jpg"
+      },
+      {
+        "creditId" : "668df91162c5f3902cb3042c",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 21527,
+        "job" : "Screenplay",
+        "name" : "David Scarpa",
+        "profilePath" : "/xfTnqNLtOQ9IPqM4fkvxoFTytlJ.jpg"
+      },
+      {
+        "creditId" : "5bdc0fbf0e0a26332f008f8b",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 578,
+        "job" : "Director",
+        "name" : "Ridley Scott",
+        "profilePath" : "/zABJmN9opmqD4orWl3KSdCaSo7Q.jpg"
+      },
+      {
+        "creditId" : "5d367bc0ab68490013842c17",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 931,
+        "job" : "Producer",
+        "name" : "Douglas Wick",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5d367bdae54d5d0013da094f",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 19862,
+        "job" : "Producer",
+        "name" : "Lucy Fisher",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5d367bb260c51d001480c621",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 578,
+        "job" : "Producer",
+        "name" : "Ridley Scott",
+        "profilePath" : "/zABJmN9opmqD4orWl3KSdCaSo7Q.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "GladiatorMovie",
+    "imdbId" : "tt9218128",
+    "instagramId" : "gladiatormovie",
+    "twitterId" : "GladiatorMovie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.gladiator.movie",
+  "id" : 558449,
+  "imdbId" : "tt9218128",
+  "keywords" : [
+    {
+      "id" : 1394,
+      "name" : "gladiator"
+    },
+    {
+      "id" : 1405,
+      "name" : "roman empire"
+    },
+    {
+      "id" : 5049,
+      "name" : "ancient rome"
+    },
+    {
+      "id" : 9663,
+      "name" : "sequel"
+    },
+    {
+      "id" : 188270,
+      "name" : "epic battle"
+    },
+    {
+      "id" : 227499,
+      "name" : "family legacy"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-25T19:06:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 47,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "558449",
+    "externalServiceSlug4k" : null,
+    "id" : 49,
+    "imdbId" : "tt9218128",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+    "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "id" : 82,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-25T19:06:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 47,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "558449",
+          "externalServiceSlug4k" : null,
+          "id" : 49,
+          "imdbId" : "tt9218128",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+          "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/558449",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 558449,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-26T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/558449",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 558449,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-26T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Gladiator II",
+  "overview" : "A action film released in 2024. Synthetic fixture entry.",
+  "popularity" : 19.9211,
+  "posterPath" : "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 4,
+      "logoPath" : "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name" : "Paramount Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 221347,
+      "logoPath" : "/6Ry6uNBaa0IbbSs1XYIgX5DkA9r.png",
+      "name" : "Scott Free Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 246486,
+      "logoPath" : null,
+      "name" : "Lucy Fisher/Douglas Wick Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ROfw3912xug",
+      "name" : "Boat Battle",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=ROfw3912xug"
+    },
+    {
+      "key" : "D1q0eo-z4LU",
+      "name" : "Lucius vs Acacius",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=D1q0eo-z4LU"
+    },
+    {
+      "key" : "W3p_7DjGBVQ",
+      "name" : "Denzel Washington is Impressed By Lucius' Fist Fight - Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=W3p_7DjGBVQ"
+    }
+  ],
+  "releaseDate" : "2024-11-13",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2024-10-18T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-11-22T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-12-24T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Paramount+",
+            "release_date" : "2025-01-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Prime Video",
+            "release_date" : "2025-04-22T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Netflix",
+            "release_date" : "2026-10-21T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / DVD",
+            "release_date" : "2025-03-04T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 462180717,
+  "runtime" : 148,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Gladiator II",
+  "video" : false,
+  "voteAverage" : 6.578,
+  "voteCount" : 4923,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 19,
+          "id" : 583,
+          "logoPath" : "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "name" : "MGM+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=US"
+    }
+  ]
+}

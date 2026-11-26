@@ -1,0 +1,399 @@
+{
+  "adult" : false,
+  "backdropPath" : "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+  "budget" : 2000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 147,
+        "character" : "Kikuchiyo",
+        "creditId" : "5e93b84654508d001517809e",
+        "gender" : 2,
+        "id" : 7450,
+        "name" : "Toshirō Mifune",
+        "order" : 0,
+        "profilePath" : "/cZ5ybA7cDA0EBMaM5jX2f7RNBVb.jpg"
+      },
+      {
+        "castId" : 148,
+        "character" : "Kambei Shimada",
+        "creditId" : "5e93b8737a97ab00140dea37",
+        "gender" : 2,
+        "id" : 7453,
+        "name" : "Takashi Shimura",
+        "order" : 1,
+        "profilePath" : "/ydyAm2vyBbEPZRICIMqqjDm0NM9.jpg"
+      },
+      {
+        "castId" : 149,
+        "character" : "Gorobei Katayama",
+        "creditId" : "5e93b8ae54508d00131770de",
+        "gender" : 2,
+        "id" : 20828,
+        "name" : "Yoshio Inaba",
+        "order" : 2,
+        "profilePath" : "/5qIAqM5PegWTNq67qNofz78fb6U.jpg"
+      },
+      {
+        "castId" : 150,
+        "character" : "Kyuzo",
+        "creditId" : "5e93b92c8e87020016ccf565",
+        "gender" : 2,
+        "id" : 20829,
+        "name" : "Seiji Miyaguchi",
+        "order" : 3,
+        "profilePath" : "/mAGkZlsowKzgpvvi40mRLU4vA53.jpg"
+      },
+      {
+        "castId" : 151,
+        "character" : "Heihachi Hayashida",
+        "creditId" : "5e93b96d54508d001517876a",
+        "gender" : 2,
+        "id" : 7454,
+        "name" : "Minoru Chiaki",
+        "order" : 4,
+        "profilePath" : "/9E3efYEg8pxANdfVLqYGiX8zJE8.jpg"
+      },
+      {
+        "castId" : 152,
+        "character" : "Shichiroji",
+        "creditId" : "5e93b9a72cde980014c4bcb9",
+        "gender" : 2,
+        "id" : 7457,
+        "name" : "Daisuke Katō",
+        "order" : 5,
+        "profilePath" : "/dTcLO2XWLwp6RiJTpwDjxzbnuSp.jpg"
+      },
+      {
+        "castId" : 153,
+        "character" : "Katsushiro Okamoto",
+        "creditId" : "5e93b9d1ca4f6772c3806f40",
+        "gender" : 2,
+        "id" : 20830,
+        "name" : "Isao Kimura",
+        "order" : 6,
+        "profilePath" : "/afLPuf3x7UYXryAbqAGqmRcVNNW.jpg"
+      },
+      {
+        "castId" : 154,
+        "character" : "Shino",
+        "creditId" : "5e93ba18d55e4d00151a2e60",
+        "gender" : 1,
+        "id" : 20831,
+        "name" : "Keiko Tsushima",
+        "order" : 7,
+        "profilePath" : "/c4h0z00YkEUav0lGHoqVpeUzbul.jpg"
+      },
+      {
+        "castId" : 155,
+        "character" : "Rikichi's Wife",
+        "creditId" : "5e93ba717a97ab00140deb89",
+        "gender" : 1,
+        "id" : 554250,
+        "name" : "Yukiko Shimazaki",
+        "order" : 8,
+        "profilePath" : "/wX1QqvkIdBQbNexTCxbmXyu6dUf.jpg"
+      },
+      {
+        "castId" : 156,
+        "character" : "Manzô - Father of Shino",
+        "creditId" : "5e93ba9dca4f67001a814637",
+        "gender" : 2,
+        "id" : 96552,
+        "name" : "Kamatari Fujiwara",
+        "order" : 9,
+        "profilePath" : "/jf1aok2Ln5XG805BDzBJc2PjZQg.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Mosuke",
+        "creditId" : "52fe423bc3a36847f800e021",
+        "gender" : 2,
+        "id" : 134272,
+        "name" : "Yoshio Kosugi",
+        "order" : 10,
+        "profilePath" : "/gIlrjQoolcTbkvjm1uNTANdiDE9.jpg"
+      },
+      {
+        "castId" : 157,
+        "character" : "Yohei",
+        "creditId" : "5e93bb108e87020013cd4e73",
+        "gender" : 2,
+        "id" : 34377,
+        "name" : "Bokuzen Hidari",
+        "order" : 11,
+        "profilePath" : "/kvISvHgKAAWVPOnDjgVHWOgSOaO.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe423bc3a36847f800dfef",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 5026,
+        "job" : "Screenplay",
+        "name" : "Akira Kurosawa",
+        "profilePath" : "/ca8fRqLDfTJTCamLKHp70up23ET.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800dfe3",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7449,
+        "job" : "Screenplay",
+        "name" : "Shinobu Hashimoto",
+        "profilePath" : "/Aakm6YsthiBZHdkfE7OnqPVyrPl.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800dfe9",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 20827,
+        "job" : "Screenplay",
+        "name" : "Hideo Oguni",
+        "profilePath" : "/zwtFn7TEIkVPFcHuhrcSUtVKnhW.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800dfdd",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 5026,
+        "job" : "Director",
+        "name" : "Akira Kurosawa",
+        "profilePath" : "/ca8fRqLDfTJTCamLKHp70up23ET.jpg"
+      },
+      {
+        "creditId" : "52fe423bc3a36847f800e011",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 20832,
+        "job" : "Producer",
+        "name" : "Sōjirō Motoki",
+        "profilePath" : "/3elxuzpG4zmKcXmJxAkRnUDjCn7.jpg"
+      },
+      {
+        "creditId" : "569e76249251415af1000ea6",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 7460,
+        "job" : "Original Music Composer",
+        "name" : "Fumio Hayasaka",
+        "profilePath" : "/A4t45XV0SXKnYzZNkzrjCl4jHUy.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0047478",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "",
+  "id" : 346,
+  "imdbId" : "tt0047478",
+  "keywords" : [
+    {
+      "id" : 779,
+      "name" : "martial arts"
+    },
+    {
+      "id" : 233,
+      "name" : "japan"
+    },
+    {
+      "id" : 1462,
+      "name" : "samurai"
+    },
+    {
+      "id" : 1938,
+      "name" : "sword"
+    },
+    {
+      "id" : 4402,
+      "name" : "peasant"
+    },
+    {
+      "id" : 5331,
+      "name" : "village"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "ja",
+  "originalTitle" : "七人の侍",
+  "overview" : "A action film released in 1954. Synthetic fixture entry.",
+  "popularity" : 18.1961,
+  "posterPath" : "/lOMGc8bnSwQhS4XyE1S99uH8NXf.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 882,
+      "logoPath" : "/fRSWWjquvzcHjACbtF53utZFIll.png",
+      "name" : "TOHO",
+      "originCountry" : "JP"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "JP",
+      "name" : "Japan"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "-vromFdkqzE",
+      "name" : "Official Clip - Surrounded By Losers",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=-vromFdkqzE"
+    },
+    {
+      "key" : "faajRQrPPs8",
+      "name" : "Jim Cummings on SEVEN SAMURAI",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=faajRQrPPs8"
+    },
+    {
+      "key" : "RsRN65PlaIM",
+      "name" : "BFI 4K Restoration Trailer [Subtitled]",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=RsRN65PlaIM"
+    }
+  ],
+  "releaseDate" : "1954-04-26",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "70th Anniversary 4K re-release",
+            "release_date" : "2024-07-04T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1956-11-19T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "NR",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1997-01-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1998-08-05T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 105000000,
+  "runtime" : 207,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Seven Samurai",
+  "video" : false,
+  "voteAverage" : 8.451,
+  "voteCount" : 4482,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 46,
+          "id" : 258,
+          "logoPath" : "/32XVilXkVbrwV96O3N5i0rtuyd6.png",
+          "name" : "Criterion Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/346-qi-ren-no-shi/watch?locale=US"
+    }
+  ]
+}

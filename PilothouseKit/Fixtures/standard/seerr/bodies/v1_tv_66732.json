@@ -1,0 +1,972 @@
+{
+  "backdropPath" : "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CA",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "MA 15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "M18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "U/A 16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "B-15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PR",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "VI",
+        "rating" : "TV-14"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CH",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "15"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NZ",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "UA",
+        "rating" : "16+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ZA",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TW",
+        "rating" : "15+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ID",
+        "rating" : "D"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MY",
+        "rating" : "18"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "57599b039251410a99001cce",
+      "gender" : 2,
+      "id" : 1179422,
+      "name" : "Ross Duffer",
+      "original_name" : "Ross Duffer",
+      "profile_path" : "/AnZhpHzHKy0IWwn9KxkukXXWNte.jpg"
+    },
+    {
+      "credit_id" : "57599b0e925141378a002c87",
+      "gender" : 2,
+      "id" : 1179419,
+      "name" : "Matt Duffer",
+      "original_name" : "Matt Duffer",
+      "profile_path" : "/xaBSTbWWVmKcZN5RoIzPiF5RzZj.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Joyce Byers",
+        "creditId" : "5759b97bc3a3684ea90029c1",
+        "gender" : 1,
+        "id" : 1920,
+        "name" : "Winona Ryder",
+        "order" : 0,
+        "profilePath" : "/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+      },
+      {
+        "character" : "Jim Hopper",
+        "creditId" : "5759b986c3a3683e7c003967",
+        "gender" : 2,
+        "id" : 35029,
+        "name" : "David Harbour",
+        "order" : 1,
+        "profilePath" : "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+      },
+      {
+        "character" : "Eleven / Jane Hopper",
+        "creditId" : "579f8d3092514178bf003120",
+        "gender" : 1,
+        "id" : 1356210,
+        "name" : "Millie Bobby Brown",
+        "order" : 3,
+        "profilePath" : "/7dTkMQCAX8Fi4DuNTmyLrbZUUie.jpg"
+      },
+      {
+        "character" : "Mike Wheeler",
+        "creditId" : "5759b9909251416bab0002c4",
+        "gender" : 2,
+        "id" : 1442069,
+        "name" : "Finn Wolfhard",
+        "order" : 3,
+        "profilePath" : "/vgjd34eWfVL6GsLHwiwcAsjWLmo.jpg"
+      },
+      {
+        "character" : "Dustin Henderson",
+        "creditId" : "57a49317c3a36865ed000ee2",
+        "gender" : 2,
+        "id" : 1653291,
+        "name" : "Gaten Matarazzo",
+        "order" : 4,
+        "profilePath" : "/alVT7oDp8N5G9WLIApI9jqeuqHq.jpg"
+      },
+      {
+        "character" : "Lucas Sinclair",
+        "creditId" : "57a4932f9251411765000c50",
+        "gender" : 2,
+        "id" : 1474123,
+        "name" : "Caleb McLaughlin",
+        "order" : 6,
+        "profilePath" : "/4jVS3EziBn7bf97ErxkW7jsdiLM.jpg"
+      },
+      {
+        "character" : "Nancy Wheeler",
+        "creditId" : "5759b9a8c3a3683e9d0037d3",
+        "gender" : 1,
+        "id" : 1039011,
+        "name" : "Natalia Dyer",
+        "order" : 9,
+        "profilePath" : "/cQaa3XEiUTgJxp85VeFYFyblJIH.jpg"
+      },
+      {
+        "character" : "Jonathan Byers",
+        "creditId" : "5759b9b8c3a3684ea90029cf",
+        "gender" : 2,
+        "id" : 1448222,
+        "name" : "Charlie Heaton",
+        "order" : 10,
+        "profilePath" : "/8Se6WZuvRmoB990bT29OPgVAyBo.jpg"
+      },
+      {
+        "character" : "Steve Harrington",
+        "creditId" : "5759b9d89251410a9900213e",
+        "gender" : 2,
+        "id" : 1467219,
+        "name" : "Joe Keery",
+        "order" : 11,
+        "profilePath" : "/ayIAVLMfZGEGIFwAo3pPnY7p59.jpg"
+      },
+      {
+        "character" : "Will Byers",
+        "creditId" : "5759b99a9251416b530002a5",
+        "gender" : 2,
+        "id" : 1393177,
+        "name" : "Noah Schnapp",
+        "order" : 7,
+        "profilePath" : "/f8Gk3MUuz3xDNtcaErYB2RLgyPO.jpg"
+      },
+      {
+        "character" : "Karen Wheeler",
+        "creditId" : "5d2572b3a698cf0010ab272b",
+        "gender" : 1,
+        "id" : 20047,
+        "name" : "Cara Buono",
+        "order" : 16,
+        "profilePath" : "/QQv5pitEXvrGR4sgECvNDLwhTG.jpg"
+      },
+      {
+        "character" : "Max Mayfield",
+        "creditId" : "5a036004c3a3686391020cb3",
+        "gender" : 1,
+        "id" : 1590797,
+        "name" : "Sadie Sink",
+        "order" : 8,
+        "profilePath" : "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "695c87e08030bcb486178de2",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 4020675,
+        "job" : "Producer",
+        "name" : "Hilary Leavitt",
+        "profilePath" : "/4gYDSEilXqs2zH08G7EuX48P9gF.jpg"
+      },
+      {
+        "creditId" : "59fca6afc3a3681aa5032812",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 3025043,
+        "job" : "Producer",
+        "name" : "Rand Geiger",
+        "profilePath" : "/g2Z48uANoM11o45xYuEWOwFRsSn.jpg"
+      },
+      {
+        "creditId" : "60a81e21d55e4d003f146125",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2225636,
+        "job" : "Original Music Composer",
+        "name" : "Michael Stein",
+        "profilePath" : "/lE1hcJkgi4MGtDN0jZh93OCaWw5.jpg"
+      },
+      {
+        "creditId" : "60a81e185541fa006df080d3",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1685626,
+        "job" : "Original Music Composer",
+        "name" : "Kyle Dixon",
+        "profilePath" : "/9nqCQaFZwHovA5Xe3kk5MgahWo5.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "StrangerThingsTV",
+    "freebaseId" : null,
+    "freebaseMid" : "/m/0131ln7y",
+    "imdbId" : "tt4574334",
+    "instagramId" : "strangerthingstv",
+    "tvdbId" : 305288,
+    "tvrageId" : 48493,
+    "twitterId" : "Stranger_Things"
+  },
+  "firstAirDate" : "2016-07-15",
+  "genres" : [
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    },
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    }
+  ],
+  "homepage" : "https://www.netflix.com/title/80057281",
+  "id" : 66732,
+  "inProduction" : false,
+  "keywords" : [
+    {
+      "id" : 1299,
+      "name" : "monster"
+    },
+    {
+      "id" : 1415,
+      "name" : "small town"
+    },
+    {
+      "id" : 1447,
+      "name" : "indiana, usa"
+    },
+    {
+      "id" : 1706,
+      "name" : "experiment"
+    },
+    {
+      "id" : 3335,
+      "name" : "halloween"
+    },
+    {
+      "id" : 6054,
+      "name" : "friendship"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2025-12-31",
+  "lastEpisodeToAir" : {
+    "airDate" : "2025-12-31",
+    "episodeNumber" : 8,
+    "id" : 5607051,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 5,
+    "showId" : 66732,
+    "stillPath" : "/kP23RWbUWM6vGhT9PxFyP5VT3y4.jpg",
+    "voteAverage" : 7.014,
+    "voteCount" : 285
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:00.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 2,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "stranger-things",
+    "externalServiceSlug4k" : null,
+    "id" : 13,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2026-01-01T04:00:00.156Z",
+    "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-23T12:24:00.000Z",
+        "id" : 31,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:00.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 2,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "stranger-things",
+          "externalServiceSlug4k" : null,
+          "id" : 13,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.156Z",
+          "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/stranger-things",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 66732,
+          "tvdbId" : 305288,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 4,
+        "seasons" : [
+          {
+            "createdAt" : "2025-11-23T12:24:00.000Z",
+            "id" : 40,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:24:00.000Z",
+            "id" : 41,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:24:00.000Z",
+            "id" : 42,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-11-23T12:24:00.000Z",
+            "id" : 43,
+            "seasonNumber" : 4,
+            "status" : 5,
+            "updatedAt" : "2025-11-30T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-11-30T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-12-20T23:03:01.000Z",
+        "id" : 78,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:00.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 2,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "stranger-things",
+          "externalServiceSlug4k" : null,
+          "id" : 13,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.156Z",
+          "mediaAddedAt" : "2025-11-23T12:06:00.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/stranger-things",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 66732,
+          "tvdbId" : 305288,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 4,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-20T23:03:01.000Z",
+            "id" : 59,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-12-20T23:03:01.000Z",
+            "id" : 60,
+            "seasonNumber" : 2,
+            "status" : 5,
+            "updatedAt" : "2025-12-21T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-12-20T23:03:01.000Z",
+            "id" : 61,
+            "seasonNumber" : 3,
+            "status" : 5,
+            "updatedAt" : "2026-01-01T03:30:00.000Z"
+          },
+          {
+            "createdAt" : "2025-12-20T23:03:01.000Z",
+            "id" : 62,
+            "seasonNumber" : 4,
+            "status" : 5,
+            "updatedAt" : "2025-12-22T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2026-01-01T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 11,
+        "seasonNumber" : 1,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 12,
+        "seasonNumber" : 2,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 15,
+        "seasonNumber" : 3,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2026-01-01T03:30:00.000Z"
+      },
+      {
+        "createdAt" : "2025-11-30T03:30:00.000Z",
+        "id" : 17,
+        "seasonNumber" : 4,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-22T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/stranger-things",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 66732,
+    "tvdbId" : 305288,
+    "updatedAt" : "2026-01-01T04:00:00.000Z"
+  },
+  "name" : "Stranger Things",
+  "networks" : [
+    {
+      "id" : 213,
+      "logoPath" : "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "name" : "Netflix",
+      "originCountry" : ""
+    }
+  ],
+  "numberOfEpisodes" : 42,
+  "numberOfSeasons" : 5,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "Stranger Things",
+  "overview" : "A action & adventure series that premiered in 2016 on Netflix. Synthetic fixture entry.",
+  "popularity" : 110.2989,
+  "posterPath" : "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 2575,
+      "logoPath" : "/9YJrHYlcfHtwtulkFMAies3aFEl.png",
+      "name" : "21 Laps Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 170090,
+      "logoPath" : null,
+      "name" : "Monkey Massacre Productions",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 184664,
+      "logoPath" : "/4qv40ryAKUzvwptbv13eXUAl1Wm.png",
+      "name" : "Upside Down Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "ymEtDTvnezA",
+      "name" : "Unboxing",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=ymEtDTvnezA"
+    },
+    {
+      "key" : "s6eD4EU4cPw",
+      "name" : "One week to go",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=s6eD4EU4cPw"
+    },
+    {
+      "key" : "mnd7sFt5c3A",
+      "name" : "Season 1 Trailer 1",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=mnd7sFt5c3A"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2016-07-15",
+      "episodeCount" : 8,
+      "id" : 77680,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/oHu8CAhFkGgGNkANgdl59BrIRAb.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2017-10-27",
+      "episodeCount" : 9,
+      "id" : 83248,
+      "name" : "Stranger Things 2",
+      "overview" : "",
+      "posterPath" : "/lXS60geme1LlEob5Wgvj3KilClA.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2019-07-04",
+      "episodeCount" : 8,
+      "id" : 115216,
+      "name" : "Stranger Things 3",
+      "overview" : "",
+      "posterPath" : "/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg",
+      "seasonNumber" : 3
+    },
+    {
+      "airDate" : "2022-05-27",
+      "episodeCount" : 9,
+      "id" : 163313,
+      "name" : "Stranger Things 4",
+      "overview" : "",
+      "posterPath" : "/zvGTZYDCoMSMIBkXExxRxLYimqN.jpg",
+      "seasonNumber" : 4
+    },
+    {
+      "airDate" : "2025-11-26",
+      "episodeCount" : 8,
+      "id" : 402292,
+      "name" : "Stranger Things 5",
+      "overview" : "",
+      "posterPath" : "/5i5Fg549J27knMvhI5NRM2FT3Gn.jpg",
+      "seasonNumber" : 5
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Ended",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.54,
+  "voteCount" : 22189,
+  "watchProviders" : [
+    {
+      "buy" : [
+
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 3,
+          "id" : 8,
+          "logoPath" : "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "name" : "Netflix"
+        },
+        {
+          "displayPriority" : 155,
+          "id" : 1796,
+          "logoPath" : "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+          "name" : "Netflix Standard with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/66732-stranger-things/watch?locale=US"
+    }
+  ]
+}

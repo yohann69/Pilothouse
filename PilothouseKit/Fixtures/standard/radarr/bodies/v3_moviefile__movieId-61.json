@@ -1,0 +1,69 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "dateAdded" : "2025-12-30T17:45:13Z",
+    "edition" : "",
+    "id" : 42,
+    "indexerFlags" : 0,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "mediaInfo" : {
+      "audioBitrate" : 0,
+      "audioChannels" : 2,
+      "audioCodec" : "AAC",
+      "audioLanguages" : "und",
+      "audioStreamCount" : 1,
+      "audioStreams" : [
+        {
+          "bitrate" : 0,
+          "channelPositions" : "stereo",
+          "channels" : 2,
+          "codec" : "AAC",
+          "language" : "und",
+          "profile" : "LC"
+        }
+      ],
+      "resolution" : "2044x1080",
+      "runTime" : "1:48:27",
+      "scanType" : "Progressive",
+      "subtitleStreams" : [
+
+      ],
+      "subtitles" : "",
+      "videoBitDepth" : 8,
+      "videoBitrate" : 0,
+      "videoCodec" : "h265",
+      "videoDynamicRange" : "",
+      "videoDynamicRangeType" : "",
+      "videoFps" : 60
+    },
+    "movieId" : 61,
+    "originalFilePath" : "",
+    "path" : "/data/media/movies/Inception (2010)/Inception (2010) WEBRip-1080p.mkv",
+    "quality" : {
+      "quality" : {
+        "id" : 15,
+        "modifier" : "none",
+        "name" : "WEBRip-1080p",
+        "resolution" : 1080,
+        "source" : "webrip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "relativePath" : "Inception (2010) WEBRip-1080p.mkv",
+    "sceneName" : "Inception.2010.1080p.WEB-DL.x264-SYNTH",
+    "size" : 6655824579
+  }
+]

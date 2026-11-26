@@ -1,0 +1,651 @@
+{
+  "adult" : false,
+  "backdropPath" : "/91SnazWmEWnnH988aaz0l6NaWY9.jpg",
+  "budget" : 20000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 146,
+        "character" : "Lawrence",
+        "creditId" : "67485f3d10946c29c602a8ae",
+        "gender" : 2,
+        "id" : 5469,
+        "name" : "Ralph Fiennes",
+        "order" : 0,
+        "profilePath" : "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+      },
+      {
+        "castId" : 147,
+        "character" : "Bellini",
+        "creditId" : "67485f8510946c29c602a8cc",
+        "gender" : 2,
+        "id" : 2283,
+        "name" : "Stanley Tucci",
+        "order" : 1,
+        "profilePath" : "/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
+      },
+      {
+        "castId" : 148,
+        "character" : "Tremblay",
+        "creditId" : "67485fc01992d710d3acb279",
+        "gender" : 2,
+        "id" : 12074,
+        "name" : "John Lithgow",
+        "order" : 2,
+        "profilePath" : "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+      },
+      {
+        "castId" : 149,
+        "character" : "Sister Agnes",
+        "creditId" : "6748600bd43b4d11cd4bd666",
+        "gender" : 1,
+        "id" : 6588,
+        "name" : "Isabella Rossellini",
+        "order" : 3,
+        "profilePath" : "/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg"
+      },
+      {
+        "castId" : 150,
+        "character" : "Adeyemi",
+        "creditId" : "6748607dcab0a238dddcf067",
+        "gender" : 2,
+        "id" : 1240427,
+        "name" : "Lucian Msamati",
+        "order" : 4,
+        "profilePath" : "/vGPnCNjSL4JwVQ4yqh0XLK2GpXM.jpg"
+      },
+      {
+        "castId" : 151,
+        "character" : "Benitez",
+        "creditId" : "674860c0446b8badda2f2d33",
+        "gender" : 2,
+        "id" : 3935515,
+        "name" : "Carlos Diehz",
+        "order" : 5,
+        "profilePath" : "/nFUIkEhybpBsIIUOWVUOJIgKUh5.jpg"
+      },
+      {
+        "castId" : 152,
+        "character" : "Tedesco",
+        "creditId" : "674860decab0a238dddcf09f",
+        "gender" : 2,
+        "id" : 2166,
+        "name" : "Sergio Castellitto",
+        "order" : 6,
+        "profilePath" : "/uq5xz7kinzgdclGOcechgfPBgYC.jpg"
+      },
+      {
+        "castId" : 153,
+        "character" : "O'Malley",
+        "creditId" : "674860ff71ccf8e1b0faa0ee",
+        "gender" : 2,
+        "id" : 31713,
+        "name" : "Brían F. O'Byrne",
+        "order" : 7,
+        "profilePath" : "/9obqr2sZ0cf4z2ZsZoaHslSx45V.jpg"
+      },
+      {
+        "castId" : 154,
+        "character" : "Sabbadin",
+        "creditId" : "6748611f2ed39a3af171de3c",
+        "gender" : 2,
+        "id" : 17817,
+        "name" : "Merab Ninidze",
+        "order" : 8,
+        "profilePath" : "/crnBu4gGp3JL92S940XKb8517HW.jpg"
+      },
+      {
+        "castId" : 155,
+        "character" : "Mandorff",
+        "creditId" : "674861461992d710d3acb357",
+        "gender" : 2,
+        "id" : 1052328,
+        "name" : "Thomas Loibl",
+        "order" : 9,
+        "profilePath" : "/8p5ojGY95pCQnI1xaiBprzKrwpb.jpg"
+      },
+      {
+        "castId" : 156,
+        "character" : "Wozniak",
+        "creditId" : "6748616d71ccf8e1b0faa10b",
+        "gender" : 2,
+        "id" : 12210,
+        "name" : "Jacek Koman",
+        "order" : 10,
+        "profilePath" : "/t72LPCMYV7xkGeRel1tGPyP4V1r.jpg"
+      },
+      {
+        "castId" : 157,
+        "character" : "Dead Pope",
+        "creditId" : "674861ed71ccf8e1b0faa138",
+        "gender" : 2,
+        "id" : 4935617,
+        "name" : "Bruno Novelli",
+        "order" : 11,
+        "profilePath" : null
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "627be397fd140b0053aa575d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 221522,
+        "job" : "Director",
+        "name" : "Edward Berger",
+        "profilePath" : "/st8iwTbaPHmX0lOiyGFC4sIcA8H.jpg"
+      },
+      {
+        "creditId" : "63f6eefc1f3319009ebee926",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 465,
+        "job" : "Producer",
+        "name" : "Tessa Ross",
+        "profilePath" : "/30XK7N6WvceKxb6rIT44zXr2nbB.jpg"
+      },
+      {
+        "creditId" : "63f6ef2c46f354008fc89192",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1677701,
+        "job" : "Producer",
+        "name" : "Alice Dawson",
+        "profilePath" : "/4SvetZttE6sDjuXqjhAhqrqfTjk.jpg"
+      },
+      {
+        "creditId" : "65ffd9543520e8017ed85c5d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1023809,
+        "job" : "Original Music Composer",
+        "name" : "Volker Bertelmann",
+        "profilePath" : "/6iZPE8RAh3twac8yHYPWRpWWPZ9.jpg"
+      },
+      {
+        "creditId" : "660f8db93f8ede0163e2eb86",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 2211578,
+        "job" : "Producer",
+        "name" : "Juliette Howell",
+        "profilePath" : "/uwYBQgQ78WaRDCJBQFYSCRNRicH.jpg"
+      },
+      {
+        "creditId" : "660f8dc12d531a017d7e34c6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 34338,
+        "job" : "Producer",
+        "name" : "Michael Jackman",
+        "profilePath" : "/gxOquz4yTgsHyOdjHVdcsoj6ltB.jpg"
+      },
+      {
+        "creditId" : "660f8db0fd6300017d1a8bb9",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 65434,
+        "job" : "Producer",
+        "name" : "Robert Harris",
+        "profilePath" : "/wvj8lIlSBtP9vZW6Vvzj29fy5OK.jpg"
+      },
+      {
+        "creditId" : "69866774b2054a999699da5f",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 64814,
+        "job" : "Screenplay",
+        "name" : "Peter Straughan",
+        "profilePath" : "/s5HaFovACVdUdjmMSWExDyYQxxk.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "conclavethefilm",
+    "imdbId" : "tt20215234",
+    "instagramId" : "conclavethefilm",
+    "twitterId" : "ConclaveTheFilm"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    }
+  ],
+  "homepage" : "https://www.focusfeatures.com/conclave",
+  "id" : 974576,
+  "imdbId" : "tt20215234",
+  "keywords" : [
+    {
+      "id" : 716,
+      "name" : "vatican (holy see)"
+    },
+    {
+      "id" : 717,
+      "name" : "pope"
+    },
+    {
+      "id" : 11001,
+      "name" : "religion"
+    },
+    {
+      "id" : 15134,
+      "name" : "election"
+    },
+    {
+      "id" : 157008,
+      "name" : "roman catholic church"
+    },
+    {
+      "id" : 161207,
+      "name" : "catholicism"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-25T19:06:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 45,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "974576",
+    "externalServiceSlug4k" : null,
+    "id" : 47,
+    "imdbId" : "tt20215234",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+    "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-25T19:06:01.000Z",
+        "id" : 80,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-25T19:06:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 45,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "974576",
+          "externalServiceSlug4k" : null,
+          "id" : 47,
+          "imdbId" : "tt20215234",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-25T19:06:01.000Z",
+          "mediaAddedAt" : "2025-12-25T19:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/974576",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 974576,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-26T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-26T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/974576",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 974576,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-26T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Conclave",
+  "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+  "popularity" : 10.0714,
+  "posterPath" : "/m5x8D0bZ3eKqIVWZ5y7TnZ2oTVg.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 7493,
+      "logoPath" : "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "name" : "FilmNation Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 112783,
+      "logoPath" : "/g95BBJvKyOawT3sGVXTdDG72Qad.png",
+      "name" : "House Productions",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 9350,
+      "logoPath" : "/xz60JVoUHpOeg1cJbxzMJiwbuL7.png",
+      "name" : "Indian Paintbrush",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "-iRlbCyCS-w",
+      "name" : "Cardinal Benítez Speech Following Car Bomb",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=-iRlbCyCS-w"
+    },
+    {
+      "key" : "1CzeDTQG1tE",
+      "name" : "Peter Straughan 'Conclave' Best Adapted Screenplay Press Room Speech | 97th Oscars (2025)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=1CzeDTQG1tE"
+    },
+    {
+      "key" : "piqHYodsjFk",
+      "name" : "Writer Peter Straughan Dives Deep with Sean Evans on Stanley Kubrick & More",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=piqHYodsjFk"
+    }
+  ],
+  "releaseDate" : "2024-10-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Mill Valley Film Festival",
+            "release_date" : "2024-10-03T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2024-08-30T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Philadelphia Film Festival",
+            "release_date" : "2024-10-21T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "MoMA - The Contenders",
+            "release_date" : "2024-12-05T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-01-29T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-10-25T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Re-Release",
+            "release_date" : "2025-01-17T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-11-26T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Peacock",
+            "release_date" : "2024-12-13T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Starz",
+            "release_date" : "2026-06-13T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2024-12-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Starz Cinema",
+            "release_date" : "2026-06-13T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 115657988,
+  "runtime" : 120,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Italian",
+      "iso_639_1" : "it",
+      "name" : "Italiano"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    },
+    {
+      "english_name" : "Latin",
+      "iso_639_1" : "la",
+      "name" : "Latin"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Conclave",
+  "video" : false,
+  "voteAverage" : 7.19,
+  "voteCount" : 3787,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 94,
+          "id" : 1794,
+          "logoPath" : "/adymMNlhhLlJl5xccRCrsh3OehD.png",
+          "name" : "Starz Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/974576-conclave/watch?locale=US"
+    }
+  ]
+}

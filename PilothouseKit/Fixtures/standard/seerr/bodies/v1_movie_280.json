@@ -1,0 +1,546 @@
+{
+  "adult" : false,
+  "backdropPath" : "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+  "budget" : 102000000,
+  "collection" : {
+    "backdropPath" : "/sCnBEw2Yu6foEjs4Xb4eMddYHRo.jpg",
+    "id" : 528,
+    "name" : "The Terminator Collection",
+    "posterPath" : "/kpZxdNsAV7qTdTLwKM5NLqa7GEo.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 1,
+        "character" : "The Terminator",
+        "creditId" : "52fe4231c3a36847f800b283",
+        "gender" : 2,
+        "id" : 1100,
+        "name" : "Arnold Schwarzenegger",
+        "order" : 0,
+        "profilePath" : "/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Sarah Connor",
+        "creditId" : "52fe4231c3a36847f800b28d",
+        "gender" : 1,
+        "id" : 2713,
+        "name" : "Linda Hamilton",
+        "order" : 1,
+        "profilePath" : "/7FNn9Z5xkRS9EFbGL2tpmpph9xV.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "John Connor",
+        "creditId" : "52fe4231c3a36847f800b297",
+        "gender" : 2,
+        "id" : 820,
+        "name" : "Edward Furlong",
+        "order" : 2,
+        "profilePath" : "/e221dMIBgb6Lk092GIkHB9ohQF1.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "T-1000",
+        "creditId" : "52fe4231c3a36847f800b29b",
+        "gender" : 2,
+        "id" : 418,
+        "name" : "Robert Patrick",
+        "order" : 3,
+        "profilePath" : "/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Dr. Silberman",
+        "creditId" : "52fe4231c3a36847f800b29f",
+        "gender" : 2,
+        "id" : 2716,
+        "name" : "Earl Boen",
+        "order" : 4,
+        "profilePath" : "/nRAlyqkAA84gCTDwjFR77avdfHK.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Miles Dyson",
+        "creditId" : "52fe4231c3a36847f800b2a3",
+        "gender" : 2,
+        "id" : 3977,
+        "name" : "Joe Morton",
+        "order" : 5,
+        "profilePath" : "/w7rGWWSGKWWukojLbZOQJ5yh9jv.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Tarissa Dyson",
+        "creditId" : "52fe4231c3a36847f800b2a7",
+        "gender" : 1,
+        "id" : 3978,
+        "name" : "S. Epatha Merkerson",
+        "order" : 6,
+        "profilePath" : "/pXCmHxrWzlv1kPZSxJXFM45QgOP.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Enrique Salceda",
+        "creditId" : "52fe4231c3a36847f800b2ab",
+        "gender" : 2,
+        "id" : 3979,
+        "name" : "Castulo Guerra",
+        "order" : 7,
+        "profilePath" : "/nYZihE7w1baKehLmDQb0eKEqYqF.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Tim",
+        "creditId" : "52fe4231c3a36847f800b2af",
+        "gender" : 2,
+        "id" : 3980,
+        "name" : "Danny Cooksey",
+        "order" : 8,
+        "profilePath" : "/1diDYWnss7hsYzRru9nfPCyg6Yb.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Janelle Voight",
+        "creditId" : "52fe4231c3a36847f800b2b3",
+        "gender" : 1,
+        "id" : 3981,
+        "name" : "Jenette Goldstein",
+        "order" : 9,
+        "profilePath" : "/4YZVLLWEFtxPLaOAlndfzxH1WG1.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Todd Voight",
+        "creditId" : "52fe4231c3a36847f800b2b7",
+        "gender" : 2,
+        "id" : 3982,
+        "name" : "Xander Berkeley",
+        "order" : 10,
+        "profilePath" : "/hl4wBCJXqpOfaoW2oaH9cCilavg.jpg"
+      },
+      {
+        "castId" : 243,
+        "character" : "Twin Sarah",
+        "creditId" : "5e761519357c0000194e816b",
+        "gender" : 1,
+        "id" : 2573580,
+        "name" : "Leslie Hamilton Gearren",
+        "order" : 11,
+        "profilePath" : "/zByeB0zD9Hi2FHCwPPg9x3qu5t2.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4231c3a36847f800b335",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2711,
+        "job" : "Writer",
+        "name" : "William Wisher",
+        "profilePath" : "/tcSuYg13SNk5TRkJdV1K1s8D8Jr.jpg"
+      },
+      {
+        "creditId" : "52fe4231c3a36847f800b2bd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Producer",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4231c3a36847f800b289",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Director",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4231c3a36847f800b33b",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2710,
+        "job" : "Writer",
+        "name" : "James Cameron",
+        "profilePath" : "/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
+      },
+      {
+        "creditId" : "52fe4231c3a36847f800b2e1",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 2722,
+        "job" : "Original Music Composer",
+        "name" : "Brad Fiedel",
+        "profilePath" : "/u7nKFeDaMAdrr1X3lJ3cCyrAECh.jpg"
+      },
+      {
+        "creditId" : "6446cb38c8f3c42afb453d89",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 30148,
+        "job" : "Producer",
+        "name" : "Van Ling",
+        "profilePath" : "/mTNZe7bBHIVaJgbzIx53vJftzp9.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "terminator2",
+    "imdbId" : "tt0103064",
+    "instagramId" : "t2movie",
+    "twitterId" : "Terminator2Mov"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "https://www.lionsgate.com/movies/terminator-2-judgment-day",
+  "id" : 280,
+  "imdbId" : "tt0103064",
+  "keywords" : [
+    {
+      "id" : 312,
+      "name" : "man vs machine"
+    },
+    {
+      "id" : 310,
+      "name" : "artificial intelligence (a.i.)"
+    },
+    {
+      "id" : 679,
+      "name" : "cyborg"
+    },
+    {
+      "id" : 1366,
+      "name" : "shotgun"
+    },
+    {
+      "id" : 4565,
+      "name" : "dystopia"
+    },
+    {
+      "id" : 11426,
+      "name" : "moral ambiguity"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Terminator 2: Judgment Day",
+  "overview" : "A action film released in 1991. Synthetic fixture entry.",
+  "popularity" : 28.9394,
+  "posterPath" : "/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 275,
+      "logoPath" : "/oLnOYtAjF0z9CrqJqWptFkhHOQG.png",
+      "name" : "Carolco Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 1280,
+      "logoPath" : null,
+      "name" : "Pacific Western",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 574,
+      "logoPath" : "/8wdmrfGcDx3TJxYiiDksLzAW4pB.png",
+      "name" : "Lightstorm Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 183,
+      "logoPath" : "/eadyph99FClrWlnE0jPniwOcvvw.png",
+      "name" : "Le Studio Canal+",
+      "originCountry" : "FR"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "FR",
+      "name" : "France"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "6pGbqdqnKXY",
+      "name" : "August 29: Skynet takes over. Today is JUDGMENT DAY.",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=6pGbqdqnKXY"
+    },
+    {
+      "key" : "bZgIESxakso",
+      "name" : "35th Anniversary",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=bZgIESxakso"
+    },
+    {
+      "key" : "BuBD2s2NmEM",
+      "name" : "35th Anniversary Trailer",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=BuBD2s2NmEM"
+    }
+  ],
+  "releaseDate" : "1991-07-03",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Century City, California",
+            "release_date" : "1991-07-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2016-04-21T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D re-release",
+            "release_date" : "2017-08-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "35th Anniversary re-release",
+            "release_date" : "2026-08-28T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1991-07-03T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD (The Ultimate Edition)",
+            "release_date" : "2000-08-29T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc / VHS",
+            "release_date" : "1991-12-11T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Theatrical Cut DVD",
+            "release_date" : "1997-10-22T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD (Extreme Edition)",
+            "release_date" : "2003-06-03T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2006-06-27T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray (Skynet Edition)",
+            "release_date" : "2009-05-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D Blu-ray",
+            "release_date" : "2017-12-26T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 517814175,
+  "runtime" : 137,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Terminator 2: Judgment Day",
+  "video" : false,
+  "voteAverage" : 8.179,
+  "voteCount" : 15244,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/280-terminator-2-judgment-day/watch?locale=US"
+    }
+  ]
+}

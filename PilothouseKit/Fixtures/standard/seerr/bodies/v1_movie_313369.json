@@ -1,0 +1,573 @@
+{
+  "adult" : false,
+  "backdropPath" : "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+  "budget" : 30000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 26,
+        "character" : "Sebastian",
+        "creditId" : "575d52d99251415a0a004d9f",
+        "gender" : 2,
+        "id" : 30614,
+        "name" : "Ryan Gosling",
+        "order" : 0,
+        "profilePath" : "/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Mia",
+        "creditId" : "575d52e3c3a3684516000671",
+        "gender" : 1,
+        "id" : 54693,
+        "name" : "Emma Stone",
+        "order" : 1,
+        "profilePath" : "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Keith",
+        "creditId" : "575d53ed9251412443001dc0",
+        "gender" : 2,
+        "id" : 113461,
+        "name" : "John Legend",
+        "order" : 2,
+        "profilePath" : "/mvEUY4XURqTHSxnIDmEW1rcIxgm.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Laura",
+        "creditId" : "575d53d49251412443001db8",
+        "gender" : 1,
+        "id" : 14892,
+        "name" : "Rosemarie DeWitt",
+        "order" : 3,
+        "profilePath" : "/44sxIdGtYN24R14OmnZbCpcd8J8.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Greg",
+        "creditId" : "575d53bfc3a368451600069c",
+        "gender" : 2,
+        "id" : 168877,
+        "name" : "Finn Wittrock",
+        "order" : 4,
+        "profilePath" : "/gwGMGTmli0uBF7eAhhXePWhYNFJ.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Tracy",
+        "creditId" : "575d53f8c3a3685e2a0002c4",
+        "gender" : 1,
+        "id" : 1486488,
+        "name" : "Callie Hernandez",
+        "order" : 5,
+        "profilePath" : "/doMXlhTAYCy8gH43yYA6m9ymxhd.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Caitlin",
+        "creditId" : "575d53cbc3a36873a3003410",
+        "gender" : 1,
+        "id" : 1457238,
+        "name" : "Sonoya Mizuno",
+        "order" : 6,
+        "profilePath" : "/WVROOHuk6G6QgVe0pU8R2i1fsE.jpg"
+      },
+      {
+        "castId" : 41,
+        "character" : "Alexis",
+        "creditId" : "575d54479251414ed500167e",
+        "gender" : 1,
+        "id" : 1427680,
+        "name" : "Jessica Rothe",
+        "order" : 7,
+        "profilePath" : "/oItPXy56W0Y5taqIMZilRtnPDMn.jpg"
+      },
+      {
+        "castId" : 334,
+        "character" : "David",
+        "creditId" : "57df4f8fc3a3681da00036eb",
+        "gender" : 2,
+        "id" : 16857,
+        "name" : "Tom Everett Scott",
+        "order" : 8,
+        "profilePath" : "/nVDihOvsSm7kmeyHLtAcEzrrSYC.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Josh",
+        "creditId" : "575d54019251412b0c003132",
+        "gender" : 2,
+        "id" : 928532,
+        "name" : "Josh Pence",
+        "order" : 9,
+        "profilePath" : "/tkDFl0BEVCUcwKR30ICeG3yCTbr.jpg"
+      },
+      {
+        "castId" : 29,
+        "character" : "Bill",
+        "creditId" : "575d52fac3a3685e2a000272",
+        "gender" : 2,
+        "id" : 18999,
+        "name" : "J.K. Simmons",
+        "order" : 10,
+        "profilePath" : "/ScmKoJ9eiSUOthAt1PDNLi8Fkw.jpg"
+      },
+      {
+        "castId" : 84,
+        "character" : "Famous Actress",
+        "creditId" : "575d5886c3a36873a3003555",
+        "gender" : 1,
+        "id" : 1123299,
+        "name" : "Amiée Conn",
+        "order" : 11,
+        "profilePath" : "/wAcmKIkZOfuS3gKnUTUW9Epu6Yy.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "5499b81dc3a3682f1e000009",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 136495,
+        "job" : "Writer",
+        "name" : "Damien Chazelle",
+        "profilePath" : "/14kRZ3XxNMyBv717YQSXr3wCucy.jpg"
+      },
+      {
+        "creditId" : "5551c3c89251414f390045d0",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1313359,
+        "job" : "Producer",
+        "name" : "Jordan Horowitz",
+        "profilePath" : "/73EsiSByOy83XLf9gdjma47ONVw.jpg"
+      },
+      {
+        "creditId" : "56b29139c3a36845ae000f90",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 23485,
+        "job" : "Producer",
+        "name" : "Marc Platt",
+        "profilePath" : "/AdhoMikWWe1vjar68fuvekURno2.jpg"
+      },
+      {
+        "creditId" : "57ae3dc5c3a3686828000401",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1419631,
+        "job" : "Original Music Composer",
+        "name" : "Justin Hurwitz",
+        "profilePath" : "/4a03MPhWE8u0NGJF9wt0wbBcFWn.jpg"
+      },
+      {
+        "creditId" : "586d7740925141431b0019a7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1638298,
+        "job" : "Producer",
+        "name" : "Fred Berger",
+        "profilePath" : "/7ZnEZ8DVEBtpuNLXTNMj9T4ERb9.jpg"
+      },
+      {
+        "creditId" : "5a3cca72c3a36814a80b7043",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 5371,
+        "job" : "Producer",
+        "name" : "Gary Gilbert",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "5e85d33f98f1f10012ab104b",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 136495,
+        "job" : "Director",
+        "name" : "Damien Chazelle",
+        "profilePath" : "/14kRZ3XxNMyBv717YQSXr3wCucy.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "LaLaLand",
+    "imdbId" : "tt3783958",
+    "instagramId" : "lalaland",
+    "twitterId" : "LaLaLand"
+  },
+  "genres" : [
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    }
+  ],
+  "homepage" : "https://www.lionsgate.com/movies/la-la-land",
+  "id" : 313369,
+  "imdbId" : "tt3783958",
+  "keywords" : [
+    {
+      "id" : 246,
+      "name" : "dancing"
+    },
+    {
+      "id" : 1691,
+      "name" : "dance"
+    },
+    {
+      "id" : 1416,
+      "name" : "jazz"
+    },
+    {
+      "id" : 4344,
+      "name" : "musical"
+    },
+    {
+      "id" : 3734,
+      "name" : "ambition"
+    },
+    {
+      "id" : 4623,
+      "name" : "casting"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:57:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 65,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "313369",
+    "externalServiceSlug4k" : null,
+    "id" : 69,
+    "imdbId" : "tt3783958",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-30T17:57:01.000Z",
+    "mediaAddedAt" : "2025-12-30T17:57:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:57:01.000Z",
+        "id" : 102,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:57:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 65,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "313369",
+          "externalServiceSlug4k" : null,
+          "id" : 69,
+          "imdbId" : "tt3783958",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-30T17:57:01.000Z",
+          "mediaAddedAt" : "2025-12-30T17:57:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/313369",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 313369,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-31T03:00:04.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-31T03:00:04.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/313369",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 313369,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-31T03:00:04.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "La La Land",
+  "overview" : "A comedy film released in 2016. Synthetic fixture entry.",
+  "popularity" : 21.8597,
+  "posterPath" : "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 491,
+      "logoPath" : "/5LvDUt3KmvRnXQ4NrdWJYHeuA8J.png",
+      "name" : "Summit Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 10161,
+      "logoPath" : null,
+      "name" : "Gilbert Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 53247,
+      "logoPath" : null,
+      "name" : "Impostor Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 2527,
+      "logoPath" : "/mNSqvPrlkAcdQlEZ3Ttmx75Z8Xw.png",
+      "name" : "Marc Platt Productions",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Zfy4rGzZDes",
+      "name" : "10th Anniversary Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=Zfy4rGzZDes"
+    },
+    {
+      "key" : "utSHlFMlONM",
+      "name" : "Love Letter to Los Angeles - The Making Of",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=utSHlFMlONM"
+    },
+    {
+      "key" : "ybdx-4VbwxI",
+      "name" : "The Epilogue - The Making Of",
+      "site" : "YouTube",
+      "size" : 720,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=ybdx-4VbwxI"
+    }
+  ],
+  "releaseDate" : "2016-12-01",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2016-09-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2016-12-09T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "10th Anniversary re-release",
+            "release_date" : "2026-08-16T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2016-12-16T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "IMAX",
+            "release_date" : "2017-01-13T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2017-04-11T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 509183536,
+  "runtime" : 129,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "La La Land",
+  "video" : false,
+  "voteAverage" : 7.891,
+  "voteCount" : 18776,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 166,
+          "id" : 2358,
+          "logoPath" : "/1356slxu4QrHOMrEVDKHJXRo5sW.png",
+          "name" : "Lionsgate+ Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/313369-la-la-land/watch?locale=US"
+    }
+  ]
+}

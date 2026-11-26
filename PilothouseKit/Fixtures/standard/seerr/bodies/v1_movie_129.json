@@ -1,0 +1,449 @@
+{
+  "adult" : false,
+  "backdropPath" : "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+  "budget" : 19000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Chihiro (voice)",
+        "creditId" : "52fe421bc3a36847f8004a97",
+        "gender" : 1,
+        "id" : 19587,
+        "name" : "Rumi Hiiragi",
+        "order" : 0,
+        "profilePath" : "/nTKM4GgfkrZvAOFL55uhEuckt7M.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Haku (voice)",
+        "creditId" : "52fe421bc3a36847f8004a9b",
+        "gender" : 2,
+        "id" : 19588,
+        "name" : "Miyu Irino",
+        "order" : 1,
+        "profilePath" : "/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Yubaba / Zeniba (voice)",
+        "creditId" : "52fe421bc3a36847f8004a9f",
+        "gender" : 1,
+        "id" : 19589,
+        "name" : "Mari Natsuki",
+        "order" : 2,
+        "profilePath" : "/MIFzUc77Sx57FQOZsoiGWEbpH2.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Father (voice)",
+        "creditId" : "52fe421bc3a36847f8004aa3",
+        "gender" : 2,
+        "id" : 19590,
+        "name" : "Takashi Naito",
+        "order" : 3,
+        "profilePath" : "/xwsm0ygjG79jLIogutwo6r64igy.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Mother (voice)",
+        "creditId" : "52fe421bc3a36847f8004aa7",
+        "gender" : 1,
+        "id" : 19591,
+        "name" : "Yasuko Sawaguchi",
+        "order" : 4,
+        "profilePath" : "/rWspusb13VeJowmctnniXYYTcqq.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Aogaeru (voice)",
+        "creditId" : "52fe421bc3a36847f8004aab",
+        "gender" : 2,
+        "id" : 19592,
+        "name" : "Tatsuya Gashuin",
+        "order" : 5,
+        "profilePath" : "/fLqIdkShknsJmZy4EfBWuWyHN4C.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Boh (voice)",
+        "creditId" : "52fe421bc3a36847f8004b17",
+        "gender" : 2,
+        "id" : 225730,
+        "name" : "Ryunosuke Kamiki",
+        "order" : 6,
+        "profilePath" : "/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Rin (voice)",
+        "creditId" : "52fe421bc3a36847f8004aaf",
+        "gender" : 1,
+        "id" : 19594,
+        "name" : "Yumi Tamai",
+        "order" : 7,
+        "profilePath" : "/x9Td7e5F21cK9S1FCkobfqiJZ1c.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Bandai Frog (voice)",
+        "creditId" : "52fe421bc3a36847f8004b07",
+        "gender" : 2,
+        "id" : 40450,
+        "name" : "Yo Oizumi",
+        "order" : 8,
+        "profilePath" : "/qw5KLuww2AEAk6JEssEkJY3wBn1.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "River Spirit (voice)",
+        "creditId" : "52fe421bc3a36847f8004b0b",
+        "gender" : 2,
+        "id" : 554423,
+        "name" : "Koba Hayashi",
+        "order" : 9,
+        "profilePath" : "/ceQ58tRgqMZ9gePHg8xkKarZm0M.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Chichiyaku (voice)",
+        "creditId" : "52fe421bc3a36847f8004b0f",
+        "gender" : 2,
+        "id" : 20334,
+        "name" : "Tsunehiko Kamijou",
+        "order" : 10,
+        "profilePath" : "/v2poQi0qYEWdTaMf2pVTWmcdwZp.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Aniyaku (voice)",
+        "creditId" : "52fe421bc3a36847f8004b13",
+        "gender" : 2,
+        "id" : 544088,
+        "name" : "Takehiko Ono",
+        "order" : 11,
+        "profilePath" : "/8gcT8znk0l3YVZKvL7eVxYublTl.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe421bc3a36847f8004a8d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 608,
+        "job" : "Director",
+        "name" : "Hayao Miyazaki",
+        "profilePath" : "/ouhjt9KugzhWtdEyBPipihB3ic8.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f8004ab5",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1417,
+        "job" : "Producer",
+        "name" : "Toshio Suzuki",
+        "profilePath" : "/h8KzdSl5kIHgXputSBhxDZ1CA1g.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f8004ac1",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 636,
+        "job" : "Original Music Composer",
+        "name" : "Joe Hisaishi",
+        "profilePath" : "/xmDT8LoDPIyV4f7Q2yPwETSey6k.jpg"
+      },
+      {
+        "creditId" : "69939e113fbae15df32af8dc",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 608,
+        "job" : "Screenplay",
+        "name" : "Hayao Miyazaki",
+        "profilePath" : "/ouhjt9KugzhWtdEyBPipihB3ic8.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0245429",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 14,
+      "name" : "Fantasy"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "https://gkids.com/films/spirited-away",
+  "id" : 129,
+  "imdbId" : "tt0245429",
+  "keywords" : [
+    {
+      "id" : 616,
+      "name" : "witch"
+    },
+    {
+      "id" : 970,
+      "name" : "parent child relationship"
+    },
+    {
+      "id" : 3762,
+      "name" : "darkness"
+    },
+    {
+      "id" : 4652,
+      "name" : "bath house"
+    },
+    {
+      "id" : 2343,
+      "name" : "magic"
+    },
+    {
+      "id" : 13153,
+      "name" : "spirit"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "ja",
+  "originalTitle" : "千と千尋の神隠し",
+  "overview" : "A animation film released in 2001. Synthetic fixture entry.",
+  "popularity" : 42.1296,
+  "posterPath" : "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 10342,
+      "logoPath" : "/uFuxPEZRUcBTEiYIxjHJq62Vr77.png",
+      "name" : "Studio Ghibli",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 1779,
+      "logoPath" : "/41nGzTdCnORYZIZzaGZtfsBwQCl.png",
+      "name" : "Tokuma Shoten",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 6755,
+      "logoPath" : "/bWiM2iY82B32NGmPCOFatgfekIR.png",
+      "name" : "Nippon Television Network Corporation",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 11847,
+      "logoPath" : "/gW5RN3ylzsAwQ1uGHBpezUZ0vXF.png",
+      "name" : "Mitsubishi",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 1778,
+      "logoPath" : "/b5rT6VbYza3LyfltCmz1OcqzWJM.png",
+      "name" : "dentsu",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 1780,
+      "logoPath" : "/4Qzhr7FxVtaMwmsh7118G3yvOhO.png",
+      "name" : "TFC",
+      "originCountry" : "JP"
+    },
+    {
+      "id" : 164892,
+      "logoPath" : "/2wH2cZCfpQvMsWZCZbHFEJx0R86.png",
+      "name" : "The Walt Disney Company (Japan)",
+      "originCountry" : "JP"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "JP",
+      "name" : "Japan"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "GAp2_0JJskk",
+      "name" : "Official Trailer [Subtitled]",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=GAp2_0JJskk"
+    },
+    {
+      "key" : "F-X_81GZ2Uo",
+      "name" : "Ghibli Fest 2023 Trailer",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=F-X_81GZ2Uo"
+    },
+    {
+      "key" : "oZzFsv22wqI",
+      "name" : "Studio Ghibli Fest 2022 Spot",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=oZzFsv22wqI"
+    }
+  ],
+  "releaseDate" : "2001-07-20",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "San Francisco International Film Festival",
+            "release_date" : "2002-04-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2002-09-20T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Studio Ghibli Fest",
+            "release_date" : "2025-10-18T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2019-12-17T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / VHS",
+            "release_date" : "2003-04-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2015-06-16T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Turner Classic Movies",
+            "release_date" : "2006-01-05T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 274925095,
+  "runtime" : 125,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Japanese",
+      "iso_639_1" : "ja",
+      "name" : "日本語"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Spirited Away",
+  "video" : false,
+  "voteAverage" : 8.537,
+  "voteCount" : 19289,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=US"
+    }
+  ]
+}

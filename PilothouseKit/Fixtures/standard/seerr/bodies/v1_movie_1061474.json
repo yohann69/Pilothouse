@@ -1,0 +1,616 @@
+{
+  "adult" : false,
+  "backdropPath" : "/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+  "budget" : 225000000,
+  "collection" : {
+    "backdropPath" : "/r2qGBDJCX5zWo7SKRm21OSCktCN.jpg",
+    "id" : 1540907,
+    "name" : "Superman (DCU) Collection",
+    "posterPath" : "/xYbumhiT1vk6t5X8rI9hxneRJka.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 16,
+        "character" : "Superman",
+        "creditId" : "649b4104b1f68d00af51ed3f",
+        "gender" : 2,
+        "id" : 1785590,
+        "name" : "David Corenswet",
+        "order" : 0,
+        "profilePath" : "/yoQxpUPt3le9zY4Sab3g2ANy4CE.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Lois Lane",
+        "creditId" : "649b412baf58cb00c5cf5329",
+        "gender" : 1,
+        "id" : 993774,
+        "name" : "Rachel Brosnahan",
+        "order" : 1,
+        "profilePath" : "/rO0QB7J89EpS4LmPWR2Zg5Qd6vY.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Lex Luthor",
+        "creditId" : "655be91010923000ab494c5f",
+        "gender" : 2,
+        "id" : 3292,
+        "name" : "Nicholas Hoult",
+        "order" : 2,
+        "profilePath" : "/pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Mr. Terrific",
+        "creditId" : "64adcf52e24b93011d7534f8",
+        "gender" : 2,
+        "id" : 39391,
+        "name" : "Edi Gathegi",
+        "order" : 3,
+        "profilePath" : "/dt8yMyycDlzxkjhmuuJJ4tXDbp4.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Guy Gardner",
+        "creditId" : "64adcfba1cfe3a00e4c51493",
+        "gender" : 2,
+        "id" : 51797,
+        "name" : "Nathan Fillion",
+        "order" : 4,
+        "profilePath" : "/aW6vCxkUZtwb6iH2Wf88Uq0XNVv.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Hawkgirl",
+        "creditId" : "64adcf1ce24b9300c6b0cd9c",
+        "gender" : 1,
+        "id" : 1428070,
+        "name" : "Isabela Merced",
+        "order" : 5,
+        "profilePath" : "/7O5GWIH8IHwU4kGZIhC3JkGDiZr.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "The Engineer",
+        "creditId" : "6555354d9653f613f4758d54",
+        "gender" : 1,
+        "id" : 1601451,
+        "name" : "María Gabriela de Faría",
+        "order" : 6,
+        "profilePath" : "/8c4MeoTHpVaGbkQYQ2gXj0mFgfX.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Jimmy Olsen",
+        "creditId" : "655d06a0b5400214d82efd41",
+        "gender" : 2,
+        "id" : 61263,
+        "name" : "Skyler Gisondo",
+        "order" : 7,
+        "profilePath" : "/4oywya1Roukq6FJFuWjU5z61WUg.jpg"
+      },
+      {
+        "castId" : 81,
+        "character" : "Gary",
+        "creditId" : "66f5dcf3773f0a7aa5d5e206",
+        "gender" : 2,
+        "id" : 21088,
+        "name" : "Alan Tudyk",
+        "order" : 8,
+        "profilePath" : "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+      },
+      {
+        "castId" : 186,
+        "character" : "Superman Robot #12 (voice)",
+        "creditId" : "6826c44cbadcd951ef4b5c95",
+        "gender" : 1,
+        "id" : 5441666,
+        "name" : "Grace Chan",
+        "order" : 9,
+        "profilePath" : "/vs6aMdkXkR8A0sOCXK6AGIrVeHb.jpg"
+      },
+      {
+        "castId" : 197,
+        "character" : "Jor-El",
+        "creditId" : "68558ef6febac0942b0cf76f",
+        "gender" : 2,
+        "id" : 51329,
+        "name" : "Bradley Cooper",
+        "order" : 10,
+        "profilePath" : "/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
+      },
+      {
+        "castId" : 198,
+        "character" : "Lara",
+        "creditId" : "685d7b8967ad730d5634f233",
+        "gender" : 1,
+        "id" : 85143,
+        "name" : "Angela Sarafyan",
+        "order" : 11,
+        "profilePath" : "/n23SKRSGUZL5sJz4MFkjnPxLgPl.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "65bd153cd556970162aa8d90",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 960,
+        "job" : "Original Music Composer",
+        "name" : "John Murphy",
+        "profilePath" : "/z0Y9o2dxFxzhTofBwO9Ptw7ZGK7.jpg"
+      },
+      {
+        "creditId" : "639a8ab80f0da500c0f04a98",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 15218,
+        "job" : "Producer",
+        "name" : "James Gunn",
+        "profilePath" : "/pnKqZub3IlKYbyH9RRTMDOoqEn0.jpg"
+      },
+      {
+        "creditId" : "639a7e7c0f0da500cb707e80",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 15218,
+        "job" : "Writer",
+        "name" : "James Gunn",
+        "profilePath" : "/pnKqZub3IlKYbyH9RRTMDOoqEn0.jpg"
+      },
+      {
+        "creditId" : "639a812e0f0da500946a75fe",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 52259,
+        "job" : "Producer",
+        "name" : "Peter Safran",
+        "profilePath" : "/p9gR2taQgpt9FI8lMzZJXfOGrPy.jpg"
+      },
+      {
+        "creditId" : "640b67f83a4a1200ee543519",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 15218,
+        "job" : "Director",
+        "name" : "James Gunn",
+        "profilePath" : "/pnKqZub3IlKYbyH9RRTMDOoqEn0.jpg"
+      },
+      {
+        "creditId" : "68028c1c2368b12b1799261a",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1639821,
+        "job" : "Original Music Composer",
+        "name" : "David Fleming",
+        "profilePath" : "/dsWDTd4TOTY3vyCiDrsLwg3PZXj.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "superman",
+    "imdbId" : "tt5950044",
+    "instagramId" : "superman",
+    "twitterId" : "Superman"
+  },
+  "genres" : [
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    }
+  ],
+  "homepage" : "https://www.superman.com",
+  "id" : 1061474,
+  "imdbId" : "tt5950044",
+  "keywords" : [
+    {
+      "id" : 851,
+      "name" : "dual identity"
+    },
+    {
+      "id" : 9715,
+      "name" : "superhero"
+    },
+    {
+      "id" : 9717,
+      "name" : "based on comic"
+    },
+    {
+      "id" : 15162,
+      "name" : "dog"
+    },
+    {
+      "id" : 33637,
+      "name" : "super power"
+    },
+    {
+      "id" : 161184,
+      "name" : "reboot"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299",
+        "estimatedCompletionTime" : null,
+        "externalId" : 22,
+        "mediaType" : "movie",
+        "size" : 8625861401,
+        "sizeLeft" : 8519086873,
+        "status" : "paused",
+        "title" : "Superman.2025.MULTI.VFF.2160p.BluRay.4KLight.DV.HDR10.TrueHD.Atmos.7.1.x265-SYNTH"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 22,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "1061474",
+    "externalServiceSlug4k" : null,
+    "id" : 17,
+    "imdbId" : "tt5950044",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+    "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 57,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "FEFA24C07286EDF4B81CA4E8C60246F5688EC299",
+              "estimatedCompletionTime" : null,
+              "externalId" : 22,
+              "mediaType" : "movie",
+              "size" : 8625861401,
+              "sizeLeft" : 8519086873,
+              "status" : "paused",
+              "title" : "Superman.2025.MULTI.VFF.2160p.BluRay.4KLight.DV.HDR10.TrueHD.Atmos.7.1.x265-SYNTH"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 22,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "1061474",
+          "externalServiceSlug4k" : null,
+          "id" : 17,
+          "imdbId" : "tt5950044",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+          "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/1061474",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 1061474,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-29T12:24:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-29T12:24:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/1061474",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 1061474,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-29T12:24:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Superman",
+  "overview" : "A science fiction film released in 2025. Synthetic fixture entry.",
+  "popularity" : 26.8826,
+  "posterPath" : "/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 94218,
+      "logoPath" : "/kxuhS8wyKtVprOn5nckdHyNuSg1.png",
+      "name" : "Troll Court Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11565,
+      "logoPath" : "/odU3l6csuBmXUrzFm6araUgEUHQ.png",
+      "name" : "The Safran Company",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 184898,
+      "logoPath" : "/uVpjHYq5AbiG2qj82ZRBM4VFL3o.png",
+      "name" : "DC Studios",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 216687,
+      "logoPath" : "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name" : "Domain Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "rtjxSJan7A0",
+      "name" : "Hawkgirl, my beloved",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=rtjxSJan7A0"
+    },
+    {
+      "key" : "H5d0ab0bh0U",
+      "name" : "brainrot Superman",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=H5d0ab0bh0U"
+    },
+    {
+      "key" : "5Z35AvK_IRM",
+      "name" : "You just got a Justice Gang UPGRADE",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=5Z35AvK_IRM"
+    }
+  ],
+  "releaseDate" : "2025-07-09",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2025-07-07T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-07-11T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-08-15T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO Max",
+            "release_date" : "2025-09-19T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2025-09-23T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2025-09-20T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 618723803,
+  "runtime" : 130,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    },
+    {
+      "english_name" : "Croatian",
+      "iso_639_1" : "hr",
+      "name" : "hrvatski"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Superman",
+  "video" : false,
+  "voteAverage" : 7.314,
+  "voteCount" : 5801,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 7,
+          "id" : 9,
+          "logoPath" : "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "name" : "Amazon Prime Video"
+        },
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        },
+        {
+          "displayPriority" : 204,
+          "id" : 2100,
+          "logoPath" : "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+          "name" : "Amazon Prime Video with Ads"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1061474-superman/watch?locale=US"
+    }
+  ]
+}

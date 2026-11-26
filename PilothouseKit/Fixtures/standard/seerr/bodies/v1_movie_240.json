@@ -1,0 +1,415 @@
+{
+  "adult" : false,
+  "backdropPath" : "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+  "budget" : 13000000,
+  "collection" : {
+    "backdropPath" : "/28eqCQ51SuLfkbzhQE7jCmTfYfy.jpg",
+    "id" : 230,
+    "name" : "The Godfather Collection",
+    "posterPath" : "/kKjIYmvpBUIxcYJ0LL9YZwv4nrZ.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 8,
+        "character" : "Don Michael Corleone",
+        "creditId" : "52fe422bc3a36847f8009505",
+        "gender" : 2,
+        "id" : 1158,
+        "name" : "Al Pacino",
+        "order" : 0,
+        "profilePath" : "/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Tom Hagen",
+        "creditId" : "52fe422bc3a36847f8009509",
+        "gender" : 2,
+        "id" : 3087,
+        "name" : "Robert Duvall",
+        "order" : 1,
+        "profilePath" : "/3tcKxC5Sc3DJ6XPDKKC2EAomEWn.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Kay Corleone",
+        "creditId" : "52fe422bc3a36847f800950d",
+        "gender" : 1,
+        "id" : 3092,
+        "name" : "Diane Keaton",
+        "order" : 2,
+        "profilePath" : "/A8B3BsFgbmw2WEmJuQX38qeU9eR.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Vito Corleone",
+        "creditId" : "52fe422bc3a36847f8009511",
+        "gender" : 2,
+        "id" : 380,
+        "name" : "Robert De Niro",
+        "order" : 3,
+        "profilePath" : "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Frederico 'Fredo' Corleone",
+        "creditId" : "52fe422bc3a36847f8009515",
+        "gender" : 2,
+        "id" : 3096,
+        "name" : "John Cazale",
+        "order" : 4,
+        "profilePath" : "/41wXX1FBalyIuf5eaA4S43Y8IfZ.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Constanzia 'Connie' Corleone",
+        "creditId" : "52fe422bc3a36847f8009519",
+        "gender" : 1,
+        "id" : 3094,
+        "name" : "Talia Shire",
+        "order" : 5,
+        "profilePath" : "/oktJmlLeyYKBCWPNjHskDwAfjct.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Hyman Roth",
+        "creditId" : "52fe422bc3a36847f800951d",
+        "gender" : 2,
+        "id" : 3171,
+        "name" : "Lee Strasberg",
+        "order" : 6,
+        "profilePath" : "/niSM7ejzddgaTcxjgJMYEFCr9Y2.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Frank Pentangeli",
+        "creditId" : "52fe422bc3a36847f8009521",
+        "gender" : 2,
+        "id" : 3172,
+        "name" : "Michael V. Gazzo",
+        "order" : 7,
+        "profilePath" : "/kvkpvwrNFerqFrTZsT3H2fo67nN.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Senator Pat Geary",
+        "creditId" : "52fe422bc3a36847f8009525",
+        "gender" : 2,
+        "id" : 3173,
+        "name" : "G.D. Spradlin",
+        "order" : 8,
+        "profilePath" : "/pWNa9H3ABB3Ug9CwTfVNtHsCFjV.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Al Neri",
+        "creditId" : "52fe422bc3a36847f8009529",
+        "gender" : 2,
+        "id" : 3174,
+        "name" : "Richard Bright",
+        "order" : 9,
+        "profilePath" : "/potMaJ2u5PRjXZb7qF9lSW1ldNZ.jpg"
+      },
+      {
+        "castId" : 34,
+        "character" : "Don Fanucci",
+        "creditId" : "52fe422bc3a36847f8009589",
+        "gender" : 2,
+        "id" : 3281,
+        "name" : "Gastone Moschin",
+        "order" : 10,
+        "profilePath" : "/dU58seqJs1NDkNodjwCbGZg3nqT.jpg"
+      },
+      {
+        "castId" : 49,
+        "character" : "Rocco Lampone",
+        "creditId" : "55c0e47a9251410f780020ba",
+        "gender" : 2,
+        "id" : 1213795,
+        "name" : "Tom Rosqui",
+        "order" : 11,
+        "profilePath" : "/idbeKhpuNbc6J6r4LftLhZXIY6r.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe422bc3a36847f80094e3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Producer",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      },
+      {
+        "creditId" : "52fe422bc3a36847f800953b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 3098,
+        "job" : "Original Music Composer",
+        "name" : "Nino Rota",
+        "profilePath" : "/v42v3uM7jqwoZxDJ8MlEtT6Ol7a.jpg"
+      },
+      {
+        "creditId" : "64c8795a1fa1c800b0c15bbe",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 3083,
+        "job" : "Screenplay",
+        "name" : "Mario Puzo",
+        "profilePath" : "/fLgaNLzl5kEm6iSj9SXq6leqqsX.jpg"
+      },
+      {
+        "creditId" : "5e92517a8e87020016cb1d0e",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Director",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      },
+      {
+        "creditId" : "5e9251c384448e00128f09b1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1776,
+        "job" : "Screenplay",
+        "name" : "Francis Ford Coppola",
+        "profilePath" : "/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "thegodfather",
+    "imdbId" : "tt0071562",
+    "instagramId" : "thegodfathermovie",
+    "twitterId" : "godfathermovie"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    }
+  ],
+  "homepage" : "",
+  "id" : 240,
+  "imdbId" : "tt0071562",
+  "keywords" : [
+    {
+      "id" : 613,
+      "name" : "new year's eve"
+    },
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 700,
+      "name" : "italian american"
+    },
+    {
+      "id" : 701,
+      "name" : "cuba"
+    },
+    {
+      "id" : 131,
+      "name" : "italy"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Godfather Part II",
+  "overview" : "A drama film released in 1974. Synthetic fixture entry.",
+  "popularity" : 27.5697,
+  "posterPath" : "/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 4,
+      "logoPath" : "/jay6WcMgagAklUt7i9Euwj1pzTF.png",
+      "name" : "Paramount Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 536,
+      "logoPath" : null,
+      "name" : "The Coppola Company",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 70,
+      "logoPath" : "/ueaENQkPcy8rlr5fGZVBXKOhlBh.png",
+      "name" : "American Zoetrope",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "XsB5DCfmHeM",
+      "name" : "Quentin Tarantino on The Godfather Part II",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=XsB5DCfmHeM"
+    },
+    {
+      "key" : "F1b6iSedYgQ",
+      "name" : "Al Pacino & Robert De Niro Praise Francis Ford Coppola: \"You Changed My Life\"",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=F1b6iSedYgQ"
+    },
+    {
+      "key" : "FUqe7Hviii4",
+      "name" : "The Sit-Down: Vito’s First Power Move (Subtitled)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=FUqe7Hviii4"
+    }
+  ],
+  "releaseDate" : "1974-12-20",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York, New York",
+            "release_date" : "1974-12-12T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1974-12-20T00:00:00.000Z",
+            "type" : 3
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 102600000,
+  "runtime" : 202,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Italian",
+      "iso_639_1" : "it",
+      "name" : "Italiano"
+    },
+    {
+      "english_name" : "Latin",
+      "iso_639_1" : "la",
+      "name" : "Latin"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Godfather Part II",
+  "video" : false,
+  "voteAverage" : 8.574,
+  "voteCount" : 14665,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/240-the-godfather-part-ii/watch?locale=US"
+    }
+  ]
+}

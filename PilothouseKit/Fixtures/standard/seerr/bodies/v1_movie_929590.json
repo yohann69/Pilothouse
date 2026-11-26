@@ -1,0 +1,580 @@
+{
+  "adult" : false,
+  "backdropPath" : "/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg",
+  "budget" : 50000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 228,
+        "character" : "Lee",
+        "creditId" : "65f4941a4a52f8017ea0a8fa",
+        "gender" : 1,
+        "id" : 205,
+        "name" : "Kirsten Dunst",
+        "order" : 0,
+        "profilePath" : "/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
+      },
+      {
+        "castId" : 229,
+        "character" : "Joel",
+        "creditId" : "65f49421d6c300016358b30d",
+        "gender" : 2,
+        "id" : 52583,
+        "name" : "Wagner Moura",
+        "order" : 1,
+        "profilePath" : "/53IbAed4t1dOWxY3iygbRYZBBnm.jpg"
+      },
+      {
+        "castId" : 230,
+        "character" : "Jessie",
+        "creditId" : "65f49427dcb6a3017c322fa4",
+        "gender" : 1,
+        "id" : 1683343,
+        "name" : "Cailee Spaeny",
+        "order" : 2,
+        "profilePath" : "/iHC2aQL4aRNVvgAbxnpbVtBPQBp.jpg"
+      },
+      {
+        "castId" : 235,
+        "character" : "Sammy",
+        "creditId" : "65f49454d6c300017c58b5c6",
+        "gender" : 2,
+        "id" : 196179,
+        "name" : "Stephen McKinley Henderson",
+        "order" : 3,
+        "profilePath" : "/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+      },
+      {
+        "castId" : 233,
+        "character" : "Tony",
+        "creditId" : "65f494413c887d0130dfc2a0",
+        "gender" : 2,
+        "id" : 109019,
+        "name" : "Nelson Lee",
+        "order" : 4,
+        "profilePath" : "/3zKvaCGrZnxQLnlUxnCITeMp86K.jpg"
+      },
+      {
+        "castId" : 232,
+        "character" : "President",
+        "creditId" : "65f4943d2f266b016202eb2c",
+        "gender" : 2,
+        "id" : 17039,
+        "name" : "Nick Offerman",
+        "order" : 5,
+        "profilePath" : "/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+      },
+      {
+        "castId" : 231,
+        "character" : "Dave",
+        "creditId" : "65f494301684f70164bba63d",
+        "gender" : 2,
+        "id" : 1385813,
+        "name" : "Jefferson White",
+        "order" : 6,
+        "profilePath" : "/8QSrhrWpqTBGJN3rfijXCvmOcb5.jpg"
+      },
+      {
+        "castId" : 234,
+        "character" : "Bohai",
+        "creditId" : "65f494481684f7017dbba8df",
+        "gender" : 2,
+        "id" : 2001956,
+        "name" : "Evan Lai",
+        "order" : 7,
+        "profilePath" : "/rSDVfjEcWdFKztdWIy8hkRAnDoI.jpg"
+      },
+      {
+        "castId" : 236,
+        "character" : "Concierge",
+        "creditId" : "65f494622f266b016202eb4a",
+        "gender" : 2,
+        "id" : 1431398,
+        "name" : "Vince Pisani",
+        "order" : 8,
+        "profilePath" : "/auCC2e7IKC146MDvO4k8tPXMKaZ.jpg"
+      },
+      {
+        "castId" : 237,
+        "character" : "American Soldier (Middle East)",
+        "creditId" : "65f494722222f60186e56722",
+        "gender" : 2,
+        "id" : 2145383,
+        "name" : "Justin James Boykin",
+        "order" : 9,
+        "profilePath" : "/uKduJ7UggxShJSu9nsIxd4gxbC8.jpg"
+      },
+      {
+        "castId" : 238,
+        "character" : "Checkpoint Soldier",
+        "creditId" : "65f4947ed6c300016358b338",
+        "gender" : 2,
+        "id" : 3641129,
+        "name" : "Jess Matney",
+        "order" : 10,
+        "profilePath" : "/wBNtFJOn9T1PcYO29EU269gLJAM.jpg"
+      },
+      {
+        "castId" : 239,
+        "character" : "Pete",
+        "creditId" : "65f494932f266b017c02ee70",
+        "gender" : 2,
+        "id" : 1944266,
+        "name" : "Greg Hill",
+        "order" : 11,
+        "profilePath" : "/rs8NzDP45azvMBBGESefA0nPqTF.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "657a61e6a1d33200c4c8ab12",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 2036,
+        "job" : "Writer",
+        "name" : "Alex Garland",
+        "profilePath" : "/qSWzYnDw68xm4i5xprH9BwQ6q25.jpg"
+      },
+      {
+        "creditId" : "61eb0f9b31644b0059dd097a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2035,
+        "job" : "Producer",
+        "name" : "Andrew Macdonald",
+        "profilePath" : "/sDVEoOK4mLZpfxhxP6y5figCdsf.jpg"
+      },
+      {
+        "creditId" : "61eb0fa6944a57009d4f58fe",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 17600,
+        "job" : "Producer",
+        "name" : "Allon Reich",
+        "profilePath" : "/3JfsrlA7pfl8EDpVdrcUlp6NouJ.jpg"
+      },
+      {
+        "creditId" : "61eb0fd5848eb900698dfb9c",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 2036,
+        "job" : "Director",
+        "name" : "Alex Garland",
+        "profilePath" : "/qSWzYnDw68xm4i5xprH9BwQ6q25.jpg"
+      },
+      {
+        "creditId" : "61eb0fbaea37e0011435a80f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 120606,
+        "job" : "Producer",
+        "name" : "Gregory Goodman",
+        "profilePath" : "/rr5Ta31sevsgqusUXjwzPKAc7x6.jpg"
+      },
+      {
+        "creditId" : "65e7e4d9c15f89016315db5e",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 1379650,
+        "job" : "Original Music Composer",
+        "name" : "Ben Salisbury",
+        "profilePath" : "/MorBwY7XCaX8iBWM0Gw514oHpn.jpg"
+      },
+      {
+        "creditId" : "65e7e4c32b1b440187690a8b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 78441,
+        "job" : "Original Music Composer",
+        "name" : "Geoff Barrow",
+        "profilePath" : "/xWC6TK73Re2kfYgMJgLI7eyK88J.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "civilwarmovie",
+    "imdbId" : "tt17279496",
+    "instagramId" : "civilwarmovie",
+    "twitterId" : "CivilWarMovie"
+  },
+  "genres" : [
+    {
+      "id" : 10752,
+      "name" : "War"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://a24films.com/films/civil-war",
+  "id" : 929590,
+  "imdbId" : "tt17279496",
+  "keywords" : [
+    {
+      "id" : 1589,
+      "name" : "sniper"
+    },
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 4776,
+      "name" : "race against time"
+    },
+    {
+      "id" : 840,
+      "name" : "usa president"
+    },
+    {
+      "id" : 521,
+      "name" : "washington dc, usa"
+    },
+    {
+      "id" : 833,
+      "name" : "the white house"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-04T21:00:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 35,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "929590",
+    "externalServiceSlug4k" : null,
+    "id" : 34,
+    "imdbId" : "tt17279496",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-04T21:00:01.000Z",
+    "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-04T21:00:01.000Z",
+        "id" : 66,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-04T21:00:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 35,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "929590",
+          "externalServiceSlug4k" : null,
+          "id" : 34,
+          "imdbId" : "tt17279496",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-04T21:00:01.000Z",
+          "mediaAddedAt" : "2025-12-04T21:00:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/929590",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 929590,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-04T21:00:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-04T21:00:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/929590",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 929590,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-04T21:00:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Civil War",
+  "overview" : "A war film released in 2024. Synthetic fixture entry.",
+  "popularity" : 10.8657,
+  "posterPath" : "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 284,
+      "logoPath" : "/1lEgJkA2GckrMvzhfqENfkr04vO.png",
+      "name" : "DNA Films",
+      "originCountry" : "GB"
+    },
+    {
+      "id" : 142269,
+      "logoPath" : "/ggrWFqk5mPMks0vE3aCy3l9e0dv.png",
+      "name" : "IPR.VC",
+      "originCountry" : "FI"
+    },
+    {
+      "id" : 41077,
+      "logoPath" : "/1ZXsGaFPgrgS6ZZGS37AqD5uU12.png",
+      "name" : "A24",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "FI",
+      "name" : "Finland"
+    },
+    {
+      "iso_3166_1" : "GB",
+      "name" : "United Kingdom"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Xl2KQIpvd6Y",
+      "name" : "So Other People Ask - Official Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=Xl2KQIpvd6Y"
+    },
+    {
+      "key" : "O9KpUS0kNXA",
+      "name" : "Official Preview",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=O9KpUS0kNXA"
+    },
+    {
+      "key" : "VeobTUPlt_w",
+      "name" : "Alex Garland on Civil War | BFI IMAX Q&A",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=VeobTUPlt_w"
+    }
+  ],
+  "releaseDate" : "2024-04-10",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "South by Southwest Film & TV Festival",
+            "release_date" : "2024-03-14T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2024-04-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-04-12T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-05-24T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Max",
+            "release_date" : "2024-09-13T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2024-07-09T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2024-09-14T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 126542249,
+  "runtime" : 109,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Civil War",
+  "video" : false,
+  "voteAverage" : 6.842,
+  "voteCount" : 4755,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/929590-civil-war/watch?locale=US"
+    }
+  ]
+}

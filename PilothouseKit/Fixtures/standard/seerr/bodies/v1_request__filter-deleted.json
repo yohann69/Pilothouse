@@ -1,0 +1,407 @@
+{
+  "pageInfo" : {
+    "page" : 1,
+    "pageSize" : 30,
+    "pages" : 1,
+    "results" : 3
+  },
+  "results" : [
+    {
+      "canRemove" : true,
+      "createdAt" : "2025-11-30T13:01:32.000Z",
+      "id" : 58,
+      "ignoreQuota" : false,
+      "is4k" : false,
+      "isAutoRequest" : false,
+      "languageProfileId" : null,
+      "media" : {
+        "createdAt" : "2025-11-30T13:01:32.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 7,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "chernobyl",
+        "externalServiceSlug4k" : null,
+        "id" : 26,
+        "imdbId" : null,
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-20T23:00:16.721Z",
+        "mediaAddedAt" : "2025-11-30T13:01:32.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/chernobyl",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 87108,
+        "tvdbId" : 360893,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      "modifiedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "profileId" : 7,
+      "profileName" : "Best",
+      "requestedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "rootFolder" : "/data/media/tv",
+      "seasonCount" : 1,
+      "seasons" : [
+        {
+          "createdAt" : "2025-11-30T13:01:32.000Z",
+          "id" : 54,
+          "seasonNumber" : 1,
+          "status" : 5,
+          "updatedAt" : "2025-12-01T03:30:00.000Z"
+        }
+      ],
+      "serverId" : 0,
+      "status" : 5,
+      "tags" : [
+
+      ],
+      "type" : "tv",
+      "updatedAt" : "2025-12-01T03:30:00.000Z"
+    },
+    {
+      "canRemove" : true,
+      "createdAt" : "2025-11-29T12:24:01.000Z",
+      "id" : 53,
+      "ignoreQuota" : false,
+      "is4k" : false,
+      "isAutoRequest" : true,
+      "languageProfileId" : null,
+      "media" : {
+        "createdAt" : "2025-11-23T12:06:01.000Z",
+        "downloadStatus" : [
+
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 3,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "westworld",
+        "externalServiceSlug4k" : null,
+        "id" : 14,
+        "imdbId" : null,
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-20T23:00:16.619Z",
+        "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/westworld",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 63247,
+        "tvdbId" : 296762,
+        "updatedAt" : "2025-12-21T03:30:00.000Z"
+      },
+      "modifiedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "profileId" : null,
+      "requestedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "rootFolder" : null,
+      "seasonCount" : 2,
+      "seasons" : [
+        {
+          "createdAt" : "2025-11-29T12:24:01.000Z",
+          "id" : 52,
+          "seasonNumber" : 1,
+          "status" : 5,
+          "updatedAt" : "2025-11-30T03:30:00.000Z"
+        },
+        {
+          "createdAt" : "2025-11-29T12:24:01.000Z",
+          "id" : 53,
+          "seasonNumber" : 2,
+          "status" : 5,
+          "updatedAt" : "2025-11-30T03:30:00.000Z"
+        }
+      ],
+      "serverId" : null,
+      "status" : 5,
+      "tags" : null,
+      "type" : "tv",
+      "updatedAt" : "2025-11-30T03:30:00.000Z"
+    },
+    {
+      "canRemove" : true,
+      "createdAt" : "2025-11-29T12:03:01.000Z",
+      "id" : 40,
+      "ignoreQuota" : false,
+      "is4k" : false,
+      "isAutoRequest" : true,
+      "languageProfileId" : null,
+      "media" : {
+        "createdAt" : "2025-11-29T12:03:01.000Z",
+        "downloadStatus" : [
+          {
+            "downloadId" : "AD0983588613EDE88EF80D2E7BABDB1FD1864165",
+            "episode" : {
+              "absoluteEpisodeNumber" : 3,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:00:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 3,
+              "hasFile" : false,
+              "id" : 536,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "Vision and Tommy Shepherd join forces in order to survive while a terrifying killer strikes again.",
+              "runtime" : 52,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Reboot",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6625673480,
+            "sizeLeft" : 6117851136,
+            "status" : "paused",
+            "title" : "Shogun.S01E03.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-SYNTH"
+          },
+          {
+            "downloadId" : "E9D82BFE8928E9132E3CC595A06E86C95FFA18DB",
+            "episode" : {
+              "absoluteEpisodeNumber" : 4,
+              "airDate" : "2025-11-25",
+              "airDateUtc" : "2025-11-26T01:54:00Z",
+              "episodeFileId" : 0,
+              "episodeNumber" : 4,
+              "hasFile" : false,
+              "id" : 537,
+              "lastSearchTime" : "2025-11-29T12:34:38Z",
+              "monitored" : false,
+              "overview" : "As Vision confronts a new enemy, Ultron and Tommy Shepherd come face to face.",
+              "runtime" : 48,
+              "seasonNumber" : 1,
+              "seriesId" : 6,
+              "title" : "Malware",
+              "tvdbId" : 0,
+              "unverifiedSceneNumbering" : false
+            },
+            "estimatedCompletionTime" : null,
+            "externalId" : 6,
+            "mediaType" : "tv",
+            "size" : 6091559484,
+            "sizeLeft" : 5738774528,
+            "status" : "paused",
+            "title" : "Shogun.S01E04.MULTi.2160p.DV.DSNP.WEB-DL.DDP5.1.H265-FIXTURE"
+          }
+        ],
+        "downloadStatus4k" : [
+
+        ],
+        "externalServiceId" : 6,
+        "externalServiceId4k" : null,
+        "externalServiceSlug" : "shogun",
+        "externalServiceSlug4k" : null,
+        "id" : 21,
+        "imdbId" : null,
+        "jellyfinMediaId" : null,
+        "jellyfinMediaId4k" : null,
+        "lastSeasonChange" : "2025-12-31T23:00:07.481Z",
+        "mediaAddedAt" : "2025-11-29T12:03:01.000Z",
+        "mediaType" : "tv",
+        "ratingKey" : null,
+        "ratingKey4k" : null,
+        "serviceId" : 0,
+        "serviceId4k" : null,
+        "serviceUrl" : "http://sonarr:8989/series/shogun",
+        "status" : 7,
+        "status4k" : 1,
+        "tmdbId" : 126308,
+        "tvdbId" : 392573,
+        "updatedAt" : "2026-01-01T03:30:00.000Z"
+      },
+      "modifiedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "profileId" : null,
+      "requestedBy" : {
+        "avatar" : "",
+        "avatarETag" : null,
+        "avatarVersion" : null,
+        "createdAt" : "2025-11-01T12:27:27.000Z",
+        "displayName" : "Alex",
+        "email" : "alex.example.invalid",
+        "id" : 1,
+        "jellyfinUserId" : null,
+        "jellyfinUsername" : null,
+        "movieQuotaDays" : null,
+        "movieQuotaLimit" : null,
+        "permissions" : 2,
+        "plexId" : 100001,
+        "plexUsername" : "alex",
+        "recoveryLinkExpirationDate" : null,
+        "requestCount" : 62,
+        "tvQuotaDays" : null,
+        "tvQuotaLimit" : null,
+        "updatedAt" : "2025-11-14T17:13:30.000Z",
+        "userType" : 1,
+        "username" : null,
+        "warnings" : [
+
+        ]
+      },
+      "rootFolder" : null,
+      "seasonCount" : 1,
+      "seasons" : [
+        {
+          "createdAt" : "2025-11-29T12:03:01.000Z",
+          "id" : 46,
+          "seasonNumber" : 1,
+          "status" : 5,
+          "updatedAt" : "2025-12-17T03:30:00.000Z"
+        }
+      ],
+      "serverId" : null,
+      "status" : 5,
+      "tags" : null,
+      "type" : "tv",
+      "updatedAt" : "2025-12-17T03:30:00.000Z"
+    }
+  ],
+  "serviceErrors" : {
+    "radarr" : [
+
+    ],
+    "sonarr" : [
+
+    ]
+  }
+}

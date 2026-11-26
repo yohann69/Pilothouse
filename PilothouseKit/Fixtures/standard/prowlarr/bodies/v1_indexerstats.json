@@ -1,0 +1,76 @@
+{
+  "hosts" : [
+    {
+      "host" : "host162.example.invalid",
+      "numberOfGrabs" : 73,
+      "numberOfQueries" : 3404
+    },
+    {
+      "host" : "host163.example.invalid",
+      "numberOfGrabs" : 42,
+      "numberOfQueries" : 1705
+    },
+    {
+      "host" : "host164.example.invalid",
+      "numberOfGrabs" : 50,
+      "numberOfQueries" : 140
+    },
+    {
+      "host" : "10.0.0.12",
+      "numberOfGrabs" : 0,
+      "numberOfQueries" : 30
+    }
+  ],
+  "indexers" : [
+    {
+      "averageGrabResponseTime" : 110,
+      "averageResponseTime" : 169,
+      "indexerId" : 1,
+      "indexerName" : "Tracker M",
+      "numberOfAuthQueries" : 0,
+      "numberOfFailedAuthQueries" : 0,
+      "numberOfFailedGrabs" : 0,
+      "numberOfFailedQueries" : 0,
+      "numberOfFailedRssQueries" : 1,
+      "numberOfGrabs" : 88,
+      "numberOfQueries" : 230,
+      "numberOfRssQueries" : 4170
+    },
+    {
+      "averageGrabResponseTime" : 102,
+      "averageResponseTime" : 182,
+      "indexerId" : 15,
+      "indexerName" : "Tracker A",
+      "numberOfAuthQueries" : 0,
+      "numberOfFailedAuthQueries" : 0,
+      "numberOfFailedGrabs" : 0,
+      "numberOfFailedQueries" : 0,
+      "numberOfFailedRssQueries" : 0,
+      "numberOfGrabs" : 77,
+      "numberOfQueries" : 197,
+      "numberOfRssQueries" : 682
+    }
+  ],
+  "userAgents" : [
+    {
+      "numberOfGrabs" : 73,
+      "numberOfQueries" : 3404,
+      "userAgent" : "Sonarr"
+    },
+    {
+      "numberOfGrabs" : 42,
+      "numberOfQueries" : 1705,
+      "userAgent" : "Radarr"
+    },
+    {
+      "numberOfGrabs" : 50,
+      "numberOfQueries" : 140,
+      "userAgent" : "CrossSeed"
+    },
+    {
+      "numberOfGrabs" : 0,
+      "numberOfQueries" : 30,
+      "userAgent" : "Prowlarr"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "adult" : false,
+  "backdropPath" : "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+  "budget" : 8000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 2,
+        "character" : "Vincent Vega",
+        "creditId" : "52fe4269c3a36847f801ca99",
+        "gender" : 2,
+        "id" : 8891,
+        "name" : "John Travolta",
+        "order" : 0,
+        "profilePath" : "/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
+      },
+      {
+        "castId" : 3,
+        "character" : "Jules Winnfield",
+        "creditId" : "52fe4269c3a36847f801ca9d",
+        "gender" : 2,
+        "id" : 2231,
+        "name" : "Samuel L. Jackson",
+        "order" : 1,
+        "profilePath" : "/AiAYAqwpM5xmiFrAIeQvUXDCVvo.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Mia Wallace",
+        "creditId" : "52fe4269c3a36847f801cab7",
+        "gender" : 1,
+        "id" : 139,
+        "name" : "Uma Thurman",
+        "order" : 2,
+        "profilePath" : "/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
+      },
+      {
+        "castId" : 1,
+        "character" : "Butch Coolidge",
+        "creditId" : "52fe4269c3a36847f801ca95",
+        "gender" : 2,
+        "id" : 62,
+        "name" : "Bruce Willis",
+        "order" : 3,
+        "profilePath" : "/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Marsellus Wallace",
+        "creditId" : "52fe4269c3a36847f801cabf",
+        "gender" : 2,
+        "id" : 10182,
+        "name" : "Ving Rhames",
+        "order" : 4,
+        "profilePath" : "/tOVDvu1EQP78AwaUw6uh1wN818E.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "The Wolf",
+        "creditId" : "52fe4269c3a36847f801cab3",
+        "gender" : 2,
+        "id" : 1037,
+        "name" : "Harvey Keitel",
+        "order" : 5,
+        "profilePath" : "/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Lance",
+        "creditId" : "52fe4269c3a36847f801cabb",
+        "gender" : 2,
+        "id" : 7036,
+        "name" : "Eric Stoltz",
+        "order" : 6,
+        "profilePath" : "/idFuM00MeVmwGAiqvDaJcBiLAmD.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Pumpkin",
+        "creditId" : "52fe4269c3a36847f801cac3",
+        "gender" : 2,
+        "id" : 3129,
+        "name" : "Tim Roth",
+        "order" : 7,
+        "profilePath" : "/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Honey Bunny",
+        "creditId" : "52fe4269c3a36847f801cac7",
+        "gender" : 1,
+        "id" : 99,
+        "name" : "Amanda Plummer",
+        "order" : 8,
+        "profilePath" : "/wEwyajjePFVVn2wFdH1NH7z9Qn5.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Fabienne",
+        "creditId" : "52fe4269c3a36847f801cacb",
+        "gender" : 1,
+        "id" : 2319,
+        "name" : "Maria de Medeiros",
+        "order" : 9,
+        "profilePath" : "/v53G55qSYaVRvbgUZ2uch4gVHT6.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Jimmie Dimmick",
+        "creditId" : "52fe426ac3a36847f801cb3b",
+        "gender" : 2,
+        "id" : 138,
+        "name" : "Quentin Tarantino",
+        "order" : 10,
+        "profilePath" : "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
+      },
+      {
+        "castId" : 32,
+        "character" : "Captain Koons",
+        "creditId" : "52fe426ac3a36847f801cb2f",
+        "gender" : 2,
+        "id" : 4690,
+        "name" : "Christopher Walken",
+        "order" : 11,
+        "profilePath" : "/ApgDL7nudR9T2GpjCG4vESgymO2.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe4269c3a36847f801cad1",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2545,
+        "job" : "Producer",
+        "name" : "Lawrence Bender",
+        "profilePath" : "/mZRwkIvUj8USnS7Jfwd6VdHkY2x.jpg"
+      },
+      {
+        "creditId" : "5e840df3da10f00018eb3962",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 138,
+        "job" : "Director",
+        "name" : "Quentin Tarantino",
+        "profilePath" : "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
+      },
+      {
+        "creditId" : "67689556dbea7bbb3fc4cb76",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 138,
+        "job" : "Writer",
+        "name" : "Quentin Tarantino",
+        "profilePath" : "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt0110912",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 53,
+      "name" : "Thriller"
+    },
+    {
+      "id" : 80,
+      "name" : "Crime"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    }
+  ],
+  "homepage" : "https://www.miramax.com/movie/pulp-fiction/",
+  "id" : 680,
+  "imdbId" : "tt0110912",
+  "keywords" : [
+    {
+      "id" : 2231,
+      "name" : "drug dealer"
+    },
+    {
+      "id" : 2151,
+      "name" : "drug crime"
+    },
+    {
+      "id" : 3149,
+      "name" : "gangster"
+    },
+    {
+      "id" : 10123,
+      "name" : "dark comedy"
+    },
+    {
+      "id" : 8627,
+      "name" : "stolen money"
+    },
+    {
+      "id" : 9730,
+      "name" : "crime boss"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Pulp Fiction",
+  "overview" : "A thriller film released in 1994. Synthetic fixture entry.",
+  "popularity" : 34.8115,
+  "posterPath" : "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 14,
+      "logoPath" : "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+      "name" : "Miramax",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 59,
+      "logoPath" : "/b1tj5EWcFQLYaQrw1D9V4s8kUgN.png",
+      "name" : "A Band Apart",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 216,
+      "logoPath" : "/iKPzC6YxqNAk6fMoTtFhIF5p6yw.png",
+      "name" : "Jersey Films",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "r1bm09Xxr0Q",
+      "name" : "Uma Thurman 'Wants To Dance' in Pulp Fiction w/ John Travolta",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=r1bm09Xxr0Q"
+    },
+    {
+      "key" : "r2ycpVYNTXE",
+      "name" : "Pulp Fiction cast on meeting Tarantino and changing film history",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=r2ycpVYNTXE"
+    },
+    {
+      "key" : "0LHVstEHz_E",
+      "name" : "20 Second Recap",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=0LHVstEHz_E"
+    }
+  ],
+  "releaseDate" : "1994-09-10",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "1994-09-23T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Oak Cliff Film Festival",
+            "release_date" : "2026-08-02T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1994-10-14T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2022-12-06T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1995-07-25T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD",
+            "release_date" : "1998-05-20T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Collector's Edition DVD",
+            "release_date" : "2002-08-20T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray",
+            "release_date" : "2011-10-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1995-10-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "LaserDisc",
+            "release_date" : "1997-12-17T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : " LaserDisc",
+            "release_date" : "1996-06-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "KTLA-TV",
+            "release_date" : "1997-11-18T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 213928762,
+  "runtime" : 154,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    },
+    {
+      "english_name" : "French",
+      "iso_639_1" : "fr",
+      "name" : "français"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Pulp Fiction",
+  "video" : false,
+  "voteAverage" : 8.48,
+  "voteCount" : 31408,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 20,
+          "id" : 2303,
+          "logoPath" : "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png",
+          "name" : "Paramount Plus Premium"
+        },
+        {
+          "displayPriority" : 21,
+          "id" : 2616,
+          "logoPath" : "/uPWQPyF4nqwtfPNmGcFcenU57HG.png",
+          "name" : "Paramount Plus Essential"
+        },
+        {
+          "displayPriority" : 32,
+          "id" : 582,
+          "logoPath" : "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png",
+          "name" : "Paramount+ Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 68,
+          "id" : 633,
+          "logoPath" : "/tnZCMxbcKdxuVmjxefyXCaip7q3.png",
+          "name" : "Paramount+ Roku Premium Channel"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/680-pulp-fiction/watch?locale=US"
+    }
+  ]
+}

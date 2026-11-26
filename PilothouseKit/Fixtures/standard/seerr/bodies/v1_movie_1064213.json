@@ -1,0 +1,643 @@
+{
+  "adult" : false,
+  "backdropPath" : "/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+  "budget" : 6000000,
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Ani",
+        "creditId" : "649d15428289a000c581b376",
+        "gender" : 1,
+        "id" : 1640439,
+        "name" : "Mikey Madison",
+        "order" : 0,
+        "profilePath" : "/nsWQNYBTBYE2TCzGpyXTpA0TTEz.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Ivan",
+        "creditId" : "653cde39519bbb01383204b8",
+        "gender" : 2,
+        "id" : 3051936,
+        "name" : "Mark Eydelshteyn",
+        "order" : 1,
+        "profilePath" : "/6vOhsOT1bbH8oZNVo26TPSTUAyC.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Igor",
+        "creditId" : "65392f40f495ee011c2450ec",
+        "gender" : 2,
+        "id" : 1266686,
+        "name" : "Yura Borisov",
+        "order" : 2,
+        "profilePath" : "/glnTf0SIvVPnpy9COP0AZexX9UN.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Toros",
+        "creditId" : "65392f489c24fc00ad1cc3e3",
+        "gender" : 2,
+        "id" : 966306,
+        "name" : "Karren Karagulian",
+        "order" : 3,
+        "profilePath" : "/rxyx8OFgShe0Kolptm5LpbsOUJj.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "Garnik",
+        "creditId" : "65392f50ae3668012c6738aa",
+        "gender" : 2,
+        "id" : 4338956,
+        "name" : "Vache Tovmasyan",
+        "order" : 4,
+        "profilePath" : "/cKHEEer9V0zK96f1gE0gvQ5IvZq.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Lulu",
+        "creditId" : "6627b50c2e2b2c01636795b6",
+        "gender" : 1,
+        "id" : 4670423,
+        "name" : "Luna Sofía Miranda",
+        "order" : 5,
+        "profilePath" : "/eSEfNzd7f3Eg6LxWkiA1hjN51YN.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Diamond",
+        "creditId" : "65c626642d531a0163c5f98a",
+        "gender" : 1,
+        "id" : 2353434,
+        "name" : "Lindsey Normington",
+        "order" : 6,
+        "profilePath" : "/2sEruLIIjLpyVAYHMSpraMPlFFb.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Galina Zakharov",
+        "creditId" : "6627b516221ba600c8126409",
+        "gender" : 1,
+        "id" : 1163599,
+        "name" : "Darya Ekamasova",
+        "order" : 7,
+        "profilePath" : "/ehOZQn0EcYe0m7Qf59Bo6A8niIq.jpg"
+      },
+      {
+        "castId" : 55,
+        "character" : "Nikolai Zakharov",
+        "creditId" : "6652327a7ff880e8fd55a882",
+        "gender" : 2,
+        "id" : 113332,
+        "name" : "Aleksey Serebryakov",
+        "order" : 8,
+        "profilePath" : "/ch67oszo5D7lK64xnDp9JFcmGLp.jpg"
+      },
+      {
+        "castId" : 65,
+        "character" : "Tom",
+        "creditId" : "66e1c899c891ee7f8368e836",
+        "gender" : 2,
+        "id" : 4937028,
+        "name" : "Anton Bitter",
+        "order" : 9,
+        "profilePath" : "/iWmPlBzc0RQ2XnHQc2tgLJbELlQ.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Crystal",
+        "creditId" : "6539312d7fcab3012c238c60",
+        "gender" : 1,
+        "id" : 3195084,
+        "name" : "Ivy Wolk",
+        "order" : 10,
+        "profilePath" : "/33zDv0hoCj1BIcV8kXSNim7LX1r.jpg"
+      },
+      {
+        "castId" : 67,
+        "character" : "Aleks",
+        "creditId" : "66e1c8b3f405f12a0a456201",
+        "gender" : 0,
+        "id" : 4937030,
+        "name" : "Vlad Mamai",
+        "order" : 11,
+        "profilePath" : "/hmXk1wbnStyIeiv0mWcflOGQaq0.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "65392f7fc50ad2014e241b3a",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2325919,
+        "job" : "Producer",
+        "name" : "Alex Coco",
+        "profilePath" : "/3NVOi312qdQLeMI7T2KsriQf36V.jpg"
+      },
+      {
+        "creditId" : "65392f887fcab300c986ea0c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 118415,
+        "job" : "Producer",
+        "name" : "Sean Baker",
+        "profilePath" : "/4AxE5n80tlTBS7ePWZtZJgBoH1y.jpg"
+      },
+      {
+        "creditId" : "65392f767fcab300c986ea02",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 168846,
+        "job" : "Producer",
+        "name" : "Samantha Quan",
+        "profilePath" : "/ea3iZtXUd6OeVMrCMoNC58hZUCf.jpg"
+      },
+      {
+        "creditId" : "63a3bfdc25a53600d57ac722",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 118415,
+        "job" : "Director",
+        "name" : "Sean Baker",
+        "profilePath" : "/4AxE5n80tlTBS7ePWZtZJgBoH1y.jpg"
+      },
+      {
+        "creditId" : "63a3bfe528d7fe00bf986726",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 118415,
+        "job" : "Writer",
+        "name" : "Sean Baker",
+        "profilePath" : "/4AxE5n80tlTBS7ePWZtZJgBoH1y.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt28607951",
+    "instagramId" : "anorafilm",
+    "twitterId" : "AnoraFilm"
+  },
+  "genres" : [
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 35,
+      "name" : "Comedy"
+    },
+    {
+      "id" : 10749,
+      "name" : "Romance"
+    }
+  ],
+  "homepage" : "https://anora.film",
+  "id" : 1064213,
+  "imdbId" : "tt28607951",
+  "keywords" : [
+    {
+      "id" : 613,
+      "name" : "new year's eve"
+    },
+    {
+      "id" : 242,
+      "name" : "new york city"
+    },
+    {
+      "id" : 6038,
+      "name" : "marriage"
+    },
+    {
+      "id" : 5532,
+      "name" : "boardwalk"
+    },
+    {
+      "id" : 5651,
+      "name" : "baptism"
+    },
+    {
+      "id" : 3688,
+      "name" : "strip club"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-12-16T20:33:01.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 43,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "1064213",
+    "externalServiceSlug4k" : null,
+    "id" : 44,
+    "imdbId" : "tt28607951",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-12-16T20:33:01.000Z",
+    "mediaAddedAt" : "2025-12-16T20:33:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-16T20:33:01.000Z",
+        "id" : 76,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-16T20:33:01.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 43,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "1064213",
+          "externalServiceSlug4k" : null,
+          "id" : 44,
+          "imdbId" : "tt28607951",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-12-16T20:33:01.000Z",
+          "mediaAddedAt" : "2025-12-16T20:33:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/1064213",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 1064213,
+          "tvdbId" : null,
+          "updatedAt" : "2025-12-17T03:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-12-17T03:00:00.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/1064213",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 1064213,
+    "tvdbId" : null,
+    "updatedAt" : "2025-12-17T03:00:00.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Anora",
+  "overview" : "A drama film released in 2024. Synthetic fixture entry.",
+  "popularity" : 15.4636,
+  "posterPath" : "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 88152,
+      "logoPath" : "/zm1yRe17jzOgEzXrNj6hd8gl89O.png",
+      "name" : "Cre Film",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 7493,
+      "logoPath" : "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "name" : "FilmNation Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "_fPEaPBMNTQ",
+      "name" : "\"Will you marry me?\"",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=_fPEaPBMNTQ"
+    },
+    {
+      "key" : "BzbdVJkM7T0",
+      "name" : "Ani and Vanya Get Married",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=BzbdVJkM7T0"
+    },
+    {
+      "key" : "RGt3gOzjm7g",
+      "name" : "Vanya's Parents Are Coming",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=RGt3gOzjm7g"
+    }
+  ],
+  "releaseDate" : "2024-10-14",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Fantastic Fest",
+            "release_date" : "2024-09-20T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Telluride Film Festival",
+            "release_date" : "2024-08-30T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Beyond Fest",
+            "release_date" : "2024-10-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Mill Valley Film Festival",
+            "release_date" : "2024-10-04T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hamptons International Film Festival",
+            "release_date" : "2024-10-11T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Philadelphia Film Festival",
+            "release_date" : "2024-10-18T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Montclair Film Festival",
+            "release_date" : "2024-10-20T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York",
+            "release_date" : "2024-10-15T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York Film Festival",
+            "release_date" : "2024-09-28T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "New York City, New York / Los Angeles, California",
+            "release_date" : "2024-10-18T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-10-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-11-08T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2024-12-17T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Hulu",
+            "release_date" : "2025-03-17T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD (Criterion Collection)",
+            "release_date" : "2025-04-29T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 56286295,
+  "runtime" : 139,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "Russian",
+      "iso_639_1" : "ru",
+      "name" : "русский"
+    },
+    {
+      "english_name" : "Armenian",
+      "iso_639_1" : "hy",
+      "name" : ""
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Anora",
+  "video" : false,
+  "voteAverage" : 7.076,
+  "voteCount" : 3683,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 10,
+          "id" : 15,
+          "logoPath" : "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+          "name" : "Hulu"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1064213-anora/watch?locale=US"
+    }
+  ]
+}

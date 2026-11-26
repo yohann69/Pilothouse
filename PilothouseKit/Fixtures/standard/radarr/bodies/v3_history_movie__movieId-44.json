@@ -1,0 +1,128 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/The.Wild.Robot.2024.MULTi.VFF.2160p.BluRay.4KLight.DV.HDR10Plus.TrueHD.Atmos.7.1.x265-FIXTURE",
+      "fileId" : "26",
+      "importedPath" : "/data/media/The.Wild.Robot.2024.MULTi.VFF.2160p.BluRay.4KLight.DV.HDR10Plus.TrueHD.Atmos.7.1.x265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "size" : "5677825075"
+    },
+    "date" : "2025-12-17T18:47:00Z",
+    "downloadId" : "90C8E450A0AE2F7ABD72DBBBB6D8B4737397B7B3",
+    "eventType" : "downloadFolderImported",
+    "id" : 83,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 44,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The.Wild.Robot.2024.MULTi.VFF.2160p.BluRay.4KLight.DV.HDR10Plus.TrueHD.Atmos.7.1.x265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      },
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "122",
+      "ageHours" : "2945.065616911611",
+      "ageMinutes" : "176703.93701519168",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/68",
+      "guid" : "fixture-guid-68",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/67",
+      "protocol" : "2",
+      "publishedDate" : "2025-08-17T01:41:09Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "5677825075",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "90C8E450A0AE2F7ABD72DBBBB6D8B4737397B7B3"
+    },
+    "date" : "2025-12-17T18:45:05Z",
+    "downloadId" : "90C8E450A0AE2F7ABD72DBBBB6D8B4737397B7B3",
+    "eventType" : "grabbed",
+    "id" : 82,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 44,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "The.Wild.Robot.2024.MULTi.VFF.2160p.BluRay.4KLight.x265.DV.HDR10Plus.TrueHD.Atmos.7.1-DEMO"
+  }
+]

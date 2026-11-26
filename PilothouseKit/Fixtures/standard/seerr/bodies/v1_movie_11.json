@@ -1,0 +1,631 @@
+{
+  "adult" : false,
+  "backdropPath" : "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+  "budget" : 11000000,
+  "collection" : {
+    "backdropPath" : "/iY2ujEY2m68OTTlPFTiHub9joHS.jpg",
+    "id" : 10,
+    "name" : "Star Wars Collection",
+    "posterPath" : "/pWVLFh4OuejTpUaDQbB1C4zoS2p.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 3,
+        "character" : "Luke Skywalker",
+        "creditId" : "52fe420dc3a36847f8000441",
+        "gender" : 2,
+        "id" : 2,
+        "name" : "Mark Hamill",
+        "order" : 0,
+        "profilePath" : "/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg"
+      },
+      {
+        "castId" : 4,
+        "character" : "Han Solo",
+        "creditId" : "52fe420dc3a36847f8000445",
+        "gender" : 2,
+        "id" : 3,
+        "name" : "Harrison Ford",
+        "order" : 1,
+        "profilePath" : "/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+      },
+      {
+        "castId" : 5,
+        "character" : "Princess Leia Organa",
+        "creditId" : "52fe420dc3a36847f8000449",
+        "gender" : 1,
+        "id" : 4,
+        "name" : "Carrie Fisher",
+        "order" : 2,
+        "profilePath" : "/of4yHmryKPy92eeskUQ7MRmjC3l.jpg"
+      },
+      {
+        "castId" : 6,
+        "character" : "Grand Moff Tarkin",
+        "creditId" : "52fe420dc3a36847f800044d",
+        "gender" : 2,
+        "id" : 5,
+        "name" : "Peter Cushing",
+        "order" : 3,
+        "profilePath" : "/if5g03wn6uvHx7F6FxXHLebKc0q.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Obi-Wan \"Ben\" Kenobi",
+        "creditId" : "52fe420dc3a36847f8000477",
+        "gender" : 2,
+        "id" : 12248,
+        "name" : "Alec Guinness",
+        "order" : 4,
+        "profilePath" : "/qaN3cZdd2pvKaOXIIJ5BXnbjPp3.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "C-3PO",
+        "creditId" : "52fe420dc3a36847f8000451",
+        "gender" : 2,
+        "id" : 6,
+        "name" : "Anthony Daniels",
+        "order" : 5,
+        "profilePath" : "/c876ZM5ObwYgXksrRWNNrL9KeZg.jpg"
+      },
+      {
+        "castId" : 8,
+        "character" : "R2-D2",
+        "creditId" : "52fe420dc3a36847f8000455",
+        "gender" : 2,
+        "id" : 130,
+        "name" : "Kenny Baker",
+        "order" : 6,
+        "profilePath" : "/kWwso57V7fr0jWnHfknlxxq7XXy.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Chewbacca",
+        "creditId" : "52fe420dc3a36847f800047b",
+        "gender" : 2,
+        "id" : 24343,
+        "name" : "Peter Mayhew",
+        "order" : 7,
+        "profilePath" : "/rKIBv08O63pyC6PixjyhrjNB8Uh.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Darth Vader (performer)",
+        "creditId" : "52fe420dc3a36847f800047f",
+        "gender" : 2,
+        "id" : 24342,
+        "name" : "David Prowse",
+        "order" : 8,
+        "profilePath" : "/nPFKENjKHuklJ8i54mZroNAgKaI.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Darth Vader (voice) (uncredited)",
+        "creditId" : "52fe420dc3a36847f8000483",
+        "gender" : 2,
+        "id" : 15152,
+        "name" : "James Earl Jones",
+        "order" : 9,
+        "profilePath" : "/sgc8yxYr8ecNn1TXjWXWx3wmUYA.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Uncle Owen",
+        "creditId" : "52fe420dc3a36847f8000487",
+        "gender" : 2,
+        "id" : 33032,
+        "name" : "Phil Brown",
+        "order" : 10,
+        "profilePath" : "/vVU92p28YEvwpMSxIdzblqRE2sh.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Aunt Beru",
+        "creditId" : "52fe420dc3a36847f800048b",
+        "gender" : 1,
+        "id" : 131625,
+        "name" : "Shelagh Fraser",
+        "order" : 11,
+        "profilePath" : "/jZdUwaX9uJS92vaJpGKcBM8KfAI.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe420dc3a36847f800046d",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 491,
+        "job" : "Original Music Composer",
+        "name" : "John Williams",
+        "profilePath" : "/wswitHP5jQNvsIxd6Yypa1Crmn1.jpg"
+      },
+      {
+        "creditId" : "52fe420dc3a36847f8000461",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 12401,
+        "job" : "Producer",
+        "name" : "Gary Kurtz",
+        "profilePath" : "/q6tgPiNqzEOIYmHxMrpWoUirmmu.jpg"
+      },
+      {
+        "creditId" : "562e75309251414006009955",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 1,
+        "job" : "Writer",
+        "name" : "George Lucas",
+        "profilePath" : "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg"
+      },
+      {
+        "creditId" : "5e85e7e298f1f10014ab3e74",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 1,
+        "job" : "Director",
+        "name" : "George Lucas",
+        "profilePath" : "/mDLDvsx8PaZoEThkBdyaG1JxPdf.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "StarWars",
+    "imdbId" : "tt0076759",
+    "instagramId" : "starwars",
+    "twitterId" : "starwars"
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 878,
+      "name" : "Science Fiction"
+    }
+  ],
+  "homepage" : "http://www.starwars.com/films/star-wars-episode-iv-a-new-hope",
+  "id" : 11,
+  "imdbId" : "tt0076759",
+  "keywords" : [
+    {
+      "id" : 11195,
+      "name" : "empire"
+    },
+    {
+      "id" : 4270,
+      "name" : "galaxy"
+    },
+    {
+      "id" : 11196,
+      "name" : "rebellion"
+    },
+    {
+      "id" : 803,
+      "name" : "android"
+    },
+    {
+      "id" : 4271,
+      "name" : "hermit"
+    },
+    {
+      "id" : 6212,
+      "name" : "smuggling (contraband)"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Star Wars",
+  "overview" : "A adventure film released in 1977. Synthetic fixture entry.",
+  "popularity" : 30.783,
+  "posterPath" : "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 1,
+      "logoPath" : "/tlVSws0RvvtPBwViUyOFAO0vcQS.png",
+      "name" : "Lucasfilm Ltd.",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "3RNjy0WUSVY",
+      "name" : "Luke Skywalker Enters the Mos Eisley Cantina - Official Clip",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=3RNjy0WUSVY"
+    },
+    {
+      "key" : "DNwotUOzA4U",
+      "name" : "Obi-Wan Gives Luke Skywalker His Father's Lightsaber - Official Clip",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=DNwotUOzA4U"
+    },
+    {
+      "key" : "_J3EIFYsRVs",
+      "name" : "Luke Skywalker Destroys the Death Star - Official Clip",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=_J3EIFYsRVs"
+    }
+  ],
+  "releaseDate" : "1977-05-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "San Francisco",
+            "release_date" : "1977-05-01T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1977-05-25T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Ojibwe-language dub",
+            "release_date" : "2024-08-30T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Samuel Goldwyn Theater (70mm)",
+            "release_date" : "2019-06-27T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Edition",
+            "release_date" : "1997-01-31T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "1978-07-21T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "50th anniversary re-release",
+            "release_date" : "2027-02-19T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Disney+",
+            "release_date" : "2019-11-12T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy DVD",
+            "release_date" : "2004-09-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "GOUT DVD",
+            "release_date" : "2006-09-12T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy: Special Edition LaserDisc",
+            "release_date" : "1997-11-26T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy: Special Edition VHS",
+            "release_date" : "1997-08-26T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy: Definitive Collection LaserDisc",
+            "release_date" : "1993-09-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "THX Remasterd LaserDisc / VHS",
+            "release_date" : "1995-09-29T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "The Complete Saga & Prequel Trilogy Blu-ray",
+            "release_date" : "2011-09-06T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "SteelBook Blu-ray\t",
+            "release_date" : "2015-11-10T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS Rental",
+            "release_date" : "1982-06-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Betamax Rental / LaserDisc",
+            "release_date" : "1982-05-27T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "VHS",
+            "release_date" : "1982-09-01T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy VHS",
+            "release_date" : "1990-10-11T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Star Wars Trilogy Letterbox Collector's Edition VHS",
+            "release_date" : "1992-06-19T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Special Widescreen Edition LaserDisc",
+            "release_date" : "1989-04-20T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-01-15T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "1983-02-01T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "CBS",
+            "release_date" : "1984-02-26T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Spike",
+            "release_date" : "2008-04-11T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "TNT",
+            "release_date" : "2016-09-23T00:00:00.000Z",
+            "type" : 6
+          },
+          {
+            "certification" : "PG",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "FX",
+            "release_date" : "2023-11-23T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 775398007,
+  "runtime" : 121,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Star Wars",
+  "video" : false,
+  "voteAverage" : 8.206,
+  "voteCount" : 23227,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        },
+        {
+          "displayPriority" : 23,
+          "id" : 2383,
+          "logoPath" : "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+          "name" : "Philo"
+        },
+        {
+          "displayPriority" : 50,
+          "id" : 80,
+          "logoPath" : "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png",
+          "name" : "AMC"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/11-star-wars/watch?locale=US"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "adult" : false,
+  "backdropPath" : "/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+  "budget" : 94000000,
+  "collection" : {
+    "backdropPath" : "/yzqaKAhglTrkeOfuIXYYArf0WnA.jpg",
+    "id" : 137697,
+    "name" : "Finding Nemo Collection",
+    "posterPath" : "/cCovtlN16ykvyFYnzKyv3dFtceG.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 8,
+        "character" : "Marlin (voice)",
+        "creditId" : "52fe420ec3a36847f8000679",
+        "gender" : 2,
+        "id" : 13,
+        "name" : "Albert Brooks",
+        "order" : 0,
+        "profilePath" : "/8iDSGu5l93N7benjf6b3AysBore.jpg"
+      },
+      {
+        "castId" : 9,
+        "character" : "Dory (voice)",
+        "creditId" : "52fe420ec3a36847f800067d",
+        "gender" : 1,
+        "id" : 14,
+        "name" : "Ellen DeGeneres",
+        "order" : 1,
+        "profilePath" : "/z8IEEid4z63CBlJtxrTKEfsW7NA.jpg"
+      },
+      {
+        "castId" : 7,
+        "character" : "Nemo (voice)",
+        "creditId" : "52fe420ec3a36847f8000675",
+        "gender" : 2,
+        "id" : 12,
+        "name" : "Alexander Gould",
+        "order" : 2,
+        "profilePath" : "/zzfj8LHhSiRntnyThvOBirEEmII.jpg"
+      },
+      {
+        "castId" : 16,
+        "character" : "Gill (voice)",
+        "creditId" : "52fe420ec3a36847f8000699",
+        "gender" : 2,
+        "id" : 5293,
+        "name" : "Willem Dafoe",
+        "order" : 3,
+        "profilePath" : "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Nigel (voice)",
+        "creditId" : "52fe420ec3a36847f80006d1",
+        "gender" : 2,
+        "id" : 118,
+        "name" : "Geoffrey Rush",
+        "order" : 4,
+        "profilePath" : "/npXFjaFQzBNroCEPllGPTZ5IisA.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Bloat (voice)",
+        "creditId" : "52fe420ec3a36847f8000681",
+        "gender" : 2,
+        "id" : 18,
+        "name" : "Brad Garrett",
+        "order" : 5,
+        "profilePath" : "/813ffbpoaoaJRdoe1yrbivboWKp.jpg"
+      },
+      {
+        "castId" : 11,
+        "character" : "Peach (voice)",
+        "creditId" : "52fe420ec3a36847f8000685",
+        "gender" : 1,
+        "id" : 19,
+        "name" : "Allison Janney",
+        "order" : 6,
+        "profilePath" : "/AnpevvFjyFPRL3vDGo7o1Woina1.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Gurgle (voice)",
+        "creditId" : "52fe420ec3a36847f80006c1",
+        "gender" : 2,
+        "id" : 6168,
+        "name" : "Austin Pendleton",
+        "order" : 7,
+        "profilePath" : "/nrXfqtXDDYzSFNLPQnfLkus4I7s.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Bubbles (voice)",
+        "creditId" : "52fe420ec3a36847f80006c5",
+        "gender" : 2,
+        "id" : 17401,
+        "name" : "Stephen Root",
+        "order" : 8,
+        "profilePath" : "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Deb / Flo (voice)",
+        "creditId" : "52fe420ec3a36847f80006c9",
+        "gender" : 1,
+        "id" : 14723,
+        "name" : "Vicki Lewis",
+        "order" : 9,
+        "profilePath" : "/dwTjtleLh1uu8n9AvUCv0n3mi2R.jpg"
+      },
+      {
+        "castId" : 26,
+        "character" : "Jacques (voice)",
+        "creditId" : "52fe420ec3a36847f80006cd",
+        "gender" : 2,
+        "id" : 7911,
+        "name" : "Joe Ranft",
+        "order" : 10,
+        "profilePath" : "/f1BoWC2JbCcfP1e5hKfGsxkHzVU.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Crush (voice)",
+        "creditId" : "52fe420ec3a36847f8000689",
+        "gender" : 2,
+        "id" : 7,
+        "name" : "Andrew Stanton",
+        "order" : 11,
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe420ec3a36847f8000653",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 7,
+        "job" : "Director",
+        "name" : "Andrew Stanton",
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f800065f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 9,
+        "job" : "Producer",
+        "name" : "Graham Walters",
+        "profilePath" : "/rmFFUsCJBjtl2xgsED6hODix9cy.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80006ab",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 153,
+        "job" : "Original Music Composer",
+        "name" : "Thomas Newman",
+        "profilePath" : "/j8rIiOSdBjtDL5vji8m5BtChZou.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80006b1",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 7,
+        "job" : "Screenplay",
+        "name" : "Andrew Stanton",
+        "profilePath" : "/fo6ePCWEVB0L1sccrvB99Iaoqcg.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80006b7",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 10,
+        "job" : "Screenplay",
+        "name" : "Bob Peterson",
+        "profilePath" : "/dJe3nTCIToebjj1WHFHP7LmZKyk.jpg"
+      },
+      {
+        "creditId" : "52fe420ec3a36847f80006bd",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 11,
+        "job" : "Screenplay",
+        "name" : "David Reynolds",
+        "profilePath" : null
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "PixarFindingNemo",
+    "imdbId" : "tt0266543",
+    "instagramId" : null,
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 16,
+      "name" : "Animation"
+    },
+    {
+      "id" : 10751,
+      "name" : "Family"
+    },
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    }
+  ],
+  "homepage" : "http://movies.disney.com/finding-nemo",
+  "id" : 12,
+  "imdbId" : "tt0266543",
+  "keywords" : [
+    {
+      "id" : 1357,
+      "name" : "fish"
+    },
+    {
+      "id" : 5656,
+      "name" : "sydney, australia"
+    },
+    {
+      "id" : 970,
+      "name" : "parent child relationship"
+    },
+    {
+      "id" : 11477,
+      "name" : "anthropomorphism"
+    },
+    {
+      "id" : 10026,
+      "name" : "harbor"
+    },
+    {
+      "id" : 14785,
+      "name" : "underwater"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Finding Nemo",
+  "overview" : "A animation film released in 2003. Synthetic fixture entry.",
+  "popularity" : 24.5457,
+  "posterPath" : "/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3,
+      "logoPath" : "/1TjvGVDMYsj6JBxOAkUHpPEwLf7.png",
+      "name" : "Pixar",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "HdfQW6dAX9Y",
+      "name" : "Celebrating World Ocean Day - Official Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=HdfQW6dAX9Y"
+    },
+    {
+      "key" : "g2zx3gcuXnk",
+      "name" : "Finding Nemo (2003) - The Making Of",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=g2zx3gcuXnk"
+    },
+    {
+      "key" : "ZS_8btMjx2U",
+      "name" : "Finding Nemo (2003) Trailer 2",
+      "site" : "YouTube",
+      "size" : 360,
+      "type" : "Trailer",
+      "url" : "https://www.youtube.com/watch?v=ZS_8btMjx2U"
+    }
+  ],
+  "releaseDate" : "2003-05-30",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2003-05-18T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2003-05-30T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D",
+            "release_date" : "2012-09-14T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "DVD / VHS",
+            "release_date" : "2003-11-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "3D Blu-ray / Blu-ray",
+            "release_date" : "2012-12-04T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "G",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD",
+            "release_date" : "2019-09-10T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 940335536,
+  "runtime" : 100,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Finding Nemo",
+  "video" : false,
+  "voteAverage" : 7.823,
+  "voteCount" : 21269,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 9,
+          "id" : 337,
+          "logoPath" : "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "name" : "Disney Plus"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/12-finding-nemo/watch?locale=US"
+    }
+  ]
+}

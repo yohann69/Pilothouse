@@ -1,0 +1,449 @@
+{
+  "adult" : false,
+  "backdropPath" : "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+  "budget" : 94000000,
+  "collection" : {
+    "backdropPath" : "/bccR2CGTWVVSZAG0yqmy3DIvhTX.jpg",
+    "id" : 119,
+    "name" : "The Lord of the Rings Collection",
+    "posterPath" : "/oENY593nKRVL2PnxXsMtlh8izb4.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 12,
+        "character" : "Frodo",
+        "creditId" : "52fe421bc3a36847f80046f7",
+        "gender" : 2,
+        "id" : 109,
+        "name" : "Elijah Wood",
+        "order" : 0,
+        "profilePath" : "/7UKRbJBNG7mxBl2QQc5XsAh6F8B.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Gandalf",
+        "creditId" : "52fe421bc3a36847f80046fb",
+        "gender" : 2,
+        "id" : 1327,
+        "name" : "Ian McKellen",
+        "order" : 1,
+        "profilePath" : "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Aragorn",
+        "creditId" : "52fe421bc3a36847f80046ff",
+        "gender" : 2,
+        "id" : 110,
+        "name" : "Viggo Mortensen",
+        "order" : 2,
+        "profilePath" : "/vH5gVSpHAMhDaFWfh0Q7BG61O1y.jpg"
+      },
+      {
+        "castId" : 18,
+        "character" : "Sam",
+        "creditId" : "52fe421bc3a36847f800470f",
+        "gender" : 2,
+        "id" : 1328,
+        "name" : "Sean Astin",
+        "order" : 3,
+        "profilePath" : "/As3ctGUtBYmG4zj4Ifyrcqd71HP.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Gollum / Smeagol",
+        "creditId" : "52fe421bc3a36847f8004723",
+        "gender" : 2,
+        "id" : 1333,
+        "name" : "Andy Serkis",
+        "order" : 4,
+        "profilePath" : "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "castId" : 20,
+        "character" : "Merry",
+        "creditId" : "52fe421bc3a36847f8004717",
+        "gender" : 2,
+        "id" : 1330,
+        "name" : "Dominic Monaghan",
+        "order" : 5,
+        "profilePath" : "/h3VEhi6cMaEdmmvoH3keWTv4vEb.jpg"
+      },
+      {
+        "castId" : 19,
+        "character" : "Pippin",
+        "creditId" : "52fe421bc3a36847f8004713",
+        "gender" : 2,
+        "id" : 1329,
+        "name" : "Billy Boyd",
+        "order" : 6,
+        "profilePath" : "/jluumxuDr7rm2f97NFf9LydBdaZ.jpg"
+      },
+      {
+        "castId" : 27,
+        "character" : "Denethor",
+        "creditId" : "52fe421bc3a36847f8004733",
+        "gender" : 2,
+        "id" : 1381,
+        "name" : "John Noble",
+        "order" : 7,
+        "profilePath" : "/t9dB8uU27sQDaEEFMiQvp5sbrXU.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Faramir",
+        "creditId" : "52fe421bc3a36847f800472b",
+        "gender" : 2,
+        "id" : 1371,
+        "name" : "David Wenham",
+        "order" : 8,
+        "profilePath" : "/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "Éowyn",
+        "creditId" : "52fe421bc3a36847f8004727",
+        "gender" : 1,
+        "id" : 502,
+        "name" : "Miranda Otto",
+        "order" : 9,
+        "profilePath" : "/szME1IBVTLgiKrO5D5wvOGnvUDW.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Théoden",
+        "creditId" : "52fe421bc3a36847f800471f",
+        "gender" : 2,
+        "id" : 1369,
+        "name" : "Bernard Hill",
+        "order" : 10,
+        "profilePath" : "/5i8bj2nsTrFU2ddSynleOjapxor.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Gimli",
+        "creditId" : "52fe421bc3a36847f800470b",
+        "gender" : 2,
+        "id" : 655,
+        "name" : "John Rhys-Davies",
+        "order" : 11,
+        "profilePath" : "/qpXl1YnqQsUKYEDm3BB2zK5wbhe.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "52fe421bc3a36847f80046c3",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 123,
+        "job" : "Producer",
+        "name" : "Barrie M. Osborne",
+        "profilePath" : "/xWtXYk6M5NFroddcQDviLlxOnkU.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f8004783",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 117,
+        "job" : "Original Music Composer",
+        "name" : "Howard Shore",
+        "profilePath" : "/nJ606tXnL8vDVHi7qavrV292ljt.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f80046b7",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 108,
+        "job" : "Director",
+        "name" : "Peter Jackson",
+        "profilePath" : "/bNc908d59Ba8VDNr4eCcm4G1cR.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f80046bd",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 108,
+        "job" : "Producer",
+        "name" : "Peter Jackson",
+        "profilePath" : "/bNc908d59Ba8VDNr4eCcm4G1cR.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f80046ed",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 126,
+        "job" : "Screenplay",
+        "name" : "Fran Walsh",
+        "profilePath" : "/roXPta5fAmGzqdOIvUQbDavZy8Y.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f80046e7",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 108,
+        "job" : "Screenplay",
+        "name" : "Peter Jackson",
+        "profilePath" : "/bNc908d59Ba8VDNr4eCcm4G1cR.jpg"
+      },
+      {
+        "creditId" : "52fe421bc3a36847f80046f3",
+        "department" : "Writing",
+        "gender" : 1,
+        "id" : 128,
+        "job" : "Screenplay",
+        "name" : "Philippa Boyens",
+        "profilePath" : "/vfPQnrMZ87uPjyJYrSkQtqI6c0H.jpg"
+      },
+      {
+        "creditId" : "5be3a1a1c3a36810d2022280",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 126,
+        "job" : "Producer",
+        "name" : "Fran Walsh",
+        "profilePath" : "/roXPta5fAmGzqdOIvUQbDavZy8Y.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "thelordoftheringsmovie",
+    "imdbId" : "tt0167260",
+    "instagramId" : "",
+    "twitterId" : ""
+  },
+  "genres" : [
+    {
+      "id" : 12,
+      "name" : "Adventure"
+    },
+    {
+      "id" : 14,
+      "name" : "Fantasy"
+    },
+    {
+      "id" : 28,
+      "name" : "Action"
+    }
+  ],
+  "homepage" : "http://www.lordoftherings.net",
+  "id" : 122,
+  "imdbId" : "tt0167260",
+  "keywords" : [
+    {
+      "id" : 6092,
+      "name" : "army"
+    },
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 603,
+      "name" : "elves"
+    },
+    {
+      "id" : 604,
+      "name" : "dwarf"
+    },
+    {
+      "id" : 2343,
+      "name" : "magic"
+    },
+    {
+      "id" : 4152,
+      "name" : "kingdom"
+    }
+  ],
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "The Lord of the Rings: The Return of the King",
+  "overview" : "A adventure film released in 2003. Synthetic fixture entry.",
+  "popularity" : 35.295,
+  "posterPath" : "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 12,
+      "logoPath" : "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+      "name" : "New Line Cinema",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 11,
+      "logoPath" : "/n42uXHNMci0DCVhsBmdOoIx7gEh.png",
+      "name" : "WingNut Films",
+      "originCountry" : "NZ"
+    },
+    {
+      "id" : 5237,
+      "logoPath" : "/mlnr7vsBHvLye8oEb5A76C0t8x9.png",
+      "name" : "The Saul Zaentz Company",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "NZ",
+      "name" : "New Zealand"
+    },
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "UCyqwsoISMs",
+      "name" : "Siege of Gondor Begins",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=UCyqwsoISMs"
+    },
+    {
+      "key" : "aT3hPyEQOc4",
+      "name" : "You Bow to No One",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=aT3hPyEQOc4"
+    },
+    {
+      "key" : "_STFfLk7CtU",
+      "name" : "Making The Return of the King",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Behind the Scenes",
+      "url" : "https://www.youtube.com/watch?v=_STFfLk7CtU"
+    }
+  ],
+  "releaseDate" : "2003-12-17",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2003-12-03T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Extended Edition",
+            "release_date" : "2026-01-18T00:00:00.000Z",
+            "type" : 2
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2003-12-17T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Extended Edition",
+            "release_date" : "2004-12-14T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 1118888979,
+  "runtime" : 201,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "The Lord of the Rings: The Return of the King",
+  "video" : false,
+  "voteAverage" : 8.508,
+  "voteCount" : 27907,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 14,
+          "id" : 257,
+          "logoPath" : "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+          "name" : "fuboTV"
+        },
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 44,
+          "id" : 2528,
+          "logoPath" : "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+          "name" : "YouTube TV"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/122-the-lord-of-the-rings-the-return-of-the-king/watch?locale=US"
+    }
+  ]
+}

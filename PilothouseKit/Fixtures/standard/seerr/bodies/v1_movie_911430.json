@@ -1,0 +1,619 @@
+{
+  "adult" : false,
+  "backdropPath" : "/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+  "budget" : 300000000,
+  "collection" : {
+    "backdropPath" : null,
+    "id" : 1633433,
+    "name" : "F1 Collection",
+    "posterPath" : "/y2ZJCAxjrku2FC36nRWJnVbDeaM.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 1,
+        "character" : "Sonny Hayes",
+        "creditId" : "61aaace1325a5100415d2c9b",
+        "gender" : 2,
+        "id" : 287,
+        "name" : "Brad Pitt",
+        "order" : 0,
+        "profilePath" : "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+      },
+      {
+        "castId" : 10,
+        "character" : "Joshua Pearce",
+        "creditId" : "64305b521b729400b3258301",
+        "gender" : 2,
+        "id" : 1837297,
+        "name" : "Damson Idris",
+        "order" : 1,
+        "profilePath" : "/y0dcRs4GF6Xx23OxDr1ytc8thlL.jpg"
+      },
+      {
+        "castId" : 15,
+        "character" : "Ruben Cervantes",
+        "creditId" : "64abf7c6e24b9300c6afd949",
+        "gender" : 2,
+        "id" : 3810,
+        "name" : "Javier Bardem",
+        "order" : 2,
+        "profilePath" : "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "castId" : 12,
+        "character" : "Kate McKenna",
+        "creditId" : "64551d8b33ad8f00e3c9715c",
+        "gender" : 1,
+        "id" : 62105,
+        "name" : "Kerry Condon",
+        "order" : 3,
+        "profilePath" : "/bLP627Ar30kSqy5ZIYVJioCprOH.jpg"
+      },
+      {
+        "castId" : 13,
+        "character" : "Peter Banning",
+        "creditId" : "647a0b70cf4b8b0122755788",
+        "gender" : 2,
+        "id" : 10920,
+        "name" : "Tobias Menzies",
+        "order" : 4,
+        "profilePath" : "/hGhAw2obMEOu1K0ed9b3jds9thf.jpg"
+      },
+      {
+        "castId" : 31,
+        "character" : "Kaspar Smolinski",
+        "creditId" : "66880a67753665665b9eb7c0",
+        "gender" : 2,
+        "id" : 3398,
+        "name" : "Kim Bodnia",
+        "order" : 5,
+        "profilePath" : "/koWU6vb82cuCDLeYE1erqnQ39cW.jpg"
+      },
+      {
+        "castId" : 17,
+        "character" : "Bernadette",
+        "creditId" : "65de2e7edcb6a3018586e1d4",
+        "gender" : 1,
+        "id" : 65447,
+        "name" : "Sarah Niles",
+        "order" : 6,
+        "profilePath" : "/ySelhnmCCX9VnlPvceO9c5XOelK.jpg"
+      },
+      {
+        "castId" : 134,
+        "character" : "Nickleby",
+        "creditId" : "67d3b9aca2b18dbedd64e7da",
+        "gender" : 2,
+        "id" : 1221073,
+        "name" : "Will Merrick",
+        "order" : 7,
+        "profilePath" : "/zqyH01TJ9WW6TaAULCG2ChSbNwI.jpg"
+      },
+      {
+        "castId" : 28,
+        "character" : "Fazio",
+        "creditId" : "6656922dc6d296ebd209ed7e",
+        "gender" : 2,
+        "id" : 1477143,
+        "name" : "Joseph Balderrama",
+        "order" : 8,
+        "profilePath" : "/8BwRFsXzWD25dPih6IePcRD3EjT.jpg"
+      },
+      {
+        "castId" : 128,
+        "character" : "Dodge",
+        "creditId" : "67d3b86af17459c8ff53b1e0",
+        "gender" : 2,
+        "id" : 58431,
+        "name" : "Abdul Salis",
+        "order" : 9,
+        "profilePath" : "/2gDH3kNzUr4IUZLbCiYR9OCTjGa.jpg"
+      },
+      {
+        "castId" : 30,
+        "character" : "Jodie",
+        "creditId" : "66880a517c42fc10729ebb48",
+        "gender" : 1,
+        "id" : 1969777,
+        "name" : "Callie Cooke",
+        "order" : 10,
+        "profilePath" : "/kAKeZuL0ILQCtjIWniCnqmwpvNx.jpg"
+      },
+      {
+        "castId" : 95,
+        "character" : "Cash",
+        "creditId" : "668c495720b001fd22e60ed2",
+        "gender" : 2,
+        "id" : 1346535,
+        "name" : "Samson Kayo",
+        "order" : 11,
+        "profilePath" : "/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "629fb13cd2147c117cb3593c",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 216294,
+        "job" : "Producer",
+        "name" : "Lewis Hamilton",
+        "profilePath" : "/5DTGgay9x3kbacqeGArXlL4Q2Ho.jpg"
+      },
+      {
+        "creditId" : "62b50878a3491100517bc68d",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 86270,
+        "job" : "Producer",
+        "name" : "Joseph Kosinski",
+        "profilePath" : "/oWLUXWY0j8TYzwnf2wETYWO181S.jpg"
+      },
+      {
+        "creditId" : "62b5088e25b9550092164eea",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2446,
+        "job" : "Producer",
+        "name" : "Chad Oman",
+        "profilePath" : "/l84amvUZOrpSU5GRTDYoEkvbh25.jpg"
+      },
+      {
+        "creditId" : "61aaacee4f3a4c005ef7834d",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 86270,
+        "job" : "Director",
+        "name" : "Joseph Kosinski",
+        "profilePath" : "/oWLUXWY0j8TYzwnf2wETYWO181S.jpg"
+      },
+      {
+        "creditId" : "61aaad3b0f2ae10062c68235",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 15244,
+        "job" : "Screenplay",
+        "name" : "Ehren Kruger",
+        "profilePath" : "/jGwR9TRGhV9Fpw8cQrSN5FGQd9W.jpg"
+      },
+      {
+        "creditId" : "61aaad49ac8e6b001a187ac8",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 770,
+        "job" : "Producer",
+        "name" : "Jerry Bruckheimer",
+        "profilePath" : "/sYjNrmbMi4DGAPX6Kt8wVy7LNXI.jpg"
+      },
+      {
+        "creditId" : "65e354112e2b2c0185b61b3f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 967387,
+        "job" : "Producer",
+        "name" : "Jeremy Kleiner",
+        "profilePath" : "/rRccbqvpL5HU73n1CLmJs9fyzzc.jpg"
+      },
+      {
+        "creditId" : "65e3542d278d8a0162bddb3f",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 287,
+        "job" : "Producer",
+        "name" : "Brad Pitt",
+        "profilePath" : "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : "f1movie",
+    "imdbId" : "tt16311594",
+    "instagramId" : "f1movie",
+    "twitterId" : "F1Movie"
+  },
+  "genres" : [
+    {
+      "id" : 28,
+      "name" : "Action"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    }
+  ],
+  "homepage" : "https://www.f1themovie.com",
+  "id" : 911430,
+  "imdbId" : "tt16311594",
+  "keywords" : [
+    {
+      "id" : 6075,
+      "name" : "sports"
+    },
+    {
+      "id" : 4610,
+      "name" : "comeback"
+    },
+    {
+      "id" : 10039,
+      "name" : "racing"
+    },
+    {
+      "id" : 14725,
+      "name" : "race car driver"
+    },
+    {
+      "id" : 161643,
+      "name" : "sport competition"
+    },
+    {
+      "id" : 179430,
+      "name" : "aftercreditsstinger"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB",
+        "estimatedCompletionTime" : null,
+        "externalId" : 23,
+        "mediaType" : "movie",
+        "size" : 28972254049,
+        "sizeLeft" : 28971844449,
+        "status" : "paused",
+        "title" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 23,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "911430",
+    "externalServiceSlug4k" : null,
+    "id" : 16,
+    "imdbId" : "tt16311594",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+    "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 55,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "A8F7E527394D15FD1DE9B28D07537DF4E9C8ACBB",
+              "estimatedCompletionTime" : null,
+              "externalId" : 23,
+              "mediaType" : "movie",
+              "size" : 28972254049,
+              "sizeLeft" : 28971844449,
+              "status" : "paused",
+              "title" : "F1.2025.MULTi.VF2.HDR.DV.2160p.WEB.H265-SYNTH"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 23,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "911430",
+          "externalServiceSlug4k" : null,
+          "id" : 16,
+          "imdbId" : "tt16311594",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+          "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/911430",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 911430,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-29T12:24:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-29T12:24:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/911430",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 911430,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-29T12:24:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "F1",
+  "overview" : "A action film released in 2025. Synthetic fixture entry.",
+  "popularity" : 29.5054,
+  "posterPath" : "/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 81,
+      "logoPath" : "/8wOfUhA7vwU2gbPjQy7Vv3EiF0o.png",
+      "name" : "Plan B Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 130,
+      "logoPath" : "/c9dVHPOL3cqCr2593Ahk0nEKTEM.png",
+      "name" : "Jerry Bruckheimer Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 199632,
+      "logoPath" : null,
+      "name" : "Dawn Apollo Films",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 194232,
+      "logoPath" : "/oE7H93u8sy5vvW5EH3fpCp68vvB.png",
+      "name" : "Apple Studios",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 19647,
+      "logoPath" : null,
+      "name" : "Monolith Pictures",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "itOiQH5nngQ",
+      "name" : "‘F1’ Wins Best Sound | 98th Oscars Speech (2026)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=itOiQH5nngQ"
+    },
+    {
+      "key" : "J9J5ZQBu3es",
+      "name" : "F1 Best Sound Press Room Speech | 98th Oscars (2026)",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=J9J5ZQBu3es"
+    },
+    {
+      "key" : "QosLLFLkJx8",
+      "name" : "F1 Wins The BAFTA for Sound | EE BAFTA Film Awards 2026",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=QosLLFLkJx8"
+    }
+  ],
+  "releaseDate" : "2025-06-25",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Radio City Music Hall",
+            "release_date" : "2025-06-16T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-06-27T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-08-22T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Apple TV",
+            "release_date" : "2025-12-11T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "PG-13",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "4K Ultra HD / Blu-ray / DVD",
+            "release_date" : "2025-10-07T00:00:00.000Z",
+            "type" : 5
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 634142436,
+  "runtime" : 156,
+  "spokenLanguages" : [
+    {
+      "english_name" : "Danish",
+      "iso_639_1" : "da",
+      "name" : "dansk"
+    },
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    },
+    {
+      "english_name" : "German",
+      "iso_639_1" : "de",
+      "name" : "Deutsch"
+    },
+    {
+      "english_name" : "Spanish",
+      "iso_639_1" : "es",
+      "name" : "Español"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "F1",
+  "video" : false,
+  "voteAverage" : 7.832,
+  "voteCount" : 5061,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 8,
+          "id" : 350,
+          "logoPath" : "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "name" : "Apple TV"
+        },
+        {
+          "displayPriority" : 218,
+          "id" : 2243,
+          "logoPath" : "/giKLP7saeUA0WykEPRyZUcOVv92.png",
+          "name" : "Apple TV Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/911430-f1/watch?locale=US"
+    }
+  ]
+}

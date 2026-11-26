@@ -1,0 +1,45 @@
+{
+  "full_update" : true,
+  "peers" : {
+    "203.0.113.22:51201" : {
+      "client" : "",
+      "connection" : "BT",
+      "country" : "France",
+      "country_code" : "fr",
+      "dl_speed" : 0,
+      "downloaded" : 0,
+      "files" : "",
+      "flags" : "",
+      "flags_desc" : "",
+      "host_name" : "",
+      "ip" : "203.0.113.25",
+      "peer_id_client" : "",
+      "port" : 51201,
+      "progress" : 0,
+      "relevance" : 0,
+      "up_speed" : 0,
+      "uploaded" : 0
+    },
+    "203.0.113.23:55830" : {
+      "client" : "",
+      "connection" : "BT",
+      "country" : "Morocco",
+      "country_code" : "ma",
+      "dl_speed" : 0,
+      "downloaded" : 0,
+      "files" : "",
+      "flags" : "",
+      "flags_desc" : "",
+      "host_name" : "",
+      "ip" : "203.0.113.24",
+      "peer_id_client" : "",
+      "port" : 55830,
+      "progress" : 0,
+      "relevance" : 0,
+      "up_speed" : 0,
+      "uploaded" : 0
+    }
+  },
+  "rid" : 1,
+  "show_flags" : true
+}

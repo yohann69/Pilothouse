@@ -60,6 +60,18 @@ public struct ProwlarrIndexerStatus: Codable, Sendable, Hashable, Identifiable {
     public var disabledTill: Date?
     public var mostRecentFailure: Date?
     public var initialFailure: Date?
+
+    enum CodingKeys: String, CodingKey { case id, indexerId, disabledTill, mostRecentFailure, initialFailure }
+
+    /// Recent Prowlarr builds omit `id` from `/indexerstatus`; the indexer id identifies the entry then.
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        indexerId = try c.decode(Int.self, forKey: .indexerId)
+        id = try c.decodeIfPresent(Int.self, forKey: .id) ?? indexerId
+        disabledTill = try c.decodeIfPresent(Date.self, forKey: .disabledTill)
+        mostRecentFailure = try c.decodeIfPresent(Date.self, forKey: .mostRecentFailure)
+        initialFailure = try c.decodeIfPresent(Date.self, forKey: .initialFailure)
+    }
 }
 
 public struct ProwlarrSearchResult: Codable, Sendable, Hashable, Identifiable {

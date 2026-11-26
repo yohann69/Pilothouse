@@ -1,0 +1,237 @@
+{
+  "kind" : "seerr",
+  "routes" : [
+    {
+      "body" : "v1_auth_me.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/auth/me",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_movies.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/movies",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_movies_upcoming.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/movies/upcoming",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_trending.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/trending",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_tv.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/tv",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_discover_tv_upcoming.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/discover/tv/upcoming",
+      "query" : "language=en&page=1",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-all.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=all&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-open.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=open&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_issue__filter-resolved.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/issue",
+      "query" : "filter=resolved&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_movie___recommendations__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/movie/*/recommendations",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all-2.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=30&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-all-3.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=all&skip=60&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-approved.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=approved&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-available.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=available&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-completed.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=completed&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-deleted.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=deleted&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-failed.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=failed&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-pending.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=pending&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-processing.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=processing&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request__filter-unavailable.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request",
+      "query" : "filter=unavailable&skip=0&sort=added&take=30",
+      "status" : 200
+    },
+    {
+      "body" : "v1_request_count.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/request/count",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_search__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/search",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_radarr.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/radarr",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_radarr_0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/radarr/0",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_sonarr.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/sonarr",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_service_sonarr_0.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/service/sonarr/0",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v1_tv___recommendations__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v1/tv/*/recommendations",
+      "query" : "*",
+      "status" : 200
+    }
+  ]
+}

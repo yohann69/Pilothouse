@@ -1,0 +1,25 @@
+{
+  "name" : "errors",
+  "description" : "The standard recordings with injected failures: Radarr rejects the API key (401), Sonarr fails its library endpoints (500) and returns malformed JSON for the calendar, Prowlarr returns malformed JSON everywhere, Seerr times out on /status and returns 404 for media details, qBittorrent fails sync (500).",
+  "anchor" : "2026-01-01T00:00:00Z",
+  "services" : [
+    { "kind" : "radarr", "port" : 17878, "dir" : "../standard/radarr",
+      "faults" : [ { "path" : "*", "mode" : "status", "status" : 401 } ] },
+    { "kind" : "sonarr", "port" : 18989, "dir" : "../standard/sonarr",
+      "faults" : [
+        { "path" : "/api/v3/series*", "mode" : "status", "status" : 500 },
+        { "path" : "/api/v3/queue*", "mode" : "status", "status" : 500 },
+        { "path" : "/api/v3/calendar", "mode" : "malformed" }
+      ] },
+    { "kind" : "prowlarr", "port" : 19696, "dir" : "../standard/prowlarr",
+      "faults" : [ { "path" : "*", "mode" : "malformed" } ] },
+    { "kind" : "seerr", "port" : 15055, "dir" : "../standard/seerr",
+      "faults" : [
+        { "path" : "/api/v1/status", "mode" : "timeout" },
+        { "path" : "/api/v1/movie/*", "mode" : "status", "status" : 404 },
+        { "path" : "/api/v1/tv/*", "mode" : "status", "status" : 404 }
+      ] },
+    { "kind" : "qbittorrent", "port" : 18080, "dir" : "../standard/qbittorrent",
+      "faults" : [ { "path" : "/api/v2/sync/maindata", "mode" : "status", "status" : 500 } ] }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "backdropPath" : "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+  "contentRatings" : {
+    "results" : [
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "US",
+        "rating" : "TV-MA"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AU",
+        "rating" : "R 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RU",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "DE",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "KR",
+        "rating" : "19"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "GB",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BR",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "NL",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "ES",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "SG",
+        "rating" : "R21"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IN",
+        "rating" : "A"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "MX",
+        "rating" : "C"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "LT",
+        "rating" : "S"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TR",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FR",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IE",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PL",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "HU",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "CZ",
+        "rating" : "18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "RO",
+        "rating" : "18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "FI",
+        "rating" : "K16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "PT",
+        "rating" : "16"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "TH",
+        "rating" : "น 18+"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "AR",
+        "rating" : "SAM 18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "IT",
+        "rating" : "VM18"
+      },
+      {
+        "descriptors" : [
+
+        ],
+        "iso_3166_1" : "BG",
+        "rating" : "16"
+      }
+    ]
+  },
+  "createdBy" : [
+    {
+      "credit_id" : "5db8d867a1d3320011e7ddf1",
+      "gender" : 2,
+      "id" : 237053,
+      "name" : "George R.R. Martin",
+      "original_name" : "George R.R. Martin",
+      "profile_path" : "/1A7W0L9dZz0rCN1oj6h8YUvusdN.jpg"
+    },
+    {
+      "credit_id" : "5db8d8fe3faba000163a83cb",
+      "gender" : 2,
+      "id" : 1167458,
+      "name" : "Ryan J. Condal",
+      "original_name" : "Ryan J. Condal",
+      "profile_path" : "/iJLTtrR9JRsvcOnmK4BhCvWmFVm.jpg"
+    }
+  ],
+  "credits" : {
+    "cast" : [
+      {
+        "character" : "Prince Daemon Targaryen",
+        "creditId" : "6352ee17a843c10091b281ff",
+        "gender" : 2,
+        "id" : 136532,
+        "name" : "Matt Smith",
+        "order" : 0,
+        "profilePath" : "/wxMdHj4UA6LgIU5MiA7CKySZeVU.jpg"
+      },
+      {
+        "character" : "Lord Corlys 'The Sea Snake' Velaryon",
+        "creditId" : "63316290a5d849007ec00808",
+        "gender" : 2,
+        "id" : 55412,
+        "name" : "Steve Toussaint",
+        "order" : 5,
+        "profilePath" : "/9rJafPDkQP8YuLy9iY5v19ZfMIW.jpg"
+      },
+      {
+        "character" : "Mysaria 'The White Worm'",
+        "creditId" : "69828049f1cce13b0e1eee5e",
+        "gender" : 1,
+        "id" : 1457238,
+        "name" : "Sonoya Mizuno",
+        "order" : 8,
+        "profilePath" : "/WVROOHuk6G6QgVe0pU8R2i1fsE.jpg"
+      },
+      {
+        "character" : "Ser Criston Cole",
+        "creditId" : "633a98a5481382007aa0011d",
+        "gender" : 2,
+        "id" : 2583704,
+        "name" : "Fabien Frankel",
+        "order" : 6,
+        "profilePath" : "/nXh1h7KbdeZc41ucwGhzp1cOMnd.jpg"
+      },
+      {
+        "character" : "Lord Larys 'Clubfoot' Strong",
+        "creditId" : "63157f6cc048a9007d1021b6",
+        "gender" : 2,
+        "id" : 1584566,
+        "name" : "Matthew Needham",
+        "order" : 7,
+        "profilePath" : "/sZHT2xFtnBawU3DoaWZACSv15gX.jpg"
+      },
+      {
+        "character" : "Grand Maester Orwyle",
+        "creditId" : "6982806a780f3f6d0cded182",
+        "gender" : 2,
+        "id" : 1526130,
+        "name" : "Kurt Egyiawan",
+        "order" : 195,
+        "profilePath" : "/bLzmxAmUxRj8wwxzlpaKKdg2Ccf.jpg"
+      },
+      {
+        "character" : "Queen Alicent Hightower",
+        "creditId" : "698280128d28eb71e0383509",
+        "gender" : 1,
+        "id" : 1173984,
+        "name" : "Olivia Cooke",
+        "order" : 3,
+        "profilePath" : "/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
+      },
+      {
+        "character" : "Princess Rhaenyra Targaryen (voice)",
+        "creditId" : "6a19af9ffbf4fc3f93744d99",
+        "gender" : 3,
+        "id" : 2121005,
+        "name" : "Emma D'Arcy",
+        "order" : 114,
+        "profilePath" : "/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg"
+      },
+      {
+        "character" : "Prince Aemond Targaryen",
+        "creditId" : "6343bd126a300b007d20c781",
+        "gender" : 2,
+        "id" : 1829122,
+        "name" : "Ewan Mitchell",
+        "order" : 10,
+        "profilePath" : "/v1PqysDnx5umfA2DqGyjwuAxc9C.jpg"
+      },
+      {
+        "character" : "Prince Jacaerys 'Jace' Velaryon",
+        "creditId" : "6982815c51e54062ee620df8",
+        "gender" : 2,
+        "id" : 1789952,
+        "name" : "Harry Collett",
+        "order" : 11,
+        "profilePath" : "/nDF4XWPBM5tGzOIHTMMWrTmWQRn.jpg"
+      },
+      {
+        "character" : "Prince Aegon Targaryen",
+        "creditId" : "6343bcea25b955007a8b58a7",
+        "gender" : 2,
+        "id" : 1765227,
+        "name" : "Tom Glynn-Carney",
+        "order" : 200,
+        "profilePath" : "/jJ3KqUW8ySGBwHXOCN3x2Wxjm5W.jpg"
+      },
+      {
+        "character" : "Lady Baela Targaryen",
+        "creditId" : "6343bd34e74146007c94b389",
+        "gender" : 1,
+        "id" : 1881108,
+        "name" : "Bethany Antonia",
+        "order" : 13,
+        "profilePath" : "/iSFmjIFFDYy8ld0oPSHV3zjFXuH.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "6a79ea0491f9ec00f65f9c72",
+        "department" : "Production",
+        "gender" : 0,
+        "id" : 3051370,
+        "job" : "Producer",
+        "name" : "Íde O'Rourke",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "666fe779712e6472e0ec1dc6",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 2015227,
+        "job" : "Producer",
+        "name" : "Danny Gulliver",
+        "profilePath" : null
+      },
+      {
+        "creditId" : "601a3f0e66a0d300407c459b",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 10851,
+        "job" : "Original Music Composer",
+        "name" : "Ramin Djawadi",
+        "profilePath" : "/wgUxW19nyPnrzj4ViVOpAfmhCdr.jpg"
+      }
+    ]
+  },
+  "episodeRunTime" : [
+
+  ],
+  "externalIds" : {
+    "facebookId" : "100067234122352",
+    "freebaseId" : "",
+    "freebaseMid" : "",
+    "imdbId" : "tt11198330",
+    "instagramId" : "houseofthedragonhbo",
+    "tvdbId" : 371572,
+    "tvrageId" : 0,
+    "twitterId" : "HouseofDragon"
+  },
+  "firstAirDate" : "2022-08-21",
+  "genres" : [
+    {
+      "id" : 10765,
+      "name" : "Sci-Fi & Fantasy"
+    },
+    {
+      "id" : 18,
+      "name" : "Drama"
+    },
+    {
+      "id" : 10759,
+      "name" : "Action & Adventure"
+    }
+  ],
+  "homepage" : "https://www.hbo.com/content/house-of-the-dragon",
+  "id" : 94997,
+  "inProduction" : true,
+  "keywords" : [
+    {
+      "id" : 818,
+      "name" : "based on novel or book"
+    },
+    {
+      "id" : 4152,
+      "name" : "kingdom"
+    },
+    {
+      "id" : 9675,
+      "name" : "prequel"
+    },
+    {
+      "id" : 10041,
+      "name" : "dysfunctional family"
+    },
+    {
+      "id" : 10466,
+      "name" : "knight"
+    },
+    {
+      "id" : 12554,
+      "name" : "dragon"
+    }
+  ],
+  "languages" : [
+    "en"
+  ],
+  "lastAirDate" : "2026-08-09",
+  "lastEpisodeToAir" : {
+    "airDate" : "2026-08-09",
+    "episodeNumber" : 8,
+    "id" : 7196571,
+    "name" : "Episode 8",
+    "overview" : "",
+    "productionCode" : "",
+    "seasonNumber" : 3,
+    "showId" : 94997,
+    "stillPath" : "/3307RKThwUvOoa0h8nhbMYZNpEd.jpg",
+    "voteAverage" : 7.4,
+    "voteCount" : 72
+  },
+  "mediaInfo" : {
+    "createdAt" : "2025-12-30T17:36:02.000Z",
+    "downloadStatus" : [
+
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 14,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "house-of-the-dragon",
+    "externalServiceSlug4k" : null,
+    "id" : 62,
+    "imdbId" : null,
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2026-01-01T04:00:00.273Z",
+    "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+    "mediaType" : "tv",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-12-30T17:36:02.000Z",
+        "id" : 95,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-12-30T17:36:02.000Z",
+          "downloadStatus" : [
+
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 14,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "house-of-the-dragon",
+          "externalServiceSlug4k" : null,
+          "id" : 62,
+          "imdbId" : null,
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2026-01-01T04:00:00.273Z",
+          "mediaAddedAt" : "2025-12-30T17:36:02.000Z",
+          "mediaType" : "tv",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://sonarr:8989/series/house-of-the-dragon",
+          "status" : 5,
+          "status4k" : 1,
+          "tmdbId" : 94997,
+          "tvdbId" : 371572,
+          "updatedAt" : "2026-01-01T04:00:00.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 1,
+        "seasons" : [
+          {
+            "createdAt" : "2025-12-30T17:36:02.000Z",
+            "id" : 66,
+            "seasonNumber" : 1,
+            "status" : 5,
+            "updatedAt" : "2025-12-31T03:30:00.000Z"
+          }
+        ],
+        "serverId" : null,
+        "status" : 5,
+        "tags" : null,
+        "type" : "tv",
+        "updatedAt" : "2025-12-31T03:30:00.000Z"
+      }
+    ],
+    "seasons" : [
+      {
+        "createdAt" : "2025-12-31T03:30:00.000Z",
+        "id" : 26,
+        "seasonNumber" : 1,
+        "status" : 5,
+        "status4k" : 1,
+        "updatedAt" : "2025-12-31T03:30:00.000Z"
+      }
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://sonarr:8989/series/house-of-the-dragon",
+    "status" : 5,
+    "status4k" : 1,
+    "tmdbId" : 94997,
+    "tvdbId" : 371572,
+    "updatedAt" : "2026-01-01T04:00:00.000Z"
+  },
+  "name" : "House of the Dragon",
+  "networks" : [
+    {
+      "id" : 49,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    }
+  ],
+  "numberOfEpisodes" : 26,
+  "numberOfSeasons" : 3,
+  "onUserWatchlist" : false,
+  "originCountry" : [
+    "US"
+  ],
+  "originalLanguage" : "en",
+  "originalName" : "House of the Dragon",
+  "overview" : "A sci-fi & fantasy series that premiered in 2022 on HBO. Synthetic fixture entry.",
+  "popularity" : 87.4849,
+  "posterPath" : "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 3268,
+      "logoPath" : "/tuomPhY2UtuPTqqFnKMVHvSb724.png",
+      "name" : "HBO",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 180956,
+      "logoPath" : null,
+      "name" : "Bastard Sword",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 180957,
+      "logoPath" : null,
+      "name" : "1:26 Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 180958,
+      "logoPath" : null,
+      "name" : "GRRM",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "aoPsQgJgkgo",
+      "name" : "Opening Credits",
+      "site" : "YouTube",
+      "size" : 2160,
+      "type" : "Opening Credits",
+      "url" : "https://www.youtube.com/watch?v=aoPsQgJgkgo"
+    },
+    {
+      "key" : "l9vfyN1LltY",
+      "name" : "Familiar Places",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Featurette",
+      "url" : "https://www.youtube.com/watch?v=l9vfyN1LltY"
+    },
+    {
+      "key" : "blHoET7H0TY",
+      "name" : "Fire Will Reign Official Promo",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Teaser",
+      "url" : "https://www.youtube.com/watch?v=blHoET7H0TY"
+    }
+  ],
+  "seasons" : [
+    {
+      "airDate" : "2022-08-21",
+      "episodeCount" : 89,
+      "id" : 309556,
+      "name" : "Specials",
+      "overview" : "",
+      "posterPath" : "/n9z5p7psbfhLsaRyUrv0jrNCbh0.jpg",
+      "seasonNumber" : 0
+    },
+    {
+      "airDate" : "2022-08-21",
+      "episodeCount" : 10,
+      "id" : 134965,
+      "name" : "Season 1",
+      "overview" : "",
+      "posterPath" : "/lx6hsqWXq4aVrXPjCqnMHFrGL5u.jpg",
+      "seasonNumber" : 1
+    },
+    {
+      "airDate" : "2024-06-16",
+      "episodeCount" : 8,
+      "id" : 368014,
+      "name" : "Season 2",
+      "overview" : "",
+      "posterPath" : "/lZwxqNWnT1dRl76ry6BM0FPqCUg.jpg",
+      "seasonNumber" : 2
+    },
+    {
+      "airDate" : "2026-06-21",
+      "episodeCount" : 8,
+      "id" : 449260,
+      "name" : "Season 3",
+      "overview" : "",
+      "posterPath" : "/wSvDQN6tZR4VzDDZD3MUPIghVjC.jpg",
+      "seasonNumber" : 3
+    }
+  ],
+  "spokenLanguages" : [
+    {
+      "englishName" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Returning Series",
+  "tagline" : "",
+  "type" : "Scripted",
+  "voteAverage" : 8.4,
+  "voteCount" : 7351,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 125,
+          "id" : 486,
+          "logoPath" : "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+          "name" : "Spectrum On Demand"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/tv/94997-house-of-the-dragon/watch?locale=US"
+    }
+  ]
+}

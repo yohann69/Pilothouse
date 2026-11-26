@@ -1,0 +1,65 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "age" : "167",
+      "ageHours" : "4019.426906430222",
+      "ageMinutes" : "241165.61438608833",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/59",
+      "guid" : "fixture-guid-60",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/59",
+      "protocol" : "2",
+      "publishedDate" : "2025-06-22T09:46:27Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "size" : "7786177400",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "6EE903C54E502BDF779EDF0F918B7D1A0D86830A"
+    },
+    "date" : "2025-12-06T21:12:03Z",
+    "downloadId" : "6EE903C54E502BDF779EDF0F918B7D1A0D86830A",
+    "eventType" : "grabbed",
+    "id" : 67,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "movieId" : 38,
+    "quality" : {
+      "quality" : {
+        "id" : 19,
+        "modifier" : "none",
+        "name" : "Bluray-2160p",
+        "resolution" : 2160,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "E.T.the.Extra.Terrestrial.1982.MULTI.2160p.BluRay.10bit.DDP-FIXTURE"
+  }
+]

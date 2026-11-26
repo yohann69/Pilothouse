@@ -1,0 +1,108 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Schindlers.List.1993.1080p-SYNTH",
+      "fileId" : "6",
+      "importedPath" : "/data/media/Schindlers.List.1993.FRENCH.1080p.BluRay.x264-SAMPLE",
+      "indexerFlags" : "G_Freeleech",
+      "releaseGroup" : "SYNTH",
+      "size" : "8218136228"
+    },
+    "date" : "2025-11-23T12:19:00Z",
+    "downloadId" : "D815C08F5BC4B7EB1F4CFCB9A8F8023CE4D1F8AE",
+    "eventType" : "downloadFolderImported",
+    "id" : 21,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 13,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Schindlers.List.1993.FRENCH.1080p.BluRay.x264-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 4,
+        "name" : "French Audio"
+      }
+    ],
+    "data" : {
+      "age" : "256",
+      "ageHours" : "6165.963158237639",
+      "ageMinutes" : "369957.78949694",
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/31",
+      "guid" : "fixture-guid-32",
+      "imdbId" : "",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "G_Freeleech",
+      "indexerId" : "",
+      "movieMatchType" : "Id",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/31",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-11T14:11:26Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "InteractiveSearch",
+      "size" : "8218136731",
+      "tmdbId" : "0",
+      "torrentInfoHash" : "D815C08F5BC4B7EB1F4CFCB9A8F8023CE4D1F8AE"
+    },
+    "date" : "2025-11-23T12:09:13Z",
+    "downloadId" : "D815C08F5BC4B7EB1F4CFCB9A8F8023CE4D1F8AE",
+    "eventType" : "grabbed",
+    "id" : 17,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      }
+    ],
+    "movieId" : 13,
+    "quality" : {
+      "quality" : {
+        "id" : 7,
+        "modifier" : "none",
+        "name" : "Bluray-1080p",
+        "resolution" : 1080,
+        "source" : "bluray"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "sourceTitle" : "Schindler's List (1993) FRENCH 1080p BluRay DTS 5.1 x264-DEMO"
+  }
+]

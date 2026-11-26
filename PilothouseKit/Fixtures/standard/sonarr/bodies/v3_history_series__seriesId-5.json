@@ -1,0 +1,3058 @@
+[
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6482664279"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 526,
+    "eventType" : "episodeFileDeleted",
+    "id" : 605,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E01 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6504446440"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 527,
+    "eventType" : "episodeFileDeleted",
+    "id" : 604,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E02 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6848710599"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 528,
+    "eventType" : "episodeFileDeleted",
+    "id" : 603,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E03 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4538469612"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 529,
+    "eventType" : "episodeFileDeleted",
+    "id" : 602,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E04 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5655713859"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 530,
+    "eventType" : "episodeFileDeleted",
+    "id" : 601,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E05 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5529630466"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 531,
+    "eventType" : "episodeFileDeleted",
+    "id" : 600,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E06 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "7489933656"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 532,
+    "eventType" : "episodeFileDeleted",
+    "id" : 599,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E07 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "indexerFlags" : "Freeleech",
+      "reason" : "Manual",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "8386987542"
+    },
+    "date" : "2025-12-20T23:00:04Z",
+    "episodeId" : 533,
+    "eventType" : "episodeFileDeleted",
+    "id" : 598,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03E08 2160p NF WEB-DL DDP 5.1 Atmos DoVi HDR HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E08.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "fileId" : "94",
+      "importedPath" : "/data/media/Succession.S03E08.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "8386987542"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 533,
+    "eventType" : "downloadFolderImported",
+    "id" : 524,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E08.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E07.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "fileId" : "93",
+      "importedPath" : "/data/media/Succession.S03E07.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "7489933656"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 532,
+    "eventType" : "downloadFolderImported",
+    "id" : 523,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E07.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E06.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "fileId" : "92",
+      "importedPath" : "/data/media/Succession.S03E06.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5529630466"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 531,
+    "eventType" : "downloadFolderImported",
+    "id" : 522,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E06.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E05.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "fileId" : "91",
+      "importedPath" : "/data/media/Succession.S03E05.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5655713859"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 530,
+    "eventType" : "downloadFolderImported",
+    "id" : 521,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E05.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E04.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "fileId" : "90",
+      "importedPath" : "/data/media/Succession.S03E04.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4538469612"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 529,
+    "eventType" : "downloadFolderImported",
+    "id" : 520,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E04.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E03.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "fileId" : "89",
+      "importedPath" : "/data/media/Succession.S03E03.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6848710599"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 528,
+    "eventType" : "downloadFolderImported",
+    "id" : 519,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E03.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E02.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "fileId" : "88",
+      "importedPath" : "/data/media/Succession.S03E02.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SAMPLE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6504446440"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 527,
+    "eventType" : "downloadFolderImported",
+    "id" : 518,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E02.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Succession.S03E01.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "fileId" : "87",
+      "importedPath" : "/data/media/Succession.S03E01.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-FIXTURE",
+      "indexerFlags" : "Freeleech",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "6482664279"
+    },
+    "date" : "2025-11-30T14:48:00Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 526,
+    "eventType" : "downloadFolderImported",
+    "id" : 517,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S03E01.2160p.NF.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.HEVC-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00843894",
+      "ageMinutes" : "525600.5063364167",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/441",
+      "guid" : "fixture-guid-441",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/440",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 533,
+    "eventType" : "grabbed",
+    "id" : 489,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008438715944",
+      "ageMinutes" : "525600.5063229667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/441",
+      "guid" : "fixture-guid-442",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/442",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 532,
+    "eventType" : "grabbed",
+    "id" : 488,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008438401055",
+      "ageMinutes" : "525600.5063040766",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/442",
+      "guid" : "fixture-guid-443",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/443",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 531,
+    "eventType" : "grabbed",
+    "id" : 487,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008438144916",
+      "ageMinutes" : "525600.5062887067",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/444",
+      "guid" : "fixture-guid-444",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/444",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 530,
+    "eventType" : "grabbed",
+    "id" : 486,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008437949584",
+      "ageMinutes" : "525600.506276995",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/444",
+      "guid" : "fixture-guid-445",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/444",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 529,
+    "eventType" : "grabbed",
+    "id" : 485,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008437730528",
+      "ageMinutes" : "525600.5062638567",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/445",
+      "guid" : "fixture-guid-446",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/446",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 528,
+    "eventType" : "grabbed",
+    "id" : 484,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.008437511584",
+      "ageMinutes" : "525600.5062507433",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/447",
+      "guid" : "fixture-guid-447",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/447",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 527,
+    "eventType" : "grabbed",
+    "id" : 483,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00843541275",
+      "ageMinutes" : "525600.5061248017",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/447",
+      "guid" : "fixture-guid-448",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/447",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:38Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "51432233369",
+      "torrentInfoHash" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:34:08Z",
+    "downloadId" : "EE8E05C7EEFC5EC45A7135B2AB6FCE66E6185BAE",
+    "episodeId" : 526,
+    "eventType" : "grabbed",
+    "id" : 482,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S03 2160p NF WEB x265 10bit HDR Atmos-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246057368833",
+      "ageMinutes" : "310454.763442145",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/449",
+      "guid" : "fixture-guid-449",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/449",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 515,
+    "eventType" : "grabbed",
+    "id" : 479,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246057163778",
+      "ageMinutes" : "310454.76342984836",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/450",
+      "guid" : "fixture-guid-450",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/449",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 514,
+    "eventType" : "grabbed",
+    "id" : 478,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246056933473",
+      "ageMinutes" : "310454.76341602334",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/451",
+      "guid" : "fixture-guid-451",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/450",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 513,
+    "eventType" : "grabbed",
+    "id" : 477,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246056702695",
+      "ageMinutes" : "310454.76340217836",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/451",
+      "guid" : "fixture-guid-452",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/452",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 512,
+    "eventType" : "grabbed",
+    "id" : 476,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.2460564343055",
+      "ageMinutes" : "310454.763386075",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/453",
+      "guid" : "fixture-guid-453",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/452",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 511,
+    "eventType" : "grabbed",
+    "id" : 475,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246056114194",
+      "ageMinutes" : "310454.7633668767",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/454",
+      "guid" : "fixture-guid-454",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/454",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 510,
+    "eventType" : "grabbed",
+    "id" : 474,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.2460558425555",
+      "ageMinutes" : "310454.7633505783",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/454",
+      "guid" : "fixture-guid-455",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/455",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 509,
+    "eventType" : "grabbed",
+    "id" : 473,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246055489833",
+      "ageMinutes" : "310454.76332943",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/456",
+      "guid" : "fixture-guid-456",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/455",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 508,
+    "eventType" : "grabbed",
+    "id" : 472,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246055111305",
+      "ageMinutes" : "310454.76330674667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/457",
+      "guid" : "fixture-guid-457",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/457",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 507,
+    "eventType" : "grabbed",
+    "id" : 471,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "215",
+      "ageHours" : "5174.246054624861",
+      "ageMinutes" : "310454.76327762165",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/457",
+      "guid" : "fixture-guid-458",
+      "imdbId" : "tt7660850",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/458",
+      "protocol" : "2",
+      "publishedDate" : "2025-04-27T22:18:48Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "UserInvokedSearch",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Id",
+      "size" : "12030677432",
+      "torrentInfoHash" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:33Z",
+    "downloadId" : "B3944CE5446641DD277F303462BB4A636D2D92CD",
+    "episodeId" : 506,
+    "eventType" : "grabbed",
+    "id" : 470,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 17,
+        "name" : "WEBRip-2160p",
+        "resolution" : 2160,
+        "source" : "webRip"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession.S01.MULTI.2160p.WEBRip.x265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006179030139",
+      "ageMinutes" : "525600.3707418484",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/459",
+      "guid" : "fixture-guid-459",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/459",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 525,
+    "eventType" : "grabbed",
+    "id" : 469,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006178678223",
+      "ageMinutes" : "525600.370720705",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/459",
+      "guid" : "fixture-guid-460",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/460",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 524,
+    "eventType" : "grabbed",
+    "id" : 468,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00617838286",
+      "ageMinutes" : "525600.3707029817",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/461",
+      "guid" : "fixture-guid-461",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/461",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 523,
+    "eventType" : "grabbed",
+    "id" : 467,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00617811111",
+      "ageMinutes" : "525600.3706866833",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/462",
+      "guid" : "fixture-guid-462",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/461",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 522,
+    "eventType" : "grabbed",
+    "id" : 466,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006177472278",
+      "ageMinutes" : "525600.3706483484",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/463",
+      "guid" : "fixture-guid-463",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/463",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 521,
+    "eventType" : "grabbed",
+    "id" : 465,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006177174027",
+      "ageMinutes" : "525600.3706304533",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/463",
+      "guid" : "fixture-guid-464",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/463",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 520,
+    "eventType" : "grabbed",
+    "id" : 464,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006176843139",
+      "ageMinutes" : "525600.370610625",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/464",
+      "guid" : "fixture-guid-465",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/464",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 519,
+    "eventType" : "grabbed",
+    "id" : 463,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006176448556",
+      "ageMinutes" : "525600.37058693",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/466",
+      "guid" : "fixture-guid-466",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/465",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 518,
+    "eventType" : "grabbed",
+    "id" : 462,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006176120667",
+      "ageMinutes" : "525600.3705672816",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/467",
+      "guid" : "fixture-guid-467",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/466",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 517,
+    "eventType" : "grabbed",
+    "id" : 461,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.006175116861",
+      "ageMinutes" : "525600.3705071317",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/468",
+      "guid" : "fixture-guid-468",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/468",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:33:10Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "64907693260",
+      "torrentInfoHash" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:32Z",
+    "downloadId" : "E2F737AA68ADDFDD829741CA3577F063E25E8B40",
+    "episodeId" : 516,
+    "eventType" : "grabbed",
+    "id" : 460,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S02 2160p NF WEB x265 10bit HDR Atmos-SYNTH"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.005893445277",
+      "ageMinutes" : "525600.3536067216",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/469",
+      "guid" : "fixture-guid-469",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/469",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 515,
+    "eventType" : "grabbed",
+    "id" : 458,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.005893255944",
+      "ageMinutes" : "525600.3535953633",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/469",
+      "guid" : "fixture-guid-470",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/469",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 514,
+    "eventType" : "grabbed",
+    "id" : 457,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.005893008945",
+      "ageMinutes" : "525600.353580545",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/471",
+      "guid" : "fixture-guid-471",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/471",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 513,
+    "eventType" : "grabbed",
+    "id" : 456,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.005892830277",
+      "ageMinutes" : "525600.3535698283",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/471",
+      "guid" : "fixture-guid-472",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/472",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 512,
+    "eventType" : "grabbed",
+    "id" : 455,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00589257",
+      "ageMinutes" : "525600.3535542133",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/473",
+      "guid" : "fixture-guid-473",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/472",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 511,
+    "eventType" : "grabbed",
+    "id" : 454,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.005892415917",
+      "ageMinutes" : "525600.3535449667",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/473",
+      "guid" : "fixture-guid-474",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/473",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 510,
+    "eventType" : "grabbed",
+    "id" : 453,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00589221411",
+      "ageMinutes" : "525600.3535328733",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/475",
+      "guid" : "fixture-guid-475",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/475",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 509,
+    "eventType" : "grabbed",
+    "id" : 452,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00589201086",
+      "ageMinutes" : "525600.35352067",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/476",
+      "guid" : "fixture-guid-476",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/475",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 508,
+    "eventType" : "grabbed",
+    "id" : 451,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00589168164",
+      "ageMinutes" : "525600.3535009316",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/477",
+      "guid" : "fixture-guid-477",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/477",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 507,
+    "eventType" : "grabbed",
+    "id" : 450,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "365",
+      "ageHours" : "8760.00589038089",
+      "ageMinutes" : "525600.3534232",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/478",
+      "guid" : "fixture-guid-478",
+      "imdbId" : "",
+      "indexer" : "Tracker G (Prowlarr)",
+      "indexerFlags" : "Freeleech",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/478",
+      "protocol" : "2",
+      "publishedDate" : "2024-11-29T12:32:45Z",
+      "releaseGroup" : "",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "72166187991",
+      "torrentInfoHash" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-11-29T12:33:06Z",
+    "downloadId" : "2CB9B55C53724FFD79C62C6BBC6D5F267696AB70",
+    "episodeId" : 506,
+    "eventType" : "grabbed",
+    "id" : 449,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 5,
+    "sourceTitle" : "Succession S01 2160p NF WEB x265 10bit HDR Atmos-FIXTURE"
+  }
+]

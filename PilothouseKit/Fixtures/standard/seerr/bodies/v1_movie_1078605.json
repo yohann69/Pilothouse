@@ -1,0 +1,620 @@
+{
+  "adult" : false,
+  "backdropPath" : "/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+  "budget" : 38000000,
+  "collection" : {
+    "backdropPath" : "/xt2V8A0NVw4lUIUU8gRLnrCBrIR.jpg",
+    "id" : 1531466,
+    "name" : "Weapons Collection",
+    "posterPath" : "/xoeSn325CFQLt1WC9jSBBTsvPWR.jpg"
+  },
+  "credits" : {
+    "cast" : [
+      {
+        "castId" : 20,
+        "character" : "Justine",
+        "creditId" : "662993dbc15b55011fe191b6",
+        "gender" : 1,
+        "id" : 936970,
+        "name" : "Julia Garner",
+        "order" : 0,
+        "profilePath" : "/ud1RXbvW70J89iqeic7no8olxvb.jpg"
+      },
+      {
+        "castId" : 14,
+        "character" : "Archer",
+        "creditId" : "65d66073c8a5ac017be262a3",
+        "gender" : 2,
+        "id" : 16851,
+        "name" : "Josh Brolin",
+        "order" : 1,
+        "profilePath" : "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "castId" : 21,
+        "character" : "Paul",
+        "creditId" : "662ffc43028f14012b695f87",
+        "gender" : 2,
+        "id" : 71375,
+        "name" : "Alden Ehrenreich",
+        "order" : 2,
+        "profilePath" : "/hPbiRySz3k5XEZ3DwJtExnNTKiG.jpg"
+      },
+      {
+        "castId" : 24,
+        "character" : "James",
+        "creditId" : "6633cd6f813cb60127871634",
+        "gender" : 2,
+        "id" : 148992,
+        "name" : "Austin Abrams",
+        "order" : 3,
+        "profilePath" : "/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+      },
+      {
+        "castId" : 22,
+        "character" : "Marcus",
+        "creditId" : "6633cd63c0442901238e7a5e",
+        "gender" : 2,
+        "id" : 30082,
+        "name" : "Benedict Wong",
+        "order" : 4,
+        "profilePath" : "/yYfLyrC2CE6vBWSJfkpuVKL2POM.jpg"
+      },
+      {
+        "castId" : 23,
+        "character" : "Gladys",
+        "creditId" : "6633cd696e938a01248907b8",
+        "gender" : 1,
+        "id" : 23882,
+        "name" : "Amy Madigan",
+        "order" : 5,
+        "profilePath" : "/h2jErDWMDFFJth4Y9GiVNmwZf65.jpg"
+      },
+      {
+        "castId" : 25,
+        "character" : "Alex",
+        "creditId" : "6633cd79c0442901298e69d8",
+        "gender" : 2,
+        "id" : 2407997,
+        "name" : "Cary Christopher",
+        "order" : 6,
+        "profilePath" : "/3ATVXSp6iPM9SaKUvQhI9tfGA5M.jpg"
+      },
+      {
+        "castId" : 36,
+        "character" : "Captain Ed",
+        "creditId" : "67ed8c2e3d8e74e518013d0f",
+        "gender" : 2,
+        "id" : 18271,
+        "name" : "Toby Huss",
+        "order" : 7,
+        "profilePath" : "/dUqygHlDDnOBZLnE51MPJHkHWvQ.jpg"
+      },
+      {
+        "castId" : 55,
+        "character" : "Alex's Dad",
+        "creditId" : "6805257e03344aee7089dcf7",
+        "gender" : 2,
+        "id" : 1105322,
+        "name" : "Whitmer Thomas",
+        "order" : 8,
+        "profilePath" : "/krvcQFLwjY6kNHTLTOMCr763HRr.jpg"
+      },
+      {
+        "castId" : 68,
+        "character" : "Alex's Mom",
+        "creditId" : "682b98a3846aa0a86cdb2d8b",
+        "gender" : 1,
+        "id" : 2438324,
+        "name" : "Callie Schuttera",
+        "order" : 9,
+        "profilePath" : "/rStZupJY2T9bRr8Y1kg4CEgnHUX.jpg"
+      },
+      {
+        "castId" : 35,
+        "character" : "Donna",
+        "creditId" : "67ed8bff0d7121a9cc014eda",
+        "gender" : 1,
+        "id" : 83873,
+        "name" : "June Diane Raphael",
+        "order" : 10,
+        "profilePath" : "/AzzQxrUqcpX06RLiKYJr4fYYkG.jpg"
+      },
+      {
+        "castId" : 91,
+        "character" : "Narrator (voice)",
+        "creditId" : "68935defe0da2462c2262712",
+        "gender" : 1,
+        "id" : 2476129,
+        "name" : "Scarlett Sher",
+        "order" : 11,
+        "profilePath" : "/2WeiAAqlcfZpmMcJmIPpTSG8zjB.jpg"
+      }
+    ],
+    "crew" : [
+      {
+        "creditId" : "63d1835855b0c00085221455",
+        "department" : "Writing",
+        "gender" : 2,
+        "id" : 84833,
+        "job" : "Writer",
+        "name" : "Zach Cregger",
+        "profilePath" : "/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
+      },
+      {
+        "creditId" : "63d183639f51af00b67ca988",
+        "department" : "Directing",
+        "gender" : 2,
+        "id" : 84833,
+        "job" : "Director",
+        "name" : "Zach Cregger",
+        "profilePath" : "/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
+      },
+      {
+        "creditId" : "63d1837c66ae4d00842789bc",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 84833,
+        "job" : "Producer",
+        "name" : "Zach Cregger",
+        "profilePath" : "/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
+      },
+      {
+        "creditId" : "63d1839a9e4586008135e1b7",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 21036,
+        "job" : "Producer",
+        "name" : "Roy Lee",
+        "profilePath" : "/48AMEW3qwVuvU7GJBpZJE2eevgM.jpg"
+      },
+      {
+        "creditId" : "63d183af9e45860085cd9604",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1276439,
+        "job" : "Producer",
+        "name" : "J.D. Lifshitz",
+        "profilePath" : "/wsKG7zRaVG17DT22QQag0Fzz4HN.jpg"
+      },
+      {
+        "creditId" : "63d183c366ae4d0096b69ef0",
+        "department" : "Production",
+        "gender" : 2,
+        "id" : 1276440,
+        "job" : "Producer",
+        "name" : "Raphael Margules",
+        "profilePath" : "/3Dqpx0s7zOZ086aTzlLMmb1AdJT.jpg"
+      },
+      {
+        "creditId" : "63d183d655b0c00085221473",
+        "department" : "Production",
+        "gender" : 1,
+        "id" : 1123422,
+        "job" : "Producer",
+        "name" : "Miri Yoon",
+        "profilePath" : "/kZZoOpkSvscG4YHAuUJaNGg3WTM.jpg"
+      },
+      {
+        "creditId" : "6808054ec3e8e74b6deebce4",
+        "department" : "Sound",
+        "gender" : 2,
+        "id" : 84833,
+        "job" : "Original Music Composer",
+        "name" : "Zach Cregger",
+        "profilePath" : "/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
+      }
+    ]
+  },
+  "externalIds" : {
+    "facebookId" : null,
+    "imdbId" : "tt26581740",
+    "instagramId" : "weaponsmovie",
+    "twitterId" : null
+  },
+  "genres" : [
+    {
+      "id" : 27,
+      "name" : "Horror"
+    },
+    {
+      "id" : 9648,
+      "name" : "Mystery"
+    }
+  ],
+  "homepage" : "https://www.warnerbros.com/movies/weapons",
+  "id" : 1078605,
+  "imdbId" : "tt26581740",
+  "keywords" : [
+    {
+      "id" : 616,
+      "name" : "witch"
+    },
+    {
+      "id" : 1415,
+      "name" : "small town"
+    },
+    {
+      "id" : 904,
+      "name" : "pennsylvania, usa"
+    },
+    {
+      "id" : 4720,
+      "name" : "ritual"
+    },
+    {
+      "id" : 2375,
+      "name" : "junkie"
+    },
+    {
+      "id" : 10508,
+      "name" : "teacher"
+    }
+  ],
+  "mediaInfo" : {
+    "createdAt" : "2025-11-23T12:06:01.000Z",
+    "downloadStatus" : [
+      {
+        "downloadId" : "A4729FB4598D00B78324DC056029FA3DC8F30EF8",
+        "estimatedCompletionTime" : null,
+        "externalId" : 24,
+        "mediaType" : "movie",
+        "size" : 14443185096,
+        "sizeLeft" : 14375470024,
+        "status" : "paused",
+        "title" : "Weapons.2025.MULTi.VF2.2160p.AMZN.WEB.HDR10Plus.H265-SAMPLE"
+      }
+    ],
+    "downloadStatus4k" : [
+
+    ],
+    "externalServiceId" : 24,
+    "externalServiceId4k" : null,
+    "externalServiceSlug" : "1078605",
+    "externalServiceSlug4k" : null,
+    "id" : 15,
+    "imdbId" : "tt26581740",
+    "issues" : [
+
+    ],
+    "jellyfinMediaId" : null,
+    "jellyfinMediaId4k" : null,
+    "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+    "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+    "mediaType" : "movie",
+    "ratingKey" : null,
+    "ratingKey4k" : null,
+    "requests" : [
+      {
+        "createdAt" : "2025-11-29T12:24:01.000Z",
+        "id" : 54,
+        "ignoreQuota" : false,
+        "is4k" : false,
+        "isAutoRequest" : true,
+        "languageProfileId" : null,
+        "media" : {
+          "createdAt" : "2025-11-23T12:06:01.000Z",
+          "downloadStatus" : [
+            {
+              "downloadId" : "A4729FB4598D00B78324DC056029FA3DC8F30EF8",
+              "estimatedCompletionTime" : null,
+              "externalId" : 24,
+              "mediaType" : "movie",
+              "size" : 14443185096,
+              "sizeLeft" : 14375470024,
+              "status" : "paused",
+              "title" : "Weapons.2025.MULTi.VF2.2160p.AMZN.WEB.HDR10Plus.H265-SAMPLE"
+            }
+          ],
+          "downloadStatus4k" : [
+
+          ],
+          "externalServiceId" : 24,
+          "externalServiceId4k" : null,
+          "externalServiceSlug" : "1078605",
+          "externalServiceSlug4k" : null,
+          "id" : 15,
+          "imdbId" : "tt26581740",
+          "jellyfinMediaId" : null,
+          "jellyfinMediaId4k" : null,
+          "lastSeasonChange" : "2025-11-23T12:06:01.000Z",
+          "mediaAddedAt" : "2025-11-23T12:06:01.000Z",
+          "mediaType" : "movie",
+          "ratingKey" : null,
+          "ratingKey4k" : null,
+          "serviceId" : 0,
+          "serviceId4k" : null,
+          "serviceUrl" : "http://radarr:7878/movie/1078605",
+          "status" : 3,
+          "status4k" : 1,
+          "tmdbId" : 1078605,
+          "tvdbId" : null,
+          "updatedAt" : "2025-11-29T12:24:02.000Z"
+        },
+        "modifiedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "profileId" : null,
+        "requestedBy" : {
+          "avatar" : "",
+          "avatarETag" : null,
+          "avatarVersion" : null,
+          "createdAt" : "2025-11-01T12:27:27.000Z",
+          "displayName" : "Alex",
+          "id" : 1,
+          "jellyfinUserId" : null,
+          "jellyfinUsername" : null,
+          "movieQuotaDays" : null,
+          "movieQuotaLimit" : null,
+          "permissions" : 2,
+          "plexUsername" : "alex",
+          "recoveryLinkExpirationDate" : null,
+          "requestCount" : 62,
+          "tvQuotaDays" : null,
+          "tvQuotaLimit" : null,
+          "updatedAt" : "2025-11-14T17:13:30.000Z",
+          "userType" : 1,
+          "username" : null,
+          "warnings" : [
+
+          ]
+        },
+        "rootFolder" : null,
+        "seasonCount" : 0,
+        "seasons" : [
+
+        ],
+        "serverId" : null,
+        "status" : 2,
+        "tags" : null,
+        "type" : "movie",
+        "updatedAt" : "2025-11-29T12:24:01.000Z"
+      }
+    ],
+    "seasons" : [
+
+    ],
+    "serviceId" : 0,
+    "serviceId4k" : null,
+    "serviceUrl" : "http://radarr:7878/movie/1078605",
+    "status" : 3,
+    "status4k" : 1,
+    "tmdbId" : 1078605,
+    "tvdbId" : null,
+    "updatedAt" : "2025-11-29T12:24:02.000Z"
+  },
+  "onUserWatchlist" : false,
+  "originalLanguage" : "en",
+  "originalTitle" : "Weapons",
+  "overview" : "A horror film released in 2025. Synthetic fixture entry.",
+  "popularity" : 31.6452,
+  "posterPath" : "/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+  "productionCompanies" : [
+    {
+      "id" : 240675,
+      "logoPath" : "/qBN0r3EbLfDwANllIHmQtSRTBaP.png",
+      "name" : "Subconscious",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 829,
+      "logoPath" : "/iJo9zP5QCKyBsmKSOcvXd6UDNih.png",
+      "name" : "Vertigo Entertainment",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 18609,
+      "logoPath" : "/pxtYCfl1DWzvizqZcYwE4NefOOF.png",
+      "name" : "BoulderLight Pictures",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 12,
+      "logoPath" : "/2ycs64eqV5rqKYHyQK0GVoKGvfX.png",
+      "name" : "New Line Cinema",
+      "originCountry" : "US"
+    },
+    {
+      "id" : 216687,
+      "logoPath" : "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "name" : "Domain Entertainment",
+      "originCountry" : "US"
+    }
+  ],
+  "productionCountries" : [
+    {
+      "iso_3166_1" : "US",
+      "name" : "United States"
+    }
+  ],
+  "relatedVideos" : [
+    {
+      "key" : "Op9pSBtI9bo",
+      "name" : "Gladys: the aunt we avoid at the function",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=Op9pSBtI9bo"
+    },
+    {
+      "key" : "TnyZRM9XMz0",
+      "name" : "Gladys spotted in the woods...",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=TnyZRM9XMz0"
+    },
+    {
+      "key" : "IralkImYBaA",
+      "name" : "James Followed By Gladys - Movie Clip",
+      "site" : "YouTube",
+      "size" : 1080,
+      "type" : "Clip",
+      "url" : "https://www.youtube.com/watch?v=IralkImYBaA"
+    }
+  ],
+  "releaseDate" : "2025-08-04",
+  "releases" : {
+    "results" : [
+      {
+        "iso_3166_1" : "US",
+        "release_dates" : [
+          {
+            "certification" : "",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Los Angeles, California",
+            "release_date" : "2025-07-31T00:00:00.000Z",
+            "type" : 1
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-08-08T00:00:00.000Z",
+            "type" : 3
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "",
+            "release_date" : "2025-09-09T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO Max",
+            "release_date" : "2025-10-24T00:00:00.000Z",
+            "type" : 4
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "Blu-ray / DVD",
+            "release_date" : "2025-10-14T00:00:00.000Z",
+            "type" : 5
+          },
+          {
+            "certification" : "R",
+            "descriptors" : [
+
+            ],
+            "iso_639_1" : "",
+            "note" : "HBO",
+            "release_date" : "2025-10-25T00:00:00.000Z",
+            "type" : 6
+          }
+        ]
+      }
+    ]
+  },
+  "revenue" : 269972492,
+  "runtime" : 128,
+  "spokenLanguages" : [
+    {
+      "english_name" : "English",
+      "iso_639_1" : "en",
+      "name" : "English"
+    }
+  ],
+  "status" : "Released",
+  "tagline" : "",
+  "title" : "Weapons",
+  "video" : false,
+  "voteAverage" : 7.253,
+  "voteCount" : 4350,
+  "watchProviders" : [
+    {
+      "buy" : [
+        {
+          "displayPriority" : 12,
+          "id" : 10,
+          "logoPath" : "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "name" : "Amazon Video"
+        },
+        {
+          "displayPriority" : 13,
+          "id" : 2,
+          "logoPath" : "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "name" : "Apple TV Store"
+        },
+        {
+          "displayPriority" : 26,
+          "id" : 3,
+          "logoPath" : "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+          "name" : "Google Play Movies"
+        },
+        {
+          "displayPriority" : 27,
+          "id" : 192,
+          "logoPath" : "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+          "name" : "YouTube"
+        },
+        {
+          "displayPriority" : 43,
+          "id" : 7,
+          "logoPath" : "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+          "name" : "Fandango At Home"
+        }
+      ],
+      "flatrate" : [
+        {
+          "displayPriority" : 16,
+          "id" : 1825,
+          "logoPath" : "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+          "name" : "HBO Max Amazon Channel"
+        },
+        {
+          "displayPriority" : 156,
+          "id" : 1899,
+          "logoPath" : "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "name" : "HBO Max"
+        },
+        {
+          "displayPriority" : 371,
+          "id" : 2754,
+          "logoPath" : "/dI7GHS1st3jWH8eW21x5YnJdUFN.png",
+          "name" : "Howdy Amazon Channel"
+        }
+      ],
+      "iso_3166_1" : "US",
+      "link" : "https://www.themoviedb.org/movie/1078605-weapons/watch?locale=US"
+    }
+  ]
+}

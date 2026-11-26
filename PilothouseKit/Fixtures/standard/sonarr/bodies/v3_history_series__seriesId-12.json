@@ -1,0 +1,994 @@
+[
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E08.MULTi.HDR.2160p.WEB.H265-FIXTURE",
+      "fileId" : "175",
+      "importedPath" : "/data/media/Andor.S01E08.MULTi.HDR.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4622992926"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 615,
+    "eventType" : "downloadFolderImported",
+    "id" : 780,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E08.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E07.MULTi.HDR.2160p.WEB.H265-DEMO",
+      "fileId" : "174",
+      "importedPath" : "/data/media/Andor.S01E07.MULTi.HDR.2160p.WEB.H265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4574458610"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 614,
+    "eventType" : "downloadFolderImported",
+    "id" : 779,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E07.MULTi.HDR.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E06.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "fileId" : "173",
+      "importedPath" : "/data/media/Andor.S01E06.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4579175580"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 613,
+    "eventType" : "downloadFolderImported",
+    "id" : 778,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E06.MULTi.HDR.2160p.WEB.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E05.MULTi.HDR.2160p.WEB.H265-SYNTH",
+      "fileId" : "172",
+      "importedPath" : "/data/media/Andor.S01E05.MULTi.HDR.2160p.WEB.H265-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5432936015"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 612,
+    "eventType" : "downloadFolderImported",
+    "id" : 777,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E05.MULTi.HDR.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E04.MULTi.HDR.2160p.WEB.H265-FIXTURE",
+      "fileId" : "171",
+      "importedPath" : "/data/media/Andor.S01E04.MULTi.HDR.2160p.WEB.H265-FIXTURE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "3505619469"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 611,
+    "eventType" : "downloadFolderImported",
+    "id" : 776,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E04.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E03.MULTi.HDR.2160p.WEB.H265-DEMO",
+      "fileId" : "170",
+      "importedPath" : "/data/media/Andor.S01E03.MULTi.HDR.2160p.WEB.H265-DEMO",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "4626621046"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 610,
+    "eventType" : "downloadFolderImported",
+    "id" : 775,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E03.MULTi.HDR.2160p.WEB.H265-SYNTH"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E02.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "fileId" : "169",
+      "importedPath" : "/data/media/Andor.S01E02.MULTi.HDR.2160p.WEB.H265-SAMPLE",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5661095879"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 609,
+    "eventType" : "downloadFolderImported",
+    "id" : 774,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E02.MULTi.HDR.2160p.WEB.H265-SAMPLE"
+  },
+  {
+    "customFormatScore" : 0,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      }
+    ],
+    "data" : {
+      "customFormatScore" : "0",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "droppedPath" : "/data/torrents/complete/Andor.S01E01.MULTi.HDR.2160p.WEB.H265-SYNTH",
+      "fileId" : "168",
+      "importedPath" : "/data/media/Andor.S01E01.MULTi.HDR.2160p.WEB.H265-SYNTH",
+      "indexerFlags" : "0",
+      "releaseGroup" : "SYNTH",
+      "releaseType" : "SeasonPack",
+      "size" : "5866941420"
+    },
+    "date" : "2025-12-25T19:34:01Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 608,
+    "eventType" : "downloadFolderImported",
+    "id" : 773,
+    "languages" : [
+      {
+        "id" : 2,
+        "name" : "French"
+      },
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01E01.MULTi.HDR.2160p.WEB.H265-DEMO"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830415976556",
+      "ageMinutes" : "422089.82495878334",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/113",
+      "guid" : "fixture-guid-113",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/113",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 615,
+    "eventType" : "grabbed",
+    "id" : 772,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830415425778",
+      "ageMinutes" : "422089.82492570166",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/113",
+      "guid" : "fixture-guid-114",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/114",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 614,
+    "eventType" : "grabbed",
+    "id" : 771,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830414957805",
+      "ageMinutes" : "422089.82489856",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/115",
+      "guid" : "fixture-guid-115",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/115",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 613,
+    "eventType" : "grabbed",
+    "id" : 770,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830414444111",
+      "ageMinutes" : "422089.82486682833",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/116",
+      "guid" : "fixture-guid-116",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/116",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 612,
+    "eventType" : "grabbed",
+    "id" : 769,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.8304135984445",
+      "ageMinutes" : "422089.824816015",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/116",
+      "guid" : "fixture-guid-117",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/117",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 611,
+    "eventType" : "grabbed",
+    "id" : 768,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830412811917",
+      "ageMinutes" : "422089.8247688467",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/118",
+      "guid" : "fixture-guid-118",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/118",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 610,
+    "eventType" : "grabbed",
+    "id" : 767,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830412076139",
+      "ageMinutes" : "422089.8247246467",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/119",
+      "guid" : "fixture-guid-119",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/118",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 609,
+    "eventType" : "grabbed",
+    "id" : 766,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  },
+  {
+    "customFormatScore" : 150,
+    "customFormats" : [
+      {
+        "id" : 1,
+        "name" : "MULTI"
+      },
+      {
+        "id" : 7,
+        "name" : "MULTI Audio"
+      },
+      {
+        "id" : 8,
+        "name" : "Season Pack"
+      }
+    ],
+    "data" : {
+      "age" : "293",
+      "ageHours" : "7034.830410545722",
+      "ageMinutes" : "422089.8246340317",
+      "customFormatScore" : "150",
+      "downloadClient" : "qBittorrent",
+      "downloadClientName" : "qBittorrent",
+      "downloadUrl" : "https://tracker-a.example.invalid/download/119",
+      "guid" : "fixture-guid-120",
+      "imdbId" : "tt9253284",
+      "indexer" : "Tracker M (Prowlarr)",
+      "indexerFlags" : "0",
+      "nzbInfoUrl" : "https://tracker-a.example.invalid/download/119",
+      "protocol" : "2",
+      "publishedDate" : "2025-03-07T16:19:21Z",
+      "releaseGroup" : "SYNTH",
+      "releaseSource" : "Search",
+      "releaseType" : "SeasonPack",
+      "seriesMatchType" : "Title",
+      "size" : "38869849168",
+      "torrentInfoHash" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+      "tvRageId" : "0",
+      "tvdbId" : "0"
+    },
+    "date" : "2025-12-25T19:09:10Z",
+    "downloadId" : "59F5A5E23D6400E0F3C4BEF4F7ECC8939465A65D",
+    "episodeId" : 608,
+    "eventType" : "grabbed",
+    "id" : 765,
+    "languages" : [
+      {
+        "id" : 1,
+        "name" : "English"
+      }
+    ],
+    "quality" : {
+      "quality" : {
+        "id" : 18,
+        "name" : "WEBDL-2160p",
+        "resolution" : 2160,
+        "source" : "web"
+      },
+      "revision" : {
+        "isRepack" : false,
+        "real" : 0,
+        "version" : 1
+      }
+    },
+    "qualityCutoffNotMet" : true,
+    "seriesId" : 12,
+    "sourceTitle" : "Andor.S01.MULTi.HDR.2160p.WEB.H265-FIXTURE"
+  }
+]
