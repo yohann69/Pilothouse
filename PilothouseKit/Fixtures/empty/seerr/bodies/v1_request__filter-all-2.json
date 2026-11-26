@@ -1,0 +1,19 @@
+{
+  "pageInfo" : {
+    "page" : 2,
+    "pageSize" : 30,
+    "pages" : 0,
+    "results" : 0
+  },
+  "results" : [
+
+  ],
+  "serviceErrors" : {
+    "radarr" : [
+
+    ],
+    "sonarr" : [
+
+    ]
+  }
+}

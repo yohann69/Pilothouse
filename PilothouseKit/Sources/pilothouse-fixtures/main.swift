@@ -11,6 +11,7 @@ usage:
   pilothouse-fixtures record --kind radarr|sonarr|prowlarr|seerr|qbittorrent --url <base> [--apikey <k>]
                             [--username <u> --password <p>] --out <raw-dir> [--torrent-details <n>]
   pilothouse-fixtures anonymize --raw <raw-dir> --out <dataset-dir> [--name <n>] [--seed <n>] [--secrets-env VAR,VAR]
+  pilothouse-fixtures derive-empty --from <dataset-dir> --out <dataset-dir>
   pilothouse-fixtures check [--root <fixtures-dir>]
 
 `record` writes RAW responses (secrets included) to <raw-dir>/<kind>/: keep it outside the repository and
@@ -142,6 +143,23 @@ case "anonymize":
     for w in anon.warnings { log("warning: \(w)") }
     if leaks.isEmpty { log("Anonymized \(result.values.map(\.count).reduce(0, +)) responses into \(out.path). No leaks found.") }
     else { log("LEAKS (\(leaks.count)) — do not commit:"); leaks.prefix(50).forEach { log("  " + $0) }; exit(1) }
+
+case "derive-empty":
+    let from = url(args.require("from")), out = url(args.require("out"))
+    let source = try FixtureManifest.load(from: from)
+    var services: [FixtureServiceEntry] = []
+    for entry in source.services {
+        guard let dir = entry.dir else { continue }
+        let (kind, routes) = try FixtureWriter.readRoutes(from: from.appendingPathComponent(dir).standardizedFileURL)
+        try FixtureWriter.write(kind: kind, routes: EmptyDataset.make(from: routes, kind: kind), to: out.appendingPathComponent(kind.rawValue))
+        services.append(FixtureServiceEntry(kind: kind, port: entry.port, dir: kind.rawValue))
+    }
+    let manifest = FixtureManifest(name: out.lastPathComponent, description: "A freshly installed stack: no media, torrents, requests or history.",
+                                   anchor: source.anchor, services: services)
+    let e = JSONEncoder()
+    e.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+    try e.encode(manifest).write(to: out.appendingPathComponent("manifest.json"))
+    log("Wrote \(out.path)")
 
 case "check":
     let root = url(args.value("root") ?? "Fixtures")

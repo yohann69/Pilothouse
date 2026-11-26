@@ -1,0 +1,45 @@
+{
+  "languageProfiles" : null,
+  "profiles" : [
+    {
+      "id" : 4,
+      "name" : "HD-1080p"
+    },
+    {
+      "id" : 5,
+      "name" : "Ultra-HD"
+    },
+    {
+      "id" : 6,
+      "name" : "HD - 720p/1080p"
+    },
+    {
+      "id" : 7,
+      "name" : "Best"
+    }
+  ],
+  "rootFolders" : [
+    {
+      "freeSpace" : 2756400775168,
+      "id" : 1,
+      "path" : "/data/media/tv"
+    }
+  ],
+  "server" : {
+    "activeAnimeTags" : [
+
+    ],
+    "activeDirectory" : "/data/media/tv",
+    "activeProfileId" : 7,
+    "activeTags" : [
+
+    ],
+    "id" : 0,
+    "is4k" : false,
+    "isDefault" : true,
+    "name" : "sonarr-mac-mini"
+  },
+  "tags" : [
+
+  ]
+}

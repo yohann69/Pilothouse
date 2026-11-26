@@ -1,0 +1,45 @@
+{
+  "profiles" : [
+    {
+      "id" : 1,
+      "name" : "Any"
+    },
+    {
+      "id" : 4,
+      "name" : "HD-1080p"
+    },
+    {
+      "id" : 5,
+      "name" : "Ultra-HD"
+    },
+    {
+      "id" : 6,
+      "name" : "HD - 720p/1080p"
+    },
+    {
+      "id" : 7,
+      "name" : "Best"
+    }
+  ],
+  "rootFolders" : [
+    {
+      "freeSpace" : 2756400775168,
+      "id" : 1,
+      "path" : "/data/media/movies"
+    }
+  ],
+  "server" : {
+    "activeDirectory" : "/data/media/movies",
+    "activeProfileId" : 1,
+    "activeTags" : [
+
+    ],
+    "id" : 0,
+    "is4k" : false,
+    "isDefault" : true,
+    "name" : "radar-mac-mini"
+  },
+  "tags" : [
+
+  ]
+}

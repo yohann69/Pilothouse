@@ -1,0 +1,181 @@
+{
+  "kind" : "radarr",
+  "routes" : [
+    {
+      "body" : "v3_blocklist.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/blocklist",
+      "query" : "page=1&pageSize=50&sortDirection=descending&sortKey=date",
+      "status" : 200
+    },
+    {
+      "body" : "v3_calendar.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/calendar",
+      "query" : "end=2027-02-24T18:06:49Z&start=2026-10-27T18:06:49Z&unmonitored=true",
+      "status" : 200
+    },
+    {
+      "body" : "v3_command.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/command",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_diskspace.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/diskspace",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_health.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/health",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history",
+      "query" : "includeMovie=true&page=1&pageSize=50&sortDirection=descending&sortKey=date",
+      "status" : 200
+    },
+    {
+      "body" : "v3_history_movie__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/history/movie",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_log.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/log",
+      "query" : "page=1&pageSize=100&sortDirection=descending&sortKey=time",
+      "status" : 200
+    },
+    {
+      "body" : "v3_movie.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/movie",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_movie_lookup__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/movie/lookup",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_moviefile__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/moviefile",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_qualityprofile.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/qualityprofile",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_queue.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/queue",
+      "query" : "includeMovie=true&includeUnknownMovieItems=true&page=1&pageSize=200",
+      "status" : 200
+    },
+    {
+      "body" : "v3_queue_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/queue/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_release__any.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/release",
+      "query" : "*",
+      "status" : 200
+    },
+    {
+      "body" : "v3_rootfolder.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/rootfolder",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_system_status.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/system/status",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_system_task.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/system/task",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_tag.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/tag",
+      "query" : "",
+      "status" : 200
+    },
+    {
+      "body" : "v3_wanted_cutoff__monitored-true.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/wanted/cutoff",
+      "query" : "monitored=true&page=1&pageSize=50&sortDirection=ascending&sortKey=movieMetadata.sortTitle",
+      "status" : 200
+    },
+    {
+      "body" : "v3_wanted_missing__monitored-true.json",
+      "contentType" : "application/json",
+      "method" : "GET",
+      "path" : "/api/v3/wanted/missing",
+      "query" : "monitored=true&page=1&pageSize=50&sortDirection=ascending&sortKey=movieMetadata.sortTitle",
+      "status" : 200
+    }
+  ]
+}
