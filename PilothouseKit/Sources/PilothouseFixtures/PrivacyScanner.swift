@@ -34,14 +34,16 @@ public enum PrivacyScanner {
 
     /// Runs every rule. `extra` are additional banned literals (for example the real names of a recording,
     /// passed in by the maintainer's local run and never committed).
-    public static func scan(root: URL, extra: [String] = []) -> [Finding] {
+    public static func scan(root inRoot: URL, extra: [String] = []) -> [Finding] {
+        let root = inRoot.resolvingSymlinksInPath()
         var findings: [Finding] = []
         let denyHashes = loadDenylist(root)
         let literals = bannedLiterals + extra.filter { $0.count >= 4 }
+        var tokenFiles: [String: [String]] = [:]
         for url in files(under: root) {
             guard let data = try? Data(contentsOf: url) else { continue }
             let text = String(decoding: data, as: UTF8.self)
-            let rel = String(url.path.dropFirst(root.path.count)).trimmingCharacters(in: CharacterSet(charactersIn: "/"))
+            let rel = String(url.resolvingSymlinksInPath().path.dropFirst(root.path.count)).trimmingCharacters(in: CharacterSet(charactersIn: "/"))
             let lower = text.lowercased()
             for l in literals where lower.contains(l.lowercased()) {
                 findings.append(Finding(file: rel, rule: "banned literal", excerpt: excerpt(text, l)))
@@ -55,9 +57,12 @@ public enum PrivacyScanner {
                 findings.append(Finding(file: rel, rule: "32-hex API key", excerpt: ns.substring(with: m.range)))
             }
             if !denyHashes.isEmpty {
-                for token in candidateTokens(lower) where denyHashes.contains(SHA256.hex(token)) {
-                    findings.append(Finding(file: rel, rule: "denylisted name (hash match)", excerpt: String(token.prefix(3)) + "…"))
-                }
+                for token in candidateTokens(lower) { tokenFiles[token, default: []].append(rel) }
+            }
+        }
+        for (token, files) in tokenFiles where denyHashes.contains(SHA256.hex(token)) {
+            for f in Set(files).sorted() {
+                findings.append(Finding(file: f, rule: "denylisted name (hash match)", excerpt: String(token.prefix(3)) + "…"))
             }
         }
         return findings
@@ -73,7 +78,12 @@ public enum PrivacyScanner {
     /// names are hashed in the same normalized forms (see `denylistEntry`).
     static func candidateTokens(_ lower: String) -> Set<String> {
         var out = Set<String>()
-        // Whole quoted strings.
+        func add(_ v: String) {
+            guard v.count >= 4 && v.count <= 300 else { return }
+            out.insert(v)
+            out.insert(v.split { !($0.isLetter || $0.isNumber) }.joined(separator: " "))
+        }
+        // Whole quoted strings, plus their path segments with and without a file extension.
         var inString = false, escaped = false, cur = ""
         for ch in lower {
             if inString {
@@ -81,23 +91,18 @@ public enum PrivacyScanner {
                 if ch == "\\" { escaped = true; continue }
                 if ch == "\"" {
                     inString = false
-                    if cur.count >= 4 && cur.count <= 300 {
-                        out.insert(cur)
-                        out.insert(cur.split { !($0.isLetter || $0.isNumber) }.joined(separator: " "))
+                    add(cur)
+                    if cur.contains("/") {
+                        for seg in cur.split(separator: "/") {
+                            let s = String(seg)
+                            add(s)
+                            if let dot = s.lastIndex(of: "."), s.distance(from: dot, to: s.endIndex) <= 5 { add(String(s[..<dot])) }
+                        }
                     }
                     cur = ""; continue
                 }
                 cur.append(ch)
             } else if ch == "\"" { inString = true }
-        }
-        // Word windows.
-        let words = lower.split { !($0.isLetter || $0.isNumber) }.map(String.init)
-        for i in words.indices {
-            var w = ""
-            for n in 0..<6 where i + n < words.count {
-                w = n == 0 ? words[i] : w + " " + words[i + n]
-                if w.count >= 4 { out.insert(w) }
-            }
         }
         return out
     }
@@ -135,7 +140,11 @@ public enum SHA256 {
     ]
 
     public static func hex(_ s: String) -> String {
-        digest(Array(s.utf8)).map { String(format: "%02x", $0) }.joined()
+        let hex: [Character] = Array("0123456789abcdef")
+        var out = ""
+        out.reserveCapacity(64)
+        for b in digest(Array(s.utf8)) { out.append(hex[Int(b >> 4)]); out.append(hex[Int(b & 0xf)]) }
+        return out
     }
 
     public static func digest(_ message: [UInt8]) -> [UInt8] {
