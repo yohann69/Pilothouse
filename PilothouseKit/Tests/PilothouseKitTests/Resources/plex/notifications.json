@@ -1,0 +1,20 @@
+[
+ { "NotificationContainer": { "type": "timeline", "size": 2, "TimelineEntry": [
+  { "identifier": "com.plexapp.plugins.library", "sectionID": "1", "itemID": "77", "type": 1, "title": "New Movie", "state": 0, "updatedAt": 1700000000 },
+  { "identifier": "com.plexapp.plugins.library", "sectionID": "1", "itemID": "78", "type": 1, "title": "Gone", "state": 9 }
+ ] } },
+ { "NotificationContainer": { "type": "timeline", "size": 1, "TimelineEntry": [
+  { "identifier": "com.plexapp.plugins.library", "sectionID": "1", "itemID": "79", "type": 1, "state": 5, "metadataState": "created" }
+ ] } },
+ { "NotificationContainer": { "type": "activity", "size": 1, "ActivityNotification": [
+  { "event": "ended", "uuid": "x", "Activity": { "uuid": "x", "type": "library.update.section", "cancellable": false, "title": "Scanning Movies", "progress": 100, "Context": { "accessible": true, "librarySectionID": "1" } } }
+ ] } },
+ { "NotificationContainer": { "type": "activity", "size": 1, "ActivityNotification": [
+  { "event": "updated", "uuid": "y", "Activity": { "uuid": "y", "type": "library.update.section", "progress": 40, "Context": { "librarySectionID": "1" } } }
+ ] } },
+ { "NotificationContainer": { "type": "playing", "size": 1, "PlaySessionStateNotification": [
+  { "sessionKey": "3", "clientIdentifier": "abc", "guid": "", "ratingKey": "42", "url": "", "key": "/library/metadata/42", "viewOffset": 61000, "playQueueItemID": 1, "state": "paused" }
+ ] } },
+ { "NotificationContainer": { "type": "transcodeSession.end", "size": 1, "TranscodeSession": [ { "key": "/transcode/sessions/abc" } ] } },
+ { "NotificationContainer": { "type": "status", "size": 1 } }
+]

@@ -1,0 +1,114 @@
+{
+ "MediaContainer": {
+  "size": 1,
+  "allowSync": "1",
+  "directPlayDecisionCode": 3000,
+  "directPlayDecisionText": "App cannot direct play this item. Direct play is disabled.",
+  "generalDecisionCode": 1001,
+  "generalDecisionText": "Direct play not available; Conversion OK.",
+  "identifier": "com.plexapp.plugins.library",
+  "librarySectionID": "1",
+  "librarySectionTitle": "Movies",
+  "librarySectionUUID": "67693fc1-afbf-4d1c-8c0a-549c2f7be5ad",
+  "mediaTagPrefix": "/system/bundle/media/flags/",
+  "mediaTagVersion": "1792751779",
+  "resourceSession": "ci-sample",
+  "transcodeDecisionCode": 1001,
+  "transcodeDecisionText": "Direct play not available; Conversion OK.",
+  "Metadata": [
+   {
+    "addedAt": 1795716224,
+    "art": "/library/metadata/3/art/1795716292",
+    "duration": 20020,
+    "guid": "local://3",
+    "key": "/library/metadata/3",
+    "librarySectionID": "1",
+    "librarySectionKey": "/library/sections/1",
+    "librarySectionTitle": "Movies",
+    "ratingKey": "3",
+    "thumb": "/library/metadata/3/thumb/1795716292",
+    "title": "Lossless Sample",
+    "type": "movie",
+    "updatedAt": 1795716292,
+    "year": 2003,
+    "Media": [
+     {
+      "id": "3",
+      "videoProfile": "main 10",
+      "audioChannels": 6,
+      "audioCodec": "eac3",
+      "bitrate": 7466,
+      "container": "mpegts",
+      "duration": 20020,
+      "height": 2160,
+      "protocol": "hls",
+      "videoCodec": "hevc",
+      "videoFrameRate": "24p",
+      "videoResolution": "4K",
+      "width": 3840,
+      "selected": true,
+      "Part": [
+       {
+        "id": "3",
+        "videoProfile": "main 10",
+        "bitrate": 7466,
+        "container": "mpegts",
+        "duration": 20020,
+        "height": 2160,
+        "protocol": "hls",
+        "width": 3840,
+        "decision": "transcode",
+        "selected": true,
+        "Stream": [
+         {
+          "bitDepth": 10,
+          "bitrate": 6698,
+          "chromaLocation": "left",
+          "chromaSubsampling": "4:2:0",
+          "codec": "hevc",
+          "codedHeight": 2160,
+          "codedWidth": 3840,
+          "colorRange": "tv",
+          "displayTitle": "4K",
+          "extendedDisplayTitle": "4K (HEVC Main 10)",
+          "frameRate": 23.97599983215332,
+          "height": 2160,
+          "id": "7",
+          "language": "English",
+          "languageCode": "eng",
+          "languageTag": "en",
+          "level": 150,
+          "profile": "main 10",
+          "refFrames": 1,
+          "scanType": "progressive",
+          "streamType": 1,
+          "width": 3840,
+          "decision": "copy",
+          "location": "segments-av"
+         },
+         {
+          "bitrate": 768,
+          "bitrateMode": "cbr",
+          "channels": 6,
+          "codec": "eac3",
+          "default": true,
+          "displayTitle": "English (TRUEHD 5.1)",
+          "extendedDisplayTitle": "TrueHD 5.1 (English)",
+          "id": "8",
+          "language": "English",
+          "languageCode": "eng",
+          "languageTag": "en",
+          "selected": true,
+          "streamType": 2,
+          "decision": "transcode",
+          "location": "segments-av"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

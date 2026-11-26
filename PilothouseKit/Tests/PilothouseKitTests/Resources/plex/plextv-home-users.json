@@ -1,0 +1,10 @@
+{
+ "id": 1000,
+ "name": "Home",
+ "guestUserID": 2000,
+ "subscription": true,
+ "users": [
+  { "id": 1, "uuid": "aaaa1111", "title": "Admin", "username": "admin", "thumb": "https://plex.tv/users/aaaa1111/avatar", "admin": true, "guest": false, "restricted": false, "protected": false },
+  { "id": 2, "uuid": "bbbb2222", "title": "Kids", "username": "", "admin": false, "guest": false, "restricted": true, "protected": true }
+ ]
+}
