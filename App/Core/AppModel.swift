@@ -160,6 +160,8 @@ final class AppModel {
     var pendingTorrentFiles: [URL] = []
     var showAddTorrent = false
     var showQBOptions = false
+    /// RSS reader, search plugins or torrent creator sheet on the Torrents screen.
+    var torrentTool: TorrentTool?
     var globalSearchText = ""
     var showCommandPalette = false
 
