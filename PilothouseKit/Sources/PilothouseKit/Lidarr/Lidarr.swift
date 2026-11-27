@@ -144,5 +144,12 @@ public final class LidarrClient: ArrClient, @unchecked Sendable {
         try await get(ArrPage<LidarrAlbum>.self, "wanted/missing", query: [("page", "\(page)"), ("pageSize", "\(pageSize)"), ("includeArtist", "true")])
     }
 
+    /// Lidarr root folders need default profiles.
+    public func addMusicRootFolder(path: String, name: String, qualityProfileID: Int, metadataProfileID: Int) async throws {
+        try await post("rootfolder", .object(["path": .string(path), "name": .string(name), "defaultQualityProfileId": JSONValue(qualityProfileID),
+                                              "defaultMetadataProfileId": JSONValue(metadataProfileID), "defaultMonitorOption": "all",
+                                              "defaultNewItemMonitorOption": "all", "defaultTags": .array([])]))
+    }
+
     public func imageURL(_ image: ArrImage?, width: Int? = nil) -> URL? { posterURL(image, http: http, width: width) }
 }

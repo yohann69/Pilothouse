@@ -12,7 +12,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case movies, series
     case discover, requests, issues
     case torrents, downloads
-    case maintenance
+    case maintenance, music, subtitles
     case search, indexers
     case system
 
@@ -35,6 +35,8 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .torrents: "Torrents"
         case .downloads: "All Downloads"
         case .maintenance: "Maintenance"
+        case .music: "Music"
+        case .subtitles: "Subtitles"
         case .search: "Search"
         case .indexers: "Indexers"
         case .system: "System"
@@ -58,6 +60,8 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .torrents: "arrow.up.arrow.down.circle"
         case .downloads: "tray.and.arrow.down.fill"
         case .maintenance: "hourglass"
+        case .music: "music.note.list"
+        case .subtitles: "captions.bubble"
         case .search: "magnifyingglass"
         case .indexers: "list.bullet.rectangle"
         case .system: "server.rack"
@@ -72,7 +76,8 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
         case .torrents, .downloads: "Downloads"
-        case .maintenance: "Library Care"
+        case .maintenance, .subtitles: "Library Care"
+        case .music: "Collection"
         case .search, .indexers: "Prowlarr"
         case .system: "Server"
         }
@@ -90,6 +95,8 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .torrents: [.qbittorrent]
         case .downloads: []
         case .maintenance: [.maintainerr]
+        case .music: [.lidarr]
+        case .subtitles: [.bazarr]
         case .search, .indexers: [.prowlarr]
         }
     }
@@ -334,6 +341,14 @@ final class AppModel {
             services = kinds.enumerated().map { i, k in
                 ServiceConfig(kind: k, name: "\(k.displayName) (fixtures)", url: "http://127.0.0.1:\(base + i)",
                               apiKey: "fixture", username: "fixture", password: "fixture")
+            }
+            // Test containers started by Scripts/ci/bootstrap-services.sh (PILOTHOUSE_CI_<KIND>_URL / _API_KEY…).
+            let env = ProcessInfo.processInfo.environment
+            for k in ServiceKind.allCases where !kinds.contains(k) {
+                let prefix = "PILOTHOUSE_CI_\(k.rawValue.uppercased())"
+                guard let url = env[prefix + "_URL"] else { continue }
+                services.append(ServiceConfig(kind: k, name: "\(k.displayName) (container)", url: url, apiKey: env[prefix + "_API_KEY"] ?? "",
+                                              username: env[prefix + "_USERNAME"] ?? "", password: env[prefix + "_PASSWORD"] ?? ""))
             }
             return
         }
