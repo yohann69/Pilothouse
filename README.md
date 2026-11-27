@@ -125,4 +125,5 @@ Inspired by the nzb360 Android app. Pilothouse is an independent project and is 
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Bundled third-party components — including the LGPL build of libmpv and FFmpeg used by the
+lossless player, shipped as replaceable dynamic frameworks — are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

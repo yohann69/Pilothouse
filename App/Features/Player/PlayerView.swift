@@ -200,10 +200,11 @@ struct PlayerView: View {
                     Button { withAnimation(Motion.snappy) { showStats.toggle() } } label: { Image(systemName: "info.circle").accessibilityLabel("Playback Details") }.help("Stats for nerds (I)")
                     Button { controller.fillScreen.toggle() } label: { Image(systemName: controller.fillScreen ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right").accessibilityLabel(controller.fillScreen ? "Fit to Window" : "Fill Window") }
                         .help(controller.fillScreen ? "Fit" : "Fill")
-                    if pip != nil {
+                    // Picture in Picture and AirPlay belong to Apple's player; the lossless engine draws itself.
+                    if pip != nil, controller.mpv == nil {
                         Button { togglePiP() } label: { Image(systemName: "pip.enter").accessibilityLabel("Picture in Picture") }.help("Picture in Picture (P)")
                     }
-                    AirPlayButton().frame(width: 26, height: 22).help("AirPlay")
+                    if controller.mpv == nil { AirPlayButton().frame(width: 26, height: 22).help("AirPlay") }
                     Button { toggleFullScreen() } label: { Image(systemName: "arrow.up.backward.and.arrow.down.forward").accessibilityLabel("Full Screen") }.help("Full Screen (F)")
                 }
                 .buttonStyle(.plain)
@@ -447,7 +448,7 @@ struct PlayerView: View {
             case "f": toggleFullScreen()
             case "i": withAnimation(Motion.snappy) { showStats.toggle() }
             case "n": controller.playNext()
-            case "p": togglePiP()
+            case "p": if controller.mpv == nil { togglePiP() }
             case "m": controller.volume = controller.volume == 0 ? 1 : 0
             case "g": controller.subtitleOffset -= 0.1
             case "h": controller.subtitleOffset += 0.1

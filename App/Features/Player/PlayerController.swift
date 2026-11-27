@@ -405,6 +405,12 @@ final class PlayerController {
     // MARK: Stats (PLAY-V4)
 
     private func updateStats() {
+        if let mpv {
+            var st = mpv.stats
+            st["Path"] = "Lossless (original file)"
+            stats = st
+            return
+        }
         guard Int(position * 4) % 8 == 0 else { return }
         var s: [String: String] = [:]
         s["Path"] = plan?.path.badge ?? "—"
