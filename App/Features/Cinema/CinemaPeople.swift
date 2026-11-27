@@ -395,8 +395,9 @@ struct CompositeScore: View {
 }
 
 
-/// A person's career as a horizontal, zoomable timeline: one poster per title, placed at its release date,
-/// alternating above and below the axis; hover to read, click to open, pinch or ± to zoom.
+/// A person's career as a horizontal timeline you can fly through: posters at their release dates,
+/// zoom anchored on the pointer (pinch, ⌘-scroll, ±), decade shortcuts, neighbours that make room on hover,
+/// and a rich card after a longer hover.
 struct FilmographyTimeline: View {
     let credits: [SeerrCredit]
     let owned: (SeerrCredit) -> Bool
@@ -404,36 +405,37 @@ struct FilmographyTimeline: View {
     @State private var yearWidth: CGFloat = 92
     @State private var zoomStart: CGFloat?
     @State private var hovered: String?
+    @State private var detail: String?
+    @State private var detailTask: Task<Void, Never>?
     @State private var shown = false
+    @State private var position = ScrollPosition(edge: .trailing)
+    @State private var scrollX: CGFloat = 0
+    @State private var viewport: CGFloat = 1000
+    @State private var pointerX: CGFloat?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
-    private let cardW: CGFloat = 64, cardH: CGFloat = 96, laneStep: CGFloat = 104
+    private let cardW: CGFloat = 64, cardH: CGFloat = 96, laneStep: CGFloat = 104, margin: CGFloat = 64
 
     private struct Placed: Identifiable { let credit: SeerrCredit; let x: CGFloat; let above: Bool; let lane: Int; var id: String { credit.id } }
 
-    private var dated: [SeerrCredit] {
-        credits.filter { $0.year != nil }.sorted { ($0.date ?? "") < ($1.date ?? "") }
-    }
+    private var dated: [SeerrCredit] { credits.filter { $0.year != nil }.sorted { ($0.date ?? "") < ($1.date ?? "") } }
     private var range: (Int, Int) {
         let ys = dated.compactMap(\.year)
         return ((ys.min() ?? 2000) - 1, (ys.max() ?? 2000) + 1)
     }
-
-    private func x(_ c: SeerrCredit) -> CGFloat {
-        guard let d = c.date, d.count >= 7, let y = Int(d.prefix(4)) else { return CGFloat((c.year ?? range.0) - range.0) * yearWidth }
+    private func x(_ c: SeerrCredit, _ w: CGFloat) -> CGFloat {
+        guard let d = c.date, d.count >= 7, let y = Int(d.prefix(4)) else { return CGFloat((c.year ?? range.0) - range.0) * w }
         let m = Int(d.dropFirst(5).prefix(2)) ?? 6
-        return (CGFloat(y - range.0) + CGFloat(m - 1) / 12) * yearWidth
+        return (CGFloat(y - range.0) + CGFloat(m - 1) / 12) * w
     }
 
-    /// Greedy lanes: alternate sides, take the first free lane at this x; add lanes only when a busy year needs them.
-    private var layout: (items: [Placed], lanes: Int) {
+    private func layout(_ w: CGFloat) -> (items: [Placed], lanes: Int) {
         for lanes in 1...8 {
             var free: [[CGFloat]] = [Array(repeating: -.infinity, count: lanes), Array(repeating: -.infinity, count: lanes)]
             var out: [Placed] = []
-            var side = 0
-            var fits = true
+            var side = 0, fits = true
             for c in dated {
-                let px = x(c)
+                let px = x(c, w)
                 var chosen: (Int, Int)?
                 for attempt in 0..<2 {
                     let sd = (side + attempt) % 2
@@ -444,66 +446,100 @@ struct FilmographyTimeline: View {
                 out.append(Placed(credit: c, x: px, above: sd == 0, lane: l))
                 side = 1 - side
             }
-            if fits || lanes == 8 {
-                if fits { return (out, lanes) }
-            }
+            if fits { return (out, lanes) }
         }
-        // Still too dense at this zoom: overlap gracefully on the last lane.
         var out: [Placed] = []
-        var side = 0, i = 0
-        for c in dated { out.append(Placed(credit: c, x: x(c), above: side == 0, lane: i % 8)); side = 1 - side; i += 1 }
+        for (i, c) in dated.enumerated() { out.append(Placed(credit: c, x: x(c, w), above: i % 2 == 0, lane: (i / 2) % 8)) }
         return (out, 8)
     }
 
+    /// Zoom keeping the content under `anchor` (a point in the viewport) where it is.
+    private func zoom(to newWidth: CGFloat, anchor: CGFloat? = nil, animated: Bool = true) {
+        let w = min(320, max(30, newWidth))
+        let a = anchor ?? viewport / 2
+        let contentX = scrollX + a - margin
+        let ratio = w / yearWidth
+        let target = max(0, contentX * ratio + margin - a)
+        if animated && !reduceMotion {
+            withAnimation(.spring(response: 0.45, dampingFraction: 0.85)) { yearWidth = w; position.scrollTo(x: target) }
+        } else {
+            yearWidth = w; position.scrollTo(x: target)
+        }
+    }
+
+    private func jump(toYear y: Int) {
+        let target = max(0, CGFloat(y - range.0) * yearWidth + margin - viewport / 3)
+        withAnimation(reduceMotion ? nil : .spring(response: 0.7, dampingFraction: 0.9)) { position.scrollTo(x: target) }
+    }
+
     var body: some View {
-        let l = layout
+        let l = layout(yearWidth)
         let items = l.items
-        let width = CGFloat(range.1 - range.0 + 1) * yearWidth + 128
+        let width = CGFloat(range.1 - range.0 + 1) * yearWidth + margin * 2
         let half = CGFloat(l.lanes - 1) * laneStep + cardH / 2 + 60
-        VStack(alignment: .leading, spacing: 10) {
+        let hoveredX = items.first { $0.id == hovered }?.x
+        let decades = Array(Set(dated.compactMap { $0.year.map { $0 / 10 * 10 } })).sorted()
+        VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 8) {
                 Text("\(dated.count) titles · \(range.0 + 1)–\(range.1 - 1)").font(.system(size: 12)).foregroundStyle(Cinema.faint)
+                // Decade shortcuts: a click flies there.
+                ForEach(decades, id: \.self) { d in
+                    Button("\(String(d).suffix(2))s") { jump(toYear: d) }
+                        .buttonStyle(.plain).font(.system(size: 12, weight: .semibold)).foregroundStyle(Cinema.mist)
+                        .padding(.horizontal, 9).padding(.vertical, 4).background(.white.opacity(0.08), in: .capsule)
+                        .help("Jump to the \(d)s")
+                }
                 Spacer()
-                Button { withAnimation(Cinema.glide) { yearWidth = max(36, yearWidth / 1.4) } } label: { Image(systemName: "minus.magnifyingglass") }
+                Text("Pinch or ⌘-scroll to zoom").font(.system(size: 11)).foregroundStyle(Cinema.faint)
+                Button { zoom(to: yearWidth / 1.5) } label: { Image(systemName: "minus.magnifyingglass") }
                     .buttonStyle(CinemaIconButton(size: 30)).help("Zoom out").accessibilityLabel("Zoom out")
-                Button { withAnimation(Cinema.glide) { yearWidth = min(260, yearWidth * 1.4) } } label: { Image(systemName: "plus.magnifyingglass") }
+                Button { zoom(to: yearWidth * 1.5) } label: { Image(systemName: "plus.magnifyingglass") }
                     .buttonStyle(CinemaIconButton(size: 30)).help("Zoom in").accessibilityLabel("Zoom in")
             }
             .padding(.horizontal, 64)
             ScrollView(.horizontal) {
                 ZStack(alignment: .topLeading) {
-                    // Axis with year ticks; decades are labelled larger.
                     Rectangle().fill(LinearGradient(colors: [.clear, Cinema.paper.opacity(0.35), Cinema.paper.opacity(0.35), .clear], startPoint: .leading, endPoint: .trailing))
                         .frame(width: width, height: 2).offset(y: half)
                     ForEach(range.0...range.1, id: \.self) { y in
                         let decade = y % 10 == 0
-                        if decade || yearWidth >= 60 || y % 5 == 0 {
+                        if decade || yearWidth >= 60 || (yearWidth >= 40 && y % 5 == 0) {
                             VStack(spacing: 3) {
                                 Rectangle().fill(Cinema.paper.opacity(decade ? 0.6 : 0.25)).frame(width: 1, height: decade ? 14 : 8)
                                 Text(String(y)).font(.system(size: decade ? 13 : 10, weight: decade ? .bold : .medium).monospacedDigit())
                                     .foregroundStyle(decade ? Cinema.paper : Cinema.faint)
                             }
                             .fixedSize()
-                            .position(x: CGFloat(y - range.0) * yearWidth + 64, y: half + 18)
+                            .position(x: CGFloat(y - range.0) * yearWidth + margin, y: half + 18)
                         }
                     }
                     ForEach(Array(items.enumerated()), id: \.element.id) { i, p in
                         let dy = (CGFloat(p.lane) * laneStep + cardH / 2 + 30) * (p.above ? -1 : 1)
                         let isHover = hovered == p.id
-                        // Connector to the axis.
-                        Rectangle().fill((owned(p.credit) ? Cinema.ember : Cinema.paper).opacity(isHover ? 0.9 : 0.25))
-                            .frame(width: 1, height: abs(dy) - cardH / 2)
-                            .position(x: p.x + 64, y: half + dy / 2 + (p.above ? cardH / 4 : -cardH / 4))
-                        Circle().fill(owned(p.credit) ? Cinema.ember : Cinema.paper.opacity(0.6)).frame(width: isHover ? 10 : 6, height: isHover ? 10 : 6)
-                            .position(x: p.x + 64, y: half + 1)
-                        TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover, width: cardW, height: cardH)
-                            .position(x: p.x + 64, y: half + dy)
-                            .zIndex(isHover ? 100 : Double(i) * 0.001)
-                            .onHover { h in withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) { hovered = h ? p.id : (hovered == p.id ? nil : hovered) } }
+                        // Neighbours slide aside to make room for the hovered poster.
+                        let push: CGFloat = {
+                            guard let hx = hoveredX, !isHover, !reduceMotion else { return 0 }
+                            let d = p.x - hx
+                            guard abs(d) < cardW * 1.6 else { return 0 }
+                            return (d < 0 ? -1 : 1) * (cardW * 1.6 - abs(d)) * 0.45
+                        }()
+                        Rectangle().fill((owned(p.credit) ? Cinema.ember : Cinema.paper).opacity(isHover ? 0.9 : 0.22))
+                            .frame(width: isHover ? 2 : 1, height: abs(dy) - cardH / 2)
+                            .position(x: p.x + margin + push, y: half + dy / 2 + (p.above ? cardH / 4 : -cardH / 4))
+                        Circle().fill(owned(p.credit) ? Cinema.ember : Cinema.paper.opacity(0.6))
+                            .frame(width: isHover ? 12 : 6, height: isHover ? 12 : 6)
+                            .shadow(color: isHover ? (owned(p.credit) ? Cinema.ember : .white) : .clear, radius: 8)
+                            .position(x: p.x + margin, y: half + 1)
+                        TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover, expanded: detail == p.id,
+                                     above: p.above, width: cardW, height: cardH, open: { open(p.credit) })
+                            .position(x: p.x + margin + push, y: half + dy)
+                            .zIndex(detail == p.id ? 200 : isHover ? 100 : Double(i) * 0.001)
+                            .onHover { h in hover(p.id, h) }
                             .onTapGesture { open(p.credit) }
-                            .opacity(shown ? 1 : 0)
+                            .opacity(shown ? (hovered == nil || isHover ? 1 : 0.55) : 0)
                             .scaleEffect(shown ? 1 : 0.6)
-                            .animation(reduceMotion ? nil : Cinema.reveal.delay(Double(i % 30) * 0.02), value: shown)
+                            .animation(reduceMotion ? nil : Cinema.reveal.delay(shown ? 0 : Double(i % 30) * 0.02), value: shown)
+                            .animation(.spring(response: 0.32, dampingFraction: 0.75), value: push)
                             .accessibilityElement(children: .ignore)
                             .accessibilityLabel("\(p.credit.title), \(p.credit.year.map(String.init) ?? ""), \(p.credit.role ?? "")\(owned(p.credit) ? ", in your library" : "")")
                             .accessibilityAddTraits(.isButton)
@@ -512,17 +548,44 @@ struct FilmographyTimeline: View {
                 }
                 .frame(width: width, height: half * 2 + 10, alignment: .topLeading)
                 .contentShape(.rect)
+                .onContinuousHover { phase in if case .active(let pt) = phase { pointerX = pt.x - scrollX } else { pointerX = nil } }
                 .gesture(MagnifyGesture()
                     .onChanged { v in
                         if zoomStart == nil { zoomStart = yearWidth }
-                        yearWidth = min(260, max(36, zoomStart! * v.magnification))
+                        zoom(to: zoomStart! * v.magnification, anchor: pointerX, animated: false)
                     }
                     .onEnded { _ in zoomStart = nil })
+                .scrollTargetLayout()
             }
             .scrollIndicators(.hidden)
-            .defaultScrollAnchor(.trailing)          // start at their latest work
+            .scrollPosition($position)
+            .onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.x } action: { _, v in scrollX = v }
+            .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { viewport = $0 }
+            .background(CommandScrollZoom { dy in zoom(to: yearWidth * (1 + dy / 120), anchor: pointerX, animated: false) })
         }
-        .onAppear { shown = true }
+        .onAppear {
+            // Open at a zoom where busy years don't stack into a tower: at most three lanes each side.
+            var w = yearWidth
+            while layout(w).lanes > 3 && w < 180 { w *= 1.2 }
+            yearWidth = w
+            position.scrollTo(edge: .trailing)
+            shown = true
+        }
+    }
+
+    /// Hover lifts the poster at once; staying on it for a moment opens the detailed card.
+    private func hover(_ id: String, _ inside: Bool) {
+        detailTask?.cancel()
+        withAnimation(.spring(response: 0.3, dampingFraction: 0.72)) {
+            if inside { hovered = id } else if hovered == id { hovered = nil; detail = nil }
+        }
+        guard inside else { return }
+        detailTask = Task {
+            try? await Task.sleep(for: .milliseconds(650))
+            guard !Task.isCancelled, hovered == id else { return }
+            Sound.play(.tick)
+            withAnimation(.spring(response: 0.42, dampingFraction: 0.8)) { detail = id }
+        }
     }
 }
 
@@ -530,39 +593,109 @@ private struct TimelineCard: View {
     let credit: SeerrCredit
     let owned: Bool
     let hovered: Bool
+    let expanded: Bool
+    let above: Bool
     let width: CGFloat
     let height: CGFloat
+    var open: () -> Void
+    @State private var tilt: CGFloat = 0
+
     var body: some View {
         ZStack(alignment: .top) {
-            RemoteImage([TMDB.image(credit.posterPath, "w185")], pixelWidth: 185) {
+            RemoteImage([TMDB.image(credit.posterPath, "w342")], pixelWidth: 342) {
                 ZStack { Rectangle().fill(.white.opacity(0.07)); Text(credit.title).font(.system(size: 9, weight: .semibold)).foregroundStyle(Cinema.mist).padding(4) }
             }
             .frame(width: width, height: height)
             .clipShape(.rect(cornerRadius: 6))
-            .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(owned ? Cinema.ember : .white.opacity(hovered ? 0.5 : 0.1), lineWidth: owned ? 2 : 1))
-            .shadow(color: .black.opacity(hovered ? 0.6 : 0.3), radius: hovered ? 16 : 5, y: hovered ? 8 : 3)
-            if hovered {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(credit.title).font(.system(size: 12, weight: .bold)).foregroundStyle(Cinema.paper).lineLimit(2)
-                    if let r = credit.role, !r.isEmpty { Text(r).font(.system(size: 11)).foregroundStyle(Cinema.mist).lineLimit(2) }
-                    HStack(spacing: 6) {
-                        if let y = credit.year { Text(String(y)) }
-                        if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill") }
-                        if owned { Label("Yours", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
-                    }
-                    .font(.system(size: 10, weight: .semibold)).foregroundStyle(Cinema.faint)
-                }
-                .padding(8)
-                .frame(width: 170, alignment: .leading)
-                .background(.black.opacity(0.85), in: .rect(cornerRadius: 8))
-                .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(.white.opacity(0.12)))
-                .offset(y: height + 6)
-                .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .top)))
+            .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(owned ? Cinema.ember : .white.opacity(hovered ? 0.6 : 0.1), lineWidth: owned ? 2 : 1))
+            .shadow(color: (owned ? Cinema.ember : .black).opacity(hovered ? 0.55 : 0.25), radius: hovered ? 18 : 5, y: hovered ? 8 : 3)
+            .rotation3DEffect(.degrees(Double(tilt)), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
+            .scaleEffect(hovered ? 1.45 : 1, anchor: above ? .bottom : .top)
+            if hovered && !expanded {
+                Text(credit.title).font(.system(size: 11, weight: .bold)).foregroundStyle(Cinema.paper).lineLimit(1)
+                    .padding(.horizontal, 7).padding(.vertical, 3).background(.black.opacity(0.8), in: .capsule)
+                    .fixedSize()
+                    .offset(y: above ? -height * 0.5 - 12 : height * 1.5 + 4)
+                    .transition(.opacity.combined(with: .offset(y: above ? 6 : -6)))
+            }
+            if expanded {
+                TimelineDetail(credit: credit, owned: owned, open: open)
+                    .offset(x: 120, y: above ? -40 : 20)
+                    .transition(.asymmetric(insertion: .scale(scale: 0.6, anchor: .leading).combined(with: .opacity),
+                                            removal: .opacity))
             }
         }
         .frame(width: width, height: height, alignment: .top)
-        .scaleEffect(hovered ? 1.3 : 1)
+        .onContinuousHover { phase in
+            if case .active(let p) = phase { withAnimation(.interactiveSpring) { tilt = (p.x / width - 0.5) * 24 } }
+            else { withAnimation(.spring) { tilt = 0 } }
+        }
     }
+}
+
+/// The long-hover card: backdrop, story, rating, role.
+private struct TimelineDetail: View {
+    let credit: SeerrCredit
+    let owned: Bool
+    var open: () -> Void
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            RemoteImage([TMDB.image(credit.backdropPath, "w780"), TMDB.image(credit.posterPath, "w342")], pixelWidth: 780) { Color.white.opacity(0.06) }
+                .frame(width: 300, height: 150).clipped()
+                .overlay(LinearGradient(colors: [.clear, .black.opacity(0.85)], startPoint: .center, endPoint: .bottom))
+                .overlay(alignment: .bottomLeading) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(credit.title).font(Cinema.headline(18)).foregroundStyle(Cinema.paper).lineLimit(2)
+                        Text([credit.year.map(String.init), credit.isMovie ? "Movie" : "Series"].compactMap { $0 }.joined(separator: " · "))
+                            .font(.system(size: 11, weight: .semibold)).foregroundStyle(Cinema.mist)
+                    }
+                    .padding(10)
+                }
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(spacing: 10) {
+                    if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill").foregroundStyle(Cinema.ember) }
+                    if let n = credit.voteCount, n > 0 { Text("\(n.formatted()) votes").foregroundStyle(Cinema.faint) }
+                    if owned { Label("In your library", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
+                }
+                .font(.system(size: 11, weight: .semibold))
+                if let r = credit.role, !r.isEmpty {
+                    Text((credit.department == "Acting" ? "as " : "") + r).font(.system(size: 12, weight: .medium)).foregroundStyle(Cinema.paper.opacity(0.9))
+                }
+                if let o = credit.overview, !o.isEmpty {
+                    Text(o).font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(4)
+                }
+                Button("Open", systemImage: "arrow.up.right") { open() }
+                    .buttonStyle(CinemaSecondaryButton()).controlSize(.small)
+            }
+            .padding(.horizontal, 12).padding(.bottom, 12)
+        }
+        .frame(width: 300)
+        .background(.ultraThinMaterial.opacity(0.9), in: .rect(cornerRadius: 14))
+        .background(Cinema.ink.opacity(0.7), in: .rect(cornerRadius: 14))
+        .clipShape(.rect(cornerRadius: 14))
+        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(.white.opacity(0.14)))
+        .shadow(color: .black.opacity(0.6), radius: 30, y: 14)
+    }
+}
+
+/// ⌘ + scroll wheel/trackpad zooms (plain scrolling still pans).
+private struct CommandScrollZoom: NSViewRepresentable {
+    var onZoom: (CGFloat) -> Void
+    func makeNSView(context: Context) -> NSView {
+        let v = NSView()
+        context.coordinator.view = v
+        context.coordinator.monitor = NSEvent.addLocalMonitorForEvents(matching: .scrollWheel) { [weak c = context.coordinator] e in
+            guard let c, e.modifierFlags.contains(.command), let view = c.view, e.window === view.window,
+                  view.bounds.contains(view.convert(e.locationInWindow, from: nil)) else { return e }
+            c.onZoom(e.scrollingDeltaY * (e.hasPreciseScrollingDeltas ? 1 : 8))
+            return nil
+        }
+        return v
+    }
+    func updateNSView(_ v: NSView, context: Context) { context.coordinator.onZoom = onZoom }
+    static func dismantleNSView(_ v: NSView, coordinator: Coordinator) { if let m = coordinator.monitor { NSEvent.removeMonitor(m) } }
+    func makeCoordinator() -> Coordinator { Coordinator(onZoom: onZoom) }
+    final class Coordinator { var onZoom: (CGFloat) -> Void; weak var view: NSView?; var monitor: Any?; init(onZoom: @escaping (CGFloat) -> Void) { self.onZoom = onZoom } }
 }
 
 #if DEBUG
@@ -578,7 +711,7 @@ struct TimelinePreviewOverlay: View {
         }
         ZStack {
             Cinema.ink
-            FilmographyTimeline(credits: credits, owned: { $0.tmdbID % 3 == 0 }) { _ in }.id(credits.count)
+            ScrollView { FilmographyTimeline(credits: credits, owned: { $0.tmdbID % 3 == 0 }) { _ in }.id(credits.count).padding(.top, 40) }
         }
         .ignoresSafeArea()
         .task { await CinemaLoader.refresh(app) }

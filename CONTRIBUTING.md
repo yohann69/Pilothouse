@@ -179,6 +179,18 @@ Snapshot tests render each screen across window sizes, light/dark, Reduce Transp
 
 ---
 
+## Releasing
+
+Releases are built locally on a Mac, never in a cloud build service:
+
+```bash
+Scripts/release/build-release.sh 2.0
+```
+
+The script builds the Release app, zips it to `build/release/Pilothouse-<version>.zip` for a GitHub Release, and writes the Homebrew cask (`build/release/pilothouse.rb`) with the zip's checksum, ready to copy into the tap's `Casks/` folder.
+
+Without a Developer ID the app is ad-hoc signed, and users clear the quarantine flag as the README explains. With one, set `SIGN_IDENTITY="Developer ID Application: …"`, `TEAM_ID`, and `NOTARY_PROFILE` (a keychain profile created once with `xcrun notarytool store-credentials`): the script then signs with the hardened runtime, notarizes and staples.
+
 ## Commits and pull requests
 
 ### Commit convention
