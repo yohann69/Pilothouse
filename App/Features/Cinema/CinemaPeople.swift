@@ -218,7 +218,14 @@ struct CinemaPersonView: View {
         credits.filter { dept == "All" || $0.department == dept }.sorted { ($0.date ?? "0") > ($1.date ?? "0") }
     }
     private var heroBackdrop: URL? {
-        TMDB.image(credits.filter { $0.backdropPath != nil }.max { ($0.popularity ?? 0) < ($1.popularity ?? 0) }?.backdropPath, "w1280")
+        // A real role, not a talk show, news, reality or awards appearance ("Self", "Herself"…).
+        TMDB.image(credits.filter { c in
+            guard c.backdropPath != nil else { return false }
+            let role = (c.role ?? "").lowercased()
+            let selfRole = ["self", "himself", "herself", "themselves", "narrator", "host", "guest"].contains { role.hasPrefix($0) }
+            return !selfRole && Set(c.genreIDs).isDisjoint(with: [10763, 10764, 10767, 99])
+        }.max { ($0.popularity ?? 0) * Double(min($0.voteCount ?? 0, 5000)) < ($1.popularity ?? 0) * Double(min($1.voteCount ?? 0, 5000)) }?.backdropPath
+            ?? credits.first { $0.backdropPath != nil }?.backdropPath, "w1280")
     }
 
     var body: some View {

@@ -431,3 +431,19 @@ struct DiscoveryLiveTests {
         #expect(elapsed < 60)
     }
 }
+
+/// Fingerprints of the services the first-run scan offers. Opt in with PILOTHOUSE_FINGERPRINTS="kind=host:port,…".
+@Suite("Discovery fingerprints (live)")
+struct FingerprintLiveTests {
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["PILOTHOUSE_FINGERPRINTS"] != nil))
+    func everyListedService() async throws {
+        let spec = ProcessInfo.processInfo.environment["PILOTHOUSE_FINGERPRINTS"] ?? ""
+        for pair in spec.split(separator: ",") {
+            let parts = pair.split(separator: "=")
+            guard parts.count == 2, let kind = ServiceKind(rawValue: String(parts[0])) else { continue }
+            let hp = parts[1].split(separator: ":")
+            let found = await NetworkScanner.fingerprint(host: String(hp[0]), port: Int(hp[1])!)
+            #expect(found.first?.kind == kind, "\(kind) at \(parts[1]) was seen as \(found.first?.kind.rawValue ?? "nothing")")
+        }
+    }
+}

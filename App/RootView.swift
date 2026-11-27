@@ -131,6 +131,11 @@ struct RootView: View {
         // Media server libraries feed the Listen section and the music player.
         .task(id: app.allMediaServers.map(\.config.id)) {
             await withTaskGroup(of: Void.self) { g in for s in app.allMediaServers { g.addTask { await s.load() } } }
+            // A library selection that no longer exists in Manage (server removed, or no music library): go to the Dashboard.
+            if app.mode == .manage, app.selection == .mediaLibrary,
+               !app.allMediaServers.contains(where: { $0.libraries.contains { $0.type == .music } }) {
+                app.selection = .dashboard
+            }
         }
         .onChange(of: visibleSections) { _, new in
             if let sel = app.selection, sel != .mediaLibrary, !new.contains(sel) { app.selection = new.first }
@@ -166,7 +171,9 @@ struct RootView: View {
         switch section {
         case .home: LibraryHomeView()
         case .mediaLibrary:
-            if let ref = app.selectedLibrary, app.mediaServer(ref.server) != nil { MediaLibraryView(ref: ref).id(ref) }
+            // The saved library may belong to a server that was removed: fall back to the first one shown in the sidebar.
+            let fallback = app.allMediaServers.lazy.flatMap { s in s.libraries.filter { app.mode == .library || $0.type == .music }.map { LibraryRef(server: s.config.id, library: $0.id) } }.first
+            if let ref = app.selectedLibrary.flatMap({ app.mediaServer($0.server) != nil ? $0 : nil }) ?? fallback { MediaLibraryView(ref: ref).id(ref) }
             else { ContentUnavailableView("Choose a Library", systemImage: "rectangle.stack", description: Text("Pick a library in the sidebar.")) }
         case .browseMovies: LibraryBrowseView(kind: .movies)
         case .browseShows: LibraryBrowseView(kind: .shows)

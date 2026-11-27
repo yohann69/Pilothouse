@@ -467,6 +467,8 @@ struct Shelf<Content: View>: View {
     @ViewBuilder var content: () -> Content
     @State private var hovering = false
     @State private var position = ScrollPosition(edge: .leading)
+    @State private var scrollX: CGFloat = 0
+    @State private var overflow: CGFloat = 0
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -493,13 +495,17 @@ struct Shelf<Content: View>: View {
             .scrollIndicators(.hidden)
             .scrollPosition($position)
             .scrollTargetBehavior(.viewAligned)
+            .onScrollGeometryChange(for: [CGFloat].self) { [$0.contentOffset.x, $0.contentSize.width - $0.containerSize.width] } action: { _, v in
+                scrollX = v[0]; overflow = v[1]
+            }
             .overlay {
+                // Arrows only where there is more to see.
                 HStack {
-                    pager(-1, "chevron.left")
+                    pager(-1, "chevron.left").opacity(scrollX > 8 ? 1 : 0)
                     Spacer()
-                    pager(1, "chevron.right")
+                    pager(1, "chevron.right").opacity(scrollX < overflow - 8 ? 1 : 0)
                 }
-                .opacity(hovering ? 1 : 0)
+                .opacity(hovering && overflow > 8 ? 1 : 0)
                 .animation(.easeInOut(duration: 0.2), value: hovering)
             }
             .padding(.vertical, -40)

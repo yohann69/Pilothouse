@@ -38,6 +38,9 @@ final class MPVEngine {
                        ("cache", "yes"), ("subs-fallback", "yes"), ("terminal", "no")] {
             mpv_set_option_string(handle, k, v)
         }
+        #if DEBUG
+        if let f = ProcessInfo.processInfo.environment["PILOTHOUSE_MPV_LOG"] { mpv_set_option_string(handle, "log-file", f) }
+        #endif
         guard mpv_initialize(handle) >= 0 else { return }
         mpv_observe_property(handle, 1, "time-pos", MPV_FORMAT_DOUBLE)
         mpv_observe_property(handle, 2, "duration", MPV_FORMAT_DOUBLE)
@@ -86,15 +89,21 @@ final class MPVEngine {
 
     // MARK: Commands
 
+    /// Commands and property changes are sent asynchronously: the main thread never waits on mpv's core.
     func command(_ args: [String]) {
         guard let mpv else { return }
         var cargs = args.map { strdup($0) } + [nil]
         defer { for p in cargs { free(p) } }
         cargs.withUnsafeMutableBufferPointer { buf in
-            buf.baseAddress!.withMemoryRebound(to: UnsafePointer<CChar>?.self, capacity: buf.count) { _ = mpv_command(mpv, $0) }
+            buf.baseAddress!.withMemoryRebound(to: UnsafePointer<CChar>?.self, capacity: buf.count) { _ = mpv_command_async(mpv, 0, $0) }
         }
     }
-    func set(_ name: String, _ value: String) { if let mpv { mpv_set_property_string(mpv, name, value) } }
+    func set(_ name: String, _ value: String) {
+        guard let mpv else { return }
+        var c: UnsafeMutablePointer<CChar>? = strdup(value)
+        defer { free(c) }
+        _ = mpv_set_property_async(mpv, 0, name, MPV_FORMAT_STRING, &c)
+    }
     func get(_ name: String) -> String? {
         guard let mpv, let c = mpv_get_property_string(mpv, name) else { return nil }
         defer { mpv_free(c) }
@@ -164,8 +173,10 @@ nonisolated final class MPVMetalLayer: CAMetalLayer, @unchecked Sendable {
     override var wantsExtendedDynamicRangeContent: Bool {
         get { super.wantsExtendedDynamicRangeContent }
         set {
+            // Never `main.sync` here: mpv's render thread asks for EDR while the main thread may be waiting on mpv
+            // (a deadlock that froze HDR / Dolby Vision files on their first frame).
             if Thread.isMainThread { super.wantsExtendedDynamicRangeContent = newValue }
-            else { DispatchQueue.main.sync { super.wantsExtendedDynamicRangeContent = newValue } }
+            else { DispatchQueue.main.async { super.wantsExtendedDynamicRangeContent = newValue } }
         }
     }
 }
@@ -215,7 +226,7 @@ struct MPVTestView: View {
             .task {
                 engine.onTime = { p, d in info = String(format: "%.1f / %.1f s · ", p, d) + engine.stats.map { "\($0.key): \($0.value)" }.sorted().joined(separator: " · ") }
                 for _ in 0..<40 where !engine.isRunning { try? await Task.sleep(for: .milliseconds(50)) }
-                engine.load(URL(fileURLWithPath: path), start: 0, audioIndex: nil, subtitleIndex: nil)
+                engine.load(path.hasPrefix("http") ? URL(string: path)! : URL(fileURLWithPath: path), start: 0, audioIndex: nil, subtitleIndex: nil)
                 engine.set("sid", "auto")
             }
     }

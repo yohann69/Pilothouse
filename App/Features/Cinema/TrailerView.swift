@@ -19,7 +19,7 @@ struct TrailerView: NSViewRepresentable {
         cfg.mediaTypesRequiringUserActionForPlayback = []
         cfg.userContentController.add(context.coordinator, name: "yt")
         cfg.websiteDataStore = .nonPersistent()   // no YouTube cookies kept
-        let web = WKWebView(frame: .zero, configuration: cfg)
+        let web: WKWebView = style == .ambient ? InertWebView(frame: .zero, configuration: cfg) : WKWebView(frame: .zero, configuration: cfg)
         web.setValue(false, forKey: "drawsBackground")
         web.allowsMagnification = false
         context.coordinator.web = web
@@ -124,4 +124,28 @@ struct TheaterOverlay: View {
         withAnimation(.easeIn(duration: 0.35)) { shown = false; playing = false }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { close() }
     }
+}
+
+/// A web view that never sees the mouse: background trailers must not show YouTube's hover controls.
+final class InertWebView: WKWebView {
+    override func hitTest(_ point: NSPoint) -> NSView? { nil }
+    override func updateTrackingAreas() {
+        super.updateTrackingAreas()
+        strip(self)
+    }
+    override func layout() {
+        super.layout()
+        strip(self)   // WebKit's inner views add their own tracking areas as the page loads
+    }
+    override func didAddSubview(_ subview: NSView) {
+        super.didAddSubview(subview)
+        strip(subview)
+    }
+    private func strip(_ v: NSView) {
+        for area in v.trackingAreas { v.removeTrackingArea(area) }
+        v.subviews.forEach(strip)
+    }
+    override func mouseMoved(with event: NSEvent) {}
+    override func mouseEntered(with event: NSEvent) {}
+    override func mouseExited(with event: NSEvent) {}
 }

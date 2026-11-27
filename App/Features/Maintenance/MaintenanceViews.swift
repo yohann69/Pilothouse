@@ -140,11 +140,18 @@ struct MaintenanceView: View {
                             Text(col.title).font(.title3.bold())
                             if !col.isActive { Pill(text: "Paused", color: .gray) }
                             Spacer()
-                            Text("\(items.count) titles · \(col.totalSize.byteString)" + (col.deleteAfterDays.map { " · deleted after \($0) days" } ?? ""))
+                            Text("\(items.count) \(items.first?.isEpisodeLevel == true ? "episodes" : "titles") · \(col.totalSize.byteString)" + (col.deleteAfterDays.map { " · deleted after \($0) days" } ?? ""))
                                 .font(.callout).foregroundStyle(.secondary)
                         }
                         LazyVGrid(columns: [GridItem(.adaptive(minimum: 120, maximum: 150), spacing: Space.m, alignment: .top)], spacing: Space.l) {
-                            ForEach(items) { m in LeavingTile(media: m, collection: col) }
+                            // Episodes of the same show become one tile (a show can have dozens leaving).
+                            ForEach(Self.grouped(items), id: \.first!.id) { group in
+                                if group.count > 1 || group[0].isEpisodeLevel {
+                                    LeavingShowTile(episodes: group, collection: col)
+                                } else {
+                                    LeavingTile(media: group[0], collection: col)
+                                }
+                            }
                         }
                     }
                     .padding(Space.l)
@@ -153,6 +160,18 @@ struct MaintenanceView: View {
             }
             .padding(Space.l)
         }
+    }
+
+    /// Groups episodes by show (keeping the soonest first), movies stay alone.
+    static func grouped(_ items: [MaintainerrMedia]) -> [[MaintainerrMedia]] {
+        var order: [String] = []
+        var groups: [String: [MaintainerrMedia]] = [:]
+        for m in items {
+            let key = m.showTitle.map { "show:" + $0 } ?? "id:\(m.id)"
+            if groups[key] == nil { order.append(key) }
+            groups[key, default: []].append(m)
+        }
+        return order.map { groups[$0]! }
     }
 
     private var rulesView: some View {
@@ -189,6 +208,62 @@ struct MaintenanceView: View {
             }
         }
         .overlay { if all.isEmpty { ContentUnavailableView("No Exclusions", systemImage: "shield", description: Text("Titles you choose to keep appear here.")) } }
+    }
+}
+
+/// A show with episodes leaving: one poster, how many episodes and which seasons, the soonest countdown.
+private struct LeavingShowTile: View {
+    let episodes: [MaintainerrMedia]
+    let collection: MaintainerrCollection
+    @Environment(AppModel.self) private var app
+    @State private var showList = false
+
+    var body: some View {
+        let first = episodes[0]
+        let seasons = Array(Set(episodes.compactMap(\.season))).sorted()
+        let size = episodes.reduce(Int64(0)) { $0 + $1.size }
+        VStack(alignment: .leading, spacing: 6) {
+            RemoteImage([first.posterURL], pixelWidth: 300) { GeneratedArtwork(title: first.showTitle ?? first.title, symbol: "tv") }
+                .aspectRatio(2/3, contentMode: .fill)
+                .clipShape(.rect(cornerRadius: 8))
+                .overlay(alignment: .topTrailing) {
+                    Text("\(episodes.count)").font(.caption.weight(.heavy).monospacedDigit()).foregroundStyle(.white)
+                        .padding(.horizontal, 7).padding(.vertical, 3)
+                        .glassEffect(.regular.tint(.black.opacity(0.4)), in: .capsule).padding(6)
+                        .help("\(episodes.count) episode\(episodes.count == 1 ? "" : "s") leaving")
+                }
+                .overlay(alignment: .bottom) {
+                    Text(first.countdown).font(.caption2.weight(.bold)).foregroundStyle(.white)
+                        .padding(.horizontal, 6).padding(.vertical, 3)
+                        .background((first.daysLeft ?? 99) <= 3 ? Color.red : Color.orange, in: .capsule)
+                        .padding(6)
+                }
+            Text(first.showTitle ?? first.title).font(.caption.weight(.medium)).lineLimit(1)
+            Text("\(episodes.count) ep. · \(seasons.map { "S\($0)" }.joined(separator: ", ")) · \(size.byteString)")
+                .font(.caption2).foregroundStyle(.secondary).lineLimit(1)
+        }
+        .contentShape(.rect)
+        .onTapGesture { showList = true }
+        .popover(isPresented: $showList, arrowEdge: .trailing) {
+            List(episodes) { e in
+                HStack {
+                    Text(e.season.map { s in "S\(s)" + (e.episode.map { "·E\($0)" } ?? "") } ?? "").font(.caption.monospacedDigit()).foregroundStyle(.secondary).frame(width: 56, alignment: .leading)
+                    Text(e.title).lineLimit(1)
+                    Spacer()
+                    Text(e.countdown).font(.caption).foregroundStyle((e.daysLeft ?? 99) <= 3 ? .red : .orange)
+                }
+                .contextMenu { Button("Keep (Exclude from Rule)") { MaintainerrHub.shared.keep(.init(media: e, collection: collection), app: app) } }
+            }
+            .frame(width: 380, height: min(420, CGFloat(episodes.count) * 30 + 30))
+        }
+        .contextMenu {
+            Button("Keep All \(episodes.count) Episodes (Exclude from Rule)") {
+                for e in episodes { MaintainerrHub.shared.keep(.init(media: e, collection: collection), app: app) }
+            }
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("\(first.showTitle ?? first.title), \(episodes.count) episodes leaving, \(first.countdown)")
+        .accessibilityAddTraits(.isButton)
     }
 }
 

@@ -44,6 +44,11 @@ public struct MaintainerrMedia: Sendable, Hashable, Identifiable {
     public var posterURL: URL?
     public var size: Int64
     public var isManual: Bool
+    /// For episodes and seasons: the show, season and episode numbers.
+    public var showTitle: String?
+    public var season: Int?
+    public var episode: Int?
+    public var isEpisodeLevel: Bool { showTitle != nil }
 
     init(_ j: JSONValue, deleteAfterDays: Int?) {
         id = j["id"]?.intValue ?? 0
@@ -59,6 +64,12 @@ public struct MaintainerrMedia: Sendable, Hashable, Identifiable {
         posterURL = j["image_path"]?.stringValue.flatMap(URL.init(string:))
         size = Int64(j["sizeBytes"]?.doubleValue ?? 0)
         isManual = j["isManual"]?.boolValue ?? false
+        let type = j["mediaData"]?["type"]?.stringValue
+        if type == "episode" || type == "season" {
+            showTitle = j["mediaData"]?["grandparentTitle"]?.stringValue ?? j["mediaData"]?["parentTitle"]?.stringValue
+            season = type == "episode" ? j["mediaData"]?["parentIndex"]?.intValue : j["mediaData"]?["index"]?.intValue
+            episode = type == "episode" ? j["mediaData"]?["index"]?.intValue : nil
+        }
     }
 
     /// Whole days left before deletion (0 = today).

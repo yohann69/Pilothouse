@@ -75,18 +75,21 @@ struct CinemaRoot: View {
                 .navigationDestination(for: PersonRef.self) {
                     CinemaPersonView(ref: $0)
                         .navigationBarBackButtonHidden(true)
+                        .background { PageBackdrop() }
                         .toolbar(removing: .title)
                         .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
                 }
                 .navigationDestination(for: MusicRef.self) {
                     MusicPage(ref: $0)
                         .navigationBarBackButtonHidden(true)
+                        .background { PageBackdrop() }
                         .toolbar(removing: .title)
                         .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
                 }
                 .navigationDestination(for: CinemaItem.self) {
                     CinemaTitleView(item: $0)
                         .navigationBarBackButtonHidden(true)
+                        .background { PageBackdrop() }
                         .toolbar(removing: .title)
                         .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
                 }
@@ -203,8 +206,12 @@ struct CinemaRoot: View {
         }
         .frame(height: 60)
         .background {
-            LinearGradient(colors: [Cinema.ink.opacity(cinema.scrolled || !cinema.path.isEmpty ? 0.92 : 0.65), .clear], startPoint: .top, endPoint: .bottom)
-                .frame(height: 110).frame(maxHeight: .infinity, alignment: .top)
+            // Solid behind the controls once content scrolls under them, then a soft fade.
+            let strong = cinema.scrolled || !cinema.path.isEmpty
+            LinearGradient(stops: [.init(color: Cinema.ink.opacity(strong ? 0.97 : 0.65), location: 0),
+                                   .init(color: Cinema.ink.opacity(strong ? 0.9 : 0.4), location: 0.5),
+                                   .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom)
+                .frame(height: 120).frame(maxHeight: .infinity, alignment: .top)
                 .allowsHitTesting(false)
                 .animation(.easeInOut(duration: 0.3), value: cinema.scrolled)
         }
@@ -228,6 +235,14 @@ struct CinemaRoot: View {
             cinema.path = NavigationPath()
             cinema.tab = t
         }
+    }
+}
+
+/// Opaque base for pages pushed on the stack (the page below must not show through), with the same ambient light.
+struct PageBackdrop: View {
+    @Environment(CinemaState.self) private var cinema
+    var body: some View {
+        ZStack { Cinema.ink; AmbientGlow(color: cinema.ambient) }.ignoresSafeArea()
     }
 }
 

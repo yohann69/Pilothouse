@@ -97,6 +97,7 @@ struct ExploreWall: View {
             .onKeyPress(.rightArrow) { withAnimation(Cinema.glide) { camera.x += cellW }; return .handled }
             .onKeyPress(.upArrow) { withAnimation(Cinema.glide) { camera.y -= cellH }; return .handled }
             .onKeyPress(.downArrow) { withAnimation(Cinema.glide) { camera.y += cellH }; return .handled }
+            .accessibilityElement(children: .contain)   // the cards keep their own titles
             .accessibilityLabel("Explore wall. Use arrow keys to move.")
             .gesture(drag)
             .simultaneousGesture(magnify)

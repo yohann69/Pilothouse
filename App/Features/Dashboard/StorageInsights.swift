@@ -6,7 +6,18 @@ import PilothouseUI
 /// Manage → Storage: where the space goes (disks, quality, genres, biggest titles) and what could be freed.
 struct StorageInsightsView: View {
     @Environment(AppModel.self) private var app
-    @State private var disks: [ArrDiskSpace] = []
+    @State private var disks: [Drive] = []
+
+    /// A drive holding media. *arr apps in containers often only see their own disk, while the root folders
+    /// (the real media drives) only report free space: total and used are then estimated from the library.
+    struct Drive: Identifiable {
+        let id: String
+        let title: String
+        let paths: [String]
+        let free: Int64
+        let total: Int64?
+        var usedFraction: Double { total.map { $0 > 0 ? Double($0 - free) / Double($0) : 0 } ?? 0 }
+    }
     @State private var index = MediaIndex()
 
     struct Entry: Identifiable {
@@ -64,12 +75,19 @@ struct StorageInsightsView: View {
                         VStack(alignment: .leading, spacing: 8) {
                             HStack {
                                 Image(systemName: "internaldrive").foregroundStyle(.tint)
-                                Text(d.label ?? d.path).font(.headline).lineLimit(1)
+                                Text(d.title).font(.headline).lineLimit(1)
                                 Spacer()
-                                Text("\(d.freeSpace.byteString) free").font(.caption).foregroundStyle(d.usedFraction > 0.9 ? .red : .secondary)
+                                Text("\(d.free.byteString) free").font(.caption).foregroundStyle(d.usedFraction > 0.9 ? .red : .secondary)
                             }
-                            ProgressView(value: d.usedFraction).tint(d.usedFraction > 0.9 ? .red : d.usedFraction > 0.75 ? .orange : .accentColor)
-                            Text("\((d.totalSpace - d.freeSpace).byteString) of \(d.totalSpace.byteString) used").font(.caption).foregroundStyle(.secondary)
+                            if let total = d.total {
+                                ProgressView(value: d.usedFraction).tint(d.usedFraction > 0.9 ? .red : d.usedFraction > 0.75 ? .orange : .accentColor)
+                                Text("\((total - d.free).byteString) of \(total.byteString) used").font(.caption).foregroundStyle(.secondary)
+                            } else {
+                                let lib = total
+                                ProgressView(value: lib > 0 ? Double(lib) / Double(lib + d.free) : 0).tint(.accentColor)
+                                Text("Library \(lib.byteString) · \(d.free.byteString) free (the drive's total isn't reported)").font(.caption).foregroundStyle(.secondary)
+                            }
+                            Text(d.paths.joined(separator: " · ")).font(.caption2.monospaced()).foregroundStyle(.tertiary).lineLimit(1)
                         }
                         .padding(Space.m)
                         .glassEffect(.regular, in: .rect(cornerRadius: Radius.card))
@@ -94,12 +112,23 @@ struct StorageInsightsView: View {
                         var byGenre: [String: Int64] = [:]
                         let _ = all.forEach { e in if let g = e.genres.first { byGenre[g, default: 0] += e.size } }
                         let rows = byGenre.sorted { $0.value > $1.value }.prefix(8).map { (g: $0.key, size: $0.value) }
-                        Chart(rows, id: \.g) { r in
-                            BarMark(x: .value("Size", Double(r.size) / 1e9), y: .value("Genre", r.g)).cornerRadius(4)
-                                .annotation(position: .trailing) { Text(r.size.byteString).font(.caption2).foregroundStyle(.secondary) }
+                        let top = max(1, rows.first?.size ?? 1)
+                        VStack(spacing: 7) {
+                            ForEach(rows, id: \.g) { r in
+                                HStack(spacing: 10) {
+                                    Text(r.g).font(.caption).lineLimit(1).frame(width: 96, alignment: .trailing)
+                                    GeometryReader { geo in
+                                        Capsule().fill(Color.accentColor.gradient)
+                                            .frame(width: max(4, geo.size.width * Double(r.size) / Double(top)))
+                                    }
+                                    .frame(height: 10)
+                                    Text(r.size.byteString).font(.caption2.monospacedDigit()).foregroundStyle(.secondary).frame(width: 62, alignment: .trailing)
+                                }
+                                .accessibilityElement(children: .ignore)
+                                .accessibilityLabel("\(r.g), \(r.size.byteString)")
+                            }
                         }
-                        .chartXAxisLabel("GB")
-                        .frame(height: 220)
+                        .frame(minHeight: 220, alignment: .top)
                     }
                 }
                 card("Biggest titles") {
@@ -118,13 +147,39 @@ struct StorageInsightsView: View {
         .navigationSubtitle("\(all.count) titles on disk")
         .task {
             await CinemaLoader.refresh(app)        // the libraries may not have been opened yet
-            var d: [ArrDiskSpace] = []
-            for s in app.allRadarr { d += (try? await s.client.diskSpace()) ?? [] }
-            for s in app.allSonarr { d += (try? await s.client.diskSpace()) ?? [] }
-            var seen = Set<Int64>()
-            disks = d.filter { seen.insert($0.totalSpace).inserted }   // the same disk is reported by every *arr
+            var spaces: [ArrDiskSpace] = []
+            var roots: [ArrRootFolder] = []
+            for s in app.allRadarr { spaces += (try? await s.client.diskSpace()) ?? []; roots += (try? await s.client.rootFolders()) ?? [] }
+            for s in app.allSonarr { spaces += (try? await s.client.diskSpace()) ?? []; roots += (try? await s.client.rootFolders()) ?? [] }
+            disks = Self.drives(spaces: spaces, roots: roots)
             await index.load(app)
         }
+    }
+
+    /// One card per drive that holds a root folder. A root folder whose free space doesn't match the disk
+    /// it seems to sit on is on its own mount (common with containers): it gets its own card.
+    static func drives(spaces: [ArrDiskSpace], roots: [ArrRootFolder]) -> [Drive] {
+        let gb: Int64 = 1_000_000_000
+        var out: [Drive] = []
+        func sameDrive(_ a: Int64, _ b: Int64) -> Bool { abs(a - b) < 2 * gb }
+        for r in roots {
+            guard let free = r.freeSpace else { continue }
+            let disk = spaces.filter { r.path.hasPrefix($0.path) }.max { $0.path.count < $1.path.count }
+            let matched = disk.flatMap { sameDrive($0.freeSpace, free) ? $0 : nil }
+            if let i = out.firstIndex(where: { sameDrive($0.free, free) && $0.total == matched?.totalSpace }) {
+                let d = out[i]
+                if !d.paths.contains(r.path) { out[i] = Drive(id: d.id, title: d.title, paths: d.paths + [r.path], free: d.free, total: d.total) }
+            } else {
+                out.append(Drive(id: r.path, title: matched?.label ?? (matched.map { $0.path == "/" ? "System disk" : $0.path } ?? "Media drive"),
+                                 paths: [r.path], free: free, total: matched?.totalSpace))
+            }
+        }
+        if out.isEmpty {   // no root folders: fall back to the reported disks
+            var seen = Set<Int64>()
+            out = spaces.filter { seen.insert($0.totalSpace).inserted }
+                .map { Drive(id: $0.path, title: $0.label ?? $0.path, paths: [$0.path], free: $0.freeSpace, total: $0.totalSpace) }
+        }
+        return out
     }
 
     private func card<C: View>(_ title: String, @ViewBuilder _ content: () -> C) -> some View {

@@ -97,7 +97,7 @@ public enum NetworkScanner {
                 for await found in run(targets, concurrency: concurrency, { h, p -> [DiscoveredService] in
                     let open = known.contains("\(h):\(p)") ? true : await isOpen(host: h, port: p, timeout: timeout)
                     guard open else { return [] }
-                    return await fingerprint(host: h, port: p, kinds: kinds)
+                    return await fingerprint(host: h, port: p, kinds: kinds, onlyUsualPorts: true)
                 }) {
                     if Task.isCancelled { break }
                     for s in found where seen.insert(s.id).inserted { continuation.yield(s) }
@@ -205,19 +205,24 @@ public enum NetworkScanner {
     }
 
     /// Identify what runs on host:port.
-    public static func fingerprint(host: String, port: Int, kinds: [ServiceKind] = ServiceKind.allCases) async -> [DiscoveredService] {
+    /// `onlyUsualPorts`: during a network scan, try a product's fingerprint only on the ports it normally uses (keeps the scan fast).
+    public static func fingerprint(host: String, port: Int, kinds: [ServiceKind] = ServiceKind.allCases, onlyUsualPorts: Bool = false) async -> [DiscoveredService] {
         let base = "http://\(host):\(port)"
         var out: [DiscoveredService] = []
+        func tryKind(_ k: ServiceKind) -> Bool { kinds.contains(k) && (!onlyUsualPorts || k.discoveryPorts.contains(port)) }
 
         // Servarr apps (Radarr / Sonarr / Prowlarr)
-        if kinds.contains(where: { [.radarr, .sonarr, .prowlarr].contains($0) }),
+        if [.radarr, .sonarr, .prowlarr, .lidarr, .readarr].contains(where: tryKind),
            let (code, data) = await get(base + "/initialize.json"), code == 200,
            let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], json["apiRoot"] != nil {
             let page = await get(base + "/").map { String(decoding: $0.1, as: UTF8.self) } ?? ""
+            // Lidarr and Readarr share Prowlarr's /api/v1 root: name them by their page before guessing.
             let kind: ServiceKind? = page.contains("window.Radarr") || page.contains("<title>Radarr") ? .radarr
                 : page.contains("window.Sonarr") || page.contains("<title>Sonarr") ? .sonarr
+                : page.contains("window.Lidarr") || page.contains("<title>Lidarr") ? .lidarr
+                : page.contains("window.Readarr") || page.contains("<title>Readarr") ? .readarr
                 : page.contains("window.Prowlarr") || page.contains("<title>Prowlarr") ? .prowlarr
-                : (json["apiRoot"] as? String) == "/api/v1" ? .prowlarr : nil
+                : nil
             if let kind, kinds.contains(kind) {
                 let urlBase = (json["urlBase"] as? String) ?? ""
                 out.append(DiscoveredService(kind: kind, url: base + urlBase, title: (json["instanceName"] as? String) ?? kind.displayName,
@@ -227,7 +232,7 @@ public enum NetworkScanner {
         }
 
         // Seerr / Jellyseerr / Overseerr
-        if kinds.contains(.seerr), let (code, data) = await get(base + "/api/v1/settings/public"), code == 200,
+        if tryKind(.seerr), let (code, data) = await get(base + "/api/v1/settings/public"), code == 200,
            let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], json["applicationTitle"] != nil {
             var version: String?
             if let (c2, d2) = await get(base + "/api/v1/status"), c2 == 200,
@@ -237,8 +242,53 @@ public enum NetworkScanner {
             return out
         }
 
+        // Plex: /identity answers without a token.
+        if tryKind(.plex), let (code, data) = await get(base + "/identity"), code == 200 {
+            let xml = String(decoding: data.prefix(2048), as: UTF8.self)
+            if xml.contains("machineIdentifier") {
+                let version = xml.range(of: #"version="([^"]+)""#, options: .regularExpression).map { String(xml[$0].dropFirst(9).dropLast()) }
+                out.append(DiscoveredService(kind: .plex, url: base, title: "Plex", version: version, apiKey: nil, needsLogin: true))
+                return out
+            }
+        }
+
+        // Jellyfin / Emby: public system info.
+        if tryKind(.jellyfin) || tryKind(.emby),
+           let (code, data) = await get(base + "/System/Info/Public"), code == 200,
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let product = json["ProductName"] as? String {
+            let kind: ServiceKind = product.localizedCaseInsensitiveContains("emby") ? .emby : .jellyfin
+            if kinds.contains(kind) {
+                out.append(DiscoveredService(kind: kind, url: base, title: (json["ServerName"] as? String) ?? kind.displayName,
+                                             version: json["Version"] as? String, apiKey: nil, needsLogin: true))
+                return out
+            }
+        }
+
+        // Maintainerr: app status is public.
+        if tryKind(.maintainerr), let (code, data) = await get(base + "/api/app/status"), code == 200,
+           let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], json["commitTag"] != nil || json["updateAvailable"] != nil {
+            out.append(DiscoveredService(kind: .maintainerr, url: base, title: "Maintainerr", version: json["version"] as? String, apiKey: nil, needsLogin: false))
+            return out
+        }
+
+        // Web apps recognised by their page: Bazarr, Ombi, Tautulli, Jackett (redirects to /UI/Login).
+        if [.bazarr, .ombi, .tautulli, .jackett].contains(where: tryKind),
+           let (code, data, resp) = await getResponse(base + "/"), code == 200 {
+            let page = String(decoding: data.prefix(16_384), as: UTF8.self)
+            let path = resp.url?.path ?? ""
+            let kind: ServiceKind? = page.contains("window.Bazarr") || page.contains("<title>Bazarr") ? .bazarr
+                : page.contains("<title>Ombi") ? .ombi
+                : page.contains("Tautulli") ? .tautulli
+                : path.hasPrefix("/UI/Login") || path.hasPrefix("/UI/Dashboard") || page.contains("Jackett") ? .jackett
+                : nil
+            if let kind, kinds.contains(kind) {
+                out.append(DiscoveredService(kind: kind, url: base, title: kind.displayName, version: nil, apiKey: nil, needsLogin: false))
+                return out
+            }
+        }
+
         // qBittorrent Web UI
-        if kinds.contains(.qbittorrent), let (code, data) = await get(base + "/api/v2/app/version") {
+        if tryKind(.qbittorrent), let (code, data) = await get(base + "/api/v2/app/version") {
             let body = String(decoding: data, as: UTF8.self)
             if code == 200, body.hasPrefix("v") || body.first?.isNumber == true, body.count < 24 {
                 out.append(DiscoveredService(kind: .qbittorrent, url: base, title: "qBittorrent", version: body, apiKey: nil, needsLogin: false))
@@ -250,7 +300,7 @@ public enum NetworkScanner {
         }
 
         // Transmission RPC: 409 + session id without auth, 401 with a "Transmission" realm with auth.
-        if kinds.contains(.transmission), let (code, _, resp) = await getResponse(base + "/transmission/rpc") {
+        if tryKind(.transmission), let (code, _, resp) = await getResponse(base + "/transmission/rpc") {
             if code == 409, resp.value(forHTTPHeaderField: "X-Transmission-Session-Id") != nil {
                 out.append(DiscoveredService(kind: .transmission, url: base, title: "Transmission", version: nil, apiKey: nil, needsLogin: false))
                 return out
@@ -262,14 +312,14 @@ public enum NetworkScanner {
         }
 
         // SABnzbd: `mode=version` answers without the API key.
-        if kinds.contains(.sabnzbd), let (code, data) = await get(base + "/api?mode=version&output=json"), code == 200,
+        if tryKind(.sabnzbd), let (code, data) = await get(base + "/api?mode=version&output=json"), code == 200,
            let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let v = json["version"] as? String {
             out.append(DiscoveredService(kind: .sabnzbd, url: base, title: "SABnzbd", version: v, apiKey: nil, needsLogin: false))
             return out
         }
 
         // NZBGet JSON-RPC.
-        if kinds.contains(.nzbget), let (code, data, resp) = await getResponse(base + "/jsonrpc/version") {
+        if tryKind(.nzbget), let (code, data, resp) = await getResponse(base + "/jsonrpc/version") {
             if code == 200, let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let v = json["result"] as? String {
                 out.append(DiscoveredService(kind: .nzbget, url: base, title: "NZBGet", version: v, apiKey: nil, needsLogin: false))
                 return out
@@ -281,7 +331,7 @@ public enum NetworkScanner {
         }
 
         // Deluge web UI (always password-protected).
-        if kinds.contains(.deluge), let (code, data) = await get(base + "/"), code == 200,
+        if tryKind(.deluge), let (code, data) = await get(base + "/"), code == 200,
            String(decoding: data.prefix(4096), as: UTF8.self).contains("Deluge") {
             out.append(DiscoveredService(kind: .deluge, url: base, title: "Deluge", version: nil, apiKey: nil, needsLogin: true))
             return out

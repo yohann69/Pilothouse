@@ -47,6 +47,8 @@ struct PilothouseApp: App {
         .windowStyle(.hiddenTitleBar)
         .defaultSize(width: 1280, height: 720)
         .windowResizability(.contentMinSize)
+        // A player must never reopen (and start playing) by itself on the next launch.
+        .restorationBehavior(.disabled)
 
         Settings {
             SettingsView()
