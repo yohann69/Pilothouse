@@ -224,6 +224,7 @@ struct RequestButtons: View {
     let request: SeerrRequest
     var changed: () -> Void
     @Environment(AppModel.self) private var app
+    @State private var editing = false
 
     var body: some View {
         HStack(spacing: 6) {
@@ -251,6 +252,7 @@ struct RequestButtons: View {
                 if request.status == .failed || request.status == .approved {
                     Button("Retry") { app.run("Retrying") { try await store.client.retry(requestId: request.id); changed() } }
                 }
+                Button("Edit Request…") { editing = true }
                 Divider()
                 Button("Delete Request", role: .destructive) {
                     app.run("Request deleted") { try await store.client.deleteRequest(id: request.id); changed(); await store.loadBasics() }
@@ -258,6 +260,7 @@ struct RequestButtons: View {
             } label: { Image(systemName: "ellipsis") }
                 .menuStyle(.button).buttonStyle(.glass).fixedSize()
         }
+        .sheet(isPresented: $editing) { RequestEditSheet(store: store, request: request, done: changed) }
     }
 }
 
