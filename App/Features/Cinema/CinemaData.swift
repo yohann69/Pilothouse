@@ -1,0 +1,191 @@
+import SwiftUI
+import PilothouseKit
+import PilothouseUI
+
+/// A title as the Library experience sees it: artwork, story, genres, a trailer — no file or quality jargon.
+struct CinemaItem: Identifiable, Hashable {
+    enum Kind: Hashable { case movie, show }
+    enum Source: Hashable { case radarr(Int), sonarr(Int), media(MediaRoute), discover }
+
+    var id: String
+    var kind: Kind
+    var title: String
+    var year: Int?
+    var overview: String?
+    var tagline: String?
+    var genres: [String] = []
+    var runtime: Int?                 // minutes
+    var rating: Double?               // 0–10
+    var certification: String?
+    var network: String?
+    var posters: [URL?] = []
+    var backdrops: [URL?] = []
+    var logos: [URL?] = []
+    var trailerKey: String?           // YouTube
+    var tmdbID: Int?
+    var added: Date?
+    var available = true
+    var episodesHave: Int?
+    var episodesTotal: Int?
+    var source: Source
+
+    static func == (a: CinemaItem, b: CinemaItem) -> Bool { a.id == b.id && a.available == b.available && a.trailerKey == b.trailerKey }
+    func hash(into h: inout Hasher) { h.combine(id) }
+
+    /// "2024 · Thriller · 2 h 05" — friendly, never technical.
+    var metaLine: String {
+        var parts: [String] = []
+        if let year { parts.append(String(year)) }
+        if let g = genres.first { parts.append(g) }
+        if kind == .movie, let r = runtime, r > 0 { parts.append(r >= 60 ? "\(r / 60) h \(String(format: "%02d", r % 60))" : "\(r) min") }
+        if kind == .show, let n = network { parts.append(n) }
+        if let c = certification, !c.isEmpty { parts.append(c) }
+        return parts.joined(separator: "  ·  ")
+    }
+
+    var ratingText: String? { rating.flatMap { $0 > 0 ? String(format: "%.1f", $0) : nil } }
+}
+
+@MainActor
+enum CinemaCatalog {
+    static func movies(_ app: AppModel) -> [CinemaItem] {
+        app.allRadarr.flatMap { store in
+            store.movies.compactMap { m -> CinemaItem? in
+                guard let id = m.id else { return nil }
+                let rating = m.ratings?.tmdb?.value ?? m.ratings?.imdb?.value
+                return CinemaItem(id: "m\(store.config.id)\(id)", kind: .movie, title: m.title, year: m.year, overview: m.overview,
+                                  genres: m.genres ?? [], runtime: m.runtime, rating: rating, certification: m.certification,
+                                  network: m.studio, posters: store.posterURLs(m, width: 500), backdrops: store.fanartURLs(m, width: 1920),
+                                  trailerKey: m.youTubeTrailerId.flatMap { $0.isEmpty ? nil : $0 }, tmdbID: m.tmdbId, added: m.added,
+                                  available: m.downloaded, source: .radarr(id))
+            }
+        }
+    }
+
+    static func shows(_ app: AppModel) -> [CinemaItem] {
+        app.allSonarr.flatMap { store in
+            store.series.compactMap { s -> CinemaItem? in
+                guard let id = s.id else { return nil }
+                let have = s.statistics?.episodeFileCount ?? 0
+                return CinemaItem(id: "s\(store.config.id)\(id)", kind: .show, title: s.title, year: s.year, overview: s.overview,
+                                  genres: s.genres ?? [], runtime: s.runtime, rating: s.ratings?.value, certification: s.certification,
+                                  network: s.network, posters: store.posterURLs(s, width: 500), backdrops: store.fanartURLs(s, width: 1920),
+                                  logos: store.logoURLs(s), tmdbID: (s.tmdbId ?? 0) > 0 ? s.tmdbId : nil, added: s.added,
+                                  available: have > 0, episodesHave: have, episodesTotal: s.statistics?.episodeCount, source: .sonarr(id))
+            }
+        }
+    }
+
+    /// Everything you can watch, newest first.
+    static func library(_ app: AppModel) -> [CinemaItem] {
+        (movies(app) + shows(app)).filter(\.available).sorted { ($0.added ?? .distantPast) > ($1.added ?? .distantPast) }
+    }
+
+    /// Titles worth a full-screen spotlight: recent, with big artwork, trailers first.
+    static func spotlight(_ app: AppModel) -> [CinemaItem] {
+        let withArt = library(app).filter { $0.backdrops.contains { $0 != nil } }
+        let recent = Array(withArt.prefix(24))
+        let picked = recent.filter { $0.trailerKey != nil } + recent.filter { $0.trailerKey == nil }
+        return Array(picked.prefix(7))
+    }
+
+    /// Genre shelves, most represented first.
+    static func genreShelves(_ items: [CinemaItem], limit: Int = 5) -> [(String, [CinemaItem])] {
+        var counts: [String: Int] = [:]
+        for i in items { for g in i.genres.prefix(2) { counts[g, default: 0] += 1 } }
+        return counts.filter { $0.value >= 4 }.sorted { $0.value > $1.value }.prefix(limit).map { g, _ in
+            (g, items.filter { $0.genres.contains(g) }.shuffledStable(seed: g))
+        }
+    }
+
+    static func acclaimed(_ items: [CinemaItem]) -> [CinemaItem] {
+        items.filter { ($0.rating ?? 0) >= 7.4 }.sorted { ($0.rating ?? 0) > ($1.rating ?? 0) }
+    }
+
+    static func item(for discover: SeerrMediaResult, in app: AppModel) -> CinemaItem {
+        let isMovie = discover.isMovie || discover.mediaType == nil && discover.title != nil
+        let owned = (isMovie ? movies(app) : shows(app)).first { $0.tmdbID == discover.id }
+        if let owned { return owned }
+        return CinemaItem(id: "d\(isMovie ? "m" : "t")\(discover.id)", kind: isMovie ? .movie : .show, title: discover.displayTitle,
+                          year: discover.year.flatMap(Int.init), overview: discover.overview, rating: discover.voteAverage,
+                          posters: [TMDB.image(discover.posterPath, "w500")], backdrops: [TMDB.image(discover.backdropPath, "w1280")],
+                          tmdbID: discover.id, available: false, source: .discover)
+    }
+}
+
+enum TMDB {
+    static func image(_ path: String?, _ size: String = "w780") -> URL? {
+        guard let path, !path.isEmpty else { return nil }
+        return URL(string: "https://image.tmdb.org/t/p/\(size)\(path)")
+    }
+}
+
+/// Extra story for a title, from the request service (cast, tagline, trailers, "more like this").
+@Observable @MainActor
+final class CinemaDetails {
+    var tagline: String?
+    var cast: [SeerrCast] = []
+    var trailerKey: String?
+    var similar: [CinemaItem] = []
+    var genres: [String] = []
+    var loaded = false
+
+    func load(_ item: CinemaItem, app: AppModel) async {
+        guard let seerr = app.seerr, let tmdb = item.tmdbID else { loaded = true; return }
+        let isMovie = item.kind == .movie
+        async let d = try? seerr.client.details(tmdbId: tmdb, isMovie: isMovie)
+        async let r = try? seerr.client.recommendations(tmdbId: tmdb, isMovie: isMovie)
+        let (details, recs) = await (d, r)
+        tagline = details?.tagline.flatMap { $0.isEmpty ? nil : $0 }
+        cast = Array((details?.credits?.cast ?? []).prefix(16))
+        trailerKey = item.trailerKey ?? details?.relatedVideos?.first(where: { $0.type == "Trailer" && $0.site == "YouTube" })?.key
+        genres = details?.genres?.map(\.name) ?? []
+        let mapped = (recs?.results ?? []).map { CinemaCatalog.item(for: $0, in: app) }
+        // Titles you already have first: they're one click from playing.
+        similar = mapped.filter(\.available) + mapped.filter { !$0.available }
+        loaded = true
+    }
+}
+
+/// Finds the playable copy of a title on a connected media server.
+@MainActor
+enum CinemaPlayback {
+    static func match(_ item: CinemaItem, app: AppModel) async -> (MSItem, UUID)? {
+        if case .media(let r) = item.source, let server = app.mediaServer(r.server),
+           let it = try? await server.provider.item(r.itemID) { return (it, r.server) }
+        for server in app.allMediaServers {
+            guard let results = try? await server.provider.search(item.title, limit: 20) else { continue }
+            let wanted: MSItem.Kind = item.kind == .movie ? .movie : .show
+            if let hit = results.first(where: { $0.kind == wanted && ($0.year == nil || item.year == nil || abs(($0.year ?? 0) - (item.year ?? 0)) <= 1)
+                                                && $0.title.localizedCaseInsensitiveCompare(item.title) == .orderedSame })
+                ?? results.first(where: { $0.kind == wanted && $0.year == item.year }) {
+                return (hit, server.config.id)
+            }
+        }
+        return nil
+    }
+}
+
+extension Array {
+    /// Deterministic shuffle so shelves feel curated but don't jump around between refreshes.
+    func shuffledStable(seed: String) -> [Element] {
+        var gen = SeededGenerator(seed: UInt64(truncatingIfNeeded: seed.hashValueStable))
+        return shuffled(using: &gen)
+    }
+}
+
+private struct SeededGenerator: RandomNumberGenerator {
+    var state: UInt64
+    init(seed: UInt64) { state = seed &+ 0x9E3779B97F4A7C15 }
+    mutating func next() -> UInt64 {
+        state &+= 0x9E3779B97F4A7C15
+        var z = state
+        z = (z ^ (z >> 30)) &* 0xBF58476D1CE4E5B9
+        z = (z ^ (z >> 27)) &* 0x94D049BB133111EB
+        return z ^ (z >> 31)
+    }
+}
+
+private extension String {
+    var hashValueStable: Int { unicodeScalars.reduce(5381) { ($0 << 5) &+ $0 &+ Int($1.value) } }
+}

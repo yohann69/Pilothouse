@@ -133,6 +133,11 @@ final class SonarrStore {
     func fanartURLs(_ s: SonarrSeries, width: Int = 1280) -> [URL?] {
         imageURLs(s.images?.image("fanart"), width: width, remoteFallback: nil)
     }
+    /// Transparent title logo (fanart.tv "clearlogo"), when the series has one.
+    func logoURLs(_ s: SonarrSeries, width: Int = 800) -> [URL?] {
+        guard let logo = s.images?.image("clearlogo") else { return [] }
+        return imageURLs(logo, width: width, remoteFallback: nil)
+    }
     private func imageURLs(_ image: ArrImage?, width: Int, remoteFallback: String?) -> [URL?] {
         guard let image else { return [remoteFallback.flatMap(URL.init(string:))] }
         var local = image; local.remoteUrl = nil

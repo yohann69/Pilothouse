@@ -1,0 +1,293 @@
+import SwiftUI
+import PilothouseKit
+import PilothouseUI
+
+/// A title's page: the artwork is the page. Story, people and "more like this" — nothing technical.
+struct CinemaTitleView: View {
+    let item: CinemaItem
+    @Environment(AppModel.self) private var app
+    @Environment(CinemaState.self) private var cinema
+    @State private var details = CinemaDetails()
+    @State private var offset: CGFloat = 0
+    @State private var appeared = false
+    @State private var episodes: [SonarrEpisode] = []
+    @State private var season: Int?
+    @State private var requesting = false
+
+    var body: some View {
+        GeometryReader { geo in
+            let heroH = max(560, geo.size.height * 0.9)
+            ScrollView(.vertical) {
+                VStack(alignment: .leading, spacing: 0) {
+                    hero(height: heroH)
+                    VStack(alignment: .leading, spacing: 52) {
+                        if item.kind == .show, !episodes.isEmpty { episodesSection }
+                        if !details.cast.isEmpty { castSection }
+                        if !details.similar.isEmpty {
+                            VStack(alignment: .leading, spacing: 18) {
+                                Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
+                                LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 190), spacing: 22, alignment: .top)], spacing: 30) {
+                                    ForEach(details.similar.prefix(18)) { CinemaPoster(item: $0, width: 150) }
+                                }
+                                .padding(.horizontal, 64)
+                            }
+                        }
+                        aboutSection
+                    }
+                    .padding(.top, 8)
+                    .padding(.bottom, 90)
+                    .opacity(appeared ? 1 : 0)
+                    .offset(y: appeared ? 0 : 40)
+                }
+            }
+            .scrollIndicators(.hidden)
+            .onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.y } action: { _, y in
+                offset = y
+                cinema.scrolled = y > 40
+            }
+        }
+        .ignoresSafeArea()
+        .task {
+            withAnimation(Cinema.reveal.delay(0.15)) { appeared = true }
+            await details.load(item, app: app)
+        }
+        .task { await loadEpisodes() }
+    }
+
+    // MARK: Hero
+
+    private func hero(height: CGFloat) -> some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 1920, onPalette: { cinema.ambient = $0.vibrant }) { Cinema.ink }
+                .frame(height: height + max(0, -offset))
+                .offset(y: offset > 0 ? offset * 0.45 : offset)       // parallax down, stretch on overscroll
+                .blur(radius: min(18, max(0, offset) / 30))
+                .scaleEffect(appeared ? 1 : 1.08)
+                .clipped()
+                .overlay(BackdropFade())
+                .frame(height: height, alignment: .top)
+
+            VStack(alignment: .leading, spacing: 16) {
+                if !item.available {
+                    Text("NOT IN YOUR LIBRARY").font(Cinema.eyebrow).tracking(3).foregroundStyle(Cinema.ember)
+                }
+                TitleArt(item: item, size: 70, maxWidth: 640)
+                if let t = details.tagline {
+                    Text(t).font(.system(size: 18, weight: .regular, design: .serif)).italic().foregroundStyle(Cinema.paper.opacity(0.85))
+                        .transition(.opacity)
+                }
+                HStack(spacing: 14) {
+                    if let r = item.ratingText {
+                        Label(r, systemImage: "star.fill").labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
+                    }
+                    Text(item.metaLine).foregroundStyle(Cinema.mist)
+                    if let have = item.episodesHave, item.kind == .show, have > 0 {
+                        Text("\(have) episode\(have == 1 ? "" : "s") to watch").foregroundStyle(Cinema.mist)
+                    }
+                }
+                .font(Cinema.meta)
+                if let o = item.overview {
+                    Text(o).font(.system(size: 16)).lineSpacing(4).foregroundStyle(Cinema.paper.opacity(0.88))
+                        .frame(maxWidth: 620, alignment: .leading).lineLimit(5)
+                }
+                HStack(spacing: 12) {
+                    PlayButton(item: withTrailer)
+                    if app.hasMediaServer && item.available, let key = withTrailer.trailerKey {
+                        Button { withAnimation(Cinema.reveal) { cinema.theater = (key, item.title) } } label: { Label("Trailer", systemImage: "film") }
+                            .buttonStyle(CinemaSecondaryButton())
+                    }
+                    if !item.available, app.seerr != nil, item.tmdbID != nil { requestButton }
+                    Button { withAnimation(.spring(response: 0.35, dampingFraction: 0.6)) { cinema.toggleList(item) } } label: {
+                        Image(systemName: cinema.myList.contains(item.id) ? "checkmark" : "plus")
+                            .contentTransition(.symbolEffect(.replace))
+                    }
+                    .buttonStyle(CinemaIconButton(size: 44))
+                    .help(cinema.myList.contains(item.id) ? "Remove from My List" : "Add to My List")
+                }
+                .padding(.top, 8)
+            }
+            .padding(.leading, 64)
+            .padding(.bottom, 54)
+            .opacity(appeared ? 1 : 0)
+            .offset(y: appeared ? 0 : 30)
+            .opacity(1 - min(1, max(0, offset) / (height * 0.7)))
+        }
+        .frame(height: height)
+    }
+
+    /// The item, upgraded with the trailer found by the request service.
+    private var withTrailer: CinemaItem {
+        var i = item
+        if i.trailerKey == nil { i.trailerKey = details.trailerKey }
+        return i
+    }
+
+    private var requestButton: some View {
+        Button {
+            guard let seerr = app.seerr, let tmdb = item.tmdbID else { return }
+            requesting = true
+            app.run("Asked for \(item.title) — it will appear here once it's ready") {
+                defer { requesting = false }
+                _ = try await seerr.client.request(tmdbId: tmdb, isMovie: item.kind == .movie,
+                                                   seasons: item.kind == .show ? [] : [])
+            }
+        } label: { Label(requesting ? "Asking…" : "Ask for It", systemImage: "sparkles") }
+        .buttonStyle(CinemaSecondaryButton())
+        .disabled(requesting)
+        .help("Request it through your request service")
+    }
+
+    // MARK: Episodes
+
+    private var seasons: [Int] { Array(Set(episodes.map(\.seasonNumber))).filter { $0 > 0 }.sorted() }
+
+    private var episodesSection: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            HStack(spacing: 22) {
+                Text("Episodes").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                ForEach(seasons, id: \.self) { s in
+                    Button { withAnimation(Cinema.glide) { season = s } } label: {
+                        Text("Season \(s)").font(.system(size: 14, weight: season == s ? .bold : .medium))
+                            .foregroundStyle(season == s ? Cinema.paper : Cinema.faint)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(.horizontal, 64)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 18) {
+                    ForEach(episodes.filter { $0.seasonNumber == season }.sorted { $0.episodeNumber < $1.episodeNumber }) { e in
+                        EpisodeTile(episode: e, fallback: item.backdrops, show: item)
+                    }
+                }
+                .padding(.horizontal, 64)
+                .padding(.vertical, 10)
+            }
+            .scrollIndicators(.hidden)
+            .id(season)
+            .transition(.opacity)
+        }
+    }
+
+    private func loadEpisodes() async {
+        guard case .sonarr(let id) = item.source, let store = app.allSonarr.first(where: { "s\($0.config.id)\(id)" == item.id }) ?? app.sonarr else { return }
+        let list = (try? await store.client.episodes(seriesId: id, includeImages: true)) ?? []
+        episodes = list
+        // Start on the latest season that has something to watch.
+        season = list.filter { ($0.hasFile ?? false) && $0.seasonNumber > 0 }.map(\.seasonNumber).max() ?? seasons.last
+    }
+
+    // MARK: Cast
+
+    private var castSection: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            Text("Cast").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 22) {
+                    ForEach(details.cast) { c in
+                        VStack(spacing: 10) {
+                            RemoteImage([TMDB.image(c.profilePath, "w185")], pixelWidth: 185) {
+                                ZStack { Circle().fill(.white.opacity(0.08)); Text(String(c.name.prefix(1))).font(Cinema.headline(28)).foregroundStyle(Cinema.mist) }
+                            }
+                            .frame(width: 104, height: 104).clipShape(.circle)
+                            .overlay(Circle().strokeBorder(.white.opacity(0.1)))
+                            VStack(spacing: 2) {
+                                Text(c.name).font(.system(size: 13, weight: .semibold)).foregroundStyle(Cinema.paper)
+                                if let ch = c.character, !ch.isEmpty { Text(ch).font(.system(size: 12)).foregroundStyle(Cinema.faint) }
+                            }
+                            .multilineTextAlignment(.center).lineLimit(2)
+                        }
+                        .frame(width: 120)
+                    }
+                }
+                .padding(.horizontal, 64)
+            }
+            .scrollIndicators(.hidden)
+        }
+    }
+
+    // MARK: About
+
+    private var aboutSection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("About").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+            Grid(alignment: .leading, horizontalSpacing: 40, verticalSpacing: 10) {
+                let genres = item.genres.isEmpty ? details.genres : item.genres
+                if !genres.isEmpty { aboutRow("Genres", genres.joined(separator: ", ")) }
+                if let y = item.year { aboutRow(item.kind == .movie ? "Released" : "First aired", String(y)) }
+                if let n = item.network { aboutRow(item.kind == .movie ? "Studio" : "Network", n) }
+                if item.kind == .movie, let r = item.runtime, r > 0 { aboutRow("Running time", "\(r) minutes") }
+                if let c = item.certification, !c.isEmpty { aboutRow("Rated", c) }
+            }
+        }
+        .padding(.horizontal, 64)
+    }
+
+    private func aboutRow(_ k: String, _ v: String) -> some View {
+        GridRow {
+            Text(k).font(.system(size: 13, weight: .semibold)).foregroundStyle(Cinema.faint)
+            Text(v).font(.system(size: 14)).foregroundStyle(Cinema.paper.opacity(0.9))
+        }
+    }
+}
+
+/// An episode still with its story; plays on a media server when available.
+struct EpisodeTile: View {
+    let episode: SonarrEpisode
+    let fallback: [URL?]
+    let show: CinemaItem
+    @Environment(AppModel.self) private var app
+    @State private var hover = false
+
+    private var still: [URL?] {
+        let shot = episode.images?.first { $0.coverType == "screenshot" }?.remoteUrl.flatMap(URL.init(string:))
+        return [shot] + fallback
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            ZStack {
+                RemoteImage(still, pixelWidth: 600) { Cinema.ink.opacity(0.6) }
+                    .frame(width: 300, height: 169).clipShape(.rect(cornerRadius: 10))
+                    .saturation(episode.hasFile ?? false ? 1 : 0.2)
+                    .brightness(episode.hasFile ?? false ? 0 : -0.15)
+                if hover, episode.hasFile ?? false, app.hasMediaServer {
+                    Image(systemName: "play.circle.fill").font(.system(size: 46)).foregroundStyle(Cinema.paper)
+                        .transition(.scale.combined(with: .opacity))
+                }
+            }
+            .scaleEffect(hover ? 1.03 : 1)
+            .shadow(color: .black.opacity(0.4), radius: hover ? 20 : 8, y: 8)
+            HStack(alignment: .firstTextBaseline) {
+                Text("\(episode.episodeNumber). \(episode.title ?? "Episode \(episode.episodeNumber)")")
+                    .font(.system(size: 14, weight: .semibold)).foregroundStyle(Cinema.paper).lineLimit(1)
+                Spacer()
+                if let r = episode.runtime, r > 0 { Text("\(r) min").font(.system(size: 12)).foregroundStyle(Cinema.faint) }
+            }
+            Text(episode.overview ?? (episode.hasFile ?? false ? "" : airText))
+                .font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(3)
+        }
+        .frame(width: 300, alignment: .leading)
+        .onHover { h in withAnimation(.spring(response: 0.35, dampingFraction: 0.75)) { hover = h } }
+        .onTapGesture { play() }
+    }
+
+    private var airText: String {
+        guard let d = episode.airDateUtc else { return "Not available yet" }
+        return d > .now ? "Airs \(d.formatted(.dateTime.month(.wide).day()))" : "Not in your library yet"
+    }
+
+    private func play() {
+        guard episode.hasFile ?? false, app.hasMediaServer else { return }
+        Task {
+            guard let (showItem, server) = await CinemaPlayback.match(show, app: app),
+                  let store = app.mediaServer(server) else { app.flash("This episode isn't on your media server yet.", .info); return }
+            let seasons = (try? await store.provider.children(of: showItem.id)) ?? []
+            guard let s = seasons.first(where: { $0.index == episode.seasonNumber }),
+                  let ep = ((try? await store.provider.children(of: s.id)) ?? []).first(where: { $0.index == episode.episodeNumber }) else {
+                app.flash("This episode isn't on your media server yet.", .info); return
+            }
+            app.play(ep, server: server)
+        }
+    }
+}

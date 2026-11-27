@@ -24,7 +24,38 @@ struct RootView: View {
 
     var body: some View {
         @Bindable var app = app
-        NavigationSplitView(columnVisibility: $columnVisibility) {
+        Group {
+            if app.mode == .library && app.hasAnyService {
+                CinemaRoot().transition(.opacity)
+            } else {
+                manage.transition(.opacity)
+            }
+        }
+        .animation(.easeInOut(duration: 0.45), value: app.mode)
+        .sheet(isPresented: $app.showAddTorrent) {
+            if let store = app.torrents {
+                AddTorrentSheet(store: store, initialMagnet: app.pendingMagnet, initialFiles: app.pendingTorrentFiles)
+                    .onDisappear {
+                        app.pendingMagnet = nil
+                        app.pendingTorrentFiles = []
+                    }
+            } else {
+                NotConfiguredView(service: .qbittorrent).frame(width: 420, height: 300)
+            }
+        }
+        .task {
+            PlaybackLauncher.handler = { item, server, fromStart, mediaIndex, audio, subtitle in
+                openWindow(id: "player", value: PlaybackRequest(server: server, itemID: item.id, fromStart: fromStart,
+                                                                mediaIndex: mediaIndex, audioStreamID: audio, subtitleStreamID: subtitle))
+            }
+            if let seerr = app.seerr { await seerr.loadBasics() }
+        }
+    }
+
+    /// Manage mode: sidebar + detail.
+    private var manage: some View {
+        @Bindable var app = app
+        return NavigationSplitView(columnVisibility: $columnVisibility) {
             List(selection: sidebarSelection) {
                 ForEach(groups, id: \.0) { group in
                     SwiftUI.Section(group.0) {
@@ -66,24 +97,6 @@ struct RootView: View {
                 }
             }
             .overlay(alignment: .bottom) { ToastOverlay() }
-        }
-        .sheet(isPresented: $app.showAddTorrent) {
-            if let store = app.torrents {
-                AddTorrentSheet(store: store, initialMagnet: app.pendingMagnet, initialFiles: app.pendingTorrentFiles)
-                    .onDisappear {
-                        app.pendingMagnet = nil
-                        app.pendingTorrentFiles = []
-                    }
-            } else {
-                NotConfiguredView(service: .qbittorrent).frame(width: 420, height: 300)
-            }
-        }
-        .task {
-            PlaybackLauncher.handler = { item, server, fromStart, mediaIndex, audio, subtitle in
-                openWindow(id: "player", value: PlaybackRequest(server: server, itemID: item.id, fromStart: fromStart,
-                                                                mediaIndex: mediaIndex, audioStreamID: audio, subtitleStreamID: subtitle))
-            }
-            if let seerr = app.seerr { await seerr.loadBasics() }
         }
         .onChange(of: visibleSections) { _, new in
             if let sel = app.selection, !new.contains(sel) { app.selection = new.first }

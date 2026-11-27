@@ -1,0 +1,542 @@
+import SwiftUI
+import PilothouseKit
+import PilothouseUI
+
+struct CinemaHome: View {
+    @Environment(AppModel.self) private var app
+    @Environment(CinemaState.self) private var cinema
+    @State private var because: (CinemaItem, [CinemaItem])?
+    @State private var upcoming: [UpcomingTitle] = []
+
+    var body: some View {
+        let library = CinemaCatalog.library(app)
+        let spotlight = CinemaCatalog.spotlight(app)
+        GeometryReader { geo in
+            ScrollView(.vertical) {
+                VStack(alignment: .leading, spacing: 46) {
+                    if spotlight.isEmpty {
+                        EmptyCinema().frame(height: geo.size.height * 0.8)
+                    } else {
+                        Spotlight(items: spotlight, height: max(520, geo.size.height * 0.84))
+                    }
+                    VStack(alignment: .leading, spacing: 48) {
+                        ForEach(app.allMediaServers.flatMap { s in s.hubs.filter { $0.style == .continueWatching }.map { (s, $0) } }, id: \.1.id) { pair in
+                            ContinueShelf(server: pair.0, hub: pair.1)
+                        }
+                        if library.count > 0 {
+                            Shelf(title: "Just Added", subtitle: "Fresh in your library") {
+                                ForEach(Array(library.prefix(16))) { WideCard(item: $0) }
+                            }
+                        }
+                        if let (seed, recs) = because, !recs.isEmpty {
+                            Shelf(title: "Because you added \(seed.title)") {
+                                ForEach(recs.prefix(18)) { CinemaPoster(item: $0) }
+                            }
+                        }
+                        let top = Array(CinemaCatalog.acclaimed(library).prefix(10))
+                        if top.count >= 5 {
+                            Shelf(title: "Top 10 in Your Library", subtitle: "The highest rated things you own") {
+                                ForEach(Array(top.enumerated()), id: \.element.id) { i, item in RankedCard(rank: i + 1, item: item) }
+                            }
+                        }
+                        if !upcoming.isEmpty {
+                            Shelf(title: "Coming Soon", subtitle: "On its way to your library") {
+                                ForEach(upcoming) { UpcomingCard(entry: $0) }
+                            }
+                        }
+                        ForEach(CinemaCatalog.genreShelves(library), id: \.0) { genre, items in
+                            Shelf(title: genre) { ForEach(items.prefix(20)) { CinemaPoster(item: $0) } }
+                        }
+                    }
+                    .padding(.bottom, 80)
+                }
+            }
+            .scrollIndicators(.hidden)
+            .onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y > 40 } action: { _, v in cinema.scrolled = v }
+        }
+        .task { await loadBecause() }
+        .task { upcoming = await UpcomingTitle.load(app) }
+    }
+
+    private func loadBecause() async {
+        guard let seed = CinemaCatalog.library(app).first(where: { $0.tmdbID != nil }), let seerr = app.seerr, let tmdb = seed.tmdbID else { return }
+        let recs = (try? await seerr.client.recommendations(tmdbId: tmdb, isMovie: seed.kind == .movie).results) ?? []
+        let items = recs.map { CinemaCatalog.item(for: $0, in: app) }
+        withAnimation(Cinema.reveal) { because = (seed, items.filter(\.available) + items.filter { !$0.available }) }
+    }
+}
+
+// MARK: - Spotlight
+
+/// Full-bleed rotating spotlight. Backdrops drift slowly; after a moment the trailer fades in, muted.
+struct Spotlight: View {
+    let items: [CinemaItem]
+    let height: CGFloat
+    @Environment(AppModel.self) private var app
+    @Environment(CinemaState.self) private var cinema
+    @AppStorage("cinema.autoplayTrailers") private var autoplay = true
+    @AppStorage("cinema.trailerSound") private var sound = false
+    @State private var index = 0
+    @State private var trailerOn = false
+    @State private var trailerPlaying = false
+    @State private var dwell: Double = 0
+    @State private var hovering = false
+    @State private var palette: [String: Color] = [:]
+
+    private var item: CinemaItem { items[index % items.count] }
+    private let tick: Double = 0.05
+    private var dwellLength: Double { trailerPlaying ? 40 : 11 }
+
+    var body: some View {
+        ZStack(alignment: .bottomLeading) {
+            // Artwork layers crossfade by id.
+            ZStack {
+                ForEach(items.indices, id: \.self) { i in
+                    if i == index % items.count {
+                        RemoteImage(items[i].backdrops, pixelWidth: 1920, onPalette: { p in
+                            palette[items[i].id] = p.vibrant
+                            if i == index % items.count { cinema.ambient = p.vibrant }
+                        }) { Cinema.ink }
+                        .kenBurns()
+                        .transition(.opacity.animation(Cinema.crossfade))
+                    }
+                }
+                if trailerOn, let key = item.trailerKey {
+                    TrailerView(key: key, style: .ambient, muted: !sound) { s in
+                        if s == "playing" { withAnimation(.easeInOut(duration: 1.4)) { trailerPlaying = true } }
+                        if s == "ended" || s == "error" { advance() }
+                    }
+                    .opacity(trailerPlaying ? 1 : 0)
+                    .allowsHitTesting(false)
+                    .id(key)
+                }
+            }
+            .frame(height: height)
+            .clipped()
+            .overlay(BackdropFade())
+
+            // Story.
+            VStack(alignment: .leading, spacing: 16) {
+                Text(item.kind == .movie ? "NEW MOVIE" : "NEW IN SHOWS")
+                    .font(Cinema.eyebrow).tracking(3).foregroundStyle(Cinema.ember)
+                TitleArt(item: item, size: 64, maxWidth: 520)
+                Text(item.metaLine).font(Cinema.meta).foregroundStyle(Cinema.mist)
+                if let o = item.overview {
+                    Text(o).font(.system(size: 16)).foregroundStyle(Cinema.paper.opacity(0.86))
+                        .lineLimit(3).frame(maxWidth: 540, alignment: .leading)
+                        .opacity(trailerPlaying ? 0 : 1)
+                        .animation(.easeInOut(duration: 1.2), value: trailerPlaying)
+                }
+                HStack(spacing: 12) {
+                    PlayButton(item: item)
+                    Button { cinema.open(item) } label: { Label("More Info", systemImage: "info.circle") }
+                        .buttonStyle(CinemaSecondaryButton())
+                }
+                .padding(.top, 6)
+            }
+            .id(item.id)
+            .transition(.asymmetric(insertion: .opacity.combined(with: .offset(y: 24)), removal: .opacity))
+            .padding(.leading, 64)
+            .padding(.bottom, height * 0.16)
+
+            // Controls: sound + progress dots.
+            HStack(spacing: 14) {
+                Spacer()
+                if trailerPlaying {
+                    Button { sound.toggle() } label: { Image(systemName: sound ? "speaker.wave.2.fill" : "speaker.slash.fill") }
+                        .buttonStyle(CinemaIconButton(size: 36))
+                        .help(sound ? "Mute trailer" : "Play trailer sound")
+                        .transition(.scale.combined(with: .opacity))
+                }
+                HStack(spacing: 6) {
+                    ForEach(items.indices, id: \.self) { i in
+                        Button { jump(to: i) } label: {
+                            ZStack(alignment: .leading) {
+                                Capsule().fill(.white.opacity(0.25))
+                                if i == index % items.count {
+                                    Capsule().fill(Cinema.paper).frame(width: 34 * min(1, dwell / dwellLength))
+                                }
+                            }
+                            .frame(width: i == index % items.count ? 34 : 10, height: 4)
+                            .animation(Cinema.glide, value: index)
+                        }
+                        .buttonStyle(.plain)
+                        .help(items[i].title)
+                    }
+                }
+            }
+            .padding(.trailing, 40)
+            .padding(.bottom, height * 0.16)
+        }
+        .frame(height: height)
+        .onHover { hovering = $0 }
+        .task(id: index) { await run() }
+        .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
+        .onDisappear { trailerOn = false }
+    }
+
+    /// Dwell on a title; after 2.5 s start its trailer (if any), then move on.
+    private func run() async {
+        dwell = 0
+        trailerPlaying = false
+        trailerOn = false
+        if let c = palette[item.id] { cinema.ambient = c }
+        var elapsed = 0.0
+        while !Task.isCancelled {
+            try? await Task.sleep(for: .seconds(tick))
+            guard cinema.theater == nil, cinema.path.isEmpty else { continue }
+            elapsed += tick
+            // The trailer starts regardless of the pointer; only the auto-advance pauses while you hover.
+            if elapsed > 2.5, autoplay, item.trailerKey != nil, !trailerOn { trailerOn = true }
+            if !hovering || trailerPlaying { dwell += tick }
+            if dwell >= dwellLength { advance(); return }
+        }
+    }
+
+    private func advance() { jump(to: (index + 1) % items.count) }
+    private func jump(to i: Int) {
+        withAnimation(Cinema.crossfade) { trailerPlaying = false; trailerOn = false; index = i }
+    }
+}
+
+/// The title as artwork: transparent logo when there is one, else editorial serif type.
+struct TitleArt: View {
+    let item: CinemaItem
+    var size: CGFloat = 56
+    var maxWidth: CGFloat = 520
+    @State private var logoFailed = false
+    var body: some View {
+        if !item.logos.isEmpty && !logoFailed {
+            RemoteImage(item.logos, contentMode: .fit, pixelWidth: 800) { serif.opacity(0) }
+                .frame(maxWidth: maxWidth * 0.8, maxHeight: size * 2.2, alignment: .leading)
+                .shadow(color: .black.opacity(0.5), radius: 20)
+        } else { serif }
+    }
+    private var serif: some View {
+        Text(item.title)
+            .font(Cinema.display(size))
+            .foregroundStyle(Cinema.paper)
+            .lineLimit(2).minimumScaleFactor(0.6)
+            .frame(maxWidth: maxWidth, alignment: .leading)
+            .shadow(color: .black.opacity(0.45), radius: 24, y: 6)
+    }
+}
+
+/// "Play" when a media server has the title, otherwise the trailer, otherwise nothing.
+struct PlayButton: View {
+    let item: CinemaItem
+    var large = false
+    @Environment(AppModel.self) private var app
+    @Environment(CinemaState.self) private var cinema
+    @State private var working = false
+
+    var body: some View {
+        if app.hasMediaServer && item.available {
+            Button(action: play) {
+                Label(working ? "Opening…" : "Play", systemImage: "play.fill")
+            }
+            .buttonStyle(CinemaPrimaryButton())
+            .disabled(working)
+        } else if let key = item.trailerKey {
+            Button { withAnimation(Cinema.reveal) { cinema.theater = (key, item.title) } } label: {
+                Label("Watch Trailer", systemImage: "play.fill")
+            }
+            .buttonStyle(CinemaPrimaryButton())
+        }
+    }
+
+    private func play() {
+        working = true
+        Task {
+            if let (it, server) = await CinemaPlayback.match(item, app: app) {
+                app.play(it, server: server)
+            } else {
+                app.flash("\(item.title) isn't on your media server yet.", .info)
+            }
+            working = false
+        }
+    }
+}
+
+// MARK: - Shelves & cards
+
+struct Shelf<Content: View>: View {
+    let title: String
+    var subtitle: String? = nil
+    @ViewBuilder var content: () -> Content
+    @State private var hovering = false
+    @State private var position = ScrollPosition(edge: .leading)
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .firstTextBaseline, spacing: 12) {
+                Text(title).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                if let subtitle { Text(subtitle).font(.system(size: 13)).foregroundStyle(Cinema.faint) }
+            }
+            .padding(.horizontal, 64)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 16) { content() }
+                    .padding(.horizontal, 64)
+                    .padding(.vertical, 14)
+                    .scrollTargetLayout()
+            }
+            .scrollIndicators(.hidden)
+            .scrollPosition($position)
+            .scrollTargetBehavior(.viewAligned)
+            .overlay {
+                HStack {
+                    pager(-1, "chevron.left")
+                    Spacer()
+                    pager(1, "chevron.right")
+                }
+                .opacity(hovering ? 1 : 0)
+                .animation(.easeInOut(duration: 0.2), value: hovering)
+            }
+            .padding(.vertical, -14)
+        }
+        .onHover { hovering = $0 }
+    }
+
+    private func pager(_ dir: CGFloat, _ symbol: String) -> some View {
+        Button {
+            withAnimation(Cinema.glide) { position.scrollTo(x: max(0, (position.point?.x ?? 0) + dir * 900)) }
+        } label: {
+            Image(systemName: symbol).font(.system(size: 22, weight: .semibold)).foregroundStyle(Cinema.paper)
+                .frame(width: 52).frame(maxHeight: .infinity)
+                .background(LinearGradient(colors: [Cinema.ink.opacity(0.8), .clear], startPoint: dir < 0 ? .leading : .trailing, endPoint: dir < 0 ? .trailing : .leading))
+                .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+/// Portrait poster that lifts and glows on hover.
+struct CinemaPoster: View {
+    let item: CinemaItem
+    var width: CGFloat = 168
+    @Environment(CinemaState.self) private var cinema
+    @State private var hover = false
+
+    var body: some View {
+        Button { cinema.open(item) } label: {
+            VStack(alignment: .leading, spacing: 10) {
+                RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
+                    .frame(width: width, height: width * 1.5)
+                    .clipShape(.rect(cornerRadius: 10))
+                    .overlay(alignment: .topTrailing) {
+                        if !item.available {
+                            Text("Not in library").font(.system(size: 10, weight: .bold)).foregroundStyle(Cinema.ink)
+                                .padding(.horizontal, 7).padding(.vertical, 3).background(Cinema.paper.opacity(0.9), in: .capsule).padding(8)
+                        }
+                    }
+                    .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(hover ? 0.35 : 0.06), lineWidth: 1))
+                    .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 24 : 10, y: hover ? 14 : 6)
+                    .scaleEffect(hover ? 1.06 : 1)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(item.title).font(.system(size: 13, weight: .semibold)).foregroundStyle(Cinema.paper).lineLimit(1)
+                    Text(item.year.map(String.init) ?? " ").font(.system(size: 12)).foregroundStyle(Cinema.faint)
+                }
+                .frame(width: width, alignment: .leading)
+                .opacity(hover ? 1 : 0.75)
+            }
+        }
+        .buttonStyle(.plain)
+        .onHover { h in withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) { hover = h } }
+        .contextMenu { CinemaItemMenu(item: item) }
+    }
+}
+
+/// Landscape card for "Just Added": backdrop with the title set on it.
+struct WideCard: View {
+    let item: CinemaItem
+    @Environment(CinemaState.self) private var cinema
+    @State private var hover = false
+
+    var body: some View {
+        Button { cinema.open(item) } label: {
+            ZStack(alignment: .bottomLeading) {
+                RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 900) { PosterFallback(item: item) }
+                    .frame(width: 340, height: 191)
+                    .scaleEffect(hover ? 1.08 : 1)
+                LinearGradient(colors: [.clear, .black.opacity(0.85)], startPoint: .center, endPoint: .bottom)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(item.title).font(Cinema.headline(19)).foregroundStyle(Cinema.paper).lineLimit(1)
+                    Text(item.metaLine).font(.system(size: 11, weight: .medium)).foregroundStyle(Cinema.mist).lineLimit(1)
+                }
+                .padding(14)
+            }
+            .frame(width: 340, height: 191)
+            .clipShape(.rect(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(.white.opacity(hover ? 0.35 : 0.06)))
+            .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 26 : 10, y: hover ? 16 : 6)
+            .scaleEffect(hover ? 1.04 : 1)
+        }
+        .buttonStyle(.plain)
+        .onHover { h in withAnimation(.spring(response: 0.4, dampingFraction: 0.75)) { hover = h } }
+        .contextMenu { CinemaItemMenu(item: item) }
+    }
+}
+
+/// Giant outlined numeral tucked behind the poster.
+struct RankedCard: View {
+    let rank: Int
+    let item: CinemaItem
+    var body: some View {
+        HStack(alignment: .bottom, spacing: -26) {
+            Text("\(rank)")
+                .font(.system(size: 150, weight: .black, design: .serif))
+                .foregroundStyle(Cinema.ink)
+                .shadow(color: Cinema.paper.opacity(0.9), radius: 0.6)
+                .shadow(color: Cinema.paper.opacity(0.9), radius: 0.6)
+                .overlay(
+                    Text("\(rank)").font(.system(size: 150, weight: .black, design: .serif))
+                        .foregroundStyle(LinearGradient(colors: [Cinema.paper.opacity(0.25), .clear], startPoint: .top, endPoint: .bottom))
+                )
+                .offset(y: 26)
+            CinemaPoster(item: item, width: 150)
+        }
+    }
+}
+
+struct PosterFallback: View {
+    let item: CinemaItem
+    var body: some View {
+        ZStack {
+            LinearGradient(colors: [Color(hue: Double(abs(item.title.hashValue % 360)) / 360, saturation: 0.45, brightness: 0.35), Cinema.ink],
+                           startPoint: .topLeading, endPoint: .bottomTrailing)
+            Text(item.title).font(Cinema.headline(18)).foregroundStyle(Cinema.paper.opacity(0.85))
+                .multilineTextAlignment(.center).padding(12)
+        }
+    }
+}
+
+struct CinemaItemMenu: View {
+    let item: CinemaItem
+    @Environment(CinemaState.self) private var cinema
+    var body: some View {
+        Button("Open") { cinema.open(item) }
+        if let key = item.trailerKey { Button("Watch Trailer") { cinema.theater = (key, item.title) } }
+        Button(cinema.myList.contains(item.id) ? "Remove from My List" : "Add to My List") { cinema.toggleList(item) }
+    }
+}
+
+// MARK: - Coming soon
+
+struct UpcomingTitle: Identifiable, Hashable {
+    let id: String
+    let date: Date
+    let title: String
+    let note: String
+    let backdrop: [URL?]
+    let item: CinemaItem?
+
+    @MainActor
+    static func load(_ app: AppModel) async -> [UpcomingTitle] {
+        let start = Date.now, end = start.addingTimeInterval(45 * 86_400)
+        var out: [UpcomingTitle] = []
+        let shows = CinemaCatalog.shows(app), movies = CinemaCatalog.movies(app)
+        for s in app.allSonarr {
+            var seen = Set<Int>()
+            for e in (try? await s.client.calendar(start: start, end: end, unmonitored: false)) ?? [] where !(e.hasFile ?? false) {
+                guard let d = e.airDateUtc, seen.insert(e.seriesId).inserted else { continue }
+                let item = shows.first { $0.source == .sonarr(e.seriesId) }
+                out.append(UpcomingTitle(id: "e\(e.id)", date: d, title: e.series?.title ?? item?.title ?? "",
+                                         note: "Season \(e.seasonNumber) · Episode \(e.episodeNumber)",
+                                         backdrop: item?.backdrops ?? [], item: item))
+            }
+        }
+        for r in app.allRadarr {
+            for m in (try? await r.client.calendar(start: start, end: end, unmonitored: false)) ?? [] where !m.downloaded {
+                guard let d = [m.digitalRelease, m.physicalRelease].compactMap({ $0 }).filter({ $0 >= start }).min() else { continue }
+                let item = movies.first { $0.source == .radarr(m.id ?? -1) }
+                out.append(UpcomingTitle(id: "m\(m.id ?? 0)", date: d, title: m.title, note: "New movie",
+                                         backdrop: item?.backdrops ?? r.fanartURLs(m), item: item))
+            }
+        }
+        return out.sorted { $0.date < $1.date }
+    }
+
+    var when: String {
+        let cal = Calendar.current
+        if cal.isDateInToday(date) { return "Today" }
+        if cal.isDateInTomorrow(date) { return "Tomorrow" }
+        if let days = cal.dateComponents([.day], from: .now, to: date).day, days < 7 { return date.formatted(.dateTime.weekday(.wide)) }
+        return date.formatted(.dateTime.month(.wide).day())
+    }
+}
+
+struct UpcomingCard: View {
+    let entry: UpcomingTitle
+    @Environment(CinemaState.self) private var cinema
+    @State private var hover = false
+    var body: some View {
+        Button { if let i = entry.item { cinema.open(i) } } label: {
+            VStack(alignment: .leading, spacing: 10) {
+                ZStack(alignment: .topLeading) {
+                    RemoteImage(entry.backdrop, pixelWidth: 700) { Cinema.ink.opacity(0.6) }
+                        .frame(width: 300, height: 169).clipShape(.rect(cornerRadius: 12))
+                        .saturation(hover ? 1 : 0.55)
+                    Text(entry.when.uppercased())
+                        .font(.system(size: 11, weight: .heavy)).tracking(1.5).foregroundStyle(Cinema.ink)
+                        .padding(.horizontal, 10).padding(.vertical, 5)
+                        .background(Cinema.ember, in: .capsule).padding(10)
+                }
+                .shadow(color: .black.opacity(0.4), radius: hover ? 22 : 8, y: 8)
+                .scaleEffect(hover ? 1.04 : 1)
+                Text(entry.title).font(.system(size: 14, weight: .semibold)).foregroundStyle(Cinema.paper).lineLimit(1)
+                Text(entry.note).font(.system(size: 12)).foregroundStyle(Cinema.faint)
+            }
+            .frame(width: 300, alignment: .leading)
+        }
+        .buttonStyle(.plain)
+        .onHover { h in withAnimation(.spring(response: 0.4, dampingFraction: 0.75)) { hover = h } }
+    }
+}
+
+// MARK: - Continue watching (media servers)
+
+struct ContinueShelf: View {
+    let server: MediaServerStore
+    let hub: MSHub
+    @Environment(AppModel.self) private var app
+    var body: some View {
+        Shelf(title: "Continue Watching") {
+            ForEach(hub.items) { i in
+                Button { app.play(i, server: server.config.id) } label: {
+                    ZStack(alignment: .bottomLeading) {
+                        RemoteImage(server.backdrop(i), pixelWidth: 700) { Cinema.ink.opacity(0.6) }
+                            .frame(width: 320, height: 180)
+                        LinearGradient(colors: [.clear, .black.opacity(0.85)], startPoint: .center, endPoint: .bottom)
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text(i.grandparentTitle ?? i.title).font(Cinema.headline(17)).foregroundStyle(Cinema.paper).lineLimit(1)
+                            if let p = i.progress {
+                                Capsule().fill(.white.opacity(0.25)).frame(height: 3)
+                                    .overlay(alignment: .leading) { Capsule().fill(Cinema.ember).frame(width: 290 * p, height: 3) }
+                            }
+                        }
+                        .padding(14)
+                        Image(systemName: "play.circle.fill").font(.system(size: 44)).foregroundStyle(Cinema.paper.opacity(0.9))
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    }
+                    .frame(width: 320, height: 180).clipShape(.rect(cornerRadius: 12))
+                }
+                .buttonStyle(.plain)
+            }
+        }
+    }
+}
+
+struct EmptyCinema: View {
+    @Environment(AppModel.self) private var app
+    var body: some View {
+        VStack(spacing: 18) {
+            Image(systemName: "film.stack").font(.system(size: 54, weight: .light)).foregroundStyle(Cinema.ember)
+            Text("Your library is waiting").font(Cinema.display(40)).foregroundStyle(Cinema.paper)
+            Text("Connect Radarr, Sonarr or a media server and your movies and shows appear here.")
+                .font(.system(size: 16)).foregroundStyle(Cinema.mist)
+            Button("Open Settings") { NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil) }
+                .buttonStyle(CinemaPrimaryButton())
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+}

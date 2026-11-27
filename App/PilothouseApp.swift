@@ -27,6 +27,7 @@ struct PilothouseApp: App {
     var body: some Scene {
         WindowGroup("Pilothouse", id: "main") {
             RootView()
+                .openingNight()
                 .environment(app)
                 .frame(minWidth: 980, minHeight: 620)
                 .onOpenURL { app.handle(url: $0) }
@@ -96,6 +97,9 @@ struct AppCommands: Commands {
                 .keyboardShortcut("r", modifiers: [.command])
                 .disabled(refresh == nil)
             Divider()
+        }
+        CommandGroup(after: .help) {
+            Button("Replay Opening Animation") { NotificationCenter.default.post(name: .replayOpeningNight, object: nil) }
         }
         CommandMenu("Go") {
             Button(app.mode == .library ? "Switch to Manage" : "Switch to Library") { app.toggleMode() }

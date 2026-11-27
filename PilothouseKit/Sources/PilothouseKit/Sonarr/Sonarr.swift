@@ -183,8 +183,8 @@ public final class SonarrClient: ArrClient, @unchecked Sendable {
 
     // MARK: Episodes
 
-    public func episodes(seriesId: Int, seasonNumber: Int? = nil) async throws -> [SonarrEpisode] {
-        var q: [(String, String)] = [("seriesId", "\(seriesId)"), ("includeImages", "false")]
+    public func episodes(seriesId: Int, seasonNumber: Int? = nil, includeImages: Bool = false) async throws -> [SonarrEpisode] {
+        var q: [(String, String)] = [("seriesId", "\(seriesId)"), ("includeImages", includeImages ? "true" : "false")]
         if let seasonNumber { q.append(("seasonNumber", "\(seasonNumber)")) }
         return try await get([SonarrEpisode].self, "episode", query: q)
     }
