@@ -11,25 +11,43 @@ struct RequestsView: View {
     @State private var total = 0
     @State private var state: LoadState = .idle
     @State private var loadingMore = false
+    @State private var mediaType = "all"
+    @State private var requester: Int?
+    @State private var users: [SeerrUser] = []
+    @State private var selecting = false
+    @State private var selection = Set<Int>()
+    @State private var confirmBulkDelete = false
+    @AppStorage("seerr.requests.board") private var board = false
 
     var body: some View {
         NavigationStack(path: app.path(.requests)) {
             StateSwitch(state: state, isEmpty: requests.isEmpty && state != .loaded, retry: { Task { await reload() } }) {
                 if requests.isEmpty {
                     ContentUnavailableView("No Requests", systemImage: "tray", description: Text("Nothing matches the “\(filter.label)” filter."))
+                } else if board {
+                    RequestBoard(store: store, requests: requests) { Task { await reload() } }
                 } else {
                     ScrollView {
                         counts
                         LazyVStack(spacing: 10) {
                             ForEach(requests) { r in
-                                RequestCard(store: store, request: r) { Task { await reload() } }
-                                    .onAppear { if r.id == requests.last?.id { Task { await loadMore() } } }
+                                HStack(spacing: Space.xs) {
+                                    if selecting {
+                                        Toggle("", isOn: Binding(get: { selection.contains(r.id) }, set: { on in
+                                            if on { selection.insert(r.id) } else { selection.remove(r.id) }
+                                        }))
+                                        .toggleStyle(.checkbox).labelsHidden()
+                                    }
+                                    RequestCard(store: store, request: r) { Task { await reload() } }
+                                }
+                                .onAppear { if r.id == requests.last?.id { Task { await loadMore() } } }
                             }
                             if loadingMore { ProgressView().padding() }
                         }
                         .padding(.horizontal, 20)
-                        .padding(.bottom, 20)
+                        .padding(.bottom, selecting ? 80 : 20)
                     }
+                    .overlay(alignment: .bottom) { if selecting { bulkBar } }
                 }
             }
             .navigationTitle("Requests")
@@ -41,17 +59,79 @@ struct RequestsView: View {
                         ForEach(SeerrRequestFilter.allCases) { Text($0.label).tag($0) }
                     }
                     .pickerStyle(.menu)
+                    Picker("Type", selection: $mediaType) {
+                        Text("Movies & Series").tag("all"); Text("Movies").tag("movie"); Text("Series").tag("tv")
+                    }
+                    .pickerStyle(.menu)
+                    Picker("Requested By", selection: $requester) {
+                        Text("Everyone").tag(Int?.none)
+                        ForEach(users) { Text($0.name).tag(Optional($0.id)) }
+                    }
+                    .pickerStyle(.menu)
                     Picker("Sort", selection: $sort) {
                         Text("Recently Added").tag("added")
                         Text("Recently Modified").tag("modified")
                     }
                     .pickerStyle(.menu)
+                    Picker("Layout", selection: $board) {
+                        Label("List", systemImage: "list.bullet").tag(false)
+                        Label("Board", systemImage: "rectangle.split.3x1").tag(true)
+                    }
+                    .pickerStyle(.segmented)
+                    .help("Show requests as a list or as a board")
+                    if !board {
+                        Button { selecting.toggle(); selection = [] } label: {
+                            Label(selecting ? "Done" : "Select", systemImage: selecting ? "checkmark.circle.fill" : "checkmark.circle")
+                        }
+                    }
                     Button { Task { await reload() } } label: { Label("Refresh", systemImage: "arrow.clockwise") }
                 }
             }
         }
-        .task(id: "\(filter.rawValue)-\(sort)") { await reload() }
+        .task(id: "\(filter.rawValue)-\(sort)-\(mediaType)-\(requester ?? 0)-\(board)") { await reload() }
+        .task { users = (try? await store.client.users()) ?? [] }
         .focusedSceneValue(\.refreshAction) { Task { await reload() } }
+        .confirmationDialog("Delete \(selection.count) request(s)?", isPresented: $confirmBulkDelete) {
+            Button("Delete", role: .destructive) { bulk("deleted") { try await store.client.deleteRequest(id: $0.id) } }
+        }
+    }
+
+    private var selectedRequests: [SeerrRequest] { requests.filter { selection.contains($0.id) } }
+
+    private var bulkBar: some View {
+        let pending = selectedRequests.filter { $0.status == .pending }
+        return HStack(spacing: Space.s) {
+            Text("\(selection.count) selected").font(.callout.weight(.medium))
+            Button(selection.count == requests.count ? "Select None" : "Select All") {
+                selection = selection.count == requests.count ? [] : Set(requests.map(\.id))
+            }
+            .buttonStyle(.link)
+            Divider().frame(height: 20)
+            Button { bulk("approved", only: pending) { try await store.client.approve(requestId: $0.id) } } label: {
+                Label("Approve", systemImage: "checkmark")
+            }
+            .buttonStyle(.glassProminent).tint(.green).disabled(pending.isEmpty)
+            Button { bulk("declined", only: pending) { try await store.client.decline(requestId: $0.id) } } label: {
+                Label("Decline", systemImage: "xmark")
+            }
+            .buttonStyle(.glassProminent).tint(.red).disabled(pending.isEmpty)
+            Button(role: .destructive) { confirmBulkDelete = true } label: { Label("Delete", systemImage: "trash") }
+                .buttonStyle(.glass).disabled(selection.isEmpty)
+        }
+        .padding(.horizontal, Space.m).padding(.vertical, Space.xs)
+        .glassEffect(.regular, in: .capsule)
+        .padding(.bottom, Space.m)
+    }
+
+    /// Run one action over the selection (or the given subset), then refresh once.
+    private func bulk(_ verb: String, only subset: [SeerrRequest]? = nil, _ action: @escaping (SeerrRequest) async throws -> Void) {
+        let targets = subset ?? selectedRequests
+        guard !targets.isEmpty else { return }
+        app.run("\(targets.count) request(s) \(verb)") {
+            for r in targets { try await action(r) }
+            selection = []
+            await reload()
+        }
     }
 
     @ViewBuilder
@@ -70,21 +150,34 @@ struct RequestsView: View {
     private func reload() async {
         if requests.isEmpty { state = .loading }
         do {
-            let page = try await store.client.requests(filter: filter, take: 30, skip: 0, sort: sort)
+            let page = try await fetch(skip: 0)
             requests = page.results
             total = page.pageInfo.results
             state = .loaded
+            // The board shows everything at once: fetch the remaining pages (bounded).
+            if board {
+                while requests.count < min(total, 300), let more = try? await fetch(skip: requests.count), !more.results.isEmpty {
+                    let seen = Set(requests.map(\.id))
+                    requests += more.results.filter { !seen.contains($0.id) }
+                }
+            }
+            selection.formIntersection(requests.map(\.id))
             await store.loadBasics()
         } catch {
             state = .failed(error.localizedDescription)
         }
     }
 
+    private func fetch(skip: Int) async throws -> SeerrPagedRequests {
+        try await store.client.requests(filter: filter, take: 30, skip: skip, sort: sort,
+                                        mediaType: mediaType, requestedBy: requester)
+    }
+
     private func loadMore() async {
         guard !loadingMore, requests.count < total else { return }
         loadingMore = true
         defer { loadingMore = false }
-        if let page = try? await store.client.requests(filter: filter, take: 30, skip: requests.count, sort: sort) {
+        if let page = try? await fetch(skip: requests.count) {
             let seen = Set(requests.map(\.id))
             requests += page.results.filter { !seen.contains($0.id) }
         }

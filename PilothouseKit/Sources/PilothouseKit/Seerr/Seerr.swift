@@ -127,6 +127,11 @@ public struct SeerrPagedRequests: Codable, Sendable, Hashable {
     public var results: [SeerrRequest]
 }
 
+public struct SeerrPagedUsers: Codable, Sendable, Hashable {
+    public var pageInfo: SeerrPageInfo?
+    public var results: [SeerrUser]
+}
+
 public struct SeerrRequestCount: Codable, Sendable, Hashable {
     public var total: Int?
     public var movie: Int?
@@ -388,8 +393,43 @@ public final class SeerrClient: Sendable {
 
     // MARK: Requests
 
-    public func requests(filter: SeerrRequestFilter = .all, take: Int = 30, skip: Int = 0, sort: String = "added") async throws -> SeerrPagedRequests {
-        try await get(SeerrPagedRequests.self, "request", [("take", "\(take)"), ("skip", "\(skip)"), ("filter", filter.rawValue), ("sort", sort)])
+    /// Requests, optionally narrowed to one media type (`movie`/`tv`) and one requester.
+    public func requests(filter: SeerrRequestFilter = .all, take: Int = 30, skip: Int = 0, sort: String = "added",
+                         mediaType: String? = nil, requestedBy: Int? = nil) async throws -> SeerrPagedRequests {
+        try await get(SeerrPagedRequests.self, "request", Self.requestsQuery(filter: filter, take: take, skip: skip, sort: sort,
+                                                                             mediaType: mediaType, requestedBy: requestedBy))
+    }
+
+    static func requestsQuery(filter: SeerrRequestFilter, take: Int, skip: Int, sort: String,
+                              mediaType: String?, requestedBy: Int?) -> [(String, String)] {
+        var q = [("take", "\(take)"), ("skip", "\(skip)"), ("filter", filter.rawValue), ("sort", sort)]
+        if let mediaType, mediaType != "all" { q.append(("mediaType", mediaType)) }
+        if let requestedBy { q.append(("requestedBy", "\(requestedBy)")) }
+        return q
+    }
+
+    /// Everyone who can sign in to the request service (for the requester filter).
+    public func users(take: Int = 200) async throws -> [SeerrUser] {
+        try await get(SeerrPagedUsers.self, "user", [("take", "\(take)"), ("skip", "0"), ("sort", "displayname")]).results
+    }
+
+    /// The body of `PUT /api/v1/request/{id}`: Seerr replaces the request's seasons, 4K flag and target.
+    static func editBody(isMovie: Bool, seasons: [Int], is4k: Bool, serverId: Int?, profileId: Int?, rootFolder: String?) -> JSONValue {
+        var body: [String: JSONValue] = ["mediaType": .string(isMovie ? "movie" : "tv"), "is4k": .bool(is4k)]
+        if !isMovie { body["seasons"] = JSONValue(seasons) }
+        if let serverId { body["serverId"] = JSONValue(serverId) }
+        if let profileId { body["profileId"] = JSONValue(profileId) }
+        if let rootFolder { body["rootFolder"] = .string(rootFolder) }
+        return .object(body)
+    }
+
+    /// Edit a request (before or after approval): seasons, 4K, server, quality profile, root folder.
+    @discardableResult
+    public func updateRequest(id: Int, isMovie: Bool, seasons: [Int] = [], is4k: Bool, serverId: Int?, profileId: Int?,
+                              rootFolder: String?) async throws -> SeerrRequest {
+        let body = Self.editBody(isMovie: isMovie, seasons: seasons, is4k: is4k, serverId: serverId, profileId: profileId, rootFolder: rootFolder)
+        let data = try await http.send(.put, p("request/\(id)"), body: try .encode(body)).0
+        return try HTTPClient.decode(SeerrRequest.self, from: data, path: "request/\(id)")
     }
 
     public func requestCount() async throws -> SeerrRequestCount { try await get(SeerrRequestCount.self, "request/count") }
