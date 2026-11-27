@@ -70,6 +70,7 @@
 		D3A17AF9DCEE8E2E4310D324 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610124827EE64391CCAC94B0 /* Components.swift */; };
 		D4A9485D9477964B2AE5C9F8 /* PilothouseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82BC4479895C2ACAEDF79535 /* PilothouseApp.swift */; };
 		D53E1DEA12057B3BAD459302 /* TorrentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716C75F980BBAF3869854CAB /* TorrentsView.swift */; };
+		D7304314609BDE2A6C01F7AA /* CinemaLife.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71751BF53A14BB20CA793E50 /* CinemaLife.swift */; };
 		D812693F7DEAB79C34F12ADD /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */; };
 		DE7ACD1BFF060B57210DE037 /* SeerrMediaDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00E151A3C5F790EF81AB878 /* SeerrMediaDetailView.swift */; };
 		E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */; };
@@ -132,6 +133,7 @@
 		610124827EE64391CCAC94B0 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		68DB896906294EB4363C8A40 /* SystemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemView.swift; sourceTree = "<group>"; };
 		716C75F980BBAF3869854CAB /* TorrentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentsView.swift; sourceTree = "<group>"; };
+		71751BF53A14BB20CA793E50 /* CinemaLife.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaLife.swift; sourceTree = "<group>"; };
 		71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
 		7494FE3CBE9F53E70569B034 /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
 		79596DDCD9056F1BEF8314EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -431,6 +433,7 @@
 				400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */,
 				FB2B90C162D07CC8A6F290DA /* CinemaData.swift */,
 				E4B4B7427BFCEC04F43D5C2E /* CinemaHome.swift */,
+				71751BF53A14BB20CA793E50 /* CinemaLife.swift */,
 				D68C34041E22B8DE8F2DAE24 /* CinemaPeople.swift */,
 				8FF5E9DE6F4FC97F5388F999 /* CinemaRoot.swift */,
 				F547B5241942CC5BE4CC380A /* CinemaStyle.swift */,
@@ -605,6 +608,7 @@
 				E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */,
 				7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */,
 				C68B685FAB75510AFA8E8EA6 /* CinemaHome.swift in Sources */,
+				D7304314609BDE2A6C01F7AA /* CinemaLife.swift in Sources */,
 				7BDD1A6A4136D37EF81E7975 /* CinemaPeople.swift in Sources */,
 				0D411F1B636B903271688263 /* CinemaRoot.swift in Sources */,
 				1983ABE53D8FA6161EAC896E /* CinemaStyle.swift in Sources */,

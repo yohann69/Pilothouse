@@ -334,8 +334,10 @@ final class AppModel {
     /// `PILOTHOUSE_FIXTURES=<base port>`: use in-memory connections to a running `pilothouse-fixtures serve --base-port <port>`
     /// (radarr, sonarr, prowlarr, seerr, qbittorrent on consecutive ports). Saved connections are never read or written.
     static let fixtureBasePort: Int? = ProcessInfo.processInfo.environment["PILOTHOUSE_FIXTURES"].flatMap(Int.init)
+        ?? (ProcessInfo.processInfo.environment["PILOTHOUSE_EMPTY"] != nil ? 0 : nil)
 
     private func load() {
+        if Self.fixtureBasePort == 0 { services = []; return }   // first-run experience, saved connections untouched
         if let base = Self.fixtureBasePort {
             let kinds: [ServiceKind] = [.radarr, .sonarr, .prowlarr, .seerr, .qbittorrent]
             services = kinds.enumerated().map { i, k in

@@ -398,6 +398,8 @@ public final class SeerrClient: Sendable {
     public func decline(requestId: Int) async throws { try await post("request/\(requestId)/decline") }
     public func retry(requestId: Int) async throws { try await post("request/\(requestId)/retry") }
     public func deleteRequest(id: Int) async throws { try await http.send(.delete, p("request/\(id)")) }
+    /// Clears the request service's record of a title (status, requests), so it can be requested again.
+    public func deleteMedia(id: Int) async throws { try await http.send(.delete, p("media/\(id)")) }
 
     /// Create a request. `seasons` is ignored for movies; empty means all seasons for TV.
     @discardableResult

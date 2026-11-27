@@ -12,6 +12,8 @@ struct CinemaTitleView: View {
     @State private var appeared = false
     @State private var heroSettled = false
     @State private var cover: (dominant: Color, vibrant: Color)?
+    @State private var life: (events: [LifeEvent], downloadIDs: [String], requestIDs: [Int], seerrMediaID: Int?) = ([], [], [], nil)
+    @State private var confirmDelete = false
     @State private var episodes: [SonarrEpisode] = []
     @State private var season: Int?
     @State private var requesting = false
@@ -40,6 +42,13 @@ struct CinemaTitleView: View {
                                 .padding(.horizontal, 64)
                             }
                             if item.kind == .show, !episodes.isEmpty { episodesSection }
+                            if life.events.count >= 2 {
+                                VStack(alignment: .leading, spacing: 16) {
+                                    Text("Its Story").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                                    LifeTimeline(events: life.events)
+                                }
+                                .padding(.horizontal, 64)
+                            }
                             if !details.cast.isEmpty { castSection }
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
@@ -102,6 +111,13 @@ struct CinemaTitleView: View {
             if autoplay, withTrailer.trailerKey != nil, cinema.theater == nil { trailerOn = true }
         }
         .task { await loadEpisodes() }
+        .task { life = await TitleLife.events(for: item, app: app, index: cinema.index) }
+        .sheet(isPresented: $confirmDelete) {
+            DeleteEverywhereSheet(item: item, downloadIDs: life.downloadIDs, requestIDs: life.requestIDs, seerrMediaID: life.seerrMediaID) {
+                cinema.back()
+                Task { await CinemaLoader.refresh(app) }
+            }
+        }
         .task {
             // Cover palette (poster first; the backdrop only when there is no poster).
             guard let url = (item.posters + item.backdrops).compactMap({ $0 }).first else { return }
@@ -185,6 +201,12 @@ struct CinemaTitleView: View {
                     }
                     .buttonStyle(CinemaIconButton(size: 44))
                     .help(cinema.myList.contains(item.id) ? "Remove from My List" : "Add to My List")
+                    if item.available {
+                        Menu {
+                            Button("Delete Everywhere…", systemImage: "trash", role: .destructive) { confirmDelete = true }
+                        } label: { Image(systemName: "ellipsis") }
+                            .menuStyle(.button).buttonStyle(CinemaIconButton(size: 44)).menuIndicator(.hidden).fixedSize()
+                    }
                     if trailerPlaying {
                         Button { sound.toggle() } label: { Image(systemName: sound ? "speaker.wave.2.fill" : "speaker.slash.fill") }
                             .buttonStyle(CinemaIconButton(size: 44))

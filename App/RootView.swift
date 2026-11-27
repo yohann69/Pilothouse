@@ -202,31 +202,125 @@ struct SidebarFooter: View {
     }
 }
 
+/// First run: finds the services on your network (and on this Mac) and adds them in one go.
 struct WelcomeView: View {
     @Environment(AppModel.self) private var app
+    @State private var found: [DiscoveredService] = []
+    @State private var chosen = Set<String>()
+    @State private var keys: [String: String] = [:]
+    @State private var users: [String: String] = [:]
+    @State private var passwords: [String: String] = [:]
+    @State private var scanning = false
+    @State private var scanned = false
+
     var body: some View {
         VStack(spacing: 22) {
             Image(systemName: "sparkles.tv")
-                .font(.system(size: 64))
+                .font(.system(size: 56))
                 .foregroundStyle(.tint)
-                .padding(26)
+                .padding(24)
                 .glassEffect(.regular.tint(.accentColor.opacity(0.15)), in: .circle)
             Text("Welcome to Pilothouse").font(.largeTitle.bold())
-            Text("Control Radarr, Sonarr, Seerr, Prowlarr and qBittorrent from one native Mac app.\nImport your nzb360 Android backup or add servers manually.")
-                .multilineTextAlignment(.center)
-                .foregroundStyle(.secondary)
+            Text("Let's find your media stack. Pilothouse looks for Plex, Jellyfin, Radarr, Sonarr, Lidarr, Prowlarr, Seerr, Bazarr, download clients and more on your network.")
+                .multilineTextAlignment(.center).foregroundStyle(.secondary).frame(maxWidth: 560)
+            if scanning || !found.isEmpty {
+                VStack(spacing: 0) {
+                    HStack {
+                        Text(scanning ? "Searching your network…" : "Found \(found.count) service\(found.count == 1 ? "" : "s")").font(.headline)
+                        if scanning { ProgressView().controlSize(.small) }
+                        Spacer()
+                    }
+                    .padding(.horizontal, 16).padding(.vertical, 10)
+                    Divider()
+                    ScrollView {
+                        VStack(spacing: 0) {
+                            ForEach(found) { d in row(d); Divider() }
+                        }
+                    }
+                    .frame(maxHeight: 300)
+                }
+                .frame(width: 620)
+                .glassEffect(.regular, in: .rect(cornerRadius: 16))
+                .transition(.scale(scale: 0.96).combined(with: .opacity))
+            } else if scanned {
+                Text("Nothing answered on the usual ports. Add your servers manually or import an nzb360 backup.")
+                    .foregroundStyle(.secondary)
+            }
             GlassEffectContainer(spacing: 12) {
                 HStack(spacing: 12) {
-                    ImportBackupButton()
-                        .buttonStyle(.glassProminent)
-                    SettingsLink { Label("Add Servers…", systemImage: "server.rack") }
-                        .buttonStyle(.glass)
+                    if !chosen.isEmpty {
+                        Button { addChosen() } label: { Label("Add \(chosen.count) Service\(chosen.count == 1 ? "" : "s")", systemImage: "plus.circle.fill") }
+                            .buttonStyle(.glassProminent)
+                    } else {
+                        Button { scan() } label: { Label(scanned ? "Search Again" : "Find My Services", systemImage: "dot.radiowaves.left.and.right") }
+                            .buttonStyle(.glassProminent).disabled(scanning)
+                    }
+                    ImportBackupButton().buttonStyle(.glass)
+                    SettingsLink { Label("Add Manually…", systemImage: "server.rack") }.buttonStyle(.glass)
                 }
                 .controlSize(.large)
             }
         }
         .padding(40)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .animation(.spring(response: 0.5, dampingFraction: 0.85), value: found.count)
+        .task { if !scanned { scan() } }
+    }
+
+    private func row(_ d: DiscoveredService) -> some View {
+        HStack(spacing: 12) {
+            Toggle("", isOn: Binding(get: { chosen.contains(d.id) }, set: { if $0 { chosen.insert(d.id) } else { chosen.remove(d.id) } }))
+                .labelsHidden()
+            Image(systemName: d.kind.symbol).foregroundStyle(d.kind.tint).frame(width: 24)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(d.kind.displayName + (d.version.map { " \($0)" } ?? "")).font(.body.weight(.medium))
+                Text(d.url).font(.caption.monospaced()).foregroundStyle(.secondary)
+            }
+            Spacer()
+            if d.kind.usesSignIn {
+                Text("Sign in after adding").font(.caption).foregroundStyle(.secondary)
+            } else if d.kind.usesAPIKey && d.apiKey == nil {
+                TextField("", text: Binding(get: { keys[d.id] ?? "" }, set: { keys[d.id] = $0 }), prompt: Text("API key"))
+                    .textFieldStyle(.roundedBorder).frame(width: 190)
+            } else if d.kind.usesLogin {
+                if d.kind.usesUsername {
+                    TextField("", text: Binding(get: { users[d.id] ?? "" }, set: { users[d.id] = $0 }), prompt: Text("User"))
+                        .textFieldStyle(.roundedBorder).frame(width: 90)
+                }
+                SecureField("", text: Binding(get: { passwords[d.id] ?? "" }, set: { passwords[d.id] = $0 }), prompt: Text("Password"))
+                    .textFieldStyle(.roundedBorder).frame(width: 100)
+            } else if d.apiKey != nil {
+                Label("Key found", systemImage: "checkmark.seal.fill").font(.caption).foregroundStyle(.green)
+            }
+        }
+        .padding(.horizontal, 16).padding(.vertical, 8)
+    }
+
+    private func scan() {
+        scanning = true
+        found = []; chosen = []
+        Task {
+            for await d in NetworkScanner.scan(extraHosts: ["127.0.0.1"]) where ServiceKind.supported.contains(d.kind) {
+                found.append(d)
+                chosen.insert(d.id)
+            }
+            scanning = false
+            scanned = true
+        }
+    }
+
+    private func addChosen() {
+        for d in found where chosen.contains(d.id) {
+            var c = ServiceConfig(kind: d.kind, url: d.url)
+            c.apiKey = d.apiKey ?? keys[d.id] ?? ""
+            c.username = users[d.id] ?? (d.kind == .qbittorrent ? "admin" : "")
+            c.password = passwords[d.id] ?? ""
+            app.upsert(c)
+        }
+        app.flash("Added \(chosen.count) service\(chosen.count == 1 ? "" : "s")")
+        if found.contains(where: { chosen.contains($0.id) && $0.kind.usesSignIn }) {
+            NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil)
+        }
     }
 }
 
