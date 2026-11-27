@@ -78,6 +78,7 @@ struct Spotlight: View {
     @AppStorage("cinema.autoplayTrailers") private var autoplay = true
     @AppStorage("cinema.trailerSound") private var sound = false
     @AppStorage("cinema.openingNightSeen") private var introDone = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var index = 0
     @State private var trailerOn = false
     @State private var trailerPlaying = false
@@ -171,6 +172,8 @@ struct Spotlight: View {
                         }
                         .buttonStyle(.plain)
                         .help(items[i].title)
+                        .accessibilityLabel("Show \(items[i].title)")
+                        .accessibilityAddTraits(i == index % items.count ? .isSelected : [])
                     }
                 }
             }
@@ -226,7 +229,7 @@ struct Spotlight: View {
             guard introDone, cinema.theater == nil, cinema.path.isEmpty else { continue }
             elapsed += tick
             // The trailer starts regardless of the pointer; only the auto-advance pauses while you hover.
-            if elapsed > 2.5, autoplay, item.trailerKey != nil, !trailerOn {
+            if elapsed > 2.5, autoplay, !reduceMotion, item.trailerKey != nil, !trailerOn {
                 trailerOn = true
                 #if DEBUG
                 UserDefaults.standard.set("spotlight trailerOn \(item.title)", forKey: "debug.spotlight")
@@ -419,6 +422,19 @@ struct PlayButton: View {
     }
 }
 
+extension CinemaItem {
+    /// What VoiceOver says for a card.
+    @MainActor func spokenDescription(_ index: MediaIndex) -> String {
+        var parts = [title]
+        if let y = year { parts.append(String(y)) }
+        parts.append(kind == .movie ? "movie" : "show")
+        if !available { parts.append("not in your library") }
+        else if index.watched(self) { parts.append("watched") }
+        else if let p = index.progress(self), p > 0.01 { parts.append("\(Int(p * 100)) percent watched") }
+        return parts.joined(separator: ", ")
+    }
+}
+
 /// Watched check or progress bar, drawn on artwork.
 struct WatchBadge: View {
     let item: CinemaItem
@@ -587,6 +603,8 @@ struct CinemaPoster: View {
             }
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(item.spokenDescription(cinema.index))
+        .accessibilityHint("Opens the title page")
         .zIndex(hover ? 10 : 0)
         .onHover { h in
             if h { Sound.play(.tick) }
@@ -644,6 +662,7 @@ struct WideCard: View {
             .scaleEffect(hover ? 1.04 : 1)
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(item.spokenDescription(cinema.index))
         .onHover { h in withAnimation(.spring(response: 0.4, dampingFraction: 0.75)) { hover = h } }
         .contextMenu { CinemaItemMenu(item: item) }
     }
@@ -761,6 +780,7 @@ struct UpcomingCard: View {
             .frame(width: 300, alignment: .leading)
         }
         .buttonStyle(.plain)
+        .accessibilityLabel("\(entry.title), \(entry.note), arriving \(entry.when)")
         .onHover { h in withAnimation(.spring(response: 0.4, dampingFraction: 0.75)) { hover = h } }
     }
 }

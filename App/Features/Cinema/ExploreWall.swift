@@ -90,6 +90,14 @@ struct ExploreWall: View {
                 .allowsHitTesting(false)
             }
             .contentShape(.rect)
+            // Keyboard: arrows pan one card at a time.
+            .focusable()
+            .focusEffectDisabled()
+            .onKeyPress(.leftArrow) { withAnimation(Cinema.glide) { camera.x -= cellW }; return .handled }
+            .onKeyPress(.rightArrow) { withAnimation(Cinema.glide) { camera.x += cellW }; return .handled }
+            .onKeyPress(.upArrow) { withAnimation(Cinema.glide) { camera.y -= cellH }; return .handled }
+            .onKeyPress(.downArrow) { withAnimation(Cinema.glide) { camera.y += cellH }; return .handled }
+            .accessibilityLabel("Explore wall. Use arrow keys to move.")
             .gesture(drag)
             .simultaneousGesture(magnify)
             .onContinuousHover { phase in
@@ -277,6 +285,7 @@ private struct ExploreTile: View {
                 .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("cinema")) } action: { frame = $0 }
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(item.spokenDescription(cinema.index))
     }
 }
 

@@ -383,6 +383,10 @@ struct EpisodeTile: View {
                 .font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(3)
         }
         .frame(width: 300, alignment: .leading)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Episode \(episode.episodeNumber), \(episode.title ?? ""), \(episode.hasFile ?? false ? "available" : airText)")
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction { play() }
         .onHover { h in withAnimation(.spring(response: 0.35, dampingFraction: 0.75)) { hover = h } }
         .onTapGesture { play() }
     }

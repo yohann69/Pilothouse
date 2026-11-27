@@ -52,8 +52,39 @@ struct CinemaItem: Identifiable, Hashable {
 
 @MainActor
 enum CinemaCatalog {
+    /// Building items (URLs, ratings…) for a whole library is costly and views ask often: cache per store,
+    /// rebuilt only when the store's content signature changes.
+    private static var movieCache: [ObjectIdentifier: (sig: Int, items: [CinemaItem])] = [:]
+    private static var showCache: [ObjectIdentifier: (sig: Int, items: [CinemaItem])] = [:]
+
     static func movies(_ app: AppModel) -> [CinemaItem] {
-        app.allRadarr.flatMap { store in
+        app.allRadarr.flatMap { store -> [CinemaItem] in
+            var h = Hasher()
+            h.combine(store.movies.count)
+            for m in store.movies { h.combine(m.id); h.combine(m.downloaded); h.combine(m.youTubeTrailerId) }
+            let sig = h.finalize()
+            if let c = movieCache[ObjectIdentifier(store)], c.sig == sig { return c.items }
+            let items = buildMovies(store)
+            movieCache[ObjectIdentifier(store)] = (sig, items)
+            return items
+        }
+    }
+
+    static func shows(_ app: AppModel) -> [CinemaItem] {
+        app.allSonarr.flatMap { store -> [CinemaItem] in
+            var h = Hasher()
+            h.combine(store.series.count)
+            for s in store.series { h.combine(s.id); h.combine(s.statistics?.episodeFileCount) }
+            let sig = h.finalize()
+            if let c = showCache[ObjectIdentifier(store)], c.sig == sig { return c.items }
+            let items = buildShows(store)
+            showCache[ObjectIdentifier(store)] = (sig, items)
+            return items
+        }
+    }
+
+    private static func buildMovies(_ store: RadarrStore) -> [CinemaItem] {
+        [store].flatMap { store in
             store.movies.compactMap { m -> CinemaItem? in
                 guard let id = m.id else { return nil }
                 let rating = m.ratings?.tmdb?.value ?? m.ratings?.imdb?.value
@@ -74,8 +105,8 @@ enum CinemaCatalog {
         }
     }
 
-    static func shows(_ app: AppModel) -> [CinemaItem] {
-        app.allSonarr.flatMap { store in
+    private static func buildShows(_ store: SonarrStore) -> [CinemaItem] {
+        [store].flatMap { store in
             store.series.compactMap { s -> CinemaItem? in
                 guard let id = s.id else { return nil }
                 let have = s.statistics?.episodeFileCount ?? 0
