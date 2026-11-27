@@ -215,3 +215,92 @@ struct ManageNowPlaying: View {
         }
     }
 }
+
+// MARK: - Library pieces
+
+/// A play button that appears over an album or artist tile on hover.
+struct MusicHoverPlay: ViewModifier {
+    let item: MSItem
+    let store: MediaServerStore?
+    let size: CGFloat
+    @State private var hover = false
+
+    func body(content: Content) -> some View {
+        if let store, [.album, .artist].contains(item.kind) {
+            content
+                .overlay(alignment: .topLeading) {
+                    ZStack(alignment: .bottomTrailing) {
+                        Color.clear.allowsHitTesting(false)
+                        if hover {
+                            Button { MusicLibraries.play(item, in: store) } label: {
+                                Image(systemName: "play.fill").font(.system(size: 15, weight: .bold)).frame(width: 38, height: 38)
+                            }
+                            .buttonStyle(.glassProminent).buttonBorderShape(.circle)
+                            .padding(8)
+                            .transition(.scale(scale: 0.6).combined(with: .opacity))
+                            .help("Play \(item.title)")
+                            .accessibilityLabel("Play \(item.title)")
+                        }
+                    }
+                    .frame(width: size, height: size)
+                }
+                .onHover { h in withAnimation(Motion.snappy) { hover = h } }
+        } else {
+            content
+        }
+    }
+}
+
+/// A music library's songs as a table: double-click plays the list from that song.
+struct SongsTable: View {
+    let songs: [MSItem]
+    let store: MediaServerStore
+    var loadMore: () -> Void
+    @State private var selection = Set<MSItem.ID>()
+
+    var body: some View {
+        let player = MusicPlayer.shared
+        Table(songs, selection: $selection) {
+            TableColumn("") { (t: MSItem) in
+                if player.current?.item.id == t.id {
+                    EqualizerBars(active: player.isPlaying, color: .accentColor).frame(width: 12, height: 10)
+                } else {
+                    RemoteImage(store.cover(t, width: 80), pixelWidth: 80) { Color.secondary.opacity(0.15) }
+                        .frame(width: 24, height: 24).clipShape(.rect(cornerRadius: 3))
+                }
+            }
+            .width(30)
+            TableColumn("Title") { (t: MSItem) in
+                Text(t.title).fontWeight(player.current?.item.id == t.id ? .semibold : .regular)
+                    .foregroundStyle(player.current?.item.id == t.id ? Color.accentColor : .primary)
+                    .onAppear { if t.id == songs.last?.id { loadMore() } }
+            }
+            TableColumn("Artist") { (t: MSItem) in Text(t.grandparentTitle ?? "").foregroundStyle(.secondary) }
+            TableColumn("Album") { (t: MSItem) in Text(t.parentTitle ?? "").foregroundStyle(.secondary) }
+            TableColumn("Plays") { (t: MSItem) in Text(t.viewCount > 0 ? "\(t.viewCount)" : "").monospacedDigit().foregroundStyle(.secondary) }
+                .width(50)
+            TableColumn("Time") { (t: MSItem) in Text(Fmt.clock(t.duration ?? 0)).monospacedDigit().foregroundStyle(.secondary) }
+                .width(56)
+        }
+        .contextMenu(forSelectionType: MSItem.ID.self) { ids in
+            let picked = songs.filter { ids.contains($0.id) }
+            if !picked.isEmpty {
+                Button("Play", systemImage: "play") { play(picked) }
+                Button("Play Next", systemImage: "text.line.first.and.arrowtriangle.forward") { player.playNext(picked, from: store) }
+                Button("Add to Queue", systemImage: "text.append") { player.addToQueue(picked, from: store) }
+            }
+        } primaryAction: { ids in
+            play(songs.filter { ids.contains($0.id) })
+        }
+        .onKeyPress(.return) {
+            play(songs.filter { selection.contains($0.id) })
+            return .handled
+        }
+    }
+
+    /// One song plays the whole list from there; several play just those.
+    private func play(_ picked: [MSItem]) {
+        if picked.count == 1, let i = songs.firstIndex(of: picked[0]) { MusicPlayer.shared.play(songs, startAt: i, from: store) }
+        else if !picked.isEmpty { MusicPlayer.shared.play(picked, from: store) }
+    }
+}

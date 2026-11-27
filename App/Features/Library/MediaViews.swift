@@ -29,6 +29,12 @@ struct MediaLibraryView: View {
     private var store: MediaServerStore? { app.mediaServer(ref.server) }
     private var library: MSLibrary? { store?.libraries.first { $0.id == ref.library } }
     private var isMusic: Bool { library?.type == .music }
+    private var countNoun: String {
+        guard isMusic else { return total == 1 ? "title" : "titles" }
+        let level = query.musicLevel ?? (defaultAlbums ? .albums : .artists)
+        let noun = level == .tracks ? "song" : level == .albums ? "album" : "artist"
+        return total == 1 ? noun : noun + "s"
+    }
     /// Jellyfin and Emby list albums by default, Plex lists artists.
     private var defaultAlbums: Bool { store?.config.kind != .plex }
 
@@ -37,6 +43,9 @@ struct MediaLibraryView: View {
             GeometryReader { geo in
                 let shape: PosterCard<EmptyView>.Shape = isMusic ? .square : .poster
                 let metrics = GridMetrics.fill(available: geo.size.width - Space.xxxl * 2, target: targetWidth, spacing: Space.l)
+                if isMusic && query.musicLevel == .tracks, let store {
+                    SongsTable(songs: items, store: store) { Task { await loadMore() } }
+                } else {
                 ScrollView {
                     LazyVGrid(columns: Array(repeating: GridItem(.fixed(metrics.width), spacing: Space.l), count: metrics.columns),
                               alignment: .leading, spacing: Space.xl) {
@@ -70,9 +79,10 @@ struct MediaLibraryView: View {
                         else { ContentUnavailableView("Nothing Here", systemImage: "rectangle.stack", description: Text("No titles match these filters.")) }
                     }
                 }
+                }
             }
             .navigationTitle(library?.title ?? "Library")
-            .navigationSubtitle(total > 0 ? "\(total) titles" : "")
+            .navigationSubtitle(total > 0 ? "\(total) \(countNoun)" : "")
             .searchable(text: $search, placement: .toolbar, prompt: "Search \(library?.title ?? "library")")
             .toolbar { toolbar }
             .navigationDestination(for: MediaRoute.self) { MediaTitleView(route: $0) }
@@ -151,6 +161,7 @@ struct MediaLibraryView: View {
             PosterCard(urls: urls, title: item.title, subtitle: subtitle(item), width: width, shape: cardShape,
                        symbol: symbol, progress: item.progress) { MediaBadges(item: item) }
         }
+        .modifier(MusicHoverPlay(item: item, store: isMusic ? store : nil, size: width))
         .contextMenu { MediaItemMenu(server: ref.server, item: item) { await reload() } }
         .staggeredAppear(index: i % 24, enabled: i < 48)
         .onAppear { if i >= items.count - 12 { Task { await loadMore() } } }
@@ -289,6 +300,7 @@ struct MediaTitleView: View {
     @State private var subtitleID: String?
     @State private var showFileInfo = false
     @State private var scroll: CGFloat = 0
+    @State private var hoveredTrack: String?
 
     private var store: MediaServerStore? { app.mediaServer(route.server) }
 
@@ -338,7 +350,7 @@ struct MediaTitleView: View {
     private func page(_ i: MSItem) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                hero(i)
+                if isMusic(i) { musicHeader(i) } else { hero(i) }
                 VStack(alignment: .leading, spacing: Space.xxl) {
                     if let s = i.summary, !s.isEmpty {
                         Text(s).font(.body).foregroundStyle(.secondary).textSelection(.enabled)
@@ -357,10 +369,75 @@ struct MediaTitleView: View {
             }
         }
         .ignoresSafeArea(edges: .top)
+        .background(Color(nsColor: .windowBackgroundColor))   // the page it was pushed over must not show through
         .scrollEdgeEffectStyle(.soft, for: .top)
         .onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.y } action: { _, y in scroll = y }
         .navigationTitle(scroll > 380 ? i.title : "")
         .tint(palette?.vibrant)
+    }
+
+    private func isMusic(_ i: MSItem) -> Bool {
+        i.kind == .album || i.kind == .artist || (i.kind == .playlist && children.contains { $0.kind == .track })
+    }
+
+    /// Music pages: the cover (round for an artist) over its own blurred light, instead of a backdrop hero.
+    private func musicHeader(_ i: MSItem) -> some View {
+        let cover = store?.cover(i, width: 800) ?? []
+        let songs = children.filter { $0.kind == .track }
+        let total = songs.compactMap(\.duration).reduce(0, +)
+        var meta: [String] = []
+        if let y = i.year { meta.append(String(y)) }
+        if i.kind == .artist { meta.append("\(children.count) album\(children.count == 1 ? "" : "s")") }
+        if !songs.isEmpty { meta.append("\(songs.count) song\(songs.count == 1 ? "" : "s")") }
+        if total > 0 { meta.append(Duration.seconds(total).formatted(.units(allowed: [.hours, .minutes], width: .abbreviated))) }
+        meta += i.genres.prefix(2)
+        return ZStack(alignment: .bottomLeading) {
+            RemoteImage(cover, pixelWidth: 300, onPalette: { p in withAnimation(Motion.gentle) { palette = p } }) {
+                Rectangle().fill(palette?.dominant ?? Color(nsColor: .windowBackgroundColor))
+            }
+            .frame(height: 400).frame(maxWidth: .infinity).clipped()
+            .blur(radius: 70).saturation(1.4).opacity(0.75)
+            .overlay {
+                LinearGradient(colors: [.clear, Color(nsColor: .windowBackgroundColor)], startPoint: .top, endPoint: .bottom)
+            }
+            HStack(alignment: .bottom, spacing: Space.xl) {
+                Group {
+                    if i.kind == .artist {
+                        // A round photo would cut the generated title, so artists get a plain icon.
+                        RemoteImage(cover, pixelWidth: 800, symbol: "music.mic", title: nil)
+                    } else {
+                        RemoteImage(cover, pixelWidth: 800) { GeneratedArtwork(title: i.title, symbol: "music.note") }
+                    }
+                }
+                .frame(width: 230, height: 230)
+                .clipShape(i.kind == .artist ? AnyShape(Circle()) : AnyShape(.rect(cornerRadius: 12)))
+                .shadow(color: .black.opacity(0.35), radius: 24, y: 12)
+                .hoverTilt(maxAngle: 5, cornerRadius: i.kind == .artist ? 115 : 12, lift: 1.02)
+                .staggeredAppear(index: 0)
+                VStack(alignment: .leading, spacing: Space.xs) {
+                    Text(i.kind == .artist ? "Artist" : i.kind == .playlist ? "Playlist" : (i.year.map { _ in "Album" } ?? "Album"))
+                        .font(.caption.weight(.bold)).textCase(.uppercase).foregroundStyle(.secondary)
+                    Text(i.title).font(.system(size: 40, weight: .bold)).lineLimit(2).minimumScaleFactor(0.6)
+                    if i.kind == .album, let artist = i.parentTitle {
+                        if let id = i.parentID {
+                            Button(artist) { open(id) }.buttonStyle(.link).font(.title3.weight(.semibold))
+                        } else {
+                            Text(artist).font(.title3.weight(.semibold))
+                        }
+                    }
+                    Text(meta.joined(separator: " · ")).font(.callout).foregroundStyle(.secondary)
+                    actionBar(i).padding(.top, Space.xs)
+                }
+                .staggeredAppear(index: 1)
+            }
+            .padding(.horizontal, Space.xxxl)
+            .padding(.bottom, Space.l)
+            .padding(.top, 90)
+        }
+    }
+
+    private func open(_ id: String) {
+        app.paths[app.selection ?? .home, default: NavigationPath()].append(MediaRoute(server: route.server, itemID: id))
     }
 
     private func hero(_ i: MSItem) -> some View {
@@ -466,14 +543,16 @@ struct MediaTitleView: View {
                 if playable, let part = (i.media.indices.contains(mediaIndex) ? i.media[mediaIndex] : i.media.first)?.parts.first {
                     trackMenus(i, part: part)
                 }
-                Button {
-                    app.run(i.isWatched ? "Marked unwatched" : "Marked watched") {
-                        try await store?.provider.setWatched(i.id, watched: !i.isWatched)
-                        await load()
-                    }
-                } label: { Image(systemName: i.isWatched ? "checkmark.circle.fill" : "checkmark.circle") }
-                    .buttonStyle(.glass).controlSize(.large)
-                    .help(i.isWatched ? "Mark as unwatched" : "Mark as watched")
+                if !music {
+                    Button {
+                        app.run(i.isWatched ? "Marked unwatched" : "Marked watched") {
+                            try await store?.provider.setWatched(i.id, watched: !i.isWatched)
+                            await load()
+                        }
+                    } label: { Image(systemName: i.isWatched ? "checkmark.circle.fill" : "checkmark.circle") }
+                        .buttonStyle(.glass).controlSize(.large)
+                        .help(i.isWatched ? "Mark as unwatched" : "Mark as watched")
+                }
                 Menu {
                     MediaItemMenu(server: route.server, item: i) { await load() }
                 } label: { Image(systemName: "ellipsis") }
@@ -595,7 +674,10 @@ struct MediaTitleView: View {
                         HStack {
                             ZStack {
                                 if current { EqualizerBars(active: MusicPlayer.shared.isPlaying, color: .accentColor).frame(width: 14, height: 12) }
-                                else { Text(t.index.map(String.init) ?? "").font(.callout.monospacedDigit()).foregroundStyle(.secondary) }
+                                else if hoveredTrack == t.id {
+                                    Button { playTrack(n) } label: { Image(systemName: "play.fill").font(.caption) }
+                                        .buttonStyle(.borderless).accessibilityLabel("Play \(t.title)")
+                                } else { Text(t.index.map(String.init) ?? "").font(.callout.monospacedDigit()).foregroundStyle(.secondary) }
                             }
                             .frame(width: 28, alignment: .trailing)
                             Text(t.title).lineLimit(1).fontWeight(current ? .semibold : .regular).foregroundStyle(current ? Color.accentColor : .primary)
@@ -604,7 +686,11 @@ struct MediaTitleView: View {
                             Text(t.duration.map { t.kind == .track ? Fmt.clock($0) : Fmt.duration(Int($0)) } ?? "").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                         }
                         .padding(.vertical, Space.xs)
+                        .padding(.horizontal, Space.xs)
+                        .background(hoveredTrack == t.id ? Color.primary.opacity(0.06) : current ? Color.accentColor.opacity(0.08) : .clear,
+                                    in: .rect(cornerRadius: 6))
                         .contentShape(.rect)
+                        .onHover { h in hoveredTrack = h ? t.id : (hoveredTrack == t.id ? nil : hoveredTrack) }
                         .onTapGesture(count: 2) { playTrack(n) }
                         .contextMenu {
                             Button("Play", systemImage: "play") { playTrack(n) }
@@ -620,13 +706,14 @@ struct MediaTitleView: View {
             } else {
                 LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 180), spacing: Space.l)], alignment: .leading, spacing: Space.xl) {
                     ForEach(children) { c in
-                        Button {
-                            app.paths[app.selection ?? .home, default: NavigationPath()].append(MediaRoute(server: route.server, itemID: c.id))
-                        } label: {
+                        Button { open(c.id) } label: {
                             PosterCard(urls: store?.poster(c) ?? [], title: c.title, subtitle: c.year.map(String.init), width: 150,
-                                       shape: c.kind == .album ? .square : .poster, progress: c.progress) { MediaBadges(item: c) }
+                                       shape: c.kind == .album ? .square : .poster, symbol: c.kind == .album ? "music.note" : "film",
+                                       progress: c.kind == .album ? nil : c.progress) { MediaBadges(item: c) }
                         }
                         .buttonStyle(.plain)
+                        .modifier(MusicHoverPlay(item: c, store: store, size: 150))
+                        .contextMenu { MediaItemMenu(server: route.server, item: c) { await load() } }
                     }
                 }
             }

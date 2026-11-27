@@ -79,8 +79,14 @@ final class MediaServerStore {
     }
 
     func poster(_ item: MSItem, width: Int = 400) -> [URL?] {
+        if [.album, .artist, .track].contains(item.kind) { return cover(item, width: width) }
         let path = item.kind == .episode ? (item.grandparentThumb ?? item.thumb) : item.thumb
         return [image(path, width: width, height: Int(Double(width) * 1.5))]
+    }
+
+    /// Square artwork for music (album cover, artist photo; a song uses its album's).
+    func cover(_ item: MSItem, width: Int = 400) -> [URL?] {
+        [image(item.thumb ?? item.grandparentThumb, width: width, height: width)]
     }
 
     func backdrop(_ item: MSItem, width: Int = 1920) -> [URL?] {
