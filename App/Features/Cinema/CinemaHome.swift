@@ -187,6 +187,9 @@ struct Spotlight: View {
             }
         }
         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
+        #if DEBUG
+        .onAppear { if ProcessInfo.processInfo.environment["PILOTHOUSE_DEMO_POINTER"] != nil { pointer = CGPoint(x: 0.5, y: 0.3) } }
+        #endif
         // Restart when the title or its data changes (the first render can come from a cache without trailers).
         .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")|\(introDone)") { await run() }
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
@@ -244,11 +247,36 @@ struct DepthArtwork: View {
         GeometryReader { geo in
             let p = reduceMotion ? .zero : pointer
             ZStack {
-                RemoteImage(item.backdrops, pixelWidth: 1920, onPalette: { onPalette($0.vibrant) }) { Cinema.ink }
-                    .frame(width: geo.size.width, height: geo.size.height)
-                    .kenBurns()
-                    .offset(x: -p.x * 18, y: -p.y * 10)
-                    .scaleEffect(1.05)
+                // Background plate: when a subject has been lifted, it's cut out of the backdrop (with a little
+                // margin) and the hole is filled by a soft blur of the same image — so the subject exists only once.
+                ZStack {
+                    if hasSubject && depth {
+                        RemoteImage(item.backdrops, pixelWidth: 1920) { Cinema.ink }
+                            .frame(width: geo.size.width, height: geo.size.height)
+                            .blur(radius: 34)
+                            .brightness(-0.08)
+                            .transition(.opacity)
+                    }
+                    RemoteImage(item.backdrops, pixelWidth: 1920, onPalette: { onPalette($0.vibrant) }) { Cinema.ink }
+                        .frame(width: geo.size.width, height: geo.size.height)
+                        .mask {
+                            ZStack {
+                                Rectangle()
+                                if hasSubject && depth {
+                                    SubjectImage(item.backdrops, pixelWidth: 1600)
+                                        .frame(width: geo.size.width, height: geo.size.height)
+                                        .scaleEffect(1.035)
+                                        .blur(radius: 5)
+                                        .blendMode(.destinationOut)
+                                }
+                            }
+                            .compositingGroup()
+                        }
+                }
+                .frame(width: geo.size.width, height: geo.size.height)
+                .kenBurns()
+                .offset(x: -p.x * 10, y: -p.y * 6)
+                .scaleEffect(1.05)
                 // The title lives *behind* the subject.
                 Text(item.title)
                     .font(.system(size: min(240, geo.size.width / CGFloat(max(4, item.title.count)) * 1.75), weight: .black, design: .serif))
@@ -259,7 +287,7 @@ struct DepthArtwork: View {
                     .frame(width: geo.size.width * 0.92)
                     .frame(maxHeight: .infinity, alignment: .top)
                     .padding(.top, geo.size.height * 0.13)
-                    .offset(x: -p.x * 34, y: -p.y * 16)
+                    .offset(x: -p.x * 22, y: -p.y * 12)
                     .opacity(hasSubject && depth ? 1 : 0)
                     .scaleEffect(hasSubject && depth ? 1 : 1.06)
                     .blur(radius: hasSubject && depth ? 0 : 12)
@@ -269,7 +297,7 @@ struct DepthArtwork: View {
                 }
                 .frame(width: geo.size.width, height: geo.size.height)
                 .kenBurns()
-                .offset(x: -p.x * 30, y: -p.y * 14)
+                .offset(x: -p.x * 40, y: -p.y * 18)
                 .scaleEffect(1.05)
                 .shadow(color: .black.opacity(0.55), radius: 26, y: 12)
                 .opacity(depth ? 1 : 0)
