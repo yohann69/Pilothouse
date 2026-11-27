@@ -268,10 +268,10 @@ struct DepthArtwork: View {
                 // margin) and the hole is filled by a soft blur of the same image — so the subject exists only once.
                 ZStack {
                     if hasSubject && depth {
-                        RemoteImage(item.backdrops, pixelWidth: 1920) { Cinema.ink }
+                        // Content-aware plate: the background continued into the subject's place.
+                        PlateImage(item.backdrops, pixelWidth: 1600)
                             .frame(width: geo.size.width, height: geo.size.height)
-                            .blur(radius: 34)
-                            .brightness(-0.08)
+                            .blur(radius: 6)
                             .transition(.opacity)
                     }
                     RemoteImage(item.backdrops, pixelWidth: 1920, onPalette: { onPalette($0.vibrant) }) { Cinema.ink }
@@ -282,8 +282,8 @@ struct DepthArtwork: View {
                                 if hasSubject && depth {
                                     SubjectImage(item.backdrops, pixelWidth: 1600)
                                         .frame(width: geo.size.width, height: geo.size.height)
-                                        .scaleEffect(1.035)
-                                        .blur(radius: 5)
+                                        .scaleEffect(1.02)
+                                        .blur(radius: 3)
                                         .blendMode(.destinationOut)
                                 }
                             }
@@ -292,7 +292,7 @@ struct DepthArtwork: View {
                 }
                 .frame(width: geo.size.width, height: geo.size.height)
                 .kenBurns()
-                .offset(x: -p.x * 10, y: -p.y * 6)
+                .offset(x: -p.x * 5, y: -p.y * 3)
                 .scaleEffect(1.05)
                 // The title lives *behind* the subject.
                 Text(item.title)
@@ -304,7 +304,7 @@ struct DepthArtwork: View {
                     .frame(width: geo.size.width * 0.92)
                     .frame(maxHeight: .infinity, alignment: .top)
                     .padding(.top, geo.size.height * 0.13)
-                    .offset(x: -p.x * 22, y: -p.y * 12)
+                    .offset(x: -p.x * 10, y: -p.y * 6)
                     .opacity(hasSubject && depth ? 1 : 0)
                     .scaleEffect(hasSubject && depth ? 1 : 1.06)
                     .blur(radius: hasSubject && depth ? 0 : 12)
@@ -314,8 +314,8 @@ struct DepthArtwork: View {
                 }
                 .frame(width: geo.size.width, height: geo.size.height)
                 .kenBurns()
-                .offset(x: -p.x * 40, y: -p.y * 18)
-                .scaleEffect(1.05)
+                .offset(x: -p.x * 16, y: -p.y * 8)
+                .scaleEffect(1.08, anchor: .bottom)              // front subject a touch bigger, standing on the frame
                 .shadow(color: .black.opacity(0.55), radius: 26, y: 12)
                 .opacity(depth ? 1 : 0)
             }
