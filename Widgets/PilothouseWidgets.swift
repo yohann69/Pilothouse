@@ -37,6 +37,10 @@ extension WidgetSnapshot {
                        .init(id: "2", name: "Harbour Lights S02E05", progress: 0.18, speed: 3_300_000, eta: 1_900)]
         s.continueWatching = [.init(id: "x", title: "The Grand Voyage", subtitle: "42 min left", progress: 0.6, image: nil)]
         s.leaving = [.init(id: "y", title: "Harbour Lights", subtitle: "Leaving in 2 days", progress: nil, image: nil)]
+        s.upcoming = [.init(id: "u", title: "Harbour Lights", subtitle: "S2 · E6", date: .now.addingTimeInterval(86_400), image: nil)]
+        s.pendingRequests = 2
+        s.requests = [.init(id: "", title: "The Grand Voyage", subtitle: "Alex", progress: nil, image: nil)]
+        s.servicesTotal = 4; s.servicesOK = 4
         return s
     }
 }
@@ -192,11 +196,196 @@ private struct TitlesView: View {
     }
 }
 
+// MARK: - Upcoming
+
+struct UpcomingWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "PilothouseUpcoming", provider: SnapshotProvider()) { e in
+            UpcomingView(items: e.snapshot?.upcoming ?? [])
+                .containerBackground(for: .widget) { ink }
+                .widgetURL(URL(string: "pilothouse://section/calendar"))
+        }
+        .configurationDisplayName("Upcoming")
+        .description("New episodes and movie releases this week.")
+        .supportedFamilies([.systemSmall, .systemMedium, .systemLarge])
+    }
+}
+
+private struct UpcomingView: View {
+    let items: [WidgetSnapshot.Upcoming]
+    @Environment(\.widgetFamily) private var family
+
+    private func day(_ d: Date) -> String {
+        let cal = Calendar.current
+        if cal.isDateInToday(d) { return String(localized: "Today") }
+        if cal.isDateInTomorrow(d) { return String(localized: "Tomorrow") }
+        return d.formatted(.dateTime.weekday(.wide))
+    }
+
+    var body: some View {
+        let upcoming = items.filter { $0.date > .now.addingTimeInterval(-6 * 3600) }
+        if upcoming.isEmpty {
+            Empty(text: String(localized: "Nothing new this week"))
+        } else if family == .systemSmall, let u = upcoming.first {
+            ZStack(alignment: .bottomLeading) {
+                if let img = SnapshotProvider.image(u.image) { Image(nsImage: img).resizable().aspectRatio(contentMode: .fill) }
+                LinearGradient(colors: [.clear, ink.opacity(0.96)], startPoint: .top, endPoint: .bottom)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(day(u.date).uppercased()).font(.system(size: 10, weight: .heavy)).tracking(1.2).foregroundStyle(ember)
+                    Text(u.title).font(.system(size: 14, weight: .bold, design: .serif)).foregroundStyle(paper).lineLimit(2)
+                    Text(u.subtitle).font(.system(size: 10)).foregroundStyle(paper.opacity(0.75)).lineLimit(1)
+                }
+                .padding(12)
+            }
+            .padding(-16)
+        } else {
+            VStack(alignment: .leading, spacing: 7) {
+                Text("COMING UP").font(.system(size: 10, weight: .heavy)).tracking(1.5).foregroundStyle(ember)
+                ForEach(upcoming.prefix(family == .systemLarge ? 7 : 3)) { u in
+                    HStack(spacing: 10) {
+                        Group {
+                            if let img = SnapshotProvider.image(u.image) { Image(nsImage: img).resizable().aspectRatio(contentMode: .fill) }
+                            else { Rectangle().fill(.white.opacity(0.08)) }
+                        }
+                        .frame(width: 26, height: 38).clipShape(.rect(cornerRadius: 4))
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(u.title).font(.system(size: 12, weight: .bold, design: .serif)).foregroundStyle(paper).lineLimit(1)
+                            Text(u.subtitle).font(.system(size: 10)).foregroundStyle(paper.opacity(0.65)).lineLimit(1)
+                        }
+                        Spacer(minLength: 4)
+                        Text(day(u.date)).font(.system(size: 10, weight: .semibold)).foregroundStyle(ember)
+                    }
+                }
+                Spacer(minLength: 0)
+            }
+        }
+    }
+}
+
+// MARK: - Requests
+
+struct RequestsWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "PilothouseRequests", provider: SnapshotProvider()) { e in
+            RequestsView(snapshot: e.snapshot)
+                .containerBackground(for: .widget) { ink }
+                .widgetURL(URL(string: "pilothouse://section/requests"))
+        }
+        .configurationDisplayName("Requests")
+        .description("Requests waiting for your approval.")
+        .supportedFamilies([.systemSmall, .systemMedium])
+    }
+}
+
+private struct RequestsView: View {
+    let snapshot: WidgetSnapshot?
+    @Environment(\.widgetFamily) private var family
+    var body: some View {
+        if let s = snapshot {
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text("\(s.pendingRequests)").font(.system(size: family == .systemSmall ? 40 : 30, weight: .heavy, design: .rounded).monospacedDigit())
+                        .foregroundStyle(s.pendingRequests > 0 ? ember : paper.opacity(0.5))
+                    Text(s.pendingRequests == 1 ? "request waiting" : "requests waiting").font(.system(size: 12, weight: .semibold)).foregroundStyle(paper.opacity(0.75))
+                }
+                if s.requests.isEmpty {
+                    Spacer()
+                    Text("All caught up").font(.caption).foregroundStyle(paper.opacity(0.6))
+                } else {
+                    HStack(spacing: 6) {
+                        ForEach(s.requests.prefix(family == .systemSmall ? 3 : 5)) { r in
+                            VStack(alignment: .leading, spacing: 3) {
+                                Group {
+                                    if let img = SnapshotProvider.image(r.image) { Image(nsImage: img).resizable().aspectRatio(contentMode: .fill) }
+                                    else { Rectangle().fill(.white.opacity(0.08)) }
+                                }
+                                .frame(width: family == .systemSmall ? 38 : 50, height: family == .systemSmall ? 57 : 75)
+                                .clipShape(.rect(cornerRadius: 5))
+                                if family != .systemSmall {
+                                    Text(r.subtitle).font(.system(size: 9)).foregroundStyle(paper.opacity(0.6)).lineLimit(1).frame(width: 50, alignment: .leading)
+                                }
+                            }
+                        }
+                    }
+                }
+                Spacer(minLength: 0)
+            }
+        } else {
+            Empty(text: String(localized: "Open Pilothouse to see your requests"))
+        }
+    }
+}
+
+// MARK: - Stack health
+
+struct StackHealthWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "PilothouseHealth", provider: SnapshotProvider()) { e in
+            HealthView(snapshot: e.snapshot)
+                .containerBackground(for: .widget) { ink }
+                .widgetURL(URL(string: "pilothouse://section/system"))
+        }
+        .configurationDisplayName("Stack Health")
+        .description("Whether your services are up, and what needs attention.")
+        .supportedFamilies([.systemSmall, .systemMedium])
+    }
+}
+
+private struct HealthView: View {
+    let snapshot: WidgetSnapshot?
+    @Environment(\.widgetFamily) private var family
+
+    private func color(_ level: String) -> Color {
+        switch level { case "offline", "error": Color(red: 1, green: 0.38, blue: 0.35); case "warning": .orange; default: .green }
+    }
+
+    var body: some View {
+        if let s = snapshot, s.servicesTotal > 0 {
+            let fraction = Double(s.servicesOK) / Double(s.servicesTotal)
+            let tint: Color = s.health.contains { $0.level == "offline" || $0.level == "error" } ? color("error") : s.health.isEmpty ? .green : .orange
+            HStack(alignment: .top, spacing: 14) {
+                ZStack {
+                    Circle().stroke(.white.opacity(0.1), lineWidth: 7)
+                    Circle().trim(from: 0, to: fraction).stroke(tint, style: StrokeStyle(lineWidth: 7, lineCap: .round)).rotationEffect(.degrees(-90))
+                    VStack(spacing: 0) {
+                        Text("\(s.servicesOK)/\(s.servicesTotal)").font(.system(size: 17, weight: .heavy, design: .rounded).monospacedDigit()).foregroundStyle(paper)
+                        Text(s.health.isEmpty ? "All good" : s.servicesOK == s.servicesTotal ? "up · notes" : "healthy").font(.system(size: 9, weight: .semibold)).foregroundStyle(paper.opacity(0.6))
+                    }
+                }
+                .frame(width: family == .systemSmall ? 92 : 80, height: family == .systemSmall ? 92 : 80)
+                .frame(maxWidth: family == .systemSmall ? .infinity : nil, maxHeight: family == .systemSmall ? .infinity : nil)
+                if family != .systemSmall {
+                    VStack(alignment: .leading, spacing: 6) {
+                        if s.health.isEmpty {
+                            Text("Every service answers and reports no problem.").font(.system(size: 12)).foregroundStyle(paper.opacity(0.75))
+                        }
+                        ForEach(s.health.prefix(3)) { h in
+                            HStack(alignment: .top, spacing: 6) {
+                                Circle().fill(color(h.level)).frame(width: 7, height: 7).padding(.top, 4)
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text(h.service).font(.system(size: 11, weight: .bold)).foregroundStyle(paper)
+                                    Text(h.message).font(.system(size: 10)).foregroundStyle(paper.opacity(0.65)).lineLimit(2)
+                                }
+                            }
+                        }
+                        Spacer(minLength: 0)
+                    }
+                }
+            }
+        } else {
+            Empty(text: String(localized: "Open Pilothouse to check your stack"))
+        }
+    }
+}
+
 @main
 struct PilothouseWidgetBundle: WidgetBundle {
     var body: some Widget {
         DownloadsWidget()
         ContinueWatchingWidget()
+        UpcomingWidget()
+        RequestsWidget()
+        StackHealthWidget()
         LeavingSoonWidget()
     }
 }

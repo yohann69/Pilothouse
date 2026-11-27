@@ -10,6 +10,61 @@ enum WidgetPublisher {
     private static var last = Date.distantPast
     private static var lastSignature = 0
     private static var loop: Task<Void, Never>?
+    private static var slow = WidgetSnapshot()
+    private static var slowAt = Date.distantPast
+
+    private static func slowData(_ app: AppModel) async -> WidgetSnapshot {
+        var s = WidgetSnapshot()
+        // Upcoming: the next 7 days of Sonarr episodes and Radarr releases.
+        let start = Date.now, end = start.addingTimeInterval(7 * 86_400)
+        for store in app.allSonarr {
+            for e in ((try? await store.client.calendar(start: start, end: end, unmonitored: false)) ?? []).prefix(12) {
+                guard let date = e.airDateUtc, let series = e.series else { continue }
+                let img = await thumbnail(store.posterURLs(series, width: 342).compactMap { $0 }.first, name: "up-s\(series.id ?? 0)")
+                s.upcoming.append(.init(id: "s\(e.id)", title: series.title,
+                                        subtitle: "S\(e.seasonNumber) · E\(e.episodeNumber)" + (e.title.map { " · \($0)" } ?? ""), date: date, image: img))
+            }
+        }
+        for store in app.allRadarr {
+            for m in ((try? await store.client.calendar(start: start, end: end, unmonitored: false)) ?? []).prefix(8) {
+                let dates: [(Date?, String)] = [(m.digitalRelease, String(localized: "Digital release")), (m.physicalRelease, String(localized: "Physical release")), (m.inCinemas, String(localized: "In cinemas"))]
+                guard let (date, kind) = dates.compactMap({ d, k in d.flatMap { $0 >= start.addingTimeInterval(-86_400) && $0 <= end ? ($0, k) : nil } }).min(by: { $0.0 < $1.0 }) else { continue }
+                let img = await thumbnail(store.posterURLs(m, width: 342).compactMap { $0 }.first, name: "up-m\(m.id ?? 0)")
+                s.upcoming.append(.init(id: "m\(m.id ?? 0)", title: m.title, subtitle: kind, date: date, image: img))
+            }
+        }
+        s.upcoming.sort { $0.date < $1.date }
+        // Requests waiting for approval.
+        if let seerr = app.seerr {
+            if let page = try? await seerr.client.requests(filter: .pending, take: 6) {
+                s.pendingRequests = page.pageInfo.results
+                for r in page.results.prefix(5) {
+                    guard let tmdb = r.tmdbId, let d = await seerr.details(tmdbId: tmdb, isMovie: r.isMovie) else { continue }
+                    let img = await thumbnail(TMDB.image(d.posterPath, "w342"), name: "rq-\(tmdb)")
+                    s.requests.append(.init(id: "", title: d.title ?? d.name ?? "", subtitle: r.requestedBy?.name ?? "", progress: nil, image: img))
+                }
+            }
+        }
+        // Stack health: each *arr's own health checks; a service that doesn't answer is offline.
+        var total = 0, ok = 0
+        func check(_ name: String, _ run: () async throws -> [ArrHealth]) async {
+            total += 1
+            do {
+                let issues = try await run()
+                if !issues.contains(where: { $0.type.lowercased() == "error" }) { ok += 1 }   // warnings don't make a service unhealthy
+                for i in issues.prefix(3) { s.health.append(.init(service: name, level: i.type.lowercased(), message: i.message)) }
+            } catch {
+                s.health.append(.init(service: name, level: "offline", message: String(localized: "Not responding")))
+            }
+        }
+        for st in app.allRadarr { await check(st.name) { try await st.client.health() } }
+        for st in app.allSonarr { await check(st.name) { try await st.client.health() } }
+        for st in app.allProwlarr { await check(st.name) { try await st.client.health() } }
+        s.servicesTotal = total
+        s.servicesOK = ok
+        s.health.sort { ($0.level == "offline" || $0.level == "error" ? 0 : 1) < ($1.level == "offline" || $1.level == "error" ? 0 : 1) }
+        return s
+    }
 
     static func start() {
         loop?.cancel()
@@ -58,6 +113,14 @@ enum WidgetPublisher {
             s.leaving.append(.init(id: match?.id ?? "", title: l.media.title, subtitle: l.media.countdown, progress: nil, image: img))
             if s.leaving.count >= 5 { break }
         }
+        // Slower data (calendar, requests, health): refreshed every 10 minutes.
+        if Date().timeIntervalSince(slowAt) > 600 { slow = await slowData(app); slowAt = .now }
+        s.upcoming = slow.upcoming
+        s.pendingRequests = slow.pendingRequests
+        s.requests = slow.requests
+        s.health = slow.health
+        s.servicesTotal = slow.servicesTotal
+        s.servicesOK = slow.servicesOK
         let e = JSONEncoder(); e.dateEncodingStrategy = .iso8601
         guard let data = try? e.encode(s) else { return }
         let signature = data.hashValue
