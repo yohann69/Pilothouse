@@ -31,6 +31,7 @@
 		4A6B8E8B30FFC17E65815437 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */; };
 		4D31F40099345BFC02BC00FD /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7494FE3CBE9F53E70569B034 /* Sound.swift */; };
 		504BE8ED3AE97D8B6859B521 /* RequestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E2DB0E5C441E11C270AA93 /* RequestsView.swift */; };
+		54638CEC9E5A458000F86741 /* StorageInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5C9078F3004DE04B3051B9 /* StorageInsights.swift */; };
 		57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B33E19317AB5F1E2929BB8B /* Formatting.swift */; };
 		58C37FFAD2829E3A0B66FEBD /* TrailerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F18F9E40FA311D3054231E9 /* TrailerView.swift */; };
 		5B29C56A2DC569058C50E856 /* ProviderSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = E739FCDCE2E87AB0965AB489 /* ProviderSetup.swift */; };
@@ -181,6 +182,7 @@
 		F8589DACDDB7E12F33BDFB9D /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
 		FA5B1607ECFB3A84B64D76E0 /* SeriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesListView.swift; sourceTree = "<group>"; };
 		FB2B90C162D07CC8A6F290DA /* CinemaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaData.swift; sourceTree = "<group>"; };
+		FE5C9078F3004DE04B3051B9 /* StorageInsights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageInsights.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -390,6 +392,7 @@
 			isa = PBXGroup;
 			children = (
 				5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */,
+				FE5C9078F3004DE04B3051B9 /* StorageInsights.swift */,
 			);
 			path = Dashboard;
 			sourceTree = "<group>";
@@ -652,6 +655,7 @@
 				1E0B931CB596414D11FCB905 /* SeriesListView.swift in Sources */,
 				F787807BA74692CC33A85F4A /* SettingsView.swift in Sources */,
 				4D31F40099345BFC02BC00FD /* Sound.swift in Sources */,
+				54638CEC9E5A458000F86741 /* StorageInsights.swift in Sources */,
 				6E5E3D2F9FCD4F39E81E21D9 /* Stores.swift in Sources */,
 				9B858984B2DFC48A5990799D /* SubtitlesView.swift in Sources */,
 				77EB46C36C85C71EDF9397AC /* SystemIntegration.swift in Sources */,

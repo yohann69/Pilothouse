@@ -12,7 +12,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case movies, series
     case discover, requests, issues
     case torrents, downloads
-    case maintenance, music, subtitles
+    case maintenance, music, subtitles, storage
     case search, indexers
     case system
 
@@ -37,6 +37,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .maintenance: "Maintenance"
         case .music: "Music"
         case .subtitles: "Subtitles"
+        case .storage: "Storage"
         case .search: "Search"
         case .indexers: "Indexers"
         case .system: "System"
@@ -62,6 +63,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .maintenance: "hourglass"
         case .music: "music.note.list"
         case .subtitles: "captions.bubble"
+        case .storage: "internaldrive"
         case .search: "magnifyingglass"
         case .indexers: "list.bullet.rectangle"
         case .system: "server.rack"
@@ -76,7 +78,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
         case .torrents, .downloads: "Downloads"
-        case .maintenance, .subtitles: "Library Care"
+        case .maintenance, .subtitles, .storage: "Library Care"
         case .music: "Collection"
         case .search, .indexers: "Prowlarr"
         case .system: "Server"
@@ -97,6 +99,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .maintenance: [.maintainerr]
         case .music: [.lidarr]
         case .subtitles: [.bazarr]
+        case .storage: []
         case .search, .indexers: [.prowlarr]
         }
     }
