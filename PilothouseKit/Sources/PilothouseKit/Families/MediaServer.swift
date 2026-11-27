@@ -289,16 +289,60 @@ public struct MSUser: Codable, Sendable, Hashable, Identifiable {
 }
 
 public struct MSSession: Codable, Sendable, Hashable, Identifiable {
+    /// The server's session id (Plex `Session.id`, Jellyfin session `Id`): what `stopSession` needs.
     public var id: String
     public var user: String
-    public var player: String
+    /// Avatar: an image path for `imageURL`, or an absolute URL (plex.tv avatars).
+    public var userThumb: String?
+    public var player: String           // player name ("Living Room TV")
+    public var device: String?          // product / platform ("Plex for Apple TV · tvOS")
     public var item: MSItem
     public var state: String            // playing, paused, buffering
     public var position: TimeInterval
     public var decision: String         // directplay, copy (direct stream), transcode
     public var bandwidthKbps: Int?
-    public init(id: String, user: String, player: String, item: MSItem, state: String, position: TimeInterval, decision: String, bandwidthKbps: Int? = nil) {
-        self.id = id; self.user = user; self.player = player; self.item = item; self.state = state; self.position = position; self.decision = decision; self.bandwidthKbps = bandwidthKbps
+    /// Per-part decisions ("directplay", "copy", "transcode"), when the server tells.
+    public var videoDecision: String?
+    public var audioDecision: String?
+    public var containerDecision: String?
+    /// Why the server converts ("Video codec not supported", "hevc → h264"…).
+    public var transcodeReasons: [String]
+    public var isLocal: Bool?
+
+    public init(id: String, user: String, userThumb: String? = nil, player: String, device: String? = nil, item: MSItem, state: String,
+                position: TimeInterval, decision: String, bandwidthKbps: Int? = nil, videoDecision: String? = nil,
+                audioDecision: String? = nil, containerDecision: String? = nil, transcodeReasons: [String] = [], isLocal: Bool? = nil) {
+        self.id = id; self.user = user; self.userThumb = userThumb; self.player = player; self.device = device; self.item = item
+        self.state = state; self.position = position; self.decision = decision; self.bandwidthKbps = bandwidthKbps
+        self.videoDecision = videoDecision; self.audioDecision = audioDecision; self.containerDecision = containerDecision
+        self.transcodeReasons = transcodeReasons; self.isLocal = isLocal
+    }
+
+    public var isPaused: Bool { state == "paused" }
+    public var isTranscoding: Bool { decision == "transcode" }
+    /// 0…1 when the item's length is known.
+    public var progress: Double? {
+        guard let d = item.duration ?? item.media.first?.duration, d > 0 else { return nil }
+        return min(1, max(0, position / d))
+    }
+}
+
+/// One play in the signed-in user's watch history.
+public struct MSHistoryEntry: Codable, Sendable, Hashable, Identifiable {
+    public var id: String
+    public var item: MSItem
+    public var viewedAt: Date
+    public var device: String?
+    public init(id: String, item: MSItem, viewedAt: Date, device: String? = nil) {
+        self.id = id; self.item = item; self.viewedAt = viewedAt; self.device = device
+    }
+}
+
+/// Errors shared by media-server providers.
+public enum MediaServerError: LocalizedError, Sendable, Equatable {
+    case unsupported(String)
+    public var errorDescription: String? {
+        switch self { case .unsupported(let what): "This server doesn't support \(what)." }
     }
 }
 
@@ -360,6 +404,8 @@ public enum MSEvent: Sendable, Hashable {
 /// Contract implemented by Plex, Jellyfin and Emby providers.
 public extension MediaServerProvider {
     func lyrics(for track: MSItem) async -> String? { nil }
+    func stopSession(_ session: MSSession, reason: String) async throws { throw MediaServerError.unsupported("stopping playback") }
+    func history(limit: Int) async throws -> [MSHistoryEntry] { throw MediaServerError.unsupported("watch history") }
 }
 
 public protocol MediaServerProvider: AnyObject, Sendable {
@@ -404,6 +450,10 @@ public protocol MediaServerProvider: AnyObject, Sendable {
 
     // Administration
     func sessions() async throws -> [MSSession]
+    /// Stops someone's playback, showing `reason` on their screen when the server can (empty: no message).
+    func stopSession(_ session: MSSession, reason: String) async throws
+    /// The signed-in user's plays, most recent first.
+    func history(limit: Int) async throws -> [MSHistoryEntry]
     func refreshMetadata(_ id: String) async throws
     func scanLibrary(_ libraryID: String) async throws
 

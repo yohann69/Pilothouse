@@ -244,18 +244,61 @@ public enum PlexMapping {
             let player = m["Player"]
             let ts = m["TranscodeSession"]
             let decision: String
+            var videoDecision: String?, audioDecision: String?, containerDecision: String?
+            var reasons: [String] = []
             if let ts {
                 let v = ts["videoDecision"]?.stringValue, a = ts["audioDecision"]?.stringValue
                 decision = (v == "transcode" || a == "transcode") ? "transcode" : "copy"
+                videoDecision = v; audioDecision = a
+                let source = m["Media"]?.arrayValue?.first
+                func change(_ label: String, _ from: String?, _ to: String?) -> String {
+                    let f = from?.uppercased(), t = to?.uppercased()
+                    if let f, let t, f != t { return "\(label): \(f) → \(t)" }
+                    return t.map { "\(label): → \($0)" } ?? label
+                }
+                if v == "transcode" { reasons.append(change("Video", ts["sourceVideoCodec"]?.stringValue, ts["videoCodec"]?.stringValue)) }
+                if a == "transcode" { reasons.append(change("Audio", ts["sourceAudioCodec"]?.stringValue, ts["audioCodec"]?.stringValue)) }
+                // Any transcode session rewraps the stream; say so when only the container changes.
+                containerDecision = "transcode"
+                if v != "transcode" && a != "transcode" {
+                    let to = ts["container"]?.stringValue
+                    let from = ts["sourceContainer"]?.stringValue ?? (source?["container"]?.stringValue == to ? nil : source?["container"]?.stringValue)
+                    reasons.append(change("Container", from, to))
+                }
             } else {
                 decision = "directplay"
+                videoDecision = "directplay"; audioDecision = "directplay"; containerDecision = "directplay"
             }
             let id = m["Session"]?["id"]?.stringValue ?? m["sessionKey"]?.stringValue ?? item.id
+            let device = [player?["product"]?.stringValue, player?["platform"]?.stringValue]
+                .compactMap { nonEmpty($0) }.joined(separator: " · ")
             return MSSession(id: id, user: m["User"]?["title"]?.stringValue ?? "",
+                             userThumb: nonEmpty(m["User"]?["thumb"]?.stringValue),
                              player: player?["title"]?.stringValue ?? player?["product"]?.stringValue ?? "",
+                             device: device.isEmpty ? nil : device,
                              item: item, state: player?["state"]?.stringValue ?? "playing",
                              position: ms(m["viewOffset"]) ?? 0, decision: decision,
-                             bandwidthKbps: m["Session"]?["bandwidth"]?.intValue)
+                             bandwidthKbps: m["Session"]?["bandwidth"]?.intValue,
+                             videoDecision: videoDecision, audioDecision: audioDecision, containerDecision: containerDecision,
+                             transcodeReasons: reasons,
+                             isLocal: player?["local"]?.boolValue ?? m["Session"]?["location"]?.stringValue.map { $0 == "lan" })
+        }
+    }
+
+    // MARK: History
+
+    /// `/status/sessions/history/all` entries. Items deleted since keep their title (with a synthetic id).
+    public static func history(_ json: JSONValue) -> [MSHistoryEntry] {
+        metadata(json).compactMap { m in
+            guard let viewedAt = date(m["viewedAt"]), var o = m.objectValue else { return nil }
+            let historyKey = m["historyKey"]?.stringValue.map { $0.split(separator: "/").last.map(String.init) ?? $0 }
+            if o["ratingKey"] == nil {
+                guard let historyKey else { return nil }
+                o["ratingKey"] = .string("history-\(historyKey)")
+            }
+            guard let item = item(.object(o)) else { return nil }
+            return MSHistoryEntry(id: historyKey ?? "\(item.id)@\(Int(viewedAt.timeIntervalSince1970))", item: item, viewedAt: viewedAt,
+                                  device: m["deviceID"]?.stringValue)
         }
     }
 

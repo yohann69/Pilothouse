@@ -17,6 +17,7 @@ public final class PlexProvider: MediaServerProvider, Sendable {
     private let libraryTypes = Mutex<[String: MSLibraryType]>([:])
     private let partKeys = Mutex<[String: String]>([:])
     private let decisions = Mutex<[String: PlexDecision]>([:])
+    private let historyAccount = Mutex<String??>(nil)
 
     public static let libraryIdentifier = "com.plexapp.plugins.library"
 
@@ -435,6 +436,51 @@ public final class PlexProvider: MediaServerProvider, Sendable {
 
     public func sessions() async throws -> [MSSession] {
         PlexMapping.sessions(try await json(.get, "/status/sessions"))
+    }
+
+    /// `GET /status/sessions/terminate` (needs Plex Pass on the server). `session.id` is the `Session.id`.
+    public func stopSession(_ session: MSSession, reason: String) async throws {
+        var q: [(String, String)] = [("sessionId", session.id)]
+        let r = reason.trimmingCharacters(in: .whitespacesAndNewlines)
+        q.append(("reason", r.isEmpty ? "Playback was stopped by the server owner." : r))
+        try await http.send(.get, "/status/sessions/terminate", query: q)
+    }
+
+    /// The signed-in account's plays (`/status/sessions/history/all`), enriched with each title's metadata
+    /// (length, genres, external ids) so callers can compute stats and open the title.
+    public func history(limit: Int) async throws -> [MSHistoryEntry] {
+        var q: [(String, String)] = [("sort", "viewedAt:desc"), ("X-Plex-Container-Start", "0"), ("X-Plex-Container-Size", String(limit))]
+        if let account = await historyAccountID() { q.append(("accountID", account)) }
+        var entries = PlexMapping.history(try await json(.get, "/status/sessions/history/all", query: q))
+
+        // Batch-load the titles (and the shows of episodes, for genres) that still exist.
+        let ids = Array(Set(entries.map(\.item.id) + entries.compactMap(\.item.grandparentID)).filter { !$0.hasPrefix("history-") })
+        var full: [String: MSItem] = [:]
+        let chunks = stride(from: 0, to: ids.count, by: 40).map { Array(ids[$0..<min($0 + 40, ids.count)]) }
+        await withTaskGroup(of: [MSItem].self) { group in
+            for chunk in chunks {
+                group.addTask { [self] in (try? await metadata("/library/metadata/\(chunk.joined(separator: ","))")) ?? [] }
+            }
+            for await items in group { for i in items { full[i.id] = i } }
+        }
+        for i in entries.indices {
+            guard var item = full[entries[i].item.id] else { continue }
+            if item.genres.isEmpty, let show = item.grandparentID.flatMap({ full[$0] }) { item.genres = show.genres }
+            entries[i].item = item
+        }
+        return entries
+    }
+
+    /// History is per server: the owner's local account is 1, others use their plex.tv id. Nil (no filter) when unknown.
+    private func historyAccountID() async -> String? {
+        if let cached = historyAccount.withLock({ $0 }) { return cached }
+        var id: String?
+        if !token.isEmpty, let account = try? await PlexAuth(client: client).account(token: token), account.id > 0 {
+            let owner = (try? await json(.get, "/")).flatMap { PlexMapping.container($0)["myPlexUsername"]?.stringValue }
+            id = owner.map { $0 == account.username || $0 == account.email } == true ? "1" : String(account.id)
+        }
+        historyAccount.withLock { $0 = .some(id) }
+        return id
     }
 
     public func refreshMetadata(_ id: String) async throws {

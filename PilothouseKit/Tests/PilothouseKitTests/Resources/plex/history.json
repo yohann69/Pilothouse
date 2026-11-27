@@ -1,0 +1,51 @@
+{
+ "MediaContainer": {
+  "size": 3,
+  "Metadata": [
+   {
+    "historyKey": "/status/sessions/history/1203",
+    "key": "/library/metadata/8",
+    "ratingKey": "8",
+    "librarySectionID": "2",
+    "parentKey": "/library/metadata/7",
+    "grandparentKey": "/library/metadata/6",
+    "grandparentRatingKey": "6",
+    "title": "Episode 1",
+    "grandparentTitle": "Sample Show",
+    "type": "episode",
+    "thumb": "/library/metadata/8/thumb/1700000000",
+    "parentThumb": "/library/metadata/7/thumb/1700000000",
+    "grandparentThumb": "/library/metadata/6/thumb/1700000000",
+    "grandparentArt": "/library/metadata/6/art/1700000000",
+    "index": 1,
+    "parentIndex": 1,
+    "originallyAvailableAt": "2020-01-05",
+    "viewedAt": 1764200000,
+    "accountID": 1,
+    "deviceID": 5
+   },
+   {
+    "historyKey": "/status/sessions/history/1202",
+    "key": "/library/metadata/3",
+    "ratingKey": "3",
+    "librarySectionID": "1",
+    "title": "Sample Movie",
+    "type": "movie",
+    "thumb": "/library/metadata/3/thumb/1700000000",
+    "originallyAvailableAt": "2019-06-01",
+    "viewedAt": 1764100000,
+    "accountID": 1,
+    "deviceID": 2
+   },
+   {
+    "historyKey": "/status/sessions/history/1100",
+    "key": "/library/metadata/99",
+    "title": "Deleted Movie",
+    "type": "movie",
+    "viewedAt": 1763000000,
+    "accountID": 1,
+    "deviceID": 2
+   }
+  ]
+ }
+}
