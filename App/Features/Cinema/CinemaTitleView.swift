@@ -22,6 +22,13 @@ struct CinemaTitleView: View {
     @AppStorage("cinema.autoplayTrailers") private var autoplay = true
     @AppStorage("cinema.trailerSound") private var sound = false
 
+    private var storySection: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text("Its Story").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+            LifeTimeline(events: life.events)
+        }
+    }
+
     var body: some View {
         GeometryReader { geo in
             let heroH = max(560, geo.size.height * 0.9)
@@ -42,13 +49,8 @@ struct CinemaTitleView: View {
                                 .padding(.horizontal, 64)
                             }
                             if item.kind == .show, !episodes.isEmpty { episodesSection }
-                            if life.events.count >= 2 {
-                                VStack(alignment: .leading, spacing: 16) {
-                                    Text("Its Story").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
-                                    LifeTimeline(events: life.events)
-                                }
-                                .padding(.horizontal, 64)
-                            }
+                            // In a narrow window the story stays in the main column; wide, it sits under the info panel.
+                            if !wide, life.events.count >= 2 { storySection.padding(.horizontal, 64) }
                             if !details.cast.isEmpty { castSection }
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
@@ -65,11 +67,15 @@ struct CinemaTitleView: View {
                         }
                         .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
                         if wide {
-                            InfoPanel(item: item, facts: details.facts, details: details)
-                                .frame(width: 300)
-                                .padding(.trailing, 48)
-                                .offset(y: -60)              // tucks up into the hero's fade, like a page margin note
-                                .transition(.move(edge: .trailing).combined(with: .opacity))
+                            VStack(alignment: .leading, spacing: 40) {
+                                InfoPanel(item: item, facts: details.facts, details: details)
+                                if life.events.count >= 2 { storySection.padding(.horizontal, 8) }
+                            }
+                            .frame(width: 300)
+                            .fixedSize(horizontal: false, vertical: true)   // natural heights: the poster keeps its 2:3 size
+                            .padding(.trailing, 48)
+                            .offset(y: -60)              // tucks up into the hero's fade, like a page margin note
+                            .transition(.move(edge: .trailing).combined(with: .opacity))
                         }
                     }
                     .frame(width: geo.size.width, alignment: .leading)

@@ -537,20 +537,20 @@ struct FilmographyTimeline: View {
                             .frame(width: isHover ? 12 : 6, height: isHover ? 12 : 6)
                             .shadow(color: isHover ? (owned(p.credit) ? Cinema.ember : .white) : .clear, radius: 8)
                             .position(x: p.x + margin, y: half + 1)
+                        // Everything that belongs to the card (hover, tap, reveal) goes BEFORE `.position`, which
+                        // otherwise stretches the card's frame over the whole timeline (the last card won every hover).
                         TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover, expanded: detail == p.id,
-                                     above: p.above, width: cardW, height: cardH, open: { open(p.credit) })
-                            .position(x: p.x + margin + push, y: half + dy)
-                            .zIndex(detail == p.id ? 200 : isHover ? 100 : Double(i) * 0.001)
-                            .onHover { h in hover(p.id, h) }
-                            .onTapGesture { open(p.credit) }
+                                     above: p.above, width: cardW, height: cardH, open: { open(p.credit) }, onHover: { h in hover(p.id, h) })
                             .opacity(shown ? (hovered == nil || isHover ? 1 : 0.55) : 0)
                             .scaleEffect(shown ? 1 : 0.6)
                             .animation(reduceMotion ? nil : Cinema.reveal.delay(shown ? 0 : Double(i % 30) * 0.02), value: shown)
-                            .animation(.spring(response: 0.32, dampingFraction: 0.75), value: push)
                             .accessibilityElement(children: .ignore)
                             .accessibilityLabel("\(p.credit.title), \(p.credit.year.map(String.init) ?? ""), \(p.credit.role ?? "")\(owned(p.credit) ? ", in your library" : "")")
                             .accessibilityAddTraits(.isButton)
                             .accessibilityAction { open(p.credit) }
+                            .position(x: p.x + margin + push, y: half + dy)
+                            .animation(.spring(response: 0.32, dampingFraction: 0.75), value: push)
+                            .zIndex(detail == p.id ? 200 : isHover ? 100 : Double(i) * 0.001)
                     }
                 }
                 .frame(width: width, height: half * 2 + 10, alignment: .topLeading)
@@ -577,6 +577,16 @@ struct FilmographyTimeline: View {
             yearWidth = w
             position.scrollTo(edge: .trailing)
             shown = true
+            #if DEBUG
+            // Screenshot automation: PILOTHOUSE_TIMELINE_HOVER=<n> (from the end) hovers that poster, "<n>!" also expands it.
+            if let v = ProcessInfo.processInfo.environment["PILOTHOUSE_TIMELINE_HOVER"], let n = Int(v.filter(\.isNumber)) {
+                let ids = layout(w).items.map(\.id)
+                if ids.indices.contains(ids.count - 1 - n) {
+                    let id = ids[ids.count - 1 - n]
+                    Task { try? await Task.sleep(for: .seconds(1.5)); hover(id, true); if !v.hasSuffix("!") { detailTask?.cancel() } }
+                }
+            }
+            #endif
         }
     }
 
@@ -596,6 +606,8 @@ struct FilmographyTimeline: View {
     }
 }
 
+/// A poster on the timeline. Hovering lifts it; staying on it grows the cover itself into a card with the
+/// backdrop, rating, role and story, growing away from the axis.
 private struct TimelineCard: View {
     let credit: SeerrCredit
     let owned: Bool
@@ -605,83 +617,84 @@ private struct TimelineCard: View {
     let width: CGFloat
     let height: CGFloat
     var open: () -> Void
+    var onHover: (Bool) -> Void
     @State private var tilt: CGFloat = 0
 
+    private let bigW: CGFloat = 300, bigH: CGFloat = 330, artH: CGFloat = 160
+
     var body: some View {
+        let w = expanded ? bigW : width
+        let h = expanded ? bigH : height
         ZStack(alignment: .top) {
+            Cinema.ink
+            // The poster, then (expanded) the backdrop crossfading in over it.
             RemoteImage([TMDB.image(credit.posterPath, "w342")], pixelWidth: 342) {
                 ZStack { Rectangle().fill(.white.opacity(0.07)); Text(credit.title).font(.system(size: 9, weight: .semibold)).foregroundStyle(Cinema.mist).padding(4) }
             }
-            .frame(width: width, height: height)
-            .clipShape(.rect(cornerRadius: 6))
-            .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(owned ? Cinema.ember : .white.opacity(hovered ? 0.6 : 0.1), lineWidth: owned ? 2 : 1))
-            .shadow(color: (owned ? Cinema.ember : .black).opacity(hovered ? 0.55 : 0.25), radius: hovered ? 18 : 5, y: hovered ? 8 : 3)
-            .rotation3DEffect(.degrees(Double(tilt)), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
-            .scaleEffect(hovered ? 1.45 : 1, anchor: above ? .bottom : .top)
+            .frame(width: w, height: expanded ? artH : h)
+            .clipped()
+            if expanded {
+                RemoteImage([TMDB.image(credit.backdropPath, "w780")], pixelWidth: 780) { Color.clear }
+                    .frame(width: w, height: artH).clipped()
+                    .overlay(LinearGradient(colors: [.clear, Cinema.ink], startPoint: .center, endPoint: .bottom))
+                    .transition(.opacity)
+                details
+                    .frame(width: w, alignment: .leading)
+                    .padding(.top, artH - 34)
+                    .transition(.opacity.combined(with: .offset(y: 10)))
+            }
+        }
+        .frame(width: w, height: h, alignment: .top)
+        .clipShape(.rect(cornerRadius: expanded ? 14 : 6))
+        .overlay(RoundedRectangle(cornerRadius: expanded ? 14 : 6)
+            .strokeBorder(owned ? Cinema.ember : .white.opacity(hovered ? 0.5 : 0.1), lineWidth: owned ? 2 : 1))
+        .shadow(color: (owned ? Cinema.ember : .black).opacity(hovered ? 0.55 : 0.25), radius: expanded ? 34 : hovered ? 18 : 5, y: hovered ? 10 : 3)
+        .rotation3DEffect(.degrees(expanded ? 0 : Double(tilt)), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
+        .scaleEffect(hovered && !expanded ? 1.4 : 1, anchor: above ? .bottom : .top)
+        .overlay(alignment: above ? .top : .bottom) {
             if hovered && !expanded {
                 Text(credit.title).font(.system(size: 11, weight: .bold)).foregroundStyle(Cinema.paper).lineLimit(1)
                     .padding(.horizontal, 7).padding(.vertical, 3).background(.black.opacity(0.8), in: .capsule)
                     .fixedSize()
-                    .offset(y: above ? -height * 0.5 - 12 : height * 1.5 + 4)
-                    .transition(.opacity.combined(with: .offset(y: above ? 6 : -6)))
-            }
-            if expanded {
-                TimelineDetail(credit: credit, owned: owned, open: open)
-                    .offset(x: 120, y: above ? -40 : 20)
-                    .transition(.asymmetric(insertion: .scale(scale: 0.6, anchor: .leading).combined(with: .opacity),
-                                            removal: .opacity))
+                    .offset(y: above ? -height * 0.4 - 16 : height * 0.4 + 16)
+                    .transition(.opacity)
+                    .allowsHitTesting(false)
             }
         }
-        .frame(width: width, height: height, alignment: .top)
+        // Grow away from the axis: the edge nearest the line stays put.
+        .offset(y: (h - height) / 2 * (above ? -1 : 1))
+        .contentShape(.rect)
+        .onHover(perform: onHover)
+        .onTapGesture(perform: open)
         .onContinuousHover { phase in
-            if case .active(let p) = phase { withAnimation(.interactiveSpring) { tilt = (p.x / width - 0.5) * 24 } }
+            if case .active(let p) = phase, !expanded { withAnimation(.interactiveSpring) { tilt = (p.x / width - 0.5) * 24 } }
             else { withAnimation(.spring) { tilt = 0 } }
         }
+        .animation(.spring(response: 0.42, dampingFraction: 0.8), value: expanded)
+        .animation(.spring(response: 0.3, dampingFraction: 0.72), value: hovered)
+        .frame(width: width, height: height)   // layout keeps the small size; the card grows over its neighbours
     }
-}
 
-/// The long-hover card: backdrop, story, rating, role.
-private struct TimelineDetail: View {
-    let credit: SeerrCredit
-    let owned: Bool
-    var open: () -> Void
-    var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            RemoteImage([TMDB.image(credit.backdropPath, "w780"), TMDB.image(credit.posterPath, "w342")], pixelWidth: 780) { Color.white.opacity(0.06) }
-                .frame(width: 300, height: 150).clipped()
-                .overlay(LinearGradient(colors: [.clear, .black.opacity(0.85)], startPoint: .center, endPoint: .bottom))
-                .overlay(alignment: .bottomLeading) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(credit.title).font(Cinema.headline(18)).foregroundStyle(Cinema.paper).lineLimit(2)
-                        Text([credit.year.map(String.init), credit.isMovie ? "Movie" : "Series"].compactMap { $0 }.joined(separator: " · "))
-                            .font(.system(size: 11, weight: .semibold)).foregroundStyle(Cinema.mist)
-                    }
-                    .padding(10)
-                }
-            VStack(alignment: .leading, spacing: 6) {
-                HStack(spacing: 10) {
-                    if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill").foregroundStyle(Cinema.ember) }
-                    if let n = credit.voteCount, n > 0 { Text("\(n.formatted()) votes").foregroundStyle(Cinema.faint) }
-                    if owned { Label("In your library", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
-                }
-                .font(.system(size: 11, weight: .semibold))
-                if let r = credit.role, !r.isEmpty {
-                    Text((credit.department == "Acting" ? "as " : "") + r).font(.system(size: 12, weight: .medium)).foregroundStyle(Cinema.paper.opacity(0.9))
-                }
-                if let o = credit.overview, !o.isEmpty {
-                    Text(o).font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(4)
-                }
-                Button("Open", systemImage: "arrow.up.right") { open() }
-                    .buttonStyle(CinemaSecondaryButton()).controlSize(.small)
+    private var details: some View {
+        VStack(alignment: .leading, spacing: 7) {
+            Text(credit.title).font(Cinema.headline(19)).foregroundStyle(Cinema.paper).lineLimit(2)
+            HStack(spacing: 8) {
+                Text([credit.year.map(String.init), credit.isMovie ? "Movie" : "Series"].compactMap { $0 }.joined(separator: " · "))
+                    .foregroundStyle(Cinema.mist)
+                if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill").foregroundStyle(Cinema.ember) }
+                if owned { Label("Yours", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
             }
-            .padding(.horizontal, 12).padding(.bottom, 12)
+            .font(.system(size: 11, weight: .semibold))
+            if let r = credit.role, !r.isEmpty {
+                Text((credit.department == "Acting" || credit.department == nil ? "as " : "") + r)
+                    .font(.system(size: 12, weight: .medium)).foregroundStyle(Cinema.paper.opacity(0.9)).lineLimit(1)
+            }
+            if let o = credit.overview, !o.isEmpty {
+                Text(o).font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(4)
+            }
+            Text("Click to open").font(.system(size: 10, weight: .semibold)).foregroundStyle(Cinema.faint)
         }
-        .frame(width: 300)
-        .background(.ultraThinMaterial.opacity(0.9), in: .rect(cornerRadius: 14))
-        .background(Cinema.ink.opacity(0.7), in: .rect(cornerRadius: 14))
-        .clipShape(.rect(cornerRadius: 14))
-        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(.white.opacity(0.14)))
-        .shadow(color: .black.opacity(0.6), radius: 30, y: 14)
+        .padding(.horizontal, 14)
     }
 }
 
