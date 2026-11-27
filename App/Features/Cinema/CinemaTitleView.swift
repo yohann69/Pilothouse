@@ -24,20 +24,41 @@ struct CinemaTitleView: View {
             ScrollView(.vertical) {
                 VStack(alignment: .leading, spacing: 0) {
                     hero(height: heroH)
-                    VStack(alignment: .leading, spacing: 52) {
-                        if item.kind == .show, !episodes.isEmpty { episodesSection }
-                        if !details.cast.isEmpty { castSection }
-                        if !details.similar.isEmpty {
-                            VStack(alignment: .leading, spacing: 18) {
-                                Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
-                                LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 190), spacing: 22, alignment: .top)], spacing: 30) {
-                                    ForEach(details.similar.prefix(18)) { CinemaPoster(item: $0, width: 150) }
+                    let wide = geo.size.width >= 1180
+                    HStack(alignment: .top, spacing: 0) {
+                        VStack(alignment: .leading, spacing: 52) {
+                            if !details.ratings.isEmpty {
+                                VStack(alignment: .leading, spacing: 14) {
+                                    Text("Ratings").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                                    ScrollView(.horizontal) { RatingsStrip(scores: details.ratings) }.scrollIndicators(.hidden)
                                 }
                                 .padding(.horizontal, 64)
                             }
+                            if item.kind == .show, !episodes.isEmpty { episodesSection }
+                            if !details.cast.isEmpty { castSection }
+                            if !details.similar.isEmpty {
+                                VStack(alignment: .leading, spacing: 18) {
+                                    Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
+                                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 190), spacing: 22, alignment: .top)], spacing: 30) {
+                                        ForEach(details.similar.prefix(18)) { CinemaPoster(item: $0, width: 150) }
+                                    }
+                                    .padding(.horizontal, 64)
+                                }
+                            }
+                            if !wide {
+                                InfoPanel(item: item, facts: details.facts, details: details).padding(.horizontal, 64)
+                            }
                         }
-                        aboutSection
+                        .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+                        if wide {
+                            InfoPanel(item: item, facts: details.facts, details: details)
+                                .frame(width: 300)
+                                .padding(.trailing, 48)
+                                .offset(y: -60)              // tucks up into the hero's fade, like a page margin note
+                                .transition(.move(edge: .trailing).combined(with: .opacity))
+                        }
                     }
+                    .frame(width: geo.size.width, alignment: .leading)
                     .padding(.top, 8)
                     .padding(.bottom, 90)
                     .opacity(appeared ? 1 : 0)
@@ -101,7 +122,11 @@ struct CinemaTitleView: View {
                         .transition(.opacity)
                 }
                 HStack(spacing: 14) {
-                    if let r = item.ratingText {
+                    if let top = details.ratings.first(where: { $0.source == .rottenCritics }) ?? details.ratings.first {
+                        Label("\(top.display) \(top.source == .rottenCritics ? "Rotten Tomatoes" : top.source.rawValue)", systemImage: "star.fill")
+                            .labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
+                            .transition(.opacity)
+                    } else if let r = item.ratingText {
                         Label(r, systemImage: "star.fill").labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
                     }
                     Text(item.metaLine).foregroundStyle(Cinema.mist)
@@ -215,6 +240,7 @@ struct CinemaTitleView: View {
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 22) {
                     ForEach(details.cast) { c in
+                        Button { cinema.path.append(PersonRef(id: c.id, name: c.name, profilePath: c.profilePath, role: c.character)) } label: {
                         VStack(spacing: 10) {
                             RemoteImage([TMDB.image(c.profilePath, "w185")], pixelWidth: 185) {
                                 ZStack { Circle().fill(.white.opacity(0.08)); Text(String(c.name.prefix(1))).font(Cinema.headline(28)).foregroundStyle(Cinema.mist) }
@@ -228,6 +254,10 @@ struct CinemaTitleView: View {
                             .multilineTextAlignment(.center).lineLimit(2)
                         }
                         .frame(width: 120)
+                        .contentShape(.rect)
+                        }
+                        .buttonStyle(PressableStyle())
+                        .help("See \(c.name)'s movies and shows")
                     }
                 }
                 .padding(.horizontal, 64)

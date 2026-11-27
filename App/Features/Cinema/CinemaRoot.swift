@@ -60,6 +60,12 @@ struct CinemaRoot: View {
                 }
                 .id(cinema.tab)
                 .transition(.opacity.combined(with: .scale(scale: 0.985)))
+                .navigationDestination(for: PersonRef.self) {
+                    CinemaPersonView(ref: $0)
+                        .navigationBarBackButtonHidden(true)
+                        .toolbar(removing: .title)
+                        .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
+                }
                 .navigationDestination(for: CinemaItem.self) {
                     CinemaTitleView(item: $0)
                         .navigationBarBackButtonHidden(true)

@@ -27,6 +27,8 @@ struct CinemaItem: Identifiable, Hashable {
     var imdbID: String?
     var added: Date?
     var available = true
+    /// Scores the library already knows (Radarr: IMDb, TMDB, Metacritic, Rotten Tomatoes, Trakt).
+    var knownRatings: [RatingScore] = []
     var episodesHave: Int?
     var episodesTotal: Int?
     var source: Source
@@ -55,11 +57,19 @@ enum CinemaCatalog {
             store.movies.compactMap { m -> CinemaItem? in
                 guard let id = m.id else { return nil }
                 let rating = m.ratings?.tmdb?.value ?? m.ratings?.imdb?.value
-                return CinemaItem(id: "m\(store.config.id)\(id)", kind: .movie, title: m.title, year: m.year, overview: m.overview,
+                var known: [RatingScore] = []
+                if let r = m.ratings?.tmdb, let v = r.value, v > 0 { known.append(.init(source: .tmdb, value: v, scale: 10, votes: r.votes)) }
+                if let r = m.ratings?.imdb, let v = r.value, v > 0 { known.append(.init(source: .imdb, value: v, scale: 10, votes: r.votes)) }
+                if let r = m.ratings?.rottenTomatoes, let v = r.value, v > 0 { known.append(.init(source: .rottenCritics, value: v, scale: 100, votes: r.votes)) }
+                if let r = m.ratings?.metacritic, let v = r.value, v > 0 { known.append(.init(source: .metacritic, value: v, scale: 100, votes: r.votes)) }
+                if let r = m.ratings?.trakt, let v = r.value, v > 0 { known.append(.init(source: .trakt, value: v, scale: 10, votes: r.votes)) }
+                var item = CinemaItem(id: "m\(store.config.id)\(id)", kind: .movie, title: m.title, year: m.year, overview: m.overview,
                                   genres: m.genres ?? [], runtime: m.runtime, rating: rating, certification: m.certification,
                                   network: m.studio, posters: store.posterURLs(m, width: 500), backdrops: store.fanartURLs(m, width: 1920),
                                   trailerKey: m.youTubeTrailerId.flatMap { $0.isEmpty ? nil : $0 }, tmdbID: m.tmdbId, imdbID: m.imdbId, added: m.added,
                                   available: m.downloaded, source: .radarr(id))
+                item.knownRatings = known
+                return item
             }
         }
     }
@@ -130,6 +140,8 @@ final class CinemaDetails {
     var trailerKey: String?
     var similar: [CinemaItem] = []
     var genres: [String] = []
+    var facts: SeerrFacts?
+    var ratings: [RatingScore] = []
     var loaded = false
 
     func load(_ item: CinemaItem, app: AppModel) async {
@@ -146,6 +158,33 @@ final class CinemaDetails {
         // Titles you already have first: they're one click from playing.
         similar = mapped.filter(\.available) + mapped.filter { !$0.available }
         loaded = true
+        await loadFacts(item, seerr: seerr.client)
+    }
+
+    /// Info-panel facts and every score we can find, merged by source (library first, then the request service, then the web).
+    func loadFacts(_ item: CinemaItem, seerr: SeerrClient) async {
+        guard let tmdb = item.tmdbID else { return }
+        let isMovie = item.kind == .movie
+        async let f = try? seerr.facts(tmdbId: tmdb, isMovie: isMovie)
+        async let r = try? seerr.ratings(tmdbId: tmdb, isMovie: isMovie)
+        let (facts, sr) = await (f, r)
+        self.facts = facts
+        var scores = item.knownRatings
+        func add(_ s: RatingScore) { if !scores.contains(where: { $0.source == s.source }) { scores.append(s) } }
+        if let v = facts?.voteAverage, v > 0 { add(.init(source: .tmdb, value: v, scale: 10, votes: facts?.voteCount,
+                                                         url: URL(string: "https://www.themoviedb.org/\(isMovie ? "movie" : "tv")/\(tmdb)"))) }
+        if let v = sr?.imdb { add(.init(source: .imdb, value: v, scale: 10, url: sr?.imdbURL.flatMap(URL.init(string:)))) }
+        if let v = sr?.rtCritics { add(.init(source: .rottenCritics, value: Double(v), scale: 100, url: sr?.rtURL.flatMap(URL.init(string:)), label: sr?.rtCriticsRating)) }
+        if let v = sr?.rtAudience { add(.init(source: .rottenAudience, value: Double(v), scale: 100, url: sr?.rtURL.flatMap(URL.init(string:)))) }
+        withAnimation(Cinema.reveal) { ratings = Self.ordered(scores) }
+        let web = await ExternalRatings.shared.scores(imdb: facts?.imdbID ?? item.imdbID, tmdb: tmdb, isMovie: isMovie)
+        for s in web { add(s) }
+        withAnimation(Cinema.reveal) { ratings = Self.ordered(scores) }
+    }
+
+    static func ordered(_ s: [RatingScore]) -> [RatingScore] {
+        let order = RatingScore.Source.allCases
+        return s.sorted { (order.firstIndex(of: $0.source) ?? 99) < (order.firstIndex(of: $1.source) ?? 99) }
     }
 }
 

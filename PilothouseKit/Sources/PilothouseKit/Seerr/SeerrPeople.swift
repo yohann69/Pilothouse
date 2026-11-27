@@ -71,6 +71,9 @@ public struct SeerrCrew: Sendable, Hashable, Identifiable {
     public var job: String
     public var department: String
     public var profilePath: String?
+    public init(id: Int, name: String, job: String, department: String, profilePath: String?) {
+        self.id = id; self.name = name; self.job = job; self.department = department; self.profilePath = profilePath
+    }
 }
 
 /// Extra facts for a title's info panel.

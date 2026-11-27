@@ -112,3 +112,20 @@ struct BackdropFade: View {
         .allowsHitTesting(false)
     }
 }
+
+/// Plain button that sinks slightly when pressed and lifts on hover.
+struct PressableStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View { PressableBody(configuration: configuration) }
+    private struct PressableBody: View {
+        let configuration: ButtonStyle.Configuration
+        @State private var hover = false
+        var body: some View {
+            configuration.label
+                .scaleEffect(configuration.isPressed ? 0.95 : hover ? 1.05 : 1)
+                .brightness(hover ? 0.06 : 0)
+                .animation(.spring(response: 0.3, dampingFraction: 0.7), value: configuration.isPressed)
+                .animation(.spring(response: 0.3, dampingFraction: 0.7), value: hover)
+                .onHover { hover = $0 }
+        }
+    }
+}
