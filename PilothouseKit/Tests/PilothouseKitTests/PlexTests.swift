@@ -385,6 +385,18 @@ struct PlexPlaybackTests {
         #expect(https.notificationsURL()?.absoluteString == "wss://h.example/plex/:/websockets/notifications")
     }
 
+    @Test func musicLevelQuery() {
+        var q = MSQuery()
+        func type(_ lt: MSLibraryType) -> String? {
+            Dictionary(PlexProvider.itemsQuery(q, libraryType: lt, genreKey: nil), uniquingKeysWith: { $1 })["type"]
+        }
+        #expect(type(.music) == "8")
+        q.musicLevel = .albums; #expect(type(.music) == "9")
+        q.musicLevel = .tracks; #expect(type(.music) == "10")
+        q.musicLevel = .artists; #expect(type(.music) == "8")
+        #expect(type(.movies) == "1")   // ignored outside music libraries
+    }
+
     @Test func libraryQuery() {
         var q = MSQuery()
         var items = Dictionary(PlexProvider.itemsQuery(q, libraryType: .movies, genreKey: nil).map { ($0.0, $0.1) }, uniquingKeysWith: { $1 })

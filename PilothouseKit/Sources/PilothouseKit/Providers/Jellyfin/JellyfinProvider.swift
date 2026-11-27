@@ -173,7 +173,8 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
     /// Server-side parameters for a library query (resolution / HDR are refined client-side).
     static func itemsQuery(libraryID: String, type: MSLibraryType?, query q: MSQuery) -> [(String, String)] {
         var p: [(String, String)] = [
-            ("ParentId", libraryID), ("Recursive", "true"), ("IncludeItemTypes", includeTypes(type)),
+            ("ParentId", libraryID), ("Recursive", "true"), ("IncludeItemTypes", type == .music && q.musicLevel != nil
+                ? (q.musicLevel == .artists ? "MusicArtist" : q.musicLevel == .albums ? "MusicAlbum" : "Audio") : includeTypes(type)),
             ("Fields", listFields), ("SortBy", sortBy(q.sort)), ("SortOrder", q.ascending ? "Ascending" : "Descending"),
             ("StartIndex", String(q.offset)), ("Limit", String(q.limit)), ("EnableTotalRecordCount", "true"),
             ("ImageTypeLimit", "1"), ("EnableImageTypes", "Primary,Backdrop,Logo")

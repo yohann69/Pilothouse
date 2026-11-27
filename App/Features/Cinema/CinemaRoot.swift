@@ -5,10 +5,10 @@ import PilothouseUI
 /// Shared state of the Library experience.
 @Observable @MainActor
 final class CinemaState {
-    enum Tab: String, CaseIterable, Identifiable { case home, explore, movies, shows, myList, search
+    enum Tab: String, CaseIterable, Identifiable { case home, explore, movies, shows, music, myList, search
         var id: String { rawValue }
         var title: String {
-            switch self { case .home: "Home"; case .explore: "Explore"; case .movies: "Movies"; case .shows: "Shows"; case .myList: "My List"; case .search: "Search" }
+            switch self { case .home: "Home"; case .explore: "Explore"; case .movies: "Movies"; case .shows: "Shows"; case .music: "Music"; case .myList: "My List"; case .search: "Search" }
         }
     }
     var tab: Tab = .home
@@ -65,6 +65,7 @@ struct CinemaRoot: View {
                     case .explore: ExploreWall()
                     case .movies: CinemaBrowse(kind: .movie)
                     case .shows: CinemaBrowse(kind: .show)
+                    case .music: CinemaMusic()
                     case .myList: CinemaMyList()
                     case .search: CinemaSearch()
                     }
@@ -73,6 +74,12 @@ struct CinemaRoot: View {
                 .transition(.opacity.combined(with: .scale(scale: 0.985)))
                 .navigationDestination(for: PersonRef.self) {
                     CinemaPersonView(ref: $0)
+                        .navigationBarBackButtonHidden(true)
+                        .toolbar(removing: .title)
+                        .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
+                }
+                .navigationDestination(for: MusicRef.self) {
+                    MusicPage(ref: $0)
                         .navigationBarBackButtonHidden(true)
                         .toolbar(removing: .title)
                         .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
@@ -98,6 +105,16 @@ struct CinemaRoot: View {
                     cinema.flight = nil
                 }
                 .zIndex(20)
+            }
+            MiniPlayer()
+                .frame(maxHeight: .infinity, alignment: .bottom)
+                .opacity(MusicPlayer.shared.expanded ? 0 : 1)
+                .animation(Cinema.glide, value: MusicPlayer.shared.current == nil)
+                .zIndex(5)
+            if MusicPlayer.shared.expanded {
+                NowPlayingView()
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                    .zIndex(15)
             }
             if let t = cinema.theater {
                 TheaterOverlay(key: t.key, title: t.title) { cinema.theater = nil }
@@ -140,6 +157,7 @@ struct CinemaRoot: View {
             case "shows": cinema.tab = .shows
             case "search": cinema.tab = .search
             case "mylist": cinema.tab = .myList
+            case "music": cinema.tab = .music
             default: break
             }
             #endif
@@ -155,7 +173,7 @@ struct CinemaRoot: View {
                 .padding(.leading, 82)   // clear the traffic lights
                 .onTapGesture { go(.home) }
             HStack(spacing: 22) {
-                ForEach(CinemaState.Tab.allCases.filter { $0 != .search }) { t in
+                ForEach(CinemaState.Tab.allCases.filter { $0 != .search && ($0 != .music || !MusicLibraries.all(app).isEmpty) }) { t in
                     Button { go(t) } label: {
                         Text(t.title)
                             .font(.system(size: 14, weight: cinema.tab == t && cinema.path.isEmpty ? .bold : .medium))

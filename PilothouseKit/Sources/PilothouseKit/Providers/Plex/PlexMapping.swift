@@ -108,7 +108,7 @@ public enum PlexMapping {
             releaseDate: m["originallyAvailableAt"]?.stringValue.flatMap(JSONCoding.parseDate),
             genres: tags(m["Genre"]), studio: m["studio"]?.stringValue, directors: tags(m["Director"]), cast: cast,
             ids: ExternalIDs.parse(guids: guids),
-            thumb: m["thumb"]?.stringValue ?? (isPlaylist ? m["composite"]?.stringValue : nil) ?? image("coverPoster"),
+            thumb: m["thumb"]?.stringValue ?? m["parentThumb"]?.stringValue ?? (isPlaylist ? m["composite"]?.stringValue : nil) ?? image("coverPoster"),
             art: m["art"]?.stringValue ?? image("background"),
             logo: image("clearLogo"),
             resumePosition: ms(m["viewOffset"]),

@@ -364,8 +364,10 @@ final class AppModel {
             for k in ServiceKind.allCases where !kinds.contains(k) {
                 let prefix = "PILOTHOUSE_CI_\(k.rawValue.uppercased())"
                 guard let url = env[prefix + "_URL"] else { continue }
-                services.append(ServiceConfig(kind: k, name: "\(k.displayName) (container)", url: url, apiKey: env[prefix + "_API_KEY"] ?? "",
-                                              username: env[prefix + "_USERNAME"] ?? "", password: env[prefix + "_PASSWORD"] ?? ""))
+                var c = ServiceConfig(kind: k, name: "\(k.displayName) (container)", url: url, apiKey: env[prefix + "_API_KEY"] ?? "",
+                                      username: env[prefix + "_USERNAME"] ?? "", password: env[prefix + "_PASSWORD"] ?? "")
+                if let token = env[prefix + "_TOKEN"] { c.token = token }   // signed-in servers (Plex, Jellyfin, Emby)
+                services.append(c)
             }
             return
         }

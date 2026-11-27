@@ -112,6 +112,7 @@ final class PlayerController {
 
     /// (Re)load the stream at `time` with the current version/tracks.
     func load(at time: TimeInterval) async throws {
+        MusicPlayer.shared.pause()   // a video takes over the speakers
         guard let store, let item, let part else { throw APIError.decoding("No playable media") }
         isLoading = true
         let preference = PlaybackPreference(rawValue: UserDefaults.standard.string(forKey: Prefs.playbackPreference) ?? "") ?? .automatic

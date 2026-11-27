@@ -233,6 +233,17 @@ struct JellyfinProviderOfflineTests {
         #expect(JellyfinProvider.mediaPlaylist("/Videos/x/stream.mp4?a=1") == "/Videos/x/stream.mp4?a=1")
     }
 
+    @Test func musicLevelQuery() {
+        var q = MSQuery()
+        func types(_ t: MSLibraryType) -> String? {
+            Dictionary(JellyfinProvider.itemsQuery(libraryID: "L", type: t, query: q), uniquingKeysWith: { a, _ in a })["IncludeItemTypes"]
+        }
+        #expect(types(.music) == "MusicAlbum")
+        q.musicLevel = .artists; #expect(types(.music) == "MusicArtist")
+        q.musicLevel = .tracks; #expect(types(.music) == "Audio")
+        #expect(types(.movies) == "Movie")
+    }
+
     @Test func itemsQuery() {
         var q = MSQuery()
         q.sort = .added

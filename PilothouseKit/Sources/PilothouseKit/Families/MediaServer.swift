@@ -269,6 +269,9 @@ public struct MSQuery: Sendable, Hashable {
     public var resolution: String?      // "4k", "1080"
     public var hdrOnly = false
     public var search: String?
+    /// In a music library: which level to list (servers default to artists or albums).
+    public enum MusicLevel: String, Sendable, Hashable { case artists, albums, tracks }
+    public var musicLevel: MusicLevel?
     public var offset = 0
     public var limit = 120
     public init() {}

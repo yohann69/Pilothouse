@@ -206,7 +206,9 @@ public final class PlexProvider: MediaServerProvider, Sendable {
     /// Query items of `/library/sections/{id}/all` for `query` (genre must already be resolved to its Plex key).
     static func itemsQuery(_ query: MSQuery, libraryType: MSLibraryType?, genreKey: String?) -> [(String, String)] {
         var q: [(String, String)] = [("includeGuids", "1")]
-        if let lt = libraryType, let t = PlexMapping.plexTypeNumber(for: lt) { q.append(("type", String(t))) }
+        if libraryType == .music, let level = query.musicLevel {
+            q.append(("type", level == .artists ? "8" : level == .albums ? "9" : "10"))
+        } else if let lt = libraryType, let t = PlexMapping.plexTypeNumber(for: lt) { q.append(("type", String(t))) }
         q.append(("sort", query.sort == .random ? "random" : "\(sortKey(query.sort)):\(query.ascending ? "asc" : "desc")"))
         if query.unwatchedOnly { q.append(("unwatched", "1")) }
         if query.inProgressOnly { q.append(("inProgress", "1")) }
