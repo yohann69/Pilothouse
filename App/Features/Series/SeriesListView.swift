@@ -64,6 +64,9 @@ struct SeriesListView: View {
     @State private var showAdd = false
     @State private var deleting: SonarrSeries?
     @State private var tableSelection = Set<SonarrSeries.ID>()
+    @State private var bulkEdit: BulkIDs?
+    @State private var bulkDelete: BulkIDs?
+    @State private var seasonPass: BulkIDs?
 
     private var list: [SonarrSeries] {
         let q = search.trimmingCharacters(in: .whitespaces)
@@ -84,6 +87,11 @@ struct SeriesListView: View {
             return ascending ? r : !r
         }
         return l
+    }
+
+    /// Selected table rows that still exist in the library.
+    private var selectedIDs: [Int] {
+        tableSelection.compactMap { $0 }.filter { store.series(id: $0) != nil }.sorted()
     }
 
     var body: some View {
@@ -115,6 +123,26 @@ struct SeriesListView: View {
                 }
             }
         }
+        .sheet(item: $bulkEdit) { target in
+            ArrBulkEditSheet(kind: .sonarr, count: target.count, profiles: store.profiles, rootFolders: store.rootFolders,
+                             tags: store.tags, createTag: { label in
+                try? await store.client.createTag(label).also { t in store.tags.append(t) }
+            }) { changes in
+                try await store.client.editSeries(ids: target.ids, changes)
+                await store.load(force: true)
+            }
+        }
+        .sheet(item: $bulkDelete) { target in
+            DeleteMediaSheet(title: "", titles: target.ids.compactMap { store.series(id: $0)?.title },
+                             exclusionLabel: "Add import list exclusion") { files, excl in
+                app.run("Deleted \(target.count) series") {
+                    try await store.client.deleteSeries(ids: target.ids, deleteFiles: files, addExclusion: excl)
+                    target.ids.forEach { store.removeLocal(seriesId: $0) }
+                    tableSelection = []
+                }
+            }
+        }
+        .sheet(item: $seasonPass) { target in SeasonPassSheet(store: store, initialSelection: Set(target.ids)) }
     }
 
     @ToolbarContentBuilder
@@ -139,6 +167,16 @@ struct SeriesListView: View {
         }
         ToolbarSpacer(.fixed)
         ToolbarItemGroup {
+            if layout == .list, !selectedIDs.isEmpty {
+                Button { bulkEdit = BulkIDs(ids: selectedIDs) } label: {
+                    Label("Edit \(selectedIDs.count) Selected", systemImage: "slider.horizontal.3")
+                }
+                .help("Edit \(selectedIDs.count) selected series")
+            }
+            Button { seasonPass = BulkIDs(ids: layout == .list ? selectedIDs : []) } label: {
+                Label("Season Pass", systemImage: "square.stack.3d.up")
+            }
+            .help("Season Pass")
             Menu {
                 Button("Search All Missing") { app.run("Searching missing episodes") { try await store.client.command("MissingEpisodeSearch", ["monitored": true]) } }
                 Button("Search Cutoff Unmet") { app.run("Searching cutoff unmet") { try await store.client.command("CutoffUnmetEpisodeSearch", ["monitored": true]) } }
@@ -204,9 +242,38 @@ struct SeriesListView: View {
             TableColumn("Status") { s in Pill(text: s.isContinuing ? "Continuing" : "Ended", color: s.isContinuing ? .green : .secondary) }.width(90)
         }
         .contextMenu(forSelectionType: SonarrSeries.ID.self) { ids in
-            if let id = ids.first ?? nil, let s = store.series(id: id) { contextMenu(s) }
+            let ids = ids.compactMap { $0 }.sorted()
+            if ids.count == 1, let s = store.series(id: ids[0]) {
+                contextMenu(s)
+            } else if ids.count > 1 {
+                bulkMenu(ids)
+            }
         } primaryAction: { ids in
             if let id = ids.first ?? nil { app.paths[.series, default: NavigationPath()].append(SeriesRoute(id: id)) }
+        }
+    }
+
+    @ViewBuilder
+    private func bulkMenu(_ ids: [Int]) -> some View {
+        Button("Edit \(ids.count) Series…", systemImage: "slider.horizontal.3") { bulkEdit = BulkIDs(ids: ids) }
+        Button("Season Pass…", systemImage: "square.stack.3d.up") { seasonPass = BulkIDs(ids: ids) }
+        Divider()
+        Button("Search \(ids.count) Series", systemImage: "magnifyingglass") {
+            app.run("Searching \(ids.count) series") { try await store.client.searchSeries(ids: ids) }
+        }
+        Button("Monitor", systemImage: "bookmark") { setMonitored(ids, true) }
+        Button("Unmonitor", systemImage: "bookmark.slash") { setMonitored(ids, false) }
+        Button("Refresh & Scan", systemImage: "arrow.clockwise") {
+            app.run("Refreshing \(ids.count) series") { for id in ids { try await store.client.refreshSeries(id: id) } }
+        }
+        Divider()
+        Button("Delete \(ids.count) Series…", systemImage: "trash", role: .destructive) { bulkDelete = BulkIDs(ids: ids) }
+    }
+
+    private func setMonitored(_ ids: [Int], _ monitored: Bool) {
+        app.run(monitored ? "Monitored \(ids.count) series" : "Unmonitored \(ids.count) series") {
+            try await store.client.editSeries(ids: ids, ArrEditorChanges(monitored: monitored))
+            await store.load(force: true)
         }
     }
 
@@ -222,6 +289,7 @@ struct SeriesListView: View {
                 }
             }
             Button("Refresh & Scan", systemImage: "arrow.clockwise") { app.run("Refreshing \(s.title)") { try await store.client.refreshSeries(id: id) } }
+            Button("Season Pass…", systemImage: "square.stack.3d.up") { seasonPass = BulkIDs(ids: [id]) }
             Divider()
             if let base = store.client.http.baseURL, let slug = s.titleSlug {
                 Button("Open in Sonarr", systemImage: "safari") { openWeb(base.absoluteString + "/series/\(slug)") }

@@ -289,6 +289,8 @@ struct HistoryRow: View {
 /// Delete confirmation with options common to Radarr/Sonarr.
 struct DeleteMediaSheet: View {
     var title: String
+    /// When more than one item is being deleted, their titles (listed for confirmation).
+    var titles: [String] = []
     var exclusionLabel: String
     var onDelete: (_ deleteFiles: Bool, _ addExclusion: Bool) -> Void
     @Environment(\.dismiss) private var dismiss
@@ -297,7 +299,21 @@ struct DeleteMediaSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Label("Delete “\(title)”?", systemImage: "trash").font(.title3.bold())
+            if titles.count > 1 {
+                Label("Delete \(titles.count) items?", systemImage: "trash").font(.title3.bold())
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 4) {
+                        ForEach(Array(titles.enumerated()), id: \.offset) { _, t in
+                            Text(t).lineLimit(1).frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                    }
+                    .padding(10)
+                }
+                .frame(maxHeight: 160)
+                .glassEffect(.regular, in: .rect(cornerRadius: 10))
+            } else {
+                Label("Delete “\(titles.first ?? title)”?", systemImage: "trash").font(.title3.bold())
+            }
             Toggle("Delete files from disk", isOn: $deleteFiles)
             Toggle(exclusionLabel, isOn: $addExclusion)
             if deleteFiles {

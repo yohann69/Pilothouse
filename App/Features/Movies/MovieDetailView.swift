@@ -12,6 +12,7 @@ struct MovieDetailView: View {
     @State private var queue: [ArrQueueItem] = []
     @State private var showReleases = false
     @State private var showEdit = false
+    @State private var showRename = false
     @State private var showDelete = false
     @State private var deletingFile: RadarrMovieFile?
 
@@ -97,6 +98,15 @@ struct MovieDetailView: View {
                           grab: { try await store.client.grab(release: $0, movieId: movieId) })
         }
         .sheet(isPresented: $showEdit) { EditMovieSheet(store: store, movie: m) }
+        .sheet(isPresented: $showRename) {
+            RenamePreviewSheet(title: m.title) {
+                try await store.client.renamePreview(movieId: movieId)
+            } rename: { ids in
+                try await store.client.renameFiles(movieId: movieId, fileIds: ids)
+                try? await Task.sleep(for: .seconds(2))
+                await load()
+            }
+        }
         .sheet(isPresented: $showDelete) {
             DeleteMediaSheet(title: m.title, exclusionLabel: "Add list exclusion (prevent re-adding from lists)") { files, excl in
                 app.run("Deleted \(m.title)") {
@@ -167,7 +177,7 @@ struct MovieDetailView: View {
                 } label: { Label("Refresh", systemImage: "arrow.clockwise") }
                     .buttonStyle(.glass)
                 Menu {
-                    Button("Rename Files") { app.run("Renaming files") { try await store.client.renameMovies(ids: [movieId]) } }
+                    Button("Rename Files…") { showRename = true }
                     Button("Rescan Disk") { app.run("Rescanning") { try await store.client.rescanMovie(id: movieId) } }
                     Divider()
                     if let t = m.youTubeTrailerId, !t.isEmpty { Button("Watch Trailer") { openWeb("https://www.youtube.com/watch?v=\(t)") } }

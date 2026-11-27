@@ -56,6 +56,8 @@ struct MoviesView: View {
     @State private var search = ""
     @State private var showAdd = false
     @State private var deleting: RadarrMovie?
+    @State private var bulkEdit: BulkIDs?
+    @State private var bulkDelete: BulkIDs?
     @State private var tableSelection = Set<RadarrMovie.ID>()
     @State private var tableSort = [KeyPathComparator(\RadarrMovie.sortKey)]
 
@@ -79,6 +81,11 @@ struct MoviesView: View {
             return ascending ? r : !r
         }
         return list
+    }
+
+    /// Selected table rows that still exist in the library.
+    private var selectedIDs: [Int] {
+        tableSelection.compactMap { $0 }.filter { store.movie(id: $0) != nil }.sorted()
     }
 
     var body: some View {
@@ -111,6 +118,25 @@ struct MoviesView: View {
                 app.run("Deleted \(m.title)") {
                     try await store.client.deleteMovie(id: m.id!, deleteFiles: files, addExclusion: excl)
                     store.removeLocal(movieId: m.id!)
+                }
+            }
+        }
+        .sheet(item: $bulkEdit) { target in
+            ArrBulkEditSheet(kind: .radarr, count: target.count, profiles: store.profiles, rootFolders: store.rootFolders,
+                             tags: store.tags, createTag: { label in
+                try? await store.client.createTag(label).also { t in store.tags.append(t) }
+            }) { changes in
+                try await store.client.editMovies(ids: target.ids, changes)
+                await store.load(force: true)
+            }
+        }
+        .sheet(item: $bulkDelete) { target in
+            DeleteMediaSheet(title: "", titles: target.ids.compactMap { store.movie(id: $0)?.title },
+                             exclusionLabel: "Add list exclusion (prevent re-adding from lists)") { files, excl in
+                app.run("Deleted \(target.count) movies") {
+                    try await store.client.deleteMovies(ids: target.ids, deleteFiles: files, addExclusion: excl)
+                    target.ids.forEach { store.removeLocal(movieId: $0) }
+                    tableSelection = []
                 }
             }
         }
@@ -155,6 +181,12 @@ struct MoviesView: View {
         }
         ToolbarSpacer(.fixed)
         ToolbarItemGroup {
+            if layout == .list, !selectedIDs.isEmpty {
+                Button { bulkEdit = BulkIDs(ids: selectedIDs) } label: {
+                    Label("Edit \(selectedIDs.count) Selected", systemImage: "slider.horizontal.3")
+                }
+                .help("Edit \(selectedIDs.count) selected movies")
+            }
             Menu {
                 Button("Search All Missing") { app.run("Searching all missing movies") { try await store.client.command("MissingMoviesSearch") } }
                 Button("Search Cutoff Unmet") { app.run("Searching cutoff unmet movies") { try await store.client.command("CutoffUnmetMoviesSearch") } }
@@ -217,9 +249,37 @@ struct MoviesView: View {
             TableColumn("Release", value: \.releaseValue) { m in Text(Fmt.date(m.primaryRelease)) }.width(95)
         }
         .contextMenu(forSelectionType: RadarrMovie.ID.self) { ids in
-            if let id = ids.first ?? nil, let m = store.movie(id: id) { contextMenu(m) }
+            let ids = ids.compactMap { $0 }.sorted()
+            if ids.count == 1, let m = store.movie(id: ids[0]) {
+                contextMenu(m)
+            } else if ids.count > 1 {
+                bulkMenu(ids)
+            }
         } primaryAction: { ids in
             if let id = ids.first ?? nil { app.paths[.movies, default: NavigationPath()].append(MovieRoute(id: id)) }
+        }
+    }
+
+    @ViewBuilder
+    private func bulkMenu(_ ids: [Int]) -> some View {
+        Button("Edit \(ids.count) Movies…", systemImage: "slider.horizontal.3") { bulkEdit = BulkIDs(ids: ids) }
+        Divider()
+        Button("Search \(ids.count) Movies", systemImage: "magnifyingglass") {
+            app.run("Searching \(ids.count) movies") { try await store.client.searchMovies(ids: ids) }
+        }
+        Button("Monitor", systemImage: "bookmark") { setMonitored(ids, true) }
+        Button("Unmonitor", systemImage: "bookmark.slash") { setMonitored(ids, false) }
+        Button("Refresh & Scan", systemImage: "arrow.clockwise") {
+            app.run("Refreshing \(ids.count) movies") { try await store.client.refreshMovies(ids: ids) }
+        }
+        Divider()
+        Button("Delete \(ids.count) Movies…", systemImage: "trash", role: .destructive) { bulkDelete = BulkIDs(ids: ids) }
+    }
+
+    private func setMonitored(_ ids: [Int], _ monitored: Bool) {
+        app.run(monitored ? "Monitored \(ids.count) movies" : "Unmonitored \(ids.count) movies") {
+            try await store.client.editMovies(ids: ids, ArrEditorChanges(monitored: monitored))
+            await store.load(force: true)
         }
     }
 

@@ -13,6 +13,7 @@ struct SeriesDetailView: View {
     @State private var expanded: Set<Int> = []
     @State private var releaseTarget: ReleaseTarget?
     @State private var showEdit = false
+    @State private var showRename = false
     @State private var showDelete = false
     @State private var showHistory = false
     @State private var selectedEpisode: SonarrEpisode?
@@ -97,6 +98,15 @@ struct SeriesDetailView: View {
             }
         }
         .sheet(isPresented: $showEdit) { EditSeriesSheet(store: store, series: s) }
+        .sheet(isPresented: $showRename) {
+            RenamePreviewSheet(title: s.title) {
+                try await store.client.renamePreview(seriesId: seriesId)
+            } rename: { ids in
+                try await store.client.renameFiles(seriesId: seriesId, fileIds: ids)
+                try? await Task.sleep(for: .seconds(2))
+                await load(initial: false)
+            }
+        }
         .sheet(isPresented: $showHistory) { SeriesHistorySheet(store: store, series: s) }
         .sheet(isPresented: $showDelete) {
             DeleteMediaSheet(title: s.title, exclusionLabel: "Add import list exclusion") { files, excl in
@@ -154,7 +164,7 @@ struct SeriesDetailView: View {
                 } label: { Label("Refresh", systemImage: "arrow.clockwise") }
                     .buttonStyle(.glass)
                 Menu {
-                    Button("Rename Files") { app.run("Renaming") { try await store.client.renameSeries(ids: [seriesId]) } }
+                    Button("Rename Files…") { showRename = true }
                     Button("Rescan Disk") { app.run("Rescanning") { try await store.client.rescanSeries(id: seriesId) } }
                     Divider()
                     if let base = store.client.http.baseURL, let slug = s.titleSlug {
