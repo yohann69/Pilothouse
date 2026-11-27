@@ -30,13 +30,17 @@ struct DashboardView: View {
         }
     }
 
+    @State private var drives: [StorageInsightsView.Drive] = []
+
     var body: some View {
         NavigationStack(path: app.path(.dashboard)) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     greeting
+                    // Live streams span the full width, above everything, and only while someone watches.
+                    if cards.contains(.nowPlaying) { NowPlayingCard() }
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 420), spacing: 18, alignment: .top)], spacing: 18) {
-                        ForEach(cards) { card($0) }
+                        ForEach(cards.filter { $0 != .nowPlaying }) { card($0) }
                     }
                 }
                 .padding(22)
@@ -218,15 +222,18 @@ struct DashboardView: View {
 
     private var diskCard: some View {
         GlassCard(title: DashboardCard.disk.title, symbol: DashboardCard.disk.symbol, tint: .teal) {
-            if disks.isEmpty { Text("No disk information.").foregroundStyle(.secondary) }
-            ForEach(disks) { d in
+            if drives.isEmpty { Text("No disk information.").foregroundStyle(.secondary) }
+            ForEach(drives) { d in
                 VStack(alignment: .leading, spacing: 4) {
                     HStack {
-                        Text(d.label?.nilIfEmpty ?? d.path).font(.callout).lineLimit(1)
+                        Text(d.title).font(.callout).lineLimit(1)
                         Spacer()
-                        Text("\(d.freeSpace.byteString) free").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                        Text("\(d.free.byteString) free").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                     }
-                    LinearProgress(value: d.usedFraction, tint: d.usedFraction > 0.9 ? .red : d.usedFraction > 0.75 ? .orange : .teal, height: 7)
+                    if d.total != nil {
+                        LinearProgress(value: d.usedFraction, tint: d.usedFraction > 0.9 ? .red : d.usedFraction > 0.75 ? .orange : .teal, height: 7)
+                    }
+                    Text(d.paths.joined(separator: " · ")).font(.caption2.monospaced()).foregroundStyle(.tertiary).lineLimit(1)
                 }
             }
         }
@@ -324,6 +331,11 @@ struct DashboardView: View {
         }
         var seen = Set<String>()
         d = d.filter { seen.insert($0.path).inserted && $0.totalSpace > 0 }
+        // The real media drives come from the root folders (see Storage).
+        var roots: [ArrRootFolder] = []
+        for s in app.allRadarr { roots += (try? await s.client.rootFolders()) ?? [] }
+        for s in app.allSonarr { roots += (try? await s.client.rootFolders()) ?? [] }
+        drives = StorageInsightsView.drives(spaces: d, roots: roots)
         return (h, d)
     }
 }

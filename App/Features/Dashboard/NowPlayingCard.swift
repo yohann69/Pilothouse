@@ -22,6 +22,21 @@ struct NowPlayingCard: View {
     @State private var reason = ""
 
     var body: some View {
+        // Only takes room while something plays (or a server can't be reached); the polling keeps running.
+        Group {
+            if !sessions.isEmpty || !failures.isEmpty { card.transition(.move(edge: .top).combined(with: .opacity)) }
+            else { Color.clear.frame(height: 0) }
+        }
+        .animation(Motion.smooth, value: sessions.count)
+        .task {
+            while !Task.isCancelled {
+                await load()
+                try? await Task.sleep(for: .seconds(5))
+            }
+        }
+    }
+
+    private var card: some View {
         GlassCard(title: DashboardCard.nowPlaying.title, symbol: DashboardCard.nowPlaying.symbol, tint: .pink) {
             if !sessions.isEmpty {
                 HStack(spacing: 12) {
@@ -43,12 +58,6 @@ struct NowPlayingCard: View {
             }
             ForEach(failures, id: \.self) { f in
                 Label(f, systemImage: "exclamationmark.triangle.fill").font(.caption).foregroundStyle(.orange)
-            }
-        }
-        .task {
-            while !Task.isCancelled {
-                await load()
-                try? await Task.sleep(for: .seconds(5))
             }
         }
         .alert("Stop Playback", isPresented: Binding(get: { stopping != nil }, set: { if !$0 { stopping = nil } })) {
