@@ -176,6 +176,8 @@ final class AppModel {
     var torrentTool: TorrentTool?
     var globalSearchText = ""
     var showCommandPalette = false
+    /// A title the command palette asked the Library to open.
+    var pendingCinemaItem: CinemaItem?
 
     /// Every configured instance's store, keyed by config id.
     private(set) var radarrStores: [UUID: RadarrStore] = [:]

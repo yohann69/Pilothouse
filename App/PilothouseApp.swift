@@ -92,6 +92,11 @@ struct AppCommands: Commands {
             .keyboardShortcut("o", modifiers: [.command])
             .disabled(!app.isConfigured(.qbittorrent))
         }
+        CommandGroup(before: .toolbar) {
+            Button("Go to Anything…") { app.showCommandPalette.toggle() }
+                .keyboardShortcut("k", modifiers: .command)
+            Divider()
+        }
         CommandGroup(after: .toolbar) {
             Button("Refresh") { refresh?() }
                 .keyboardShortcut("r", modifiers: [.command])

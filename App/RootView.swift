@@ -32,6 +32,9 @@ struct RootView: View {
             }
         }
         .animation(.easeInOut(duration: 0.45), value: app.mode)
+        .overlay {
+            if app.showCommandPalette { CommandPalette().transition(.opacity) }
+        }
         .sheet(isPresented: $app.showAddTorrent) {
             if let store = app.torrents {
                 AddTorrentSheet(store: store, initialMagnet: app.pendingMagnet, initialFiles: app.pendingTorrentFiles)
@@ -49,6 +52,11 @@ struct RootView: View {
                                                                 mediaIndex: mediaIndex, audioStreamID: audio, subtitleStreamID: subtitle))
             }
             if let seerr = app.seerr { await seerr.loadBasics() }
+            #if DEBUG
+            if ProcessInfo.processInfo.environment["PILOTHOUSE_PALETTE"] != nil {
+                try? await Task.sleep(for: .seconds(3)); app.showCommandPalette = true
+            }
+            #endif
         }
     }
 

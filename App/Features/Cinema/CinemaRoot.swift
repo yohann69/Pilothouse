@@ -100,6 +100,12 @@ struct CinemaRoot: View {
             }
         }
         .coordinateSpace(.named("cinema"))
+        .onChange(of: app.pendingCinemaItem) { _, item in
+            guard let item else { return }
+            app.pendingCinemaItem = nil
+            cinema.path = NavigationPath()
+            cinema.open(item)
+        }
         .background(MouseBackButton { cinema.back() })
         .environment(cinema)
         .preferredColorScheme(.dark)
