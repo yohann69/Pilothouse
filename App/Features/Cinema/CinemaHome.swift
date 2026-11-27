@@ -76,6 +76,7 @@ struct Spotlight: View {
     @Environment(CinemaState.self) private var cinema
     @AppStorage("cinema.autoplayTrailers") private var autoplay = true
     @AppStorage("cinema.trailerSound") private var sound = false
+    @AppStorage("cinema.openingNightSeen") private var introDone = false
     @State private var index = 0
     @State private var trailerOn = false
     @State private var trailerPlaying = false
@@ -171,7 +172,7 @@ struct Spotlight: View {
         .frame(height: height)
         .onHover { hovering = $0 }
         // Restart when the title or its data changes (the first render can come from a cache without trailers).
-        .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")") { await run() }
+        .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")|\(introDone)") { await run() }
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
         .onDisappear { trailerOn = false }
     }
@@ -185,7 +186,8 @@ struct Spotlight: View {
         var elapsed = 0.0
         while !Task.isCancelled {
             try? await Task.sleep(for: .seconds(tick))
-            guard cinema.theater == nil, cinema.path.isEmpty else { continue }
+            // Hold while the opening animation, a trailer or another page is in front.
+            guard introDone, cinema.theater == nil, cinema.path.isEmpty else { continue }
             elapsed += tick
             // The trailer starts regardless of the pointer; only the auto-advance pauses while you hover.
             if elapsed > 2.5, autoplay, item.trailerKey != nil, !trailerOn {
