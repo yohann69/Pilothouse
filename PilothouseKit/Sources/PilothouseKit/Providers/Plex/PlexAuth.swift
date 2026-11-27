@@ -62,7 +62,39 @@ public struct PlexServer: Sendable, Hashable, Identifiable {
         }
     }
 
-    /// Primary and fallback URLs for a `ServiceConfig` (best local, best remote).
+    /// Probes every advertised address (in parallel) and returns primary/fallback URLs that actually answer.
+    /// Servers often advertise addresses that only exist inside Docker or a VM, so preference order alone isn't enough.
+    public func reachableURLs(token: String?, timeout: TimeInterval = 3) async -> (primary: String, fallback: String)? {
+        let candidates = preferredConnections
+        let ok: [Int] = await withTaskGroup(of: Int?.self) { g in
+            for (i, c) in candidates.enumerated() {
+                g.addTask { await Self.answers(c.uri, token: token, timeout: timeout) ? i : nil }
+            }
+            var out: [Int] = []
+            for await i in g { if let i { out.append(i) } }
+            return out.sorted()
+        }
+        let live = ok.map { candidates[$0] }
+        guard let first = live.first else { return nil }
+        let fallback = live.first { $0.isLocal != first.isLocal }?.uri ?? candidates.first { !$0.isLocal && !$0.isRelay }?.uri ?? ""
+        return (first.uri, fallback)
+    }
+
+    static func answers(_ uri: String, token: String?, timeout: TimeInterval) async -> Bool {
+        guard let url = URL(string: uri)?.appending(path: "identity") else { return false }
+        var req = URLRequest(url: url, timeoutInterval: timeout)
+        req.setValue("application/json", forHTTPHeaderField: "Accept")
+        if let token { req.setValue(token, forHTTPHeaderField: "X-Plex-Token") }
+        let cfg = URLSessionConfiguration.ephemeral
+        cfg.timeoutIntervalForRequest = timeout
+        cfg.timeoutIntervalForResource = timeout
+        let session = URLSession(configuration: cfg)
+        defer { session.invalidateAndCancel() }
+        guard let (_, resp) = try? await session.data(for: req), let http = resp as? HTTPURLResponse else { return false }
+        return (200..<500).contains(http.statusCode) && http.statusCode != 404
+    }
+
+    /// Primary and fallback URLs for a `ServiceConfig` (best local, best remote), by preference only.
     public var suggestedURLs: (primary: String, fallback: String)? {
         let ordered = preferredConnections.filter { !$0.isRelay }
         guard let first = ordered.first ?? preferredConnections.first else { return nil }

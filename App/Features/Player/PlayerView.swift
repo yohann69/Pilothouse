@@ -188,16 +188,16 @@ struct PlayerView: View {
                             ForEach([0.5, 0.75, 1, 1.25, 1.5, 1.75, 2] as [Float], id: \.self) { r in Text(r == 1 ? "Normal" : String(format: "%g×", r)).tag(r) }
                         }
                         .pickerStyle(.inline)
-                    } label: { Image(systemName: "gauge.with.dots.needle.50percent") }
+                    } label: { Image(systemName: "gauge.with.dots.needle.50percent").accessibilityLabel("Playback Speed") }
                         .menuIndicator(.hidden).fixedSize().help("Playback speed")
-                    Button { withAnimation(Motion.snappy) { showStats.toggle() } } label: { Image(systemName: "info.circle") }.help("Stats for nerds (I)")
-                    Button { controller.fillScreen.toggle() } label: { Image(systemName: controller.fillScreen ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right") }
+                    Button { withAnimation(Motion.snappy) { showStats.toggle() } } label: { Image(systemName: "info.circle").accessibilityLabel("Playback Details") }.help("Stats for nerds (I)")
+                    Button { controller.fillScreen.toggle() } label: { Image(systemName: controller.fillScreen ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right").accessibilityLabel(controller.fillScreen ? "Fit to Window" : "Fill Window") }
                         .help(controller.fillScreen ? "Fit" : "Fill")
                     if pip != nil {
-                        Button { togglePiP() } label: { Image(systemName: "pip.enter") }.help("Picture in Picture (P)")
+                        Button { togglePiP() } label: { Image(systemName: "pip.enter").accessibilityLabel("Picture in Picture") }.help("Picture in Picture (P)")
                     }
                     AirPlayButton().frame(width: 26, height: 22).help("AirPlay")
-                    Button { toggleFullScreen() } label: { Image(systemName: "arrow.up.backward.and.arrow.down.forward") }.help("Full Screen (F)")
+                    Button { toggleFullScreen() } label: { Image(systemName: "arrow.up.backward.and.arrow.down.forward").accessibilityLabel("Full Screen") }.help("Full Screen (F)")
                 }
                 .buttonStyle(.plain)
                 .font(.title3)
@@ -237,7 +237,7 @@ struct PlayerView: View {
                         Button { controller.selectAudio(a) } label: { checkLabel(a.displayTitle, a.id == controller.audio?.id) }
                     }
                 }
-            } label: { Image(systemName: "waveform") }
+            } label: { Image(systemName: "waveform").accessibilityLabel("Audio Track") }
                 .menuIndicator(.hidden).fixedSize().help("Audio (A)")
             Menu {
                 Button { controller.selectSubtitle(nil) } label: { checkLabel("Off", controller.subtitle == nil) }
@@ -253,7 +253,7 @@ struct PlayerView: View {
                     Button("Reset") { controller.subtitleOffset = 0 }
                 }
                 Button("Subtitle Style…") { showSubtitleStyle = true }
-            } label: { Image(systemName: controller.subtitle == nil ? "captions.bubble" : "captions.bubble.fill") }
+            } label: { Image(systemName: controller.subtitle == nil ? "captions.bubble" : "captions.bubble.fill").accessibilityLabel("Subtitles") }
                 .menuIndicator(.hidden).fixedSize().help("Subtitles (S)")
         }
     }

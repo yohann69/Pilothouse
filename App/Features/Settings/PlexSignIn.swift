@@ -10,6 +10,7 @@ struct PlexSignInSection: View {
     @State private var servers: [PlexServer] = []
     @State private var accountToken = ""
     @State private var error: String?
+    @State private var probing = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -25,6 +26,13 @@ struct PlexSignInSection: View {
                     Button("Cancel") { task?.cancel() }.buttonStyle(.link)
                 } else if !config.token.isEmpty {
                     Label("Signed in", systemImage: "checkmark.seal.fill").foregroundStyle(.green)
+                    if probing {
+                        ProgressView().controlSize(.small)
+                        Text("Finding the best address…").foregroundStyle(.secondary)
+                    } else {
+                        Button("Find Best Address", action: findBestAddress)
+                            .help("Test every address the server advertises and keep one that answers")
+                    }
                 }
             }
             if servers.count > 1 {
@@ -71,5 +79,38 @@ struct PlexSignInSection: View {
             config.fallbackURL = urls.fallback
         }
         if config.name.isEmpty || config.name.hasPrefix(ServiceKind.plex.displayName) { config.name = server.name }
+        Task { await pickReachable(server) }
+    }
+
+    /// Replaces the preferred address with one that really answers from this Mac.
+    private func pickReachable(_ server: PlexServer) async {
+        probing = true
+        defer { probing = false }
+        if let urls = await server.reachableURLs(token: server.accessToken ?? accountToken) {
+            config.url = urls.primary
+            config.fallbackURL = urls.fallback
+            error = nil
+        } else {
+            error = "None of \(server.name)'s addresses answered from this Mac. Check that it's on, or enter its address manually."
+        }
+    }
+
+    /// Uses the saved token to look the server up again and pick a reachable address (no new sign-in).
+    private func findBestAddress() {
+        guard !config.token.isEmpty else { return }
+        Task {
+            probing = true
+            do {
+                let all = try await PlexAuth().servers(token: config.token)
+                guard let server = all.first(where: { $0.id == config.userID }) ?? all.first(where: \.owned) ?? all.first else {
+                    error = "This account can't see any Plex server."; probing = false; return
+                }
+                servers = all
+                await pickReachable(server)
+            } catch {
+                self.error = error.localizedDescription
+                probing = false
+            }
+        }
     }
 }
