@@ -67,7 +67,7 @@ struct TorrentInspector: View {
         case general, activity, content, trackers, peers, sources
         var id: String { rawValue }
         var label: String {
-            switch self { case .general: "General"; case .activity: "Activity"; case .content: "Content"; case .trackers: "Trackers"; case .peers: "Peers"; case .sources: "HTTP" }
+            switch self { case .general: String(localized: "General"); case .activity: String(localized: "Activity"); case .content: String(localized: "Content"); case .trackers: String(localized: "Trackers"); case .peers: String(localized: "Peers"); case .sources: String(localized: "HTTP") }
         }
     }
 

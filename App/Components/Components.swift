@@ -18,7 +18,7 @@ struct GlassCard<Content: View>: View {
         VStack(alignment: .leading, spacing: 12) {
             if let title {
                 Label {
-                    Text(title).font(.headline)
+                    Text(LocalizedStringKey(title)).font(.headline)
                 } icon: {
                     if let symbol { Image(systemName: symbol).foregroundStyle(tint ?? .accentColor) }
                 }
@@ -37,8 +37,8 @@ struct SectionHeader: View {
     var subtitle: String?
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
-            Text(title).font(.title3.weight(.semibold))
-            if let subtitle { Text(subtitle).font(.subheadline).foregroundStyle(.secondary) }
+            Text(LocalizedStringKey(title)).font(.title3.weight(.semibold))
+            if let subtitle { Text(LocalizedStringKey(subtitle)).font(.subheadline).foregroundStyle(.secondary) }
             Spacer()
         }
     }
@@ -52,7 +52,7 @@ struct Pill: View {
     var body: some View {
         HStack(spacing: 4) {
             if let symbol { Image(systemName: symbol).imageScale(.small) }
-            Text(text).lineLimit(1)
+            Text(LocalizedStringKey(text)).lineLimit(1)
         }
         .font(.caption.weight(.medium))
         .padding(.horizontal, 8)
@@ -75,7 +75,7 @@ struct StatTile: View {
                 .frame(width: 36)
             VStack(alignment: .leading, spacing: 2) {
                 Text(value).font(.title3.weight(.semibold)).monospacedDigit().contentTransition(.numericText())
-                Text(title).font(.caption).foregroundStyle(.secondary)
+                Text(LocalizedStringKey(title)).font(.caption).foregroundStyle(.secondary)
             }
             Spacer(minLength: 0)
         }

@@ -17,7 +17,7 @@ struct QBPreferencesSheet: View {
         case downloads, connection, speed, bittorrent, queueing
         var id: String { rawValue }
         var label: String {
-            switch self { case .downloads: "Downloads"; case .connection: "Connection"; case .speed: "Speed"; case .bittorrent: "BitTorrent"; case .queueing: "Queueing & Seeding" }
+            switch self { case .downloads: String(localized: "Downloads"); case .connection: String(localized: "Connection"); case .speed: String(localized: "Speed"); case .bittorrent: String(localized: "BitTorrent"); case .queueing: String(localized: "Queueing & Seeding") }
         }
         var symbol: String {
             switch self { case .downloads: "arrow.down.circle"; case .connection: "network"; case .speed: "speedometer"; case .bittorrent: "point.3.connected.trianglepath.dotted"; case .queueing: "list.number" }

@@ -176,7 +176,7 @@ struct CinemaSearch: View {
 
     private func section(_ title: String, _ items: [CinemaItem]) -> some View {
         VStack(alignment: .leading, spacing: 18) {
-            Text(title).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+            Text(LocalizedStringKey(title)).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 190), spacing: 22, alignment: .top)], spacing: 30) {
                 ForEach(items.prefix(40)) { CinemaPoster(item: $0, width: 150) }
             }

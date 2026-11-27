@@ -8,7 +8,7 @@ final class CinemaState {
     enum Tab: String, CaseIterable, Identifiable { case home, explore, movies, shows, music, myList, search
         var id: String { rawValue }
         var title: String {
-            switch self { case .home: "Home"; case .explore: "Explore"; case .movies: "Movies"; case .shows: "Shows"; case .music: "Music"; case .myList: "My List"; case .search: "Search" }
+            switch self { case .home: String(localized: "Home"); case .explore: String(localized: "Explore"); case .movies: String(localized: "Movies"); case .shows: String(localized: "Shows"); case .music: String(localized: "Music"); case .myList: String(localized: "My List"); case .search: String(localized: "Search") }
         }
     }
     var tab: Tab = .home

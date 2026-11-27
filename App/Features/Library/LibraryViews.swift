@@ -23,7 +23,7 @@ struct LibraryItem: Identifiable, Hashable {
     func hash(into h: inout Hasher) { h.combine(id) }
 
     var subtitle: String {
-        [year.map(String.init), kind == .movie ? "Movie" : "Show"].compactMap { $0 }.joined(separator: " · ")
+        [year.map(String.init), kind == .movie ? String(localized: "Movie") : String(localized: "Show")].compactMap { $0 }.joined(separator: " · ")
     }
 }
 
@@ -435,13 +435,13 @@ struct LibraryBrowseView: View {
         case all, available, coming, inProgress
         var id: String { rawValue }
         var label: String {
-            switch self { case .all: "All"; case .available: "Available"; case .coming: "On Its Way"; case .inProgress: "Incomplete" }
+            switch self { case .all: String(localized: "All"); case .available: String(localized: "Available"); case .coming: String(localized: "On Its Way"); case .inProgress: String(localized: "Incomplete") }
         }
     }
     enum Sort: String, CaseIterable, Identifiable {
         case title, added, year
         var id: String { rawValue }
-        var label: String { switch self { case .title: "Title"; case .added: "Date Added"; case .year: "Year" } }
+        var label: String { switch self { case .title: String(localized: "Title"); case .added: String(localized: "Date Added"); case .year: String(localized: "Year") } }
     }
 
     /// Poster sizes the pinch gesture snaps to.

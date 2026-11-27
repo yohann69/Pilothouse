@@ -15,15 +15,15 @@ struct IndexersView: View {
         var id: String { rawValue }
         var title: String {
             switch self {
-            case .indexers: "Indexers"
-            case .stats: "Stats"
-            case .history: "History"
-            case .proxies: "Proxies"
-            case .apps: "Apps"
-            case .clients: "Download Clients"
-            case .profiles: "Sync Profiles"
-            case .connections: "Connections"
-            case .tags: "Tags"
+            case .indexers: String(localized: "Indexers")
+            case .stats: String(localized: "Stats")
+            case .history: String(localized: "History")
+            case .proxies: String(localized: "Proxies")
+            case .apps: String(localized: "Apps")
+            case .clients: String(localized: "Download Clients")
+            case .profiles: String(localized: "Sync Profiles")
+            case .connections: String(localized: "Connections")
+            case .tags: String(localized: "Tags")
             }
         }
         var symbol: String {

@@ -7,13 +7,13 @@ enum SeriesFilter: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .all: "All Series"
-        case .monitored: "Monitored"
-        case .unmonitored: "Unmonitored"
-        case .continuing: "Continuing"
-        case .ended: "Ended"
-        case .missing: "Missing Episodes"
-        case .complete: "Complete"
+        case .all: String(localized: "All Series")
+        case .monitored: String(localized: "Monitored")
+        case .unmonitored: String(localized: "Unmonitored")
+        case .continuing: String(localized: "Continuing")
+        case .ended: String(localized: "Ended")
+        case .missing: String(localized: "Missing Episodes")
+        case .complete: String(localized: "Complete")
         }
     }
     func matches(_ s: SonarrSeries) -> Bool {
@@ -35,14 +35,14 @@ enum SeriesSort: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .title: "Title"
-        case .year: "Year"
-        case .added: "Date Added"
-        case .nextAiring: "Next Airing"
-        case .previousAiring: "Previous Airing"
-        case .size: "Size on Disk"
-        case .episodes: "Episode Progress"
-        case .network: "Network"
+        case .title: String(localized: "Title")
+        case .year: String(localized: "Year")
+        case .added: String(localized: "Date Added")
+        case .nextAiring: String(localized: "Next Airing")
+        case .previousAiring: String(localized: "Previous Airing")
+        case .size: String(localized: "Size on Disk")
+        case .episodes: String(localized: "Episode Progress")
+        case .network: String(localized: "Network")
         }
     }
 }

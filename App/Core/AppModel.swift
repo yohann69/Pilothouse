@@ -20,30 +20,30 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var title: String {
         switch self {
-        case .home: "Home"
-        case .mediaLibrary: "Library"
-        case .browseMovies: "Movies"
-        case .browseShows: "Shows"
-        case .dashboard: "Dashboard"
-        case .calendar: "Calendar"
-        case .activity: "Activity"
-        case .movies: "Movies"
-        case .series: "Series"
-        case .discover: "Discover"
-        case .requests: "Requests"
-        case .issues: "Issues"
-        case .torrents: "Torrents"
-        case .downloads: "All Downloads"
-        case .maintenance: "Maintenance"
-        case .music: "Music"
-        case .subtitles: "Subtitles"
-        case .storage: "Storage"
-        case .jackett: "Jackett"
-        case .ombi: "Ombi Requests"
-        case .viewing: "Viewing"
-        case .search: "Search"
-        case .indexers: "Indexers"
-        case .system: "System"
+        case .home: String(localized: "Home")
+        case .mediaLibrary: String(localized: "Library")
+        case .browseMovies: String(localized: "Movies")
+        case .browseShows: String(localized: "Shows")
+        case .dashboard: String(localized: "Dashboard")
+        case .calendar: String(localized: "Calendar")
+        case .activity: String(localized: "Activity")
+        case .movies: String(localized: "Movies")
+        case .series: String(localized: "Series")
+        case .discover: String(localized: "Discover")
+        case .requests: String(localized: "Requests")
+        case .issues: String(localized: "Issues")
+        case .torrents: String(localized: "Torrents")
+        case .downloads: String(localized: "All Downloads")
+        case .maintenance: String(localized: "Maintenance")
+        case .music: String(localized: "Music")
+        case .subtitles: String(localized: "Subtitles")
+        case .storage: String(localized: "Storage")
+        case .jackett: String(localized: "Jackett")
+        case .ombi: String(localized: "Ombi Requests")
+        case .viewing: String(localized: "Viewing")
+        case .search: String(localized: "Search")
+        case .indexers: String(localized: "Indexers")
+        case .system: String(localized: "System")
         }
     }
 
@@ -78,19 +78,19 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
 
     var group: String {
         switch self {
-        case .home: "Watch"
-        case .mediaLibrary, .browseMovies, .browseShows: "Library"
-        case .dashboard, .calendar, .activity: "Overview"
-        case .movies, .series: "Collection"
-        case .discover, .requests, .issues: "Seerr"
-        case .torrents, .downloads: "Downloads"
-        case .maintenance, .subtitles, .storage: "Library Care"
-        case .jackett: "Prowlarr"
-        case .ombi: "Seerr"
-        case .viewing: "Overview"
-        case .music: "Collection"
-        case .search, .indexers: "Prowlarr"
-        case .system: "Server"
+        case .home: String(localized: "Watch")
+        case .mediaLibrary, .browseMovies, .browseShows: String(localized: "Library")
+        case .dashboard, .calendar, .activity: String(localized: "Overview")
+        case .movies, .series: String(localized: "Collection")
+        case .discover, .requests, .issues: String(localized: "Seerr")
+        case .torrents, .downloads: String(localized: "Downloads")
+        case .maintenance, .subtitles, .storage: String(localized: "Library Care")
+        case .jackett: String(localized: "Prowlarr")
+        case .ombi: String(localized: "Seerr")
+        case .viewing: String(localized: "Overview")
+        case .music: String(localized: "Collection")
+        case .search, .indexers: String(localized: "Prowlarr")
+        case .system: String(localized: "Server")
         }
     }
 

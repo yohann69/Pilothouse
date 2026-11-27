@@ -15,18 +15,18 @@ struct ArrSettingsView: View {
         var id: String { rawValue }
         var title: String {
             switch self {
-            case .indexers: "Indexers"
-            case .downloadClients: "Download Clients"
-            case .importLists: "Import Lists"
-            case .connections: "Connections"
-            case .metadata: "Metadata"
-            case .profiles: "Quality Profiles"
-            case .formats: "Custom Formats"
-            case .rootFolders: "Root Folders"
-            case .blocklist: "Blocklist"
-            case .tags: "Tags"
-            case .general: "General"
-            case .backups: "Backups & Updates"
+            case .indexers: String(localized: "Indexers")
+            case .downloadClients: String(localized: "Download Clients")
+            case .importLists: String(localized: "Import Lists")
+            case .connections: String(localized: "Connections")
+            case .metadata: String(localized: "Metadata")
+            case .profiles: String(localized: "Quality Profiles")
+            case .formats: String(localized: "Custom Formats")
+            case .rootFolders: String(localized: "Root Folders")
+            case .blocklist: String(localized: "Blocklist")
+            case .tags: String(localized: "Tags")
+            case .general: String(localized: "General")
+            case .backups: String(localized: "Backups & Updates")
             }
         }
         var symbol: String {

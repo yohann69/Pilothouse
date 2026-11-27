@@ -184,7 +184,7 @@ struct StorageInsightsView: View {
 
     private func card<C: View>(_ title: String, @ViewBuilder _ content: () -> C) -> some View {
         VStack(alignment: .leading, spacing: Space.s) {
-            Text(title).font(.headline)
+            Text(LocalizedStringKey(title)).font(.headline)
             content()
         }
         .padding(Space.l)

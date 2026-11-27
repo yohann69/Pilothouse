@@ -71,7 +71,7 @@ struct DashboardView: View {
 
     private var greeting: some View {
         let hour = Calendar.current.component(.hour, from: .now)
-        let g = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"
+        let g = hour < 12 ? String(localized: "Good morning") : hour < 18 ? String(localized: "Good afternoon") : String(localized: "Good evening")
         return VStack(alignment: .leading, spacing: 4) {
             Text(g).font(.largeTitle.bold())
             Text(Date.now.formatted(date: .complete, time: .omitted)).foregroundStyle(.secondary)

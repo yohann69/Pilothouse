@@ -227,7 +227,7 @@ struct LyricsView: View {
     }
 
     private func credit(_ l: Lyrics) -> some View {
-        Text("Lyrics from \(l.source)\(l.timing == .word ? " · word by word" : "")")
+        (Text("Lyrics from \(l.source)") + Text(l.timing == .word ? " · word by word" : ""))
             .font(.caption).foregroundStyle(style == .cinema ? Cinema.faint : .secondary)
             .padding(.top, 20)
     }

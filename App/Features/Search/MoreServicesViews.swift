@@ -173,7 +173,7 @@ struct ViewingInsightsView: View {
     }
 
     private func section<C: View>(_ title: String, @ViewBuilder _ c: () -> C) -> some View {
-        VStack(alignment: .leading, spacing: Space.s) { Text(title).font(.headline); c() }
+        VStack(alignment: .leading, spacing: Space.s) { Text(LocalizedStringKey(title)).font(.headline); c() }
             .padding(Space.l).frame(maxWidth: .infinity, alignment: .leading)
             .glassEffect(.regular, in: .rect(cornerRadius: Radius.card))
     }

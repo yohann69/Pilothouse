@@ -57,14 +57,14 @@ enum DashboardCard: String, CaseIterable, Identifiable, Codable {
     var id: String { rawValue }
     var title: String {
         switch self {
-        case .transfer: "Transfers"
-        case .health: "Health"
-        case .queue: "Download Queue"
-        case .upcoming: "Upcoming"
-        case .requests: "Pending Requests"
-        case .recentlyAdded: "Recently Downloaded"
-        case .disk: "Disk Space"
-        case .indexers: "Indexers"
+        case .transfer: String(localized: "Transfers")
+        case .health: String(localized: "Health")
+        case .queue: String(localized: "Download Queue")
+        case .upcoming: String(localized: "Upcoming")
+        case .requests: String(localized: "Pending Requests")
+        case .recentlyAdded: String(localized: "Recently Downloaded")
+        case .disk: String(localized: "Disk Space")
+        case .indexers: String(localized: "Indexers")
         }
     }
     var symbol: String {

@@ -6,7 +6,7 @@ import PilothouseUI
 enum AppMode: String, CaseIterable, Identifiable, Codable {
     case library, manage
     var id: String { rawValue }
-    var title: String { self == .library ? "Library" : "Manage" }
+    var title: String { self == .library ? String(localized: "Library") : String(localized: "Manage") }
     var symbol: String { self == .library ? "play.rectangle.on.rectangle" : "slider.horizontal.3" }
 }
 

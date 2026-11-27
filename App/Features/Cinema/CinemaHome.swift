@@ -473,8 +473,8 @@ struct Shelf<Content: View>: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
-                Text(title).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
-                if let subtitle { Text(subtitle).font(.system(size: 13)).foregroundStyle(Cinema.faint) }
+                Text(LocalizedStringKey(title)).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                if let subtitle { Text(LocalizedStringKey(subtitle)).font(.system(size: 13)).foregroundStyle(Cinema.faint) }
             }
             .padding(.horizontal, 64)
             ScrollView(.horizontal) {

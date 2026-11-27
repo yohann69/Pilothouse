@@ -7,13 +7,13 @@ enum MovieFilter: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .all: "All Movies"
-        case .monitored: "Monitored"
-        case .unmonitored: "Unmonitored"
-        case .missing: "Missing"
-        case .downloaded: "Downloaded"
-        case .upcoming: "Upcoming"
-        case .cutoffUnmet: "Cutoff Unmet"
+        case .all: String(localized: "All Movies")
+        case .monitored: String(localized: "Monitored")
+        case .unmonitored: String(localized: "Unmonitored")
+        case .missing: String(localized: "Missing")
+        case .downloaded: String(localized: "Downloaded")
+        case .upcoming: String(localized: "Upcoming")
+        case .cutoffUnmet: String(localized: "Cutoff Unmet")
         }
     }
     func matches(_ m: RadarrMovie) -> Bool {
@@ -34,13 +34,13 @@ enum MovieSort: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .title: "Title"
-        case .year: "Year"
-        case .added: "Date Added"
-        case .release: "Release Date"
-        case .size: "Size on Disk"
-        case .rating: "Rating"
-        case .runtime: "Runtime"
+        case .title: String(localized: "Title")
+        case .year: String(localized: "Year")
+        case .added: String(localized: "Date Added")
+        case .release: String(localized: "Release Date")
+        case .size: String(localized: "Size on Disk")
+        case .rating: String(localized: "Rating")
+        case .runtime: String(localized: "Runtime")
         }
     }
 }
