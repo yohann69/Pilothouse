@@ -66,6 +66,7 @@
 		BCA6D61551ED32ADEBFEAB85 /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA587AD186FA64631927474 /* PlayerController.swift */; };
 		BD09E586EFB1E1C1E3FEB8B7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6473623EC27DE28D56EEB14 /* RootView.swift */; };
 		C165C52FA79A4245A8064222 /* ArrShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B0293360E97A6B136C74E9 /* ArrShared.swift */; };
+		C3A9558849F7CDC2F04FEF98 /* ManageMusic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56B61EE35397DF8774E3B4DB /* ManageMusic.swift */; };
 		C68B685FAB75510AFA8E8EA6 /* CinemaHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B4B7427BFCEC04F43D5C2E /* CinemaHome.swift */; };
 		C6ECC69C54EF72160A0CB41D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 79596DDCD9056F1BEF8314EB /* Assets.xcassets */; };
 		D07ECBAA62D123A898D49979 /* AddMovieSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A63642BD45932ABA131674D /* AddMovieSheet.swift */; };
@@ -131,6 +132,7 @@
 		48138EC3EB093310BFF24A87 /* MoreServicesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreServicesViews.swift; sourceTree = "<group>"; };
 		504120D94615C1BCBADA491D /* DebugSelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSelfTest.swift; sourceTree = "<group>"; };
 		51B9ECECDA5548B876DEAFE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		56B61EE35397DF8774E3B4DB /* ManageMusic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageMusic.swift; sourceTree = "<group>"; };
 		5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		59B0293360E97A6B136C74E9 /* ArrShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrShared.swift; sourceTree = "<group>"; };
 		5C89B58A387F8496056F42B0 /* TorrentInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentInspector.swift; sourceTree = "<group>"; };
@@ -324,6 +326,7 @@
 		6F7F0BCCA478E659EE5EABAD /* Music */ = {
 			isa = PBXGroup;
 			children = (
+				56B61EE35397DF8774E3B4DB /* ManageMusic.swift */,
 				7B2F491FCBCB6E7CCD3A4756 /* MusicPlayer.swift */,
 				7B7DE6107EF6802D46750FBC /* MusicViews.swift */,
 				AAB173AA176D3DA7F69A8CF0 /* SubtitlesView.swift */,
@@ -640,6 +643,7 @@
 				62E08077C253088CECE38398 /* LibraryViews.swift in Sources */,
 				0E2D25712E9E0B464379A56B /* MPVEngine.swift in Sources */,
 				7F46221DEC872B7AC7D38E6B /* MaintenanceViews.swift in Sources */,
+				C3A9558849F7CDC2F04FEF98 /* ManageMusic.swift in Sources */,
 				6C98C0228FFE8A665CA0CF78 /* MediaServerStore.swift in Sources */,
 				91DEDCB7E7A01727D9C2BE1D /* MediaViews.swift in Sources */,
 				B4C0FF73E19B4AF90923F721 /* MenuBarView.swift in Sources */,

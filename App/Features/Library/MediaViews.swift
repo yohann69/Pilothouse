@@ -29,6 +29,8 @@ struct MediaLibraryView: View {
     private var store: MediaServerStore? { app.mediaServer(ref.server) }
     private var library: MSLibrary? { store?.libraries.first { $0.id == ref.library } }
     private var isMusic: Bool { library?.type == .music }
+    /// Jellyfin and Emby list albums by default, Plex lists artists.
+    private var defaultAlbums: Bool { store?.config.kind != .plex }
 
     var body: some View {
         NavigationStack(path: app.path(.mediaLibrary)) {
@@ -89,8 +91,14 @@ struct MediaLibraryView: View {
     private var toolbar: some ToolbarContent {
         ToolbarItem(placement: .principal) {
             HStack(spacing: Space.xxs) {
-                GlassChip("All", selected: !query.unwatchedOnly && !query.inProgressOnly) {
-                    query.unwatchedOnly = false; query.inProgressOnly = false
+                if isMusic {
+                    GlassChip("Artists", symbol: "music.mic", selected: (query.musicLevel ?? .artists) == .artists && !defaultAlbums) { query.musicLevel = .artists }
+                    GlassChip("Albums", symbol: "square.stack", selected: query.musicLevel == .albums || (query.musicLevel == nil && defaultAlbums)) { query.musicLevel = .albums }
+                    GlassChip("Songs", symbol: "music.note", selected: query.musicLevel == .tracks) { query.musicLevel = .tracks }
+                } else {
+                    GlassChip("All", selected: !query.unwatchedOnly && !query.inProgressOnly) {
+                        query.unwatchedOnly = false; query.inProgressOnly = false
+                    }
                 }
                 if !isMusic {
                     GlassChip("Unwatched", symbol: "circle", selected: query.unwatchedOnly) { query.unwatchedOnly.toggle(); query.inProgressOnly = false }
@@ -134,7 +142,11 @@ struct MediaLibraryView: View {
         let symbol = isMusic ? "music.note" : (item.kind == .show ? "tv" : "film")
         let cardShape: PosterCard<MediaBadges>.Shape = shape == .square ? .square : .poster
         return HeroButton(urls: urls, state: hero) {
-            app.paths[.mediaLibrary, default: NavigationPath()].append(MediaRoute(server: ref.server, itemID: item.id))
+            if item.kind == .track, let store {
+                MusicPlayer.shared.play(items, startAt: i, from: store)
+            } else {
+                app.paths[.mediaLibrary, default: NavigationPath()].append(MediaRoute(server: ref.server, itemID: item.id))
+            }
         } label: {
             PosterCard(urls: urls, title: item.title, subtitle: subtitle(item), width: width, shape: cardShape,
                        symbol: symbol, progress: item.progress) { MediaBadges(item: item) }
@@ -148,6 +160,7 @@ struct MediaLibraryView: View {
         switch i.kind {
         case .show: return i.leafCount.map { "\($0) episodes" } ?? i.year.map(String.init)
         case .album, .artist: return i.parentTitle ?? i.year.map(String.init)
+        case .track: return [i.grandparentTitle, i.parentTitle].compactMap { $0 }.joined(separator: " — ")
         default: return i.year.map(String.init)
         }
     }
@@ -223,7 +236,11 @@ struct MediaItemMenu: View {
 
     var body: some View {
         if let store = app.mediaServer(server) {
-            if [.movie, .episode, .video, .track].contains(item.kind) {
+            if [.album, .artist, .track].contains(item.kind) {
+                MusicMenu(item: item, store: store)
+                Divider()
+            }
+            if [.movie, .episode, .video].contains(item.kind) {
                 Button(item.resumePosition != nil ? "Resume" : "Play", systemImage: "play.fill") { app.play(item, server: server) }
                 if item.resumePosition != nil {
                     Button("Play from Beginning", systemImage: "backward.end.fill") { app.play(item, server: server, fromStart: true) }
@@ -415,8 +432,17 @@ struct MediaTitleView: View {
     private func actionBar(_ i: MSItem) -> some View {
         let playable = [.movie, .episode, .video].contains(i.kind)
         let next = nextEpisode(i)
+        let music = [.album, .artist, .playlist].contains(i.kind) && (i.kind != .playlist || children.contains { $0.kind == .track })
         return GlassEffectContainer(spacing: Space.xs) {
             HStack(spacing: Space.xs) {
+                if music, let store {
+                    Button { play(i, store: store, shuffled: false) } label: {
+                        Label("Play", systemImage: "play.fill").font(.headline).padding(.horizontal, Space.s).padding(.vertical, 3)
+                    }
+                    .buttonStyle(.glassProminent).controlSize(.large).keyboardShortcut(.return, modifiers: [])
+                    Button { play(i, store: store, shuffled: true) } label: { Label("Shuffle", systemImage: "shuffle").padding(.vertical, 3) }
+                        .buttonStyle(.glass).controlSize(.large)
+                }
                 if playable || next != nil {
                     let target = playable ? i : next!
                     Button {
@@ -454,6 +480,12 @@ struct MediaTitleView: View {
                     .menuStyle(.button).buttonStyle(.glass).controlSize(.large).fixedSize()
             }
         }
+    }
+
+    /// Albums and playlists play their loaded songs; artists gather every album's songs.
+    private func play(_ i: MSItem, store: MediaServerStore, shuffled: Bool) {
+        if i.kind == .artist { MusicLibraries.play(i, in: store, shuffled: shuffled) }
+        else { MusicPlayer.shared.play(children, from: store, shuffled: shuffled) }
     }
 
     private func playLabel(_ target: MSItem, isSelf: Bool) -> String {
@@ -547,21 +579,41 @@ struct MediaTitleView: View {
         }
     }
 
+    private func playTrack(_ n: Int) {
+        guard let store else { return }
+        if children.indices.contains(n), children[n].kind == .track { MusicPlayer.shared.play(children, startAt: n, from: store) }
+        else if children.indices.contains(n) { app.play(children[n], server: route.server) }
+    }
+
     private func childrenGrid(_ i: MSItem) -> some View {
         VStack(alignment: .leading, spacing: Space.s) {
             RowHeader(i.kind == .album ? "Tracks" : i.kind == .artist ? "Albums" : "Items", subtitle: "\(children.count)")
             if i.kind == .album || i.kind == .playlist {
                 VStack(spacing: 0) {
-                    ForEach(children) { t in
+                    ForEach(Array(children.enumerated()), id: \.element.id) { n, t in
+                        let current = MusicPlayer.shared.current?.item.id == t.id
                         HStack {
-                            Text(t.index.map(String.init) ?? "").font(.callout.monospacedDigit()).foregroundStyle(.secondary).frame(width: 28, alignment: .trailing)
-                            Text(t.title).lineLimit(1)
+                            ZStack {
+                                if current { EqualizerBars(active: MusicPlayer.shared.isPlaying, color: .accentColor).frame(width: 14, height: 12) }
+                                else { Text(t.index.map(String.init) ?? "").font(.callout.monospacedDigit()).foregroundStyle(.secondary) }
+                            }
+                            .frame(width: 28, alignment: .trailing)
+                            Text(t.title).lineLimit(1).fontWeight(current ? .semibold : .regular).foregroundStyle(current ? Color.accentColor : .primary)
+                            if i.kind == .playlist, let a = t.grandparentTitle { Text(a).foregroundStyle(.secondary).lineLimit(1) }
                             Spacer()
-                            Text(t.duration.map { Fmt.duration(Int($0)) } ?? "").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                            Text(t.duration.map { t.kind == .track ? Fmt.clock($0) : Fmt.duration(Int($0)) } ?? "").font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                         }
                         .padding(.vertical, Space.xs)
                         .contentShape(.rect)
-                        .onTapGesture(count: 2) { app.play(t, server: route.server) }
+                        .onTapGesture(count: 2) { playTrack(n) }
+                        .contextMenu {
+                            Button("Play", systemImage: "play") { playTrack(n) }
+                            if let store {
+                                Button("Play Next", systemImage: "text.line.first.and.arrowtriangle.forward") { MusicPlayer.shared.playNext([t], from: store) }
+                                Button("Add to Queue", systemImage: "text.append") { MusicPlayer.shared.addToQueue([t], from: store) }
+                            }
+                        }
+                        .accessibilityAction(named: "Play") { playTrack(n) }
                         Divider()
                     }
                 }
@@ -727,6 +779,10 @@ struct EpisodeCard: View {
 extension AppModel {
     func play(_ item: MSItem, server: UUID, fromStart: Bool = false, mediaIndex: Int = 0,
               audioStreamID: String? = nil, subtitleStreamID: String? = nil) {
+        if item.kind == .track, let store = mediaServer(server) {
+            MusicPlayer.shared.play([item], from: store)
+            return
+        }
         PlaybackLauncher.launch(item: item, server: server, fromStart: fromStart, mediaIndex: mediaIndex,
                                 audioStreamID: audioStreamID, subtitleStreamID: subtitleStreamID)
     }

@@ -88,10 +88,28 @@ struct RootView: View {
                         }
                     }
                 }
+                // Music libraries of the media servers, playable right here.
+                if app.mode == .manage {
+                    let music = app.allMediaServers.flatMap { s in s.libraries.filter { $0.type == .music }.map { (s, $0) } }
+                    if !music.isEmpty {
+                        SwiftUI.Section("Listen") {
+                            ForEach(music, id: \.1.id) { server, lib in
+                                Label(music.count > 1 && app.allMediaServers.count > 1 ? "\(lib.title) · \(server.name)" : lib.title, systemImage: "music.note.house")
+                                    .tag(SidebarTag.library(LibraryRef(server: server.config.id, library: lib.id)))
+                            }
+                        }
+                    }
+                }
             }
             .navigationSplitViewColumnWidth(min: 190, ideal: 220, max: 300)
             .safeAreaInset(edge: .top) { ModeSwitcher().padding(.horizontal, 10).padding(.bottom, 6) }
-            .safeAreaInset(edge: .bottom) { SidebarFooter() }
+            .safeAreaInset(edge: .bottom) {
+                VStack(spacing: 0) {
+                    ManageMiniPlayer()
+                    SidebarFooter()
+                }
+                .animation(Motion.bold, value: MusicPlayer.shared.current == nil)
+            }
             .animation(Motion.bold, value: app.mode)
         } detail: {
             Group {
@@ -110,8 +128,12 @@ struct RootView: View {
             }
             .overlay(alignment: .bottom) { ToastOverlay() }
         }
+        // Media server libraries feed the Listen section and the music player.
+        .task(id: app.allMediaServers.map(\.config.id)) {
+            await withTaskGroup(of: Void.self) { g in for s in app.allMediaServers { g.addTask { await s.load() } } }
+        }
         .onChange(of: visibleSections) { _, new in
-            if let sel = app.selection, !new.contains(sel) { app.selection = new.first }
+            if let sel = app.selection, sel != .mediaLibrary, !new.contains(sel) { app.selection = new.first }
         }
     }
 

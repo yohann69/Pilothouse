@@ -87,6 +87,11 @@ private struct ArtistSheet: View {
                 Text(artist.artistName).font(.title2.bold())
                 if let t = artist.artistType { Pill(text: t, color: .secondary) }
                 Spacer()
+                if app.hasMusicLibrary {
+                    Button { app.playFromServer(artist: artist.artistName) } label: { Label("Play", systemImage: "play.fill") }
+                        .buttonStyle(.glassProminent)
+                    Button { app.playFromServer(artist: artist.artistName, shuffled: true) } label: { Label("Shuffle", systemImage: "shuffle") }
+                }
                 Button("Search Missing") { if let id = artist.id { app.run("Searching \(artist.artistName)") { try await client.searchArtist(id) } } }
                 Button("Refresh") { if let id = artist.id { app.run("Refreshing") { try await client.refreshArtist(id) } } }
                 Button("Done") { dismiss() }.keyboardShortcut(.cancelAction)
@@ -120,6 +125,11 @@ private struct ArtistSheet: View {
                                 if let id = a.id { app.run { try await client.setAlbumsMonitored([id], monitored: !(a.monitored ?? false)); await load() } }
                             }
                             Button("Search") { if let id = a.id { app.run("Searching \(a.title)") { try await client.searchAlbums([id]) } } }
+                            if app.hasMusicLibrary, (a.statistics?.trackFileCount ?? 0) > 0 {
+                                Divider()
+                                Button("Play", systemImage: "play") { app.playFromServer(album: a.title, artist: artist.artistName) }
+                                Button("Shuffle", systemImage: "shuffle") { app.playFromServer(album: a.title, artist: artist.artistName, shuffled: true) }
+                            }
                         }
                     }
                 }

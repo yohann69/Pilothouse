@@ -174,9 +174,11 @@ final class AppModel {
     var selection: Section? {
         didSet {
             guard let s = selection else { return }
-            if s.mode != mode { mode = s.mode; return }
-            if s.mode == .library { librarySelection = s } else { manageSelection = s }
-            UserDefaults.standard.set(s.rawValue, forKey: s.mode == .library ? "librarySelection" : "manageSelection")
+            // A media-server library opens in either mode (music libraries are listed under Listen in Manage).
+            let home = s == .mediaLibrary ? mode : s.mode
+            if home != mode { mode = home; return }
+            if home == .library { librarySelection = s } else { manageSelection = s }
+            UserDefaults.standard.set(s.rawValue, forKey: home == .library ? "librarySelection" : "manageSelection")
         }
     }
     /// Navigation stacks per section, owned here so deep links and restoration can drive them.
