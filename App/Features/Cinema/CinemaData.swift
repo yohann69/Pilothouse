@@ -23,6 +23,8 @@ struct CinemaItem: Identifiable, Hashable {
     var logos: [URL?] = []
     var trailerKey: String?           // YouTube
     var tmdbID: Int?
+    var tvdbID: Int?
+    var imdbID: String?
     var added: Date?
     var available = true
     var episodesHave: Int?
@@ -56,7 +58,7 @@ enum CinemaCatalog {
                 return CinemaItem(id: "m\(store.config.id)\(id)", kind: .movie, title: m.title, year: m.year, overview: m.overview,
                                   genres: m.genres ?? [], runtime: m.runtime, rating: rating, certification: m.certification,
                                   network: m.studio, posters: store.posterURLs(m, width: 500), backdrops: store.fanartURLs(m, width: 1920),
-                                  trailerKey: m.youTubeTrailerId.flatMap { $0.isEmpty ? nil : $0 }, tmdbID: m.tmdbId, added: m.added,
+                                  trailerKey: m.youTubeTrailerId.flatMap { $0.isEmpty ? nil : $0 }, tmdbID: m.tmdbId, imdbID: m.imdbId, added: m.added,
                                   available: m.downloaded, source: .radarr(id))
             }
         }
@@ -70,7 +72,7 @@ enum CinemaCatalog {
                 return CinemaItem(id: "s\(store.config.id)\(id)", kind: .show, title: s.title, year: s.year, overview: s.overview,
                                   genres: s.genres ?? [], runtime: s.runtime, rating: s.ratings?.value, certification: s.certification,
                                   network: s.network, posters: store.posterURLs(s, width: 500), backdrops: store.fanartURLs(s, width: 1920),
-                                  logos: store.logoURLs(s), tmdbID: (s.tmdbId ?? 0) > 0 ? s.tmdbId : nil, added: s.added,
+                                  logos: store.logoURLs(s), tmdbID: (s.tmdbId ?? 0) > 0 ? s.tmdbId : nil, tvdbID: s.tvdbId, imdbID: s.imdbId, added: s.added,
                                   available: have > 0, episodesHave: have, episodesTotal: s.statistics?.episodeCount, source: .sonarr(id))
             }
         }
@@ -150,7 +152,8 @@ final class CinemaDetails {
 /// Finds the playable copy of a title on a connected media server.
 @MainActor
 enum CinemaPlayback {
-    static func match(_ item: CinemaItem, app: AppModel) async -> (MSItem, UUID)? {
+    static func match(_ item: CinemaItem, app: AppModel, index: MediaIndex? = nil) async -> (MSItem, UUID)? {
+        if let hit = index?.entry(for: item) { return (hit.item, hit.server) }
         if case .media(let r) = item.source, let server = app.mediaServer(r.server),
            let it = try? await server.provider.item(r.itemID) { return (it, r.server) }
         for server in app.allMediaServers {
@@ -188,4 +191,64 @@ private struct SeededGenerator: RandomNumberGenerator {
 
 private extension String {
     var hashValueStable: Int { unicodeScalars.reduce(5381) { ($0 << 5) &+ $0 &+ Int($1.value) } }
+}
+
+
+/// Every movie and show on the connected media servers, keyed by external ids, so library titles know
+/// instantly whether they're playable, watched or in progress.
+@Observable @MainActor
+final class MediaIndex {
+    struct Entry { let item: MSItem; let server: UUID }
+    private(set) var byTMDB: [Int: Entry] = [:]
+    private(set) var byTVDB: [Int: Entry] = [:]
+    private(set) var byIMDB: [String: Entry] = [:]
+    private(set) var byTitle: [String: Entry] = [:]
+    private(set) var loadedAt: Date?
+
+    func entry(for item: CinemaItem) -> Entry? {
+        let wanted: MSItem.Kind = item.kind == .movie ? .movie : .show
+        let hit = item.tmdbID.flatMap { byTMDB[$0] } ?? item.tvdbID.flatMap { byTVDB[$0] } ?? item.imdbID.flatMap { byIMDB[$0] }
+            ?? byTitle[Self.titleKey(item.title, item.year, wanted)]
+        return hit?.item.kind == wanted ? hit : nil
+    }
+
+    /// 0…1 when partly watched (movie resume point, or episodes watched for a show).
+    func progress(_ item: CinemaItem) -> Double? { entry(for: item)?.item.progress }
+
+    func watched(_ item: CinemaItem) -> Bool {
+        guard let i = entry(for: item)?.item else { return false }
+        if i.kind == .show, let leaf = i.leafCount, leaf > 0 { return (i.viewedLeafCount ?? 0) >= leaf }
+        return i.viewCount > 0 && (i.resumePosition ?? 0) == 0
+    }
+
+    func load(_ app: AppModel) async {
+        if let t = loadedAt, Date().timeIntervalSince(t) < 60 { return }
+        var tmdb: [Int: Entry] = [:], tvdb: [Int: Entry] = [:], imdb: [String: Entry] = [:], titles: [String: Entry] = [:]
+        for server in app.allMediaServers {
+            for lib in server.libraries where lib.type == .movies || lib.type == .shows {
+                var query = MSQuery()
+                query.limit = 500
+                while true {
+                    guard let page = try? await server.provider.items(in: lib.id, query: query) else { break }
+                    for i in page.items where i.kind == .movie || i.kind == .show {
+                        let e = Entry(item: i, server: server.config.id)
+                        if let v = i.ids.tmdb { tmdb[v] = e }
+                        if let v = i.ids.tvdb { tvdb[v] = e }
+                        if let v = i.ids.imdb { imdb[v] = e }
+                        titles[Self.titleKey(i.title, i.year, i.kind)] = e
+                    }
+                    query.offset += page.items.count
+                    if page.items.isEmpty || query.offset >= page.total { break }
+                }
+            }
+        }
+        byTMDB = tmdb; byTVDB = tvdb; byIMDB = imdb; byTitle = titles
+        loadedAt = .now
+    }
+
+    func invalidate() { loadedAt = nil }
+
+    static func titleKey(_ t: String, _ y: Int?, _ k: MSItem.Kind) -> String {
+        "\(k.rawValue)|\(t.lowercased().filter { $0.isLetter || $0.isNumber })|\(y ?? 0)"
+    }
 }

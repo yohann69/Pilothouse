@@ -71,7 +71,7 @@ struct TrailerView: NSViewRepresentable {
         post('boot');window.onerror=function(m){post('jserr:'+m)};tag.onerror=function(){post('apifail')};
         function onYouTubeIframeAPIReady(){post('apiready');
           ph=new YT.Player('p',{videoId:'\(key)',host:'https://www.youtube-nocookie.com',playerVars:{\(vars),origin:'https://pilothouse.local'},
-            events:{onReady:function(){post('ready')},onStateChange:function(e){post('state:'+e.data);if(e.data===1)post('playing');if(e.data===0)post('ended');},
+            events:{onReady:function(e){post('ready');\(style == .ambient ? "e.target.mute();" : "")e.target.playVideo();document.addEventListener('visibilitychange',function(){if(!document.hidden&&e.target.getPlayerState()!==1)e.target.playVideo()});setInterval(function(){if(!document.hidden&&e.target.getPlayerState&&e.target.getPlayerState()===-1)e.target.playVideo()},2000);},onStateChange:function(e){post('state:'+e.data);if(e.data===1)post('playing');if(e.data===0)post('ended');},
                     onError:function(e){post('error:'+e.data)}}});
           window.ph=ph;
         }

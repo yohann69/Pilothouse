@@ -13,6 +13,10 @@ struct CinemaTitleView: View {
     @State private var episodes: [SonarrEpisode] = []
     @State private var season: Int?
     @State private var requesting = false
+    @State private var trailerOn = false
+    @State private var trailerPlaying = false
+    @AppStorage("cinema.autoplayTrailers") private var autoplay = true
+    @AppStorage("cinema.trailerSound") private var sound = false
 
     var body: some View {
         GeometryReader { geo in
@@ -50,15 +54,22 @@ struct CinemaTitleView: View {
         .task {
             withAnimation(Cinema.reveal.delay(0.15)) { appeared = true }
             await details.load(item, app: app)
+            try? await Task.sleep(for: .seconds(3))
+            if autoplay, withTrailer.trailerKey != nil, cinema.theater == nil { trailerOn = true }
         }
         .task { await loadEpisodes() }
+        // The full trailer replaces the ambient one.
+        .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false; trailerPlaying = false } }
     }
 
     // MARK: Hero
 
     private func hero(height: CGFloat) -> some View {
         ZStack(alignment: .bottomLeading) {
-            RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 1920, onPalette: { cinema.ambient = $0.vibrant }) { Cinema.ink }
+            ZStack {
+                RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 1920, onPalette: { cinema.ambient = $0.vibrant }) { Cinema.ink }
+                    .kenBurns(!trailerPlaying)
+            }
                 .frame(height: height + max(0, -offset))
                 .offset(y: offset > 0 ? offset * 0.45 : offset)       // parallax down, stretch on overscroll
                 .blur(radius: min(18, max(0, offset) / 30))
@@ -66,6 +77,19 @@ struct CinemaTitleView: View {
                 .clipped()
                 .overlay(BackdropFade())
                 .frame(height: height, alignment: .top)
+
+            // The trailer gets its own plain layer: web video inside blurred/scaled layers doesn't play.
+            if trailerOn, let key = withTrailer.trailerKey {
+                TrailerView(key: key, style: .ambient, muted: !sound) { s in
+                    if s == "playing" { withAnimation(.easeInOut(duration: 1.4)) { trailerPlaying = true } }
+                    if s == "ended" || s == "error" { withAnimation(.easeInOut(duration: 1.0)) { trailerPlaying = false; trailerOn = false } }
+                }
+                .frame(height: height)
+                .clipped()
+                .overlay(BackdropFade())
+                .opacity(trailerPlaying ? max(0, 1 - max(0, offset) / (height * 0.6)) : 0)
+                .allowsHitTesting(false)
+            }
 
             VStack(alignment: .leading, spacing: 16) {
                 if !item.available {
@@ -103,6 +127,12 @@ struct CinemaTitleView: View {
                     }
                     .buttonStyle(CinemaIconButton(size: 44))
                     .help(cinema.myList.contains(item.id) ? "Remove from My List" : "Add to My List")
+                    if trailerPlaying {
+                        Button { sound.toggle() } label: { Image(systemName: sound ? "speaker.wave.2.fill" : "speaker.slash.fill") }
+                            .buttonStyle(CinemaIconButton(size: 44))
+                            .help(sound ? "Mute trailer" : "Play trailer sound")
+                            .transition(.scale.combined(with: .opacity))
+                    }
                 }
                 .padding(.top, 8)
             }

@@ -16,12 +16,23 @@ final class CinemaState {
     var theater: (key: String, title: String)?
     var ambient: Color = Cinema.ember.opacity(0.6)
     var scrolled = false
+    let index = MediaIndex()
     /// Titles saved with "My List", by id.
     var myList: [String] = UserDefaults.standard.stringArray(forKey: "cinema.myList") ?? [] {
         didSet { UserDefaults.standard.set(myList, forKey: "cinema.myList") }
     }
 
+    /// A card's artwork flying into the title page.
+    struct Flight: Equatable { let item: CinemaItem; let from: CGRect; var fromBackdrop = false }
+    var flight: Flight?
+
     func open(_ item: CinemaItem) { path.append(item) }
+
+    /// Opens a title with the artwork flying from the card that was clicked.
+    func open(_ item: CinemaItem, from rect: CGRect, backdrop: Bool = false) {
+        guard rect.width > 0 else { open(item); return }
+        flight = Flight(item: item, from: rect, fromBackdrop: backdrop)
+    }
     func toggleList(_ item: CinemaItem) {
         if let i = myList.firstIndex(of: item.id) { myList.remove(at: i) } else { myList.insert(item.id, at: 0) }
     }
@@ -61,17 +72,35 @@ struct CinemaRoot: View {
             .scrollContentBackground(.hidden)
             .background(.clear)
             topBar
+            if let f = cinema.flight {
+                FlightOverlay(flight: f) {
+                    cinema.path.append(f.item)
+                } done: {
+                    cinema.flight = nil
+                }
+                .zIndex(20)
+            }
             if let t = cinema.theater {
                 TheaterOverlay(key: t.key, title: t.title) { cinema.theater = nil }
                     .transition(.opacity)
                     .zIndex(10)
             }
         }
+        .coordinateSpace(.named("cinema"))
         .environment(cinema)
         .preferredColorScheme(.dark)
         .ignoresSafeArea()
         .task {
+            // Keep watch state fresh while Library mode is open.
+            while !Task.isCancelled {
+                try? await Task.sleep(for: .seconds(cinema.index.loadedAt == nil ? 1 : 60))
+                cinema.index.invalidate()
+                await cinema.index.load(app)
+            }
+        }
+        .task {
             await CinemaLoader.refresh(app)
+            await cinema.index.load(app)
             #if DEBUG
             // Screenshot automation: PILOTHOUSE_CINEMA=title|movies|shows|search|mylist opens that screen.
             switch ProcessInfo.processInfo.environment["PILOTHOUSE_CINEMA"] {
@@ -164,5 +193,55 @@ enum CinemaLoader {
             for s in sonarr { g.addTask { await s.load() } }
             for s in servers { g.addTask { await s.load() } }
         }
+    }
+}
+
+
+/// The artwork leaves its card and grows into the title page's hero, morphing poster → backdrop.
+struct FlightOverlay: View {
+    let flight: CinemaState.Flight
+    var arrive: () -> Void
+    var done: () -> Void
+    @State private var progress: CGFloat = 0
+    @State private var fade = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        GeometryReader { geo in
+            let target = CGRect(x: 0, y: 0, width: geo.size.width, height: max(560, geo.size.height * 0.9))
+            let r = interpolate(flight.from, target, progress)
+            ZStack {
+                if !flight.fromBackdrop {
+                    // The portrait poster hands over to the backdrop early, before the frame gets wide.
+                    RemoteImage(flight.item.posters, pixelWidth: 500) { Cinema.ink }
+                        .opacity(max(0, 1 - progress * 2.2))
+                }
+                RemoteImage(flight.item.backdrops.isEmpty ? flight.item.posters : flight.item.backdrops, pixelWidth: 1920) { Color.clear }
+                    .opacity(flight.fromBackdrop ? 1 : min(1, progress * 2.2))
+            }
+            .frame(width: r.width, height: r.height)
+            .clipShape(.rect(cornerRadius: 12 * (1 - progress)))
+            .shadow(color: .black.opacity(0.6 * (1 - progress)), radius: 30, y: 20)
+            .position(x: r.midX, y: r.midY)
+            .opacity(fade ? 0 : 1)
+            // Dim the page behind while the artwork travels.
+            .background(Cinema.ink.opacity(0.55 * progress * (fade ? 0 : 1)).ignoresSafeArea())
+        }
+        .allowsHitTesting(!fade)
+        .task {
+            if reduceMotion { arrive(); done(); return }
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.86)) { progress = 1 }
+            try? await Task.sleep(for: .milliseconds(380))
+            arrive()
+            try? await Task.sleep(for: .milliseconds(260))
+            withAnimation(.easeOut(duration: 0.35)) { fade = true }
+            try? await Task.sleep(for: .milliseconds(360))
+            done()
+        }
+    }
+
+    private func interpolate(_ a: CGRect, _ b: CGRect, _ t: CGFloat) -> CGRect {
+        CGRect(x: a.minX + (b.minX - a.minX) * t, y: a.minY + (b.minY - a.minY) * t,
+               width: a.width + (b.width - a.width) * t, height: a.height + (b.height - a.height) * t)
     }
 }

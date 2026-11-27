@@ -190,6 +190,10 @@ struct Spotlight: View {
         // Restart when the title or its data changes (the first render can come from a cache without trailers).
         .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")|\(introDone)") { await run() }
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
+        // Leaving Home (a title page is pushed on top): stop the background trailer entirely.
+        .onChange(of: cinema.path.isEmpty) { _, home in
+            if !home { trailerOn = false; trailerPlaying = false }
+        }
         .onDisappear { trailerOn = false }
     }
 
@@ -299,7 +303,7 @@ struct TitleArt: View {
     }
 }
 
-/// "Play" when a media server has the title, otherwise the trailer, otherwise nothing.
+/// "Play" / "Resume · 42 min left" when a media server has the title, otherwise the trailer.
 struct PlayButton: View {
     let item: CinemaItem
     var large = false
@@ -307,10 +311,28 @@ struct PlayButton: View {
     @Environment(CinemaState.self) private var cinema
     @State private var working = false
 
+    private var entry: MediaIndex.Entry? { cinema.index.entry(for: item) }
+    private var playable: Bool {
+        if entry != nil { return true }
+        // Before the index has loaded, trust the library; afterwards only what the server really has.
+        return cinema.index.loadedAt == nil && app.hasMediaServer && item.available
+    }
+    private var resume: (label: String, left: String)? {
+        guard let i = entry?.item, i.kind == .movie, let r = i.resumePosition, r > 60, let d = i.duration, d > r else { return nil }
+        let left = Int((d - r) / 60)
+        return ("Resume", left >= 60 ? "\(left / 60) h \(left % 60) min left" : "\(left) min left")
+    }
+
     var body: some View {
-        if app.hasMediaServer && item.available {
+        if playable {
             Button(action: play) {
-                Label(working ? "Opening…" : "Play", systemImage: "play.fill")
+                HStack(spacing: 8) {
+                    Image(systemName: "play.fill")
+                    Text(working ? "Opening…" : resume?.label ?? (item.kind == .show ? "Play" : "Play"))
+                    if let r = resume, !working {
+                        Text(r.left).font(.system(size: 13, weight: .medium)).opacity(0.6)
+                    }
+                }
             }
             .buttonStyle(CinemaPrimaryButton())
             .disabled(working)
@@ -325,13 +347,53 @@ struct PlayButton: View {
     private func play() {
         working = true
         Task {
-            if let (it, server) = await CinemaPlayback.match(item, app: app) {
-                app.play(it, server: server)
+            if let (it, server) = await CinemaPlayback.match(item, app: app, index: cinema.index) {
+                if it.kind == .show, let store = app.mediaServer(server), let next = await nextEpisode(of: it, in: store) {
+                    app.play(next, server: server)
+                } else {
+                    app.play(it, server: server)
+                }
             } else {
                 app.flash("\(item.title) isn't on your media server yet.", .info)
             }
             working = false
         }
+    }
+
+    /// For a show: the first episode that isn't fully watched (or S1E1).
+    private func nextEpisode(of show: MSItem, in store: MediaServerStore) async -> MSItem? {
+        let seasons = ((try? await store.provider.children(of: show.id)) ?? []).filter { ($0.index ?? 0) > 0 }.sorted { ($0.index ?? 0) < ($1.index ?? 0) }
+        var first: MSItem?
+        for s in seasons {
+            let eps = ((try? await store.provider.children(of: s.id)) ?? []).sorted { ($0.index ?? 0) < ($1.index ?? 0) }
+            if first == nil { first = eps.first }
+            if let e = eps.first(where: { $0.viewCount == 0 || ($0.resumePosition ?? 0) > 0 }) { return e }
+        }
+        return first
+    }
+}
+
+/// Watched check or progress bar, drawn on artwork.
+struct WatchBadge: View {
+    let item: CinemaItem
+    var width: CGFloat
+    @Environment(CinemaState.self) private var cinema
+    var body: some View {
+        ZStack(alignment: .bottom) {
+            if let p = cinema.index.progress(item), p > 0.01, p < 0.98 {
+                Capsule().fill(.black.opacity(0.55)).frame(height: 4)
+                    .overlay(alignment: .leading) { Capsule().fill(Cinema.ember).frame(width: (width - 16) * p) }
+                    .padding(.horizontal, 8).padding(.bottom, 8)
+            }
+            if cinema.index.watched(item) {
+                Image(systemName: "checkmark")
+                    .font(.system(size: 10, weight: .heavy)).foregroundStyle(Cinema.ink)
+                    .frame(width: 20, height: 20).background(Cinema.paper.opacity(0.92), in: .circle)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading).padding(8)
+                    .help("Watched")
+            }
+        }
+        .allowsHitTesting(false)
     }
 }
 
@@ -405,9 +467,10 @@ struct CinemaPoster: View {
     @State private var hover = false
     @State private var tilt: CGPoint = .zero         // -0.5…0.5 pointer position over the card
     @State private var lifted = false
+    @State private var frame: CGRect = .zero
 
     var body: some View {
-        Button { cinema.open(item) } label: {
+        Button { cinema.open(item, from: frame) } label: {
             VStack(alignment: .leading, spacing: 10) {
                 ZStack {
                     RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
@@ -426,6 +489,7 @@ struct CinemaPoster: View {
                                     .padding(.horizontal, 7).padding(.vertical, 3).background(Cinema.paper.opacity(0.9), in: .capsule).padding(8)
                             }
                         }
+                        .overlay(WatchBadge(item: item, width: width))
                         .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(hover ? 0.35 : 0.06), lineWidth: 1))
                         .brightness(hover && lifted ? -0.18 : 0)
                     // The subject steps out of the frame: unclipped, larger, raised, in front of the border.
@@ -439,6 +503,7 @@ struct CinemaPoster: View {
                             .transition(.opacity)
                     }
                 }
+                .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("cinema")) } action: { frame = $0 }
                 .rotation3DEffect(.degrees(reduceMotion ? 0 : Double(tilt.x) * 18), axis: (x: 0, y: 1, z: 0), perspective: 0.5)
                 .rotation3DEffect(.degrees(reduceMotion ? 0 : Double(-tilt.y) * 14), axis: (x: 1, y: 0, z: 0), perspective: 0.5)
                 .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 26 : 10, x: -tilt.x * 16, y: hover ? 16 : 6)
@@ -485,14 +550,16 @@ struct WideCard: View {
     let item: CinemaItem
     @Environment(CinemaState.self) private var cinema
     @State private var hover = false
+    @State private var frame: CGRect = .zero
 
     var body: some View {
-        Button { cinema.open(item) } label: {
+        Button { cinema.open(item, from: frame, backdrop: !item.backdrops.isEmpty) } label: {
             ZStack(alignment: .bottomLeading) {
                 RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 900) { PosterFallback(item: item) }
                     .frame(width: 340, height: 191)
                     .scaleEffect(hover ? 1.08 : 1)
                 LinearGradient(colors: [.clear, .black.opacity(0.85)], startPoint: .center, endPoint: .bottom)
+                WatchBadge(item: item, width: 340)
                 VStack(alignment: .leading, spacing: 3) {
                     Text(item.title).font(Cinema.headline(19)).foregroundStyle(Cinema.paper).lineLimit(1)
                     Text(item.metaLine).font(.system(size: 11, weight: .medium)).foregroundStyle(Cinema.mist).lineLimit(1)
@@ -500,6 +567,7 @@ struct WideCard: View {
                 .padding(14)
             }
             .frame(width: 340, height: 191)
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("cinema")) } action: { frame = $0 }
             .clipShape(.rect(cornerRadius: 12))
             .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(.white.opacity(hover ? 0.35 : 0.06)))
             .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 26 : 10, y: hover ? 16 : 6)
