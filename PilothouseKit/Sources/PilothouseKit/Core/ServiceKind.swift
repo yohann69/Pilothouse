@@ -227,7 +227,8 @@ public enum ServiceKind: String, Codable, Sendable, CaseIterable, Identifiable, 
     /// Whether the saved credentials are enough to try connecting.
     public func credentialsSatisfied(_ c: ServiceConfig) -> Bool {
         switch authStyle {
-        case .apiKeyHeader, .apiKeyQuery: !c.apiKey.isEmpty
+        // Maintainerr has no API key unless one was set up: the key is optional.
+        case .apiKeyHeader, .apiKeyQuery: !c.apiKey.isEmpty || self == .maintainerr
         case .signIn: !c.token.isEmpty
         // Many setups bypass auth on the LAN; let the connection test decide.
         case .formLogin, .basic, .none: true

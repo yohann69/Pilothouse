@@ -113,6 +113,7 @@ struct CinemaTitleView: View {
             }
 
             VStack(alignment: .leading, spacing: 16) {
+                LeavingNotice(item: item)
                 if !item.available {
                     Text("NOT IN YOUR LIBRARY").font(Cinema.eyebrow).tracking(3).foregroundStyle(Cinema.ember)
                 }

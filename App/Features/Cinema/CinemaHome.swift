@@ -28,6 +28,7 @@ struct CinemaHome: View {
                                 ForEach(Array(library.prefix(16))) { WideCard(item: $0) }
                             }
                         }
+                        LeavingSoonShelf()
                         if let (seed, recs) = because, !recs.isEmpty {
                             Shelf(title: "Because you added \(seed.title)") {
                                 ForEach(recs.prefix(18)) { CinemaPoster(item: $0) }

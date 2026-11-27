@@ -21,7 +21,7 @@ public struct ConnectionInfo: Sendable, Hashable {
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
     public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr,
-                                                    .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget]
+                                                    .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget, .maintainerr]
 
     /// "4.1.4 (a6d907d9ea)" → "4.1.4".
     static func firstWord(_ s: String) -> String { s.split(separator: " ").first.map(String.init) ?? s }
@@ -88,6 +88,12 @@ public enum ProviderRegistry {
             let libs = try await p.libraries()
             let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
             return ConnectionInfo(product: info.product, version: info.version, detail: detail)
+        case .maintainerr:
+            let c = MaintainerrClient(config: config)
+            let st = try await c.status()
+            let cols = try await c.collections()
+            return ConnectionInfo(product: "Maintainerr", version: st.version,
+                                  detail: "\(cols.count) collection\(cols.count == 1 ? "" : "s")" + (st.updateAvailable ? " · update available" : ""))
         default:
             throw APIError.notConfigured("\(config.kind.displayName) support")
         }

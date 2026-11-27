@@ -114,6 +114,8 @@ struct CinemaRoot: View {
         }
         .task {
             await CinemaLoader.refresh(app)
+            MaintainerrHub.shared.configure(app.instances(.maintainerr).first)
+            await MaintainerrHub.shared.load()
             await cinema.index.load(app)
             #if DEBUG
             // Screenshot automation: PILOTHOUSE_CINEMA=title|movies|shows|search|mylist opens that screen.

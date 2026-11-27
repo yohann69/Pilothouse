@@ -12,6 +12,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case movies, series
     case discover, requests, issues
     case torrents, downloads
+    case maintenance
     case search, indexers
     case system
 
@@ -33,6 +34,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .issues: "Issues"
         case .torrents: "Torrents"
         case .downloads: "All Downloads"
+        case .maintenance: "Maintenance"
         case .search: "Search"
         case .indexers: "Indexers"
         case .system: "System"
@@ -55,6 +57,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .issues: "exclamationmark.bubble"
         case .torrents: "arrow.up.arrow.down.circle"
         case .downloads: "tray.and.arrow.down.fill"
+        case .maintenance: "hourglass"
         case .search: "magnifyingglass"
         case .indexers: "list.bullet.rectangle"
         case .system: "server.rack"
@@ -69,6 +72,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
         case .torrents, .downloads: "Downloads"
+        case .maintenance: "Library Care"
         case .search, .indexers: "Prowlarr"
         case .system: "Server"
         }
@@ -85,6 +89,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .discover, .requests, .issues: [.seerr]
         case .torrents: [.qbittorrent]
         case .downloads: []
+        case .maintenance: [.maintainerr]
         case .search, .indexers: [.prowlarr]
         }
     }

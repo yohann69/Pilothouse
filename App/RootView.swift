@@ -150,6 +150,7 @@ struct RootView: View {
         case .issues:
             if let s = app.seerr { IssuesView(store: s) } else { NotConfiguredView(service: .seerr) }
         case .downloads: DownloadsHubView()
+        case .maintenance: MaintenanceView()
         case .torrents:
             if let s = app.torrents { TorrentsView(store: s) } else { NotConfiguredView(service: .qbittorrent) }
         case .search:
