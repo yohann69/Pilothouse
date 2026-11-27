@@ -26,14 +26,21 @@ final class CinemaState {
     struct Flight: Equatable { let item: CinemaItem; let from: CGRect; var fromBackdrop = false }
     var flight: Flight?
 
-    func open(_ item: CinemaItem) { path.append(item) }
+    func open(_ item: CinemaItem) { Sound.play(.open); path.append(item) }
 
     /// Opens a title with the artwork flying from the card that was clicked.
     func open(_ item: CinemaItem, from rect: CGRect, backdrop: Bool = false) {
         guard rect.width > 0 else { open(item); return }
+        Sound.play(.open)
         flight = Flight(item: item, from: rect, fromBackdrop: backdrop)
     }
+    func back() {
+        guard !path.isEmpty else { return }
+        Sound.play(.back)
+        withAnimation(Cinema.glide) { path.removeLast() }
+    }
     func toggleList(_ item: CinemaItem) {
+        Sound.play(.pop)
         if let i = myList.firstIndex(of: item.id) { myList.remove(at: i) } else { myList.insert(item.id, at: 0) }
     }
 }
@@ -93,6 +100,7 @@ struct CinemaRoot: View {
             }
         }
         .coordinateSpace(.named("cinema"))
+        .background(MouseBackButton { cinema.back() })
         .environment(cinema)
         .preferredColorScheme(.dark)
         .ignoresSafeArea()
@@ -169,7 +177,7 @@ struct CinemaRoot: View {
         }
         .overlay(alignment: .leading) {
             if !cinema.path.isEmpty {
-                Button { withAnimation(Cinema.glide) { cinema.path.removeLast() } } label: { Image(systemName: "chevron.left") }
+                Button { cinema.back() } label: { Image(systemName: "chevron.left") }
                     .buttonStyle(CinemaIconButton(size: 36))
                     .keyboardShortcut("[", modifiers: .command)
                     .help("Back")
@@ -182,6 +190,7 @@ struct CinemaRoot: View {
     }
 
     private func go(_ t: CinemaState.Tab) {
+        Sound.play(.tick)
         withAnimation(Cinema.glide) {
             cinema.path = NavigationPath()
             cinema.tab = t
@@ -250,4 +259,23 @@ struct FlightOverlay: View {
         CGRect(x: a.minX + (b.minX - a.minX) * t, y: a.minY + (b.minY - a.minY) * t,
                width: a.width + (b.width - a.width) * t, height: a.height + (b.height - a.height) * t)
     }
+}
+
+
+/// The mouse's "back" side button (button 4) navigates back, like in a browser.
+struct MouseBackButton: NSViewRepresentable {
+    var action: () -> Void
+    func makeNSView(context: Context) -> NSView {
+        let v = NSView()
+        context.coordinator.view = v
+        context.coordinator.monitor = NSEvent.addLocalMonitorForEvents(matching: .otherMouseDown) { [weak c = context.coordinator] e in
+            guard let c, e.buttonNumber == 3, e.window === c.view?.window else { return e }
+            c.action(); return nil
+        }
+        return v
+    }
+    func updateNSView(_ v: NSView, context: Context) { context.coordinator.action = action }
+    static func dismantleNSView(_ v: NSView, coordinator: Coordinator) { if let m = coordinator.monitor { NSEvent.removeMonitor(m) } }
+    func makeCoordinator() -> Coordinator { Coordinator(action: action) }
+    final class Coordinator { var action: () -> Void; weak var view: NSView?; var monitor: Any?; init(action: @escaping () -> Void) { self.action = action } }
 }

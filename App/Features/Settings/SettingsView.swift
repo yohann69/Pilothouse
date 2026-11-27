@@ -71,9 +71,18 @@ struct AppearanceSettings: View {
     @AppStorage(Prefs.preferLocalImages) private var preferLocal = false
     @AppStorage(Prefs.movieLayout) private var movieLayout = LibraryLayout.grid
     @AppStorage(Prefs.seriesLayout) private var seriesLayout = LibraryLayout.grid
+    @AppStorage("cinema.sounds") private var sounds = true
+    @AppStorage("cinema.autoplayTrailers") private var autoplay = true
+    @AppStorage("cinema.trailerSound") private var trailerSound = false
 
     var body: some View {
         Form {
+            SwiftUI.Section("Library Mode") {
+                Toggle("Interface sounds", isOn: $sounds)
+                Toggle("Play trailers automatically", isOn: $autoplay)
+                Toggle("Trailers start with sound", isOn: $trailerSound).disabled(!autoplay)
+                Button("Replay Opening Animation") { NotificationCenter.default.post(name: .replayOpeningNight, object: nil) }
+            }
             SwiftUI.Section("Library") {
                 Picker("Poster Size", selection: $posterSize) { ForEach(PosterSize.allCases) { Text($0.label).tag($0) } }
                     .pickerStyle(.segmented)

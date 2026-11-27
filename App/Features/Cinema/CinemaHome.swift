@@ -158,7 +158,7 @@ struct Spotlight: View {
                 }
                 HStack(spacing: 6) {
                     ForEach(items.indices, id: \.self) { i in
-                        Button { jump(to: i) } label: {
+                        Button { Sound.play(.tick); jump(to: i) } label: {
                             ZStack(alignment: .leading) {
                                 Capsule().fill(.white.opacity(0.25))
                                 if i == index % items.count {
@@ -178,6 +178,18 @@ struct Spotlight: View {
         }
         .frame(height: height)
         .onHover { hovering = $0 }
+        // Swipe the spotlight with a drag; arrow keys work too.
+        .gesture(DragGesture(minimumDistance: 30).onEnded { v in
+            if v.translation.width < -60 { step(1) } else if v.translation.width > 60 { step(-1) }
+        })
+        .focusable()
+        .focusEffectDisabled()
+        .onKeyPress(.leftArrow) { step(-1); return .handled }
+        .onKeyPress(.rightArrow) { step(1); return .handled }
+        .onKeyPress(.space) {
+            if let k = item.trailerKey { cinema.theater = (k, item.title); return .handled }
+            return .ignored
+        }
         .onContinuousHover { phase in
             withAnimation(.spring(response: 0.9, dampingFraction: 0.85)) {
                 switch phase {
@@ -226,6 +238,10 @@ struct Spotlight: View {
     }
 
     private func advance() { jump(to: (index + 1) % items.count) }
+    private func step(_ d: Int) {
+        Sound.play(.swipe)
+        jump(to: (index + d + items.count) % items.count)
+    }
     private func jump(to i: Int) {
         withAnimation(Cinema.crossfade) { trailerPlaying = false; trailerOn = false; index = i }
     }
@@ -373,6 +389,7 @@ struct PlayButton: View {
     }
 
     private func play() {
+        Sound.play(.play)
         working = true
         Task {
             if let (it, server) = await CinemaPlayback.match(item, app: app, index: cinema.index) {
@@ -548,6 +565,7 @@ struct CinemaPoster: View {
         .buttonStyle(.plain)
         .zIndex(hover ? 10 : 0)
         .onHover { h in
+            if h { Sound.play(.tick) }
             withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) {
                 hover = h
                 if !h { tilt = .zero; lifted = false }
