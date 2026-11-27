@@ -86,6 +86,13 @@ struct CinemaRoot: View {
                         .toolbar(removing: .title)
                         .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
                 }
+                .navigationDestination(for: HistoryRoute.self) { _ in
+                    CinemaHistory()
+                        .navigationBarBackButtonHidden(true)
+                        .background { PageBackdrop() }
+                        .toolbar(removing: .title)
+                        .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
+                }
                 .navigationDestination(for: CinemaItem.self) {
                     CinemaTitleView(item: $0)
                         .navigationBarBackButtonHidden(true)
@@ -160,6 +167,7 @@ struct CinemaRoot: View {
             case "shows": cinema.tab = .shows
             case "search": cinema.tab = .search
             case "mylist": cinema.tab = .myList
+            case "history": cinema.tab = .myList; cinema.path.append(HistoryRoute())
             case "music": cinema.tab = .music
             default: break
             }

@@ -14,7 +14,8 @@ struct DashboardView: View {
     @State private var pending: [SeerrRequest] = []
 
     private var cards: [DashboardCard] {
-        let all = order.items + DashboardCard.allCases.filter { !order.items.contains($0) }
+        // Cards added in a later version appear first, so they get noticed.
+        let all = DashboardCard.allCases.filter { !order.items.contains($0) } + order.items
         return all.filter { !hidden.items.contains($0) && isRelevant($0) }
     }
 
@@ -25,6 +26,7 @@ struct DashboardView: View {
         case .indexers: app.isConfigured(.prowlarr)
         case .queue, .upcoming, .recentlyAdded, .disk: app.isConfigured(.radarr) || app.isConfigured(.sonarr)
         case .health: true
+        case .nowPlaying: app.hasMediaServer
         }
     }
 
@@ -81,6 +83,7 @@ struct DashboardView: View {
     @ViewBuilder
     private func card(_ c: DashboardCard) -> some View {
         switch c {
+        case .nowPlaying: NowPlayingCard()
         case .transfer: transferCard
         case .health: healthCard
         case .queue: queueCard
