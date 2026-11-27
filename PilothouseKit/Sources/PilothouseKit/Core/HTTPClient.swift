@@ -27,7 +27,7 @@ public enum APIError: LocalizedError, Sendable, Equatable {
     }
 }
 
-public enum HTTPMethod: String, Sendable { case get = "GET", post = "POST", put = "PUT", delete = "DELETE" }
+public enum HTTPMethod: String, Sendable { case get = "GET", post = "POST", put = "PUT", patch = "PATCH", delete = "DELETE" }
 
 public enum RequestBody: Sendable {
     case none

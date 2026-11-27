@@ -21,7 +21,7 @@ public struct ConnectionInfo: Sendable, Hashable {
 public enum ProviderRegistry {
     /// Products with a working provider in this build (in display order).
     public static let implemented: [ServiceKind] = [.plex, .jellyfin, .emby, .radarr, .sonarr, .seerr, .qbittorrent, .prowlarr,
-                                                    .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget, .maintainerr]
+                                                    .transmission, .deluge, .rtorrent, .sabnzbd, .nzbget, .maintainerr, .lidarr, .bazarr]
 
     /// "4.1.4 (a6d907d9ea)" → "4.1.4".
     static func firstWord(_ s: String) -> String { s.split(separator: " ").first.map(String.init) ?? s }
@@ -88,6 +88,13 @@ public enum ProviderRegistry {
             let libs = try await p.libraries()
             let detail = [info.detail, "\(libs.count) \(libs.count == 1 ? "library" : "libraries")"].compactMap { $0 }.joined(separator: " · ")
             return ConnectionInfo(product: info.product, version: info.version, detail: detail)
+        case .lidarr:
+            let s = try await LidarrClient(config: config).systemStatus()
+            return ConnectionInfo(product: s.appName ?? "Lidarr", version: s.version, detail: nil)
+        case .bazarr:
+            let v = try await BazarrClient(config: config).version()
+            guard !v.isEmpty else { throw APIError.decoding("Bazarr status") }
+            return ConnectionInfo(product: "Bazarr", version: v, detail: nil)
         case .maintainerr:
             let c = MaintainerrClient(config: config)
             let st = try await c.status()
