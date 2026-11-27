@@ -5,10 +5,10 @@ import PilothouseUI
 /// Shared state of the Library experience.
 @Observable @MainActor
 final class CinemaState {
-    enum Tab: String, CaseIterable, Identifiable { case home, movies, shows, myList, search
+    enum Tab: String, CaseIterable, Identifiable { case home, explore, movies, shows, myList, search
         var id: String { rawValue }
         var title: String {
-            switch self { case .home: "Home"; case .movies: "Movies"; case .shows: "Shows"; case .myList: "My List"; case .search: "Search" }
+            switch self { case .home: "Home"; case .explore: "Explore"; case .movies: "Movies"; case .shows: "Shows"; case .myList: "My List"; case .search: "Search" }
         }
     }
     var tab: Tab = .home
@@ -40,6 +40,7 @@ struct CinemaRoot: View {
                 Group {
                     switch cinema.tab {
                     case .home: CinemaHome()
+                    case .explore: ExploreWall()
                     case .movies: CinemaBrowse(kind: .movie)
                     case .shows: CinemaBrowse(kind: .show)
                     case .myList: CinemaMyList()
@@ -77,6 +78,7 @@ struct CinemaRoot: View {
             case "title": if let i = CinemaCatalog.spotlight(app).first { cinema.open(i) }
             case "show": if let i = CinemaCatalog.shows(app).first(where: \.available) { cinema.open(i) }
             case "movies": cinema.tab = .movies
+            case "explore": cinema.tab = .explore
             case "shows": cinema.tab = .shows
             case "search": cinema.tab = .search
             case "mylist": cinema.tab = .myList

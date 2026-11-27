@@ -61,6 +61,7 @@
 		E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */; };
 		F5F499F2D88396F22BDC5869 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45814FFBA54AB84A9E2AD471 /* ActivityView.swift */; };
 		F787807BA74692CC33A85F4A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D080F57524F56260F737DC23 /* SettingsView.swift */; };
+		F866CCE19D3D682F1E57727A /* ExploreWall.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE27A79B82F0F2FFC59182D0 /* ExploreWall.swift */; };
 		FC145B699FAD465ABFFCF987 /* MovieDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9130ECBA4E1E9F14DE98AA09 /* MovieDetailView.swift */; };
 /* End PBXBuildFile section */
 
@@ -102,6 +103,7 @@
 		A27A2438C39461D2A79EF285 /* MediaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViews.swift; sourceTree = "<group>"; };
 		A6473623EC27DE28D56EEB14 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		AB6FB359DBFBAEB87ED57376 /* QBPreferencesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QBPreferencesSheet.swift; sourceTree = "<group>"; };
+		AE27A79B82F0F2FFC59182D0 /* ExploreWall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreWall.swift; sourceTree = "<group>"; };
 		B00E151A3C5F790EF81AB878 /* SeerrMediaDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeerrMediaDetailView.swift; sourceTree = "<group>"; };
 		B0332A3376A54F2BB78DFF96 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
 		B835FC746BD33C3892FB91CE /* ProwlarrViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProwlarrViews.swift; sourceTree = "<group>"; };
@@ -333,6 +335,7 @@
 				8FF5E9DE6F4FC97F5388F999 /* CinemaRoot.swift */,
 				F547B5241942CC5BE4CC380A /* CinemaStyle.swift */,
 				96EA799BDA616604EE74290F /* CinemaTitleView.swift */,
+				AE27A79B82F0F2FFC59182D0 /* ExploreWall.swift */,
 				E73ABA461ADC008029FF9BD1 /* OpeningNight.swift */,
 				7F18F9E40FA311D3054231E9 /* TrailerView.swift */,
 			);
@@ -470,6 +473,7 @@
 				D812693F7DEAB79C34F12ADD /* DashboardView.swift in Sources */,
 				6D3B4F9C81943B00884B20E4 /* DebugSelfTest.swift in Sources */,
 				2D3F4EF3DDDFCB709951062D /* DiscoverView.swift in Sources */,
+				F866CCE19D3D682F1E57727A /* ExploreWall.swift in Sources */,
 				57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */,
 				9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */,
 				4957BAB732DF17C5B5CAE783 /* JellyfinSignIn.swift in Sources */,

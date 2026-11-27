@@ -83,6 +83,9 @@ struct Spotlight: View {
     @State private var dwell: Double = 0
     @State private var hovering = false
     @State private var palette: [String: Color] = [:]
+    @State private var depth: [String: Bool] = [:]
+    @State private var pointer: CGPoint = .zero      // -0.5…0.5, follows the cursor for parallax
+    @State private var width: CGFloat = 1200
 
     private var item: CinemaItem { items[index % items.count] }
     private let tick: Double = 0.05
@@ -90,15 +93,17 @@ struct Spotlight: View {
 
     var body: some View {
         ZStack(alignment: .bottomLeading) {
-            // Artwork layers crossfade by id.
+            // Artwork layers crossfade by id: backdrop, giant title, lifted subject (depth effect).
             ZStack {
                 ForEach(items.indices, id: \.self) { i in
                     if i == index % items.count {
-                        RemoteImage(items[i].backdrops, pixelWidth: 1920, onPalette: { p in
-                            palette[items[i].id] = p.vibrant
-                            if i == index % items.count { cinema.ambient = p.vibrant }
-                        }) { Cinema.ink }
-                        .kenBurns()
+                        DepthArtwork(item: items[i], height: height, pointer: pointer, depth: !trailerPlaying,
+                                     onPalette: { c in
+                                         palette[items[i].id] = c
+                                         if i == index % items.count { cinema.ambient = c }
+                                     },
+                                     onSubject: { found in withAnimation(Cinema.reveal) { depth[items[i].id] = found } })
+                        .id(items[i].id)
                         .transition(.opacity.animation(Cinema.crossfade))
                     }
                 }
@@ -120,7 +125,9 @@ struct Spotlight: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text(item.kind == .movie ? "NEW MOVIE" : "NEW IN SHOWS")
                     .font(Cinema.eyebrow).tracking(3).foregroundStyle(Cinema.ember)
-                TitleArt(item: item, size: 64, maxWidth: 520)
+                if depth[item.id] != true || trailerPlaying {
+                    TitleArt(item: item, size: 64, maxWidth: 520).transition(.opacity)
+                }
                 Text(item.metaLine).font(Cinema.meta).foregroundStyle(Cinema.mist)
                 if let o = item.overview {
                     Text(o).font(.system(size: 16)).foregroundStyle(Cinema.paper.opacity(0.86))
@@ -171,6 +178,15 @@ struct Spotlight: View {
         }
         .frame(height: height)
         .onHover { hovering = $0 }
+        .onContinuousHover { phase in
+            withAnimation(.spring(response: 0.9, dampingFraction: 0.85)) {
+                switch phase {
+                case .active(let p): pointer = CGPoint(x: p.x / max(1, width) - 0.5, y: p.y / height - 0.5)
+                case .ended: pointer = .zero
+                }
+            }
+        }
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
         // Restart when the title or its data changes (the first render can come from a cache without trailers).
         .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")|\(introDone)") { await run() }
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
@@ -205,6 +221,58 @@ struct Spotlight: View {
     private func advance() { jump(to: (index + 1) % items.count) }
     private func jump(to i: Int) {
         withAnimation(Cinema.crossfade) { trailerPlaying = false; trailerOn = false; index = i }
+    }
+}
+
+/// Backdrop, then the title set huge, then the subject cut out of the backdrop in front of the title —
+/// each layer moves at its own speed with the pointer, so the picture has real depth.
+struct DepthArtwork: View {
+    let item: CinemaItem
+    let height: CGFloat
+    var pointer: CGPoint
+    var depth: Bool
+    var onPalette: (Color) -> Void
+    var onSubject: (Bool) -> Void
+    @State private var hasSubject = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        GeometryReader { geo in
+            let p = reduceMotion ? .zero : pointer
+            ZStack {
+                RemoteImage(item.backdrops, pixelWidth: 1920, onPalette: { onPalette($0.vibrant) }) { Cinema.ink }
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .kenBurns()
+                    .offset(x: -p.x * 18, y: -p.y * 10)
+                    .scaleEffect(1.05)
+                // The title lives *behind* the subject.
+                Text(item.title)
+                    .font(.system(size: min(240, geo.size.width / CGFloat(max(4, item.title.count)) * 1.75), weight: .black, design: .serif))
+                    .tracking(-2)
+                    .foregroundStyle(LinearGradient(colors: [Cinema.paper, Cinema.paper.opacity(0.75)], startPoint: .top, endPoint: .bottom))
+                    .lineLimit(1).minimumScaleFactor(0.3)
+                    .shadow(color: .black.opacity(0.35), radius: 30, y: 10)
+                    .frame(width: geo.size.width * 0.92)
+                    .frame(maxHeight: .infinity, alignment: .top)
+                    .padding(.top, geo.size.height * 0.13)
+                    .offset(x: -p.x * 34, y: -p.y * 16)
+                    .opacity(hasSubject && depth ? 1 : 0)
+                    .scaleEffect(hasSubject && depth ? 1 : 1.06)
+                    .blur(radius: hasSubject && depth ? 0 : 12)
+                SubjectImage(item.backdrops, pixelWidth: 1600) { found in
+                    withAnimation(Cinema.reveal) { hasSubject = found }
+                    onSubject(found)
+                }
+                .frame(width: geo.size.width, height: geo.size.height)
+                .kenBurns()
+                .offset(x: -p.x * 30, y: -p.y * 14)
+                .scaleEffect(1.05)
+                .shadow(color: .black.opacity(0.55), radius: 26, y: 12)
+                .opacity(depth ? 1 : 0)
+            }
+            .frame(width: geo.size.width, height: geo.size.height)
+        }
+        .frame(height: height)
     }
 }
 
@@ -284,9 +352,18 @@ struct Shelf<Content: View>: View {
             }
             .padding(.horizontal, 64)
             ScrollView(.horizontal) {
-                LazyHStack(alignment: .top, spacing: 16) { content() }
+                LazyHStack(alignment: .top, spacing: 16) {
+                    content()
+                        // Cards bend away near the edges, like a curved screen.
+                        .scrollTransition(.interactive, axis: .horizontal) { view, phase in
+                            view
+                                .rotation3DEffect(.degrees(phase.value * -22), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
+                                .scaleEffect(1 - abs(phase.value) * 0.08)
+                                .opacity(1 - abs(phase.value) * 0.35)
+                        }
+                }
                     .padding(.horizontal, 64)
-                    .padding(.vertical, 14)
+                    .padding(.vertical, 40)
                     .scrollTargetLayout()
             }
             .scrollIndicators(.hidden)
@@ -301,7 +378,7 @@ struct Shelf<Content: View>: View {
                 .opacity(hovering ? 1 : 0)
                 .animation(.easeInOut(duration: 0.2), value: hovering)
             }
-            .padding(.vertical, -14)
+            .padding(.vertical, -40)
         }
         .onHover { hovering = $0 }
     }
@@ -324,23 +401,49 @@ struct CinemaPoster: View {
     let item: CinemaItem
     var width: CGFloat = 168
     @Environment(CinemaState.self) private var cinema
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var hover = false
+    @State private var tilt: CGPoint = .zero         // -0.5…0.5 pointer position over the card
+    @State private var lifted = false
 
     var body: some View {
         Button { cinema.open(item) } label: {
             VStack(alignment: .leading, spacing: 10) {
-                RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
-                    .frame(width: width, height: width * 1.5)
-                    .clipShape(.rect(cornerRadius: 10))
-                    .overlay(alignment: .topTrailing) {
-                        if !item.available {
-                            Text("Not in library").font(.system(size: 10, weight: .bold)).foregroundStyle(Cinema.ink)
-                                .padding(.horizontal, 7).padding(.vertical, 3).background(Cinema.paper.opacity(0.9), in: .capsule).padding(8)
+                ZStack {
+                    RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
+                        .frame(width: width, height: width * 1.5)
+                        .clipShape(.rect(cornerRadius: 10))
+                        .overlay {
+                            // Moving sheen, like light catching a print.
+                            RadialGradient(colors: [.white.opacity(hover ? 0.22 : 0), .clear], center: UnitPoint(x: 0.5 + tilt.x, y: 0.5 + tilt.y),
+                                           startRadius: 0, endRadius: width * 0.9)
+                                .blendMode(.plusLighter)
+                                .clipShape(.rect(cornerRadius: 10))
                         }
+                        .overlay(alignment: .topTrailing) {
+                            if !item.available {
+                                Text("Not in library").font(.system(size: 10, weight: .bold)).foregroundStyle(Cinema.ink)
+                                    .padding(.horizontal, 7).padding(.vertical, 3).background(Cinema.paper.opacity(0.9), in: .capsule).padding(8)
+                            }
+                        }
+                        .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(hover ? 0.35 : 0.06), lineWidth: 1))
+                        .brightness(hover && lifted ? -0.18 : 0)
+                    // The subject steps out of the frame: unclipped, larger, raised, in front of the border.
+                    if hover && !reduceMotion {
+                        SubjectImage(item.posters, pixelWidth: 500) { found in withAnimation(.spring(response: 0.45, dampingFraction: 0.7)) { lifted = found } }
+                            .frame(width: width, height: width * 1.5)
+                            .scaleEffect(lifted ? 1.16 : 1, anchor: .bottom)
+                            .offset(x: tilt.x * -10, y: lifted ? -width * 0.07 : 0)
+                            .shadow(color: .black.opacity(0.65), radius: 18, y: 14)
+                            .allowsHitTesting(false)
+                            .transition(.opacity)
                     }
-                    .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(hover ? 0.35 : 0.06), lineWidth: 1))
-                    .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 24 : 10, y: hover ? 14 : 6)
-                    .scaleEffect(hover ? 1.06 : 1)
+                }
+                .rotation3DEffect(.degrees(reduceMotion ? 0 : Double(tilt.x) * 18), axis: (x: 0, y: 1, z: 0), perspective: 0.5)
+                .rotation3DEffect(.degrees(reduceMotion ? 0 : Double(-tilt.y) * 14), axis: (x: 1, y: 0, z: 0), perspective: 0.5)
+                .shadow(color: .black.opacity(hover ? 0.6 : 0.3), radius: hover ? 26 : 10, x: -tilt.x * 16, y: hover ? 16 : 6)
+                .scaleEffect(hover ? 1.06 : 1)
+                .zIndex(hover ? 1 : 0)
                 VStack(alignment: .leading, spacing: 2) {
                     Text(item.title).font(.system(size: 13, weight: .semibold)).foregroundStyle(Cinema.paper).lineLimit(1)
                     Text(item.year.map(String.init) ?? " ").font(.system(size: 12)).foregroundStyle(Cinema.faint)
@@ -350,8 +453,30 @@ struct CinemaPoster: View {
             }
         }
         .buttonStyle(.plain)
-        .onHover { h in withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) { hover = h } }
+        .zIndex(hover ? 10 : 0)
+        .onHover { h in
+            withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) {
+                hover = h
+                if !h { tilt = .zero; lifted = false }
+            }
+        }
+        .onContinuousHover { phase in
+            if case .active(let p) = phase {
+                withAnimation(.interactiveSpring(response: 0.25, dampingFraction: 0.8)) {
+                    tilt = CGPoint(x: min(0.5, max(-0.5, p.x / width - 0.5)), y: min(0.5, max(-0.5, p.y / (width * 1.5) - 0.5)))
+                }
+            }
+        }
         .contextMenu { CinemaItemMenu(item: item) }
+        #if DEBUG
+        .task {
+            // Screenshot automation: PILOTHOUSE_DEMO_HOVER=<title> shows that poster hovered.
+            if ProcessInfo.processInfo.environment["PILOTHOUSE_DEMO_HOVER"] == item.title {
+                try? await Task.sleep(for: .seconds(1))
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) { hover = true; tilt = CGPoint(x: 0.32, y: -0.22) }
+            }
+        }
+        #endif
     }
 }
 
