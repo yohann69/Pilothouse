@@ -37,6 +37,7 @@
 		6E5E3D2F9FCD4F39E81E21D9 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6EDBC3BFC4F77F20F5268F /* Stores.swift */; };
 		707887DEF3E18D60851ECDF3 /* PlexSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F66CF49067409AD341D60BE /* PlexSignIn.swift */; };
 		7474D28BBDBD8C4F9AC93041 /* TorrentInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C89B58A387F8496056F42B0 /* TorrentInspector.swift */; };
+		77EB46C36C85C71EDF9397AC /* SystemIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */; };
 		78C78D97F4E70739F275A359 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 3C833DF747A50A5B9F9F2396 /* Localizable.xcstrings */; };
 		7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB2B90C162D07CC8A6F290DA /* CinemaData.swift */; };
 		7BDD1A6A4136D37EF81E7975 /* CinemaPeople.swift in Sources */ = {isa = PBXBuildFile; fileRef = D68C34041E22B8DE8F2DAE24 /* CinemaPeople.swift */; };
@@ -108,6 +109,7 @@
 		91AD0CCA824D86237E7B2D85 /* ProviderEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderEditor.swift; sourceTree = "<group>"; };
 		96EA799BDA616604EE74290F /* CinemaTitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaTitleView.swift; sourceTree = "<group>"; };
 		9A12057F291BECC603C2365E /* JellyfinSignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JellyfinSignIn.swift; sourceTree = "<group>"; };
+		9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemIntegration.swift; sourceTree = "<group>"; };
 		A27A2438C39461D2A79EF285 /* MediaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViews.swift; sourceTree = "<group>"; };
 		A6473623EC27DE28D56EEB14 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		AB6FB359DBFBAEB87ED57376 /* QBPreferencesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QBPreferencesSheet.swift; sourceTree = "<group>"; };
@@ -387,6 +389,7 @@
 				E739FCDCE2E87AB0965AB489 /* ProviderSetup.swift */,
 				EF3E1C77B99F0105E18E8B34 /* Router.swift */,
 				CC6EDBC3BFC4F77F20F5268F /* Stores.swift */,
+				9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -529,6 +532,7 @@
 				F787807BA74692CC33A85F4A /* SettingsView.swift in Sources */,
 				4D31F40099345BFC02BC00FD /* Sound.swift in Sources */,
 				6E5E3D2F9FCD4F39E81E21D9 /* Stores.swift in Sources */,
+				77EB46C36C85C71EDF9397AC /* SystemIntegration.swift in Sources */,
 				2636BEF5622FF09861DDB11A /* SystemView.swift in Sources */,
 				B111552C7144E5B264E16CAB /* TorrentExtras.swift in Sources */,
 				7474D28BBDBD8C4F9AC93041 /* TorrentInspector.swift in Sources */,

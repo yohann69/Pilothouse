@@ -120,6 +120,7 @@ struct CinemaRoot: View {
         }
         .task {
             await CinemaLoader.refresh(app)
+            SpotlightIndex.update(app)
             MaintainerrHub.shared.configure(app.instances(.maintainerr).first)
             await MaintainerrHub.shared.load()
             await cinema.index.load(app)

@@ -1,4 +1,5 @@
 import SwiftUI
+import CoreSpotlight
 import PilothouseKit
 import PilothouseUI
 import UniformTypeIdentifiers
@@ -31,6 +32,7 @@ struct PilothouseApp: App {
                 .environment(app)
                 .frame(minWidth: 980, minHeight: 620)
                 .onOpenURL { app.handle(url: $0) }
+                .onContinueUserActivity(CSSearchableItemActionType) { SpotlightIndex.handle($0, app: app) }
                 .handlesExternalEvents(preferring: ["*"], allowing: ["*"])
         }
         .windowToolbarStyle(.unified)
