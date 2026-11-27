@@ -12,6 +12,7 @@ enum ConnectionTester {
 
 struct GeneralSettings: View {
     @Environment(AppModel.self) private var app
+    @AppStorage("music.onlineLyrics") private var onlineLyrics = true
     @AppStorage(Prefs.torrentInterval) private var torrentInterval = 1.5
     @AppStorage(Prefs.backgroundInterval) private var backgroundInterval = 10.0
     @AppStorage(Prefs.notifyTorrentComplete) private var notifyComplete = true
@@ -45,6 +46,11 @@ struct GeneralSettings: View {
                     .onChange(of: notifyComplete) { if notifyComplete { app.requestNotificationPermission() } }
                 Toggle("Notify about new requests (approve or decline from the banner)", isOn: $notifyRequests)
                 Toggle("Notify before Maintainerr removes a title (keep it from the banner)", isOn: $notifyLeaving)
+            }
+            SwiftUI.Section("Music") {
+                Toggle("Find lyrics online (LRCLIB and Kugou)", isOn: $onlineLyrics)
+                Text("When your media server has no word-by-word lyrics, the song's title, artist, album and length are sent to these free services. Found lyrics are kept on this Mac.")
+                    .font(.caption).foregroundStyle(.secondary)
             }
             SwiftUI.Section("Menu Bar") {
                 Toggle("Show menu bar extra", isOn: $showMenuBar)

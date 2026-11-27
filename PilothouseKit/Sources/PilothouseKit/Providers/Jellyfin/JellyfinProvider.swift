@@ -237,6 +237,19 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
         return JellyfinMapper.item(j, segments: segments)
     }
 
+    /// Jellyfin 10.9+ (`/Audio/{id}/Lyrics`): lines with start ticks, returned as LRC.
+    public func lyrics(for track: MSItem) async -> String? {
+        guard let data = try? await send(.get, "/Audio/\(track.id)/Lyrics"),
+              let j = try? HTTPClient.decode(JSONValue.self, from: data, path: "Lyrics"),
+              let lines = j["Lyrics"]?.arrayValue, !lines.isEmpty else { return nil }
+        return lines.map { l in
+            let text = l["Text"]?.stringValue ?? ""
+            guard let ticks = l["Start"]?.doubleValue else { return text }
+            let t = ticks / 10_000_000
+            return String(format: "[%02d:%05.2f]", Int(t) / 60, t.truncatingRemainder(dividingBy: 60)) + text
+        }.joined(separator: "\n")
+    }
+
     public func children(of id: String) async throws -> [MSItem] {
         let user = try await uid()
         let parent = try await rawItem(id)

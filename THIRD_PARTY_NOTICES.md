@@ -46,3 +46,10 @@ Sources: MPVKit's repository and each project's own repository below; the exact 
 Ratings and metadata shown in the Library come from the services you connect and from public pages
 (TMDB images via your request service, Wikidata, Letterboxd, AlloCiné). Their content belongs to their owners;
 Pilothouse only displays it.
+
+## Lyrics sources
+
+Online lyrics come from [LRCLIB](https://lrclib.net) (open database, no account) and Kugou's public lyrics service, only when
+"Find lyrics online" is on in Settings › Music. The KRC format and its decoding steps follow the documentation in
+[Lyricify-Lyrics-Helper](https://github.com/WXRIW/Lyricify-Lyrics-Helper) (Apache License 2.0, © 2023 XY Wang, WXRIW); no code
+from that project is included.

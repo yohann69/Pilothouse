@@ -25,6 +25,7 @@
 		2BCE43D8F514237FC16F16DF /* TorrentSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA37B8AE9BF5A6C59E1FFCF /* TorrentSheets.swift */; };
 		2CCDD29A03E826EE1B39A666 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0332A3376A54F2BB78DFF96 /* Prefs.swift */; };
 		2D3F4EF3DDDFCB709951062D /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40220782E4AD7E416DD3A6F3 /* DiscoverView.swift */; };
+		44AADD472EB8AA633BC6D0DF /* LyricsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23394F511BE28B2336631509 /* LyricsViews.swift */; };
 		466CDE329BAEAEFC85289B28 /* MusicViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B7DE6107EF6802D46750FBC /* MusicViews.swift */; };
 		4957BAB732DF17C5B5CAE783 /* JellyfinSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A12057F291BECC603C2365E /* JellyfinSignIn.swift */; };
 		4A5AE9FDE32F670E3F634E67 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */; };
@@ -120,6 +121,7 @@
 		18E3BEC22DECE23D9B8446B5 /* IndexerSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndexerSearchView.swift; sourceTree = "<group>"; };
 		1EE4F846AF73956CABAC3525 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		212D8FE444B189DA69DB5F07 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		23394F511BE28B2336631509 /* LyricsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsViews.swift; sourceTree = "<group>"; };
 		2BA37B8AE9BF5A6C59E1FFCF /* TorrentSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentSheets.swift; sourceTree = "<group>"; };
 		31E45DE0FBBB7ECFCE8E080B /* ArrSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrSettingsView.swift; sourceTree = "<group>"; };
 		332B0A4E5570137400297A7D /* WidgetPublisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetPublisher.swift; sourceTree = "<group>"; };
@@ -326,6 +328,7 @@
 		6F7F0BCCA478E659EE5EABAD /* Music */ = {
 			isa = PBXGroup;
 			children = (
+				23394F511BE28B2336631509 /* LyricsViews.swift */,
 				56B61EE35397DF8774E3B4DB /* ManageMusic.swift */,
 				7B2F491FCBCB6E7CCD3A4756 /* MusicPlayer.swift */,
 				7B7DE6107EF6802D46750FBC /* MusicViews.swift */,
@@ -641,6 +644,7 @@
 				9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */,
 				4957BAB732DF17C5B5CAE783 /* JellyfinSignIn.swift in Sources */,
 				62E08077C253088CECE38398 /* LibraryViews.swift in Sources */,
+				44AADD472EB8AA633BC6D0DF /* LyricsViews.swift in Sources */,
 				0E2D25712E9E0B464379A56B /* MPVEngine.swift in Sources */,
 				7F46221DEC872B7AC7D38E6B /* MaintenanceViews.swift in Sources */,
 				C3A9558849F7CDC2F04FEF98 /* ManageMusic.swift in Sources */,

@@ -247,6 +247,18 @@ public final class PlexProvider: MediaServerProvider, Sendable {
         return item
     }
 
+    /// Plex keeps lyrics as a stream of type 4 on the track's part (LRC or TXT from the file or LyricFind).
+    public func lyrics(for track: MSItem) async -> String? {
+        guard let j = try? await json(.get, "/library/metadata/\(track.id)") else { return nil }
+        let meta = PlexMapping.container(j)["Metadata"]?.arrayValue?.first
+        let streams = (meta?["Media"]?.arrayValue ?? []).flatMap { $0["Part"]?.arrayValue ?? [] }.flatMap { $0["Stream"]?.arrayValue ?? [] }
+        guard let s = streams.first(where: { $0["streamType"]?.intValue == 4 }),
+              let key = s["key"]?.stringValue ?? s["id"]?.stringValue.map({ "/library/streams/\($0)" }),
+              let (data, resp) = try? await http.send(.get, key), resp.statusCode == 200 else { return nil }
+        let text = String(decoding: data, as: UTF8.self)
+        return text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? nil : text
+    }
+
     public func children(of id: String) async throws -> [MSItem] {
         try await metadata("/library/metadata/\(id)/children", query: [("includeGuids", "1")])
     }

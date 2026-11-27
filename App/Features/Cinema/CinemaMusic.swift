@@ -36,6 +36,38 @@ enum MusicLibraries {
         }
     }
 
+    /// A radio from any song, album or artist: random songs of its genre (or of the whole library), the seed first.
+    static func radio(from seed: MSItem, in s: MediaServerStore, excluding: Set<String> = []) async -> [MSItem] {
+        guard let lib = s.libraries.first(where: { $0.id == seed.libraryID && $0.type == .music }) ?? s.libraries.first(where: { $0.type == .music }) else { return [] }
+        var genre = seed.genres.first
+        if genre == nil, seed.kind == .track, let album = seed.parentID { genre = (try? await s.provider.item(album))?.genres.first }
+        if genre == nil, seed.kind != .track { genre = (try? await s.provider.item(seed.id))?.genres.first }
+        var q = MSQuery()
+        q.musicLevel = .tracks; q.sort = .random; q.limit = 60; q.genre = genre
+        var songs = (try? await s.provider.items(in: lib.id, query: q).items) ?? []
+        if songs.count < 10 { q.genre = nil; songs += (try? await s.provider.items(in: lib.id, query: q).items) ?? [] }
+        var seen = excluding
+        var out: [MSItem] = []
+        if seed.kind == .track, !seen.contains(seed.id) { out.append(seed); seen.insert(seed.id) }
+        for t in songs where t.kind == .track && seen.insert(t.id).inserted { out.append(t) }
+        return out
+    }
+
+    static func startRadio(from seed: MSItem, in s: MediaServerStore) {
+        Task {
+            let songs = await radio(from: seed, in: s)
+            guard !songs.isEmpty else { return }
+            MusicPlayer.shared.play(songs, from: s)
+        }
+    }
+
+    /// Random songs of one genre.
+    static func mix(_ genre: String, in s: MediaServerStore, library: MSLibrary) async -> [MSItem] {
+        var q = MSQuery()
+        q.musicLevel = .tracks; q.sort = .random; q.limit = 80; q.genre = genre
+        return ((try? await s.provider.items(in: library.id, query: q).items) ?? []).filter { $0.kind == .track }
+    }
+
     static func play(_ item: MSItem, in s: MediaServerStore, shuffled: Bool = false) {
         Task {
             let t = await tracks(of: item, in: s)
@@ -56,14 +88,27 @@ struct CinemaMusic: View {
     @State private var server: MediaServerStore?
     @State private var featured = 0
     @State private var loaded = false
+    @State private var query = ""
+    @State private var genres: [String] = []
+    @State private var because: (album: MSItem, similar: [MSItem])?
+    @State private var library: MSLibrary?
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 44) {
-                if let s = server, !recent.isEmpty {
+                if let s = server {
+                    MusicSearchField(text: $query).padding(.horizontal, 64).padding(.top, 78).padding(.bottom, -20)
+                }
+                if let s = server, !query.trimmingCharacters(in: .whitespaces).isEmpty {
+                    MusicSearchResults(query: query, store: s)
+                } else if let s = server, !recent.isEmpty {
                     MusicHero(albums: Array(recent.prefix(6)), store: s, index: $featured)
+                    if !genres.isEmpty, let lib = library { MixShelf(genres: genres, store: s, library: lib) }
                     MusicShelf(title: "Recently Added", items: recent, store: s)
                     if !played.isEmpty { MusicShelf(title: "Recently Played", items: played, store: s) }
+                    if let b = because, !b.similar.isEmpty {
+                        MusicShelf(title: "Because You Played", subtitle: b.album.title, items: b.similar, store: s)
+                    }
                     if !artists.isEmpty { ArtistShelf(artists: artists, store: s) }
                     if !discover.isEmpty { MusicShelf(title: "Rediscover", subtitle: "From your collection", items: discover, store: s) }
                 } else if loaded {
@@ -85,12 +130,31 @@ struct CinemaMusic: View {
         if MusicLibraries.all(app).isEmpty { await CinemaLoader.refresh(app) }   // servers may still be loading
         guard let (s, lib) = MusicLibraries.all(app).first else { loaded = true; return }
         server = s
+        library = lib
+        async let g = (try? await s.provider.genres(in: lib.id)) ?? []
         async let r = MusicLibraries.fetch(s, lib, .albums, sort: .added)
         async let p = MusicLibraries.fetch(s, lib, .albums, sort: .lastViewed)
         async let a = MusicLibraries.fetch(s, lib, .artists, sort: .random, limit: 24)
         async let d = MusicLibraries.fetch(s, lib, .albums, sort: .random, limit: 24)
-        let (rr, pp, aa, dd) = await (r, p, a, d)
+        let (rr, pp, aa, dd, gg) = await (r, p, a, d, g)
+        #if DEBUG
+        // Screenshot automation: PILOTHOUSE_MUSIC=search:<text> | play:<text> (plays the first song found, opens Now Playing).
+        if let cmd = ProcessInfo.processInfo.environment["PILOTHOUSE_MUSIC"], let colon = cmd.firstIndex(of: ":") {
+            let text = String(cmd[cmd.index(after: colon)...])
+            if cmd.hasPrefix("search") { query = text }
+            if cmd.hasPrefix("play"), let t = ((try? await s.provider.search(text, limit: 10)) ?? []).first(where: { $0.kind == .track }) {
+                MusicPlayer.shared.play([t], from: s)
+                try? await Task.sleep(for: .seconds(1))
+                withAnimation(Cinema.glide) { MusicPlayer.shared.expanded = true }
+            }
+        }
+        #endif
+        let lastPlayed = pp.first { $0.lastViewedAt != nil }
+        var similar: [MSItem] = []
+        if let lp = lastPlayed { similar = ((try? await s.provider.related(to: lp.id)) ?? []).filter { $0.kind == .album } }
         withAnimation(Cinema.reveal) {
+            genres = Array(gg.prefix(10))
+            because = lastPlayed.map { ($0, similar) }
             recent = rr
             played = pp.filter { $0.lastViewedAt != nil }
             artists = aa
@@ -251,7 +315,7 @@ private struct ArtistShelf: View {
     }
 }
 
-private struct ArtistBubble: View {
+struct ArtistBubble: View {
     let artist: MSItem
     let store: MediaServerStore
     var open: () -> Void
@@ -287,6 +351,8 @@ struct MusicMenu: View {
         Button("Add to Queue", systemImage: "text.append") {
             Task { MusicPlayer.shared.addToQueue(await MusicLibraries.tracks(of: item, in: store), from: store) }
         }
+        Divider()
+        Button("Start Radio", systemImage: "dot.radiowaves.left.and.right") { MusicLibraries.startRadio(from: item, in: store) }
     }
 }
 
@@ -472,6 +538,8 @@ struct TrackList: View {
             Button("Play", systemImage: "play") { player.play(songs, startAt: n, from: store) }
             Button("Play Next", systemImage: "text.line.first.and.arrowtriangle.forward") { player.playNext([t], from: store) }
             Button("Add to Queue", systemImage: "text.append") { player.addToQueue([t], from: store) }
+            Divider()
+            Button("Start Radio", systemImage: "dot.radiowaves.left.and.right") { MusicLibraries.startRadio(from: t, in: store) }
         }
         .accessibilityElement(children: .combine)
         .accessibilityLabel("\(t.title), \(Fmt.clock(t.duration ?? 0))\(isCurrent ? ", playing" : "")")
@@ -599,7 +667,8 @@ struct NowPlayingView: View {
     @Environment(AppModel.self) private var app
     @Environment(CinemaState.self) private var cinema
     @State private var scrub: Double?
-    @State private var showQueue = true
+    /// What the right side shows: the lyrics (default), the queue, or nothing.
+    @AppStorage("music.nowPlayingPanel") private var panel = "lyrics"
     @FocusState private var focused: Bool
 
     var body: some View {
@@ -662,7 +731,11 @@ struct NowPlayingView: View {
                         }
                         .font(.system(size: 12))
                     }
-                    if showQueue { QueuePanel().frame(width: 340).frame(maxHeight: art + 120).transition(.move(edge: .trailing).combined(with: .opacity)) }
+                    if panel == "queue" { QueuePanel().frame(width: 340).frame(maxHeight: art + 120).transition(.move(edge: .trailing).combined(with: .opacity)) }
+                    if panel == "lyrics" {
+                        LyricsView(style: .cinema).frame(minWidth: 360, maxWidth: 620).frame(maxHeight: geo.size.height - 120)
+                            .transition(.move(edge: .trailing).combined(with: .opacity))
+                    }
                 }
                 .padding(.horizontal, 60).padding(.top, 70).padding(.bottom, 30)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -671,8 +744,11 @@ struct NowPlayingView: View {
                         Button { withAnimation(Cinema.glide) { p.expanded = false } } label: { Image(systemName: "chevron.down") }
                             .buttonStyle(CinemaIconButton(size: 38)).keyboardShortcut(.cancelAction).accessibilityLabel("Close Now Playing")
                         Spacer()
-                        Button { withAnimation(Cinema.glide) { showQueue.toggle() } } label: { Image(systemName: "list.bullet") }
-                            .buttonStyle(CinemaIconButton(size: 38)).help("Up Next").accessibilityLabel(showQueue ? "Hide Up Next" : "Show Up Next")
+                        Button { withAnimation(Cinema.glide) { panel = panel == "lyrics" ? "none" : "lyrics" } } label: { Image(systemName: panel == "lyrics" ? "quote.bubble.fill" : "quote.bubble") }
+                            .buttonStyle(CinemaIconButton(size: 38)).help("Lyrics (L)").keyboardShortcut("l", modifiers: [])
+                            .accessibilityLabel(panel == "lyrics" ? "Hide lyrics" : "Show lyrics")
+                        Button { withAnimation(Cinema.glide) { panel = panel == "queue" ? "none" : "queue" } } label: { Image(systemName: "list.bullet") }
+                            .buttonStyle(CinemaIconButton(size: 38)).help("Up Next").accessibilityLabel(panel == "queue" ? "Hide Up Next" : "Show Up Next")
                     }
                     Spacer()
                 }
@@ -741,8 +817,12 @@ private struct QueuePanel: View {
                 Spacer()
                 Text("\(p.upNext.count)").font(.system(size: 13).monospacedDigit()).foregroundStyle(Cinema.faint)
             }
+            Toggle(isOn: Binding(get: { p.autoplay }, set: { p.autoplay = $0 })) {
+                Label("Autoplay similar songs", systemImage: "infinity").font(.system(size: 12, weight: .medium)).foregroundStyle(Cinema.mist)
+            }
+            .toggleStyle(.switch).controlSize(.mini).tint(Cinema.ember)
             if p.upNext.isEmpty {
-                Text(p.repeatMode == .all ? "The queue starts over after this song." : "Nothing after this song.")
+                Text(p.repeatMode == .all ? "The queue starts over after this song." : p.autoplay ? "Similar songs will follow." : "Nothing after this song.")
                     .font(.system(size: 13)).foregroundStyle(Cinema.faint)
                 Spacer()
             } else {
@@ -784,5 +864,184 @@ private struct QueuePanel: View {
         .frame(maxHeight: 560)
         .background(.black.opacity(0.28), in: .rect(cornerRadius: 18))
         .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(.white.opacity(0.1)))
+    }
+}
+
+
+// MARK: - Search and suggestions
+
+/// A large pill search field for the music page.
+struct MusicSearchField: View {
+    @Binding var text: String
+    @FocusState private var focused: Bool
+    var body: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "magnifyingglass").foregroundStyle(Cinema.mist)
+            TextField("", text: $text, prompt: Text("Songs, albums, artists").foregroundStyle(Cinema.faint))
+                .textFieldStyle(.plain).font(.system(size: 16, weight: .medium)).foregroundStyle(Cinema.paper)
+                .focused($focused)
+                .onKeyPress(.escape) { text = ""; focused = false; return .handled }
+            if !text.isEmpty {
+                Button { withAnimation(Cinema.glide) { text = "" } } label: { Image(systemName: "xmark.circle.fill") }
+                    .buttonStyle(.plain).foregroundStyle(Cinema.mist).accessibilityLabel("Clear search")
+            }
+        }
+        .padding(.horizontal, 18).padding(.vertical, 12)
+        .frame(maxWidth: 520)
+        .background(.white.opacity(focused ? 0.14 : 0.08), in: .capsule)
+        .overlay(Capsule().strokeBorder(.white.opacity(focused ? 0.3 : 0.1)))
+        .animation(.easeOut(duration: 0.2), value: focused)
+        .accessibilityLabel("Search music")
+    }
+}
+
+/// Search results: the best match big, then songs, albums and artists.
+struct MusicSearchResults: View {
+    let query: String
+    let store: MediaServerStore
+    @Environment(CinemaState.self) private var cinema
+    @State private var results: [MSItem] = []
+    @State private var searching = true
+
+    var body: some View {
+        let songs = results.filter { $0.kind == .track }
+        let albums = results.filter { $0.kind == .album }
+        let artists = results.filter { $0.kind == .artist }
+        VStack(alignment: .leading, spacing: 40) {
+            if results.isEmpty {
+                Text(searching ? "Searching…" : "Nothing matches “\(query)”.")
+                    .font(.system(size: 17, weight: .medium)).foregroundStyle(Cinema.mist).padding(.horizontal, 64).padding(.top, 30)
+            } else {
+                HStack(alignment: .top, spacing: 40) {
+                    if let top = artists.first(where: { $0.title.localizedCaseInsensitiveCompare(query) == .orderedSame }) ?? albums.first ?? artists.first ?? songs.first {
+                        topResult(top).frame(width: 360)
+                    }
+                    if !songs.isEmpty {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Text("Songs").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                            TrackList(tracks: Array(songs.prefix(6)), store: store, showArt: true)
+                        }
+                    }
+                }
+                .padding(.horizontal, 64)
+                if !albums.isEmpty { MusicShelf(title: "Albums", items: albums, store: store) }
+                if !artists.isEmpty {
+                    Shelf(title: "Artists") {
+                        ForEach(artists) { a in
+                            ArtistBubble(artist: a, store: store) { cinema.path.append(MusicRef(item: a, serverID: store.config.id)) }
+                        }
+                    }
+                }
+            }
+        }
+        .task(id: query) {
+            searching = true
+            try? await Task.sleep(for: .milliseconds(280))
+            guard !Task.isCancelled else { return }
+            var found = ((try? await store.provider.search(query, limit: 40)) ?? []).filter { [.track, .album, .artist].contains($0.kind) }
+            // Servers match names only: when an artist matches, bring their albums and songs too.
+            if let artist = found.first(where: { $0.kind == .artist }) {
+                let albums = ((try? await store.provider.children(of: artist.id)) ?? []).filter { $0.kind == .album }
+                var songs: [MSItem] = []
+                for a in albums.prefix(3) where songs.count < 8 { songs += ((try? await store.provider.children(of: a.id)) ?? []).filter { $0.kind == .track } }
+                let known = Set(found.map(\.id))
+                found += (albums + songs).filter { !known.contains($0.id) }
+            }
+            guard !Task.isCancelled else { return }
+            withAnimation(Cinema.reveal) {
+                results = found
+                searching = false
+            }
+        }
+    }
+
+    private func topResult(_ i: MSItem) -> some View {
+        Button { if i.kind == .track { MusicPlayer.shared.play([i], from: store) } else { cinema.path.append(MusicRef(item: i, serverID: store.config.id)) } } label: {
+            VStack(alignment: .leading, spacing: 14) {
+                RemoteImage([MusicPlayer.shared.coverURL(i, store: store, width: 400)], pixelWidth: 400) {
+                    GeneratedArtwork(title: i.title, symbol: i.kind == .artist ? "music.mic" : "music.note")
+                }
+                .frame(width: 140, height: 140)
+                .clipShape(i.kind == .artist ? AnyShape(Circle()) : AnyShape(.rect(cornerRadius: 8)))
+                .shadow(color: .black.opacity(0.5), radius: 16, y: 8)
+                Text(i.title).font(Cinema.display(30)).foregroundStyle(Cinema.paper).lineLimit(2)
+                Text([i.kind == .artist ? "Artist" : i.kind == .album ? "Album" : "Song", i.kind == .artist ? nil : (i.grandparentTitle ?? i.parentTitle)]
+                    .compactMap { $0 }.joined(separator: " · "))
+                    .font(.system(size: 14, weight: .medium)).foregroundStyle(Cinema.mist)
+                HStack(spacing: 10) {
+                    Button { MusicLibraries.play(i, in: store) } label: { Label("Play", systemImage: "play.fill") }.buttonStyle(CinemaPrimaryButton())
+                    Button { MusicLibraries.startRadio(from: i, in: store) } label: { Label("Radio", systemImage: "dot.radiowaves.left.and.right") }
+                        .buttonStyle(CinemaSecondaryButton())
+                }
+            }
+            .padding(24)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(.white.opacity(0.06), in: .rect(cornerRadius: 18))
+            .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(.white.opacity(0.08)))
+        }
+        .buttonStyle(PressableStyle())
+    }
+}
+
+/// Genre mixes: one card per genre, playing random songs of it.
+struct MixShelf: View {
+    let genres: [String]
+    let store: MediaServerStore
+    let library: MSLibrary
+    var body: some View {
+        Shelf(title: "Mixes for You", subtitle: "Shuffled from your collection") {
+            ForEach(genres, id: \.self) { g in MixCard(genre: g, store: store, library: library) }
+        }
+    }
+}
+
+private struct MixCard: View {
+    let genre: String
+    let store: MediaServerStore
+    let library: MSLibrary
+    @State private var hover = false
+    @State private var loading = false
+
+    private var hue: Double {
+        var h: UInt64 = 1469598103934665603
+        for b in genre.utf8 { h = (h ^ UInt64(b)) &* 1099511628211 }
+        return Double(h % 360) / 360
+    }
+
+    var body: some View {
+        Button {
+            loading = true
+            Task {
+                let songs = await MusicLibraries.mix(genre, in: store, library: library)
+                loading = false
+                if !songs.isEmpty { MusicPlayer.shared.play(songs, from: store) }
+            }
+        } label: {
+            ZStack(alignment: .bottomLeading) {
+                LinearGradient(colors: [Color(hue: hue, saturation: 0.65, brightness: 0.75), Color(hue: (hue + 0.12).truncatingRemainder(dividingBy: 1), saturation: 0.8, brightness: 0.3)],
+                               startPoint: .topLeading, endPoint: .bottomTrailing)
+                Image(systemName: "waveform").font(.system(size: 90, weight: .bold)).foregroundStyle(.white.opacity(0.12))
+                    .rotationEffect(.degrees(hover ? -8 : 0)).offset(x: 90, y: -50)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("MIX").font(Cinema.eyebrow).foregroundStyle(.white.opacity(0.75))
+                    Text(genre == genre.lowercased() ? genre.capitalized : genre).font(Cinema.headline(24)).foregroundStyle(.white).lineLimit(2)
+                }
+                .padding(16)
+                if loading || hover {
+                    Image(systemName: loading ? "ellipsis" : "play.fill").font(.system(size: 16, weight: .bold)).foregroundStyle(Cinema.ink)
+                        .frame(width: 40, height: 40).background(Cinema.paper, in: .circle)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing).padding(12)
+                        .transition(.scale.combined(with: .opacity))
+                }
+            }
+            .frame(width: 220, height: 220)
+            .clipShape(.rect(cornerRadius: 14))
+            .shadow(color: .black.opacity(hover ? 0.55 : 0.3), radius: hover ? 22 : 10, y: hover ? 12 : 5)
+            .scaleEffect(hover ? 1.04 : 1)
+        }
+        .buttonStyle(.plain)
+        .onHover { h in withAnimation(.spring(response: 0.4, dampingFraction: 0.72)) { hover = h } }
+        .accessibilityLabel("\(genre.capitalized) mix")
+        .accessibilityHint("Plays random songs of this genre")
     }
 }

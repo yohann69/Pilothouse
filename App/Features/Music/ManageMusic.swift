@@ -106,7 +106,7 @@ struct ManageMiniPlayer: View {
             .padding(10)
             .glassEffect(.regular.interactive(), in: .rect(cornerRadius: 14))
             .padding(.horizontal, 10).padding(.bottom, 4)
-            .popover(isPresented: $showPopover, arrowEdge: .trailing) { ManageNowPlaying().frame(width: 360, height: 560) }
+            .popover(isPresented: $showPopover, arrowEdge: .trailing) { ManageNowPlaying().frame(width: 380, height: 680) }
             .transition(.move(edge: .bottom).combined(with: .opacity))
         }
     }
@@ -116,6 +116,7 @@ struct ManageMiniPlayer: View {
 struct ManageNowPlaying: View {
     @Environment(AppModel.self) private var app
     @State private var scrub: Double?
+    @AppStorage("music.popoverTab") private var tab = "lyrics"
 
     var body: some View {
         let p = MusicPlayer.shared
@@ -173,7 +174,8 @@ struct ManageNowPlaying: View {
                 .font(.caption)
                 Divider()
                 HStack {
-                    Text("Up Next").font(.subheadline.weight(.semibold))
+                    Picker("", selection: $tab) { Text("Lyrics").tag("lyrics"); Text("Up Next").tag("queue") }
+                        .pickerStyle(.segmented).labelsHidden().fixedSize()
                     Spacer()
                     if app.hasAnyService {
                         Button("Open in Library") {
@@ -183,7 +185,12 @@ struct ManageNowPlaying: View {
                         .buttonStyle(.link).font(.caption)
                     }
                 }
-                if p.upNext.isEmpty {
+                if tab == "queue" {
+                    Toggle("Autoplay similar songs", isOn: Binding(get: { p.autoplay }, set: { p.autoplay = $0 })).toggleStyle(.switch).controlSize(.mini).font(.caption)
+                }
+                if tab == "lyrics" {
+                    LyricsView(style: .compact).frame(maxHeight: .infinity)
+                } else if p.upNext.isEmpty {
                     Text("Nothing after this song.").font(.caption).foregroundStyle(.secondary).frame(maxHeight: .infinity, alignment: .top)
                 } else {
                     List {
@@ -288,6 +295,8 @@ struct SongsTable: View {
                 Button("Play", systemImage: "play") { play(picked) }
                 Button("Play Next", systemImage: "text.line.first.and.arrowtriangle.forward") { player.playNext(picked, from: store) }
                 Button("Add to Queue", systemImage: "text.append") { player.addToQueue(picked, from: store) }
+                Divider()
+                Button("Start Radio", systemImage: "dot.radiowaves.left.and.right") { MusicLibraries.startRadio(from: picked[0], in: store) }
             }
         } primaryAction: { ids in
             play(songs.filter { ids.contains($0.id) })

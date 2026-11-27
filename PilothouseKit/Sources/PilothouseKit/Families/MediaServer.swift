@@ -358,6 +358,10 @@ public enum MSEvent: Sendable, Hashable {
 }
 
 /// Contract implemented by Plex, Jellyfin and Emby providers.
+public extension MediaServerProvider {
+    func lyrics(for track: MSItem) async -> String? { nil }
+}
+
 public protocol MediaServerProvider: AnyObject, Sendable {
     var config: ServiceConfig { get }
 
@@ -390,6 +394,10 @@ public protocol MediaServerProvider: AnyObject, Sendable {
     func trickplayURL(for item: MSItem) -> URL?
     func reportProgress(item: MSItem, state: MSPlaybackState, position: TimeInterval, sessionID: String) async throws
     func stopTranscode(sessionID: String) async
+
+    // Music
+    /// The song's lyrics stored on the server (LRC or plain text), when it has some.
+    func lyrics(for track: MSItem) async -> String?
 
     // Images
     func imageURL(_ path: String?, width: Int, height: Int?) -> URL?

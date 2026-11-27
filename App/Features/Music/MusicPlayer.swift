@@ -31,6 +31,10 @@ final class MusicPlayer {
     private(set) var error: String?
     var shuffle = false
     var repeatMode: Repeat = .off
+    /// When the queue runs out, keep playing similar songs (same genre).
+    var autoplay: Bool = UserDefaults.standard.object(forKey: "music.autoplay") as? Bool ?? true {
+        didSet { UserDefaults.standard.set(autoplay, forKey: "music.autoplay") }
+    }
     /// Full-window Now Playing.
     var expanded = false
     /// Colors of the current cover (dominant, vibrant).
@@ -168,6 +172,7 @@ final class MusicPlayer {
         guard !queue.isEmpty else { return }
         if index + 1 < queue.count { index += 1 }
         else if repeatMode == .all { index = 0 }
+        else if autoplay, let seed = current, let store = stores[seed.serverID] { continueRadio(after: seed, store: store); return }
         else { stop(); return }
         load()
     }
@@ -177,6 +182,21 @@ final class MusicPlayer {
         if position > 3 || index == 0 { seek(to: 0); return }
         index -= 1
         load()
+    }
+
+    private func continueRadio(after seed: Track, store: MediaServerStore) {
+        isLoading = true
+        Task {
+            let more = await MusicLibraries.radio(from: seed.item, in: store, excluding: Set(queue.map(\.item.id)))
+            guard current == seed else { return }
+            isLoading = false
+            guard !more.isEmpty else { stop(); return }
+            let tracks = more.map { Track(item: $0, serverID: store.config.id) }
+            queue.append(contentsOf: tracks)
+            original.append(contentsOf: tracks)
+            index += 1
+            load()
+        }
     }
 
     func seek(to seconds: TimeInterval) {
@@ -214,6 +234,7 @@ final class MusicPlayer {
         position = 0
         duration = track.item.duration ?? 0
         setupCommands()
+        LyricsStore.shared.load(track.item, store: store)
         loadTask = Task {
             do {
                 let url: URL
@@ -277,8 +298,7 @@ final class MusicPlayer {
                 }
                 if let image, current == track {
                     let ns = NSImage(cgImage: image, size: NSSize(width: image.width, height: image.height))
-                    MPNowPlayingInfoCenter.default().nowPlayingInfo?[MPMediaItemPropertyArtwork] =
-                        MPMediaItemArtwork(boundsSize: ns.size) { _ in ns }
+                    MPNowPlayingInfoCenter.default().nowPlayingInfo?[MPMediaItemPropertyArtwork] = nowPlayingArtwork(ns)
                 }
             }
             for t in upNext.prefix(2) {
@@ -337,4 +357,10 @@ final class MusicPlayer {
             return .success
         }
     }
+}
+
+/// MediaPlayer asks for the artwork on its own queue: the closure must not be tied to the main actor.
+nonisolated private func nowPlayingArtwork(_ image: NSImage) -> MPMediaItemArtwork {
+    nonisolated(unsafe) let image = image
+    return MPMediaItemArtwork(boundsSize: image.size) { @Sendable _ in image }
 }
