@@ -100,6 +100,7 @@ public struct SonarrEpisode: Codable, Sendable, Hashable, Identifiable {
     public var absoluteEpisodeNumber: Int?
     public var unverifiedSceneNumbering: Bool?
     public var series: SonarrSeries?
+    public var episodeFile: SonarrEpisodeFile?
     public var images: [ArrImage]?
 
     public var code: String { String(format: "S%02dE%02d", seasonNumber, episodeNumber) }
@@ -242,10 +243,10 @@ public final class SonarrClient: ArrClient, @unchecked Sendable {
         ])
     }
 
-    public func wantedCutoff(page: Int = 1, pageSize: Int = 50) async throws -> ArrPage<SonarrEpisode> {
+    public func wantedCutoff(page: Int = 1, pageSize: Int = 50, includeEpisodeFile: Bool = false) async throws -> ArrPage<SonarrEpisode> {
         try await get(ArrPage<SonarrEpisode>.self, "wanted/cutoff", query: [
             ("page", "\(page)"), ("pageSize", "\(pageSize)"), ("sortKey", "episodes.airDateUtc"), ("sortDirection", "descending"),
-            ("includeSeries", "true"), ("monitored", "true")
+            ("includeSeries", "true"), ("includeEpisodeFile", "\(includeEpisodeFile)"), ("monitored", "true")
         ])
     }
 

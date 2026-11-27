@@ -40,6 +40,8 @@ public struct RadarrMovieStatistics: Codable, Sendable, Hashable {
     public var movieFileCount: Int?
     public var sizeOnDisk: Int64?
     public var releaseGroups: [String]?
+    /// Qualities of the files on disk (returned by `wanted/cutoff`, which omits `movieFile`).
+    public var movieFileQualities: [ArrQualityInfo]?
 }
 
 public struct RadarrMovie: Codable, Sendable, Hashable, Identifiable {
