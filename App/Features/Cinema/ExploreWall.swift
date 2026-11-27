@@ -77,7 +77,11 @@ struct ExploreWall: View {
                 // Cinematic edge vignette.
                 RadialGradient(colors: [.clear, Cinema.ink.opacity(0.92)], center: .center, startRadius: size.width * 0.25, endRadius: size.width * 0.75)
                     .allowsHitTesting(false)
-                ScrollCatcher { dx, dy in
+                // Scrim so the top bar stays readable over the wall.
+                LinearGradient(colors: [Cinema.ink.opacity(0.95), Cinema.ink.opacity(0.6), .clear], startPoint: .top, endPoint: .bottom)
+                    .frame(height: 130).frame(maxHeight: .infinity, alignment: .top)
+                    .allowsHitTesting(false)
+                ScrollCatcher(enabled: cinema.path.isEmpty && cinema.flight == nil) { dx, dy in
                     momentum?.cancel()
                     camera.x -= dx
                     camera.y -= dy
@@ -97,8 +101,11 @@ struct ExploreWall: View {
             .overlay(alignment: .top) { mixPicker.padding(.top, 70) }
             .overlay(alignment: .bottom) { if hint { hintBar } }
             .onAppear {
-                camera = CGPoint(x: cellW * 40, y: cellH * 40)   // start in the middle of the endless wall
+                // Start in the middle of the endless wall, once; coming back keeps your place.
+                if cinema.exploreCamera == nil { cinema.exploreCamera = CGPoint(x: cellW * 40, y: cellH * 40) }
+                camera = cinema.exploreCamera ?? .zero
             }
+            .onChange(of: camera) { _, c in cinema.exploreCamera = c }
         }
         .ignoresSafeArea()
         .task {
@@ -275,6 +282,7 @@ private struct ExploreTile: View {
 
 /// Receives raw scroll-wheel / trackpad deltas on both axes at once (SwiftUI scroll views lock to one axis).
 struct ScrollCatcher: NSViewRepresentable {
+    var enabled: Bool = true
     var onScroll: (CGFloat, CGFloat) -> Void
 
     func makeNSView(context: Context) -> NSView {
@@ -282,12 +290,13 @@ struct ScrollCatcher: NSViewRepresentable {
         context.coordinator.install(on: v)
         return v
     }
-    func updateNSView(_ v: NSView, context: Context) { context.coordinator.onScroll = onScroll }
+    func updateNSView(_ v: NSView, context: Context) { context.coordinator.onScroll = onScroll; context.coordinator.enabled = enabled }
     static func dismantleNSView(_ v: NSView, coordinator: Coordinator) { coordinator.remove() }
     func makeCoordinator() -> Coordinator { Coordinator(onScroll: onScroll) }
 
     final class Coordinator {
         var onScroll: (CGFloat, CGFloat) -> Void
+        var enabled = true
         private var monitor: Any?
         private weak var view: NSView?
         init(onScroll: @escaping (CGFloat, CGFloat) -> Void) { self.onScroll = onScroll }
@@ -295,7 +304,8 @@ struct ScrollCatcher: NSViewRepresentable {
         func install(on v: NSView) {
             view = v
             monitor = NSEvent.addLocalMonitorForEvents(matching: .scrollWheel) { [weak self] e in
-                guard let self, let view = self.view, let window = view.window, e.window === window else { return e }
+                // Only while Explore is the visible page: never steal scrolling from a title page pushed on top.
+                guard let self, self.enabled, let view = self.view, let window = view.window, e.window === window else { return e }
                 let p = view.convert(e.locationInWindow, from: nil)
                 guard view.bounds.contains(p) else { return e }
                 let scale: CGFloat = e.hasPreciseScrollingDeltas ? 1 : 14

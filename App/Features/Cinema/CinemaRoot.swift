@@ -27,6 +27,8 @@ final class CinemaState {
     var flight: Flight?
     /// Set while a page is being entered from a flight, so it appears already in place (no second intro).
     var arrivedByFlight: String?
+    /// Where you were on the Explore wall.
+    var exploreCamera: CGPoint?
 
     func open(_ item: CinemaItem) { Sound.play(.open); path.append(item) }
 
