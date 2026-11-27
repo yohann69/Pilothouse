@@ -46,6 +46,12 @@ public struct SeerrCredit: Sendable, Hashable, Identifiable {
     public var overview: String?
     public var year: Int? { date.flatMap { $0.count >= 4 ? Int($0.prefix(4)) : nil } }
 
+    /// For previews and tests.
+    public static func preview(id: Int, title: String, date: String, poster: String?, rating: Double, role: String = "Actor") -> SeerrCredit {
+        SeerrCredit(.object(["id": JSONValue(id), "title": .string(title), "releaseDate": .string(date), "posterPath": poster.map { .string($0) } ?? .null,
+                             "voteAverage": .number(rating), "character": .string(role), "mediaType": "movie"]), crew: false)
+    }
+
     init(_ j: JSONValue, crew: Bool) {
         tmdbID = j["id"]?.intValue ?? 0
         isMovie = (j["mediaType"]?.stringValue ?? (j["title"] != nil ? "movie" : "tv")) == "movie"

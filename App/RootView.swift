@@ -37,6 +37,7 @@ struct RootView: View {
         }
         #if DEBUG
         .overlay { if let f = ProcessInfo.processInfo.environment["PILOTHOUSE_MPV_TEST"] { MPVTestView(path: f) } }
+        .overlay { if ProcessInfo.processInfo.environment["PILOTHOUSE_DEMO_TIMELINE"] != nil { TimelinePreviewOverlay() } }
         #endif
         .sheet(isPresented: $app.showAddTorrent) {
             if let store = app.torrents {

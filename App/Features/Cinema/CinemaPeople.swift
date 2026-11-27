@@ -182,6 +182,7 @@ struct CinemaPersonView: View {
     @State private var genres: [Int: String] = [:]
     @State private var dept = "All"
     @State private var bioExpanded = false
+    @AppStorage("cinema.filmographyList") private var asList = false
     @State private var appeared = false
 
     private var library: [CinemaItem] { CinemaCatalog.movies(app) + CinemaCatalog.shows(app) }
@@ -281,12 +282,21 @@ struct CinemaPersonView: View {
                             }
                             .buttonStyle(.plain)
                         }
+                    Spacer()
+                    Picker("", selection: $asList) { Image(systemName: "timeline.selection").tag(false); Image(systemName: "list.bullet").tag(true) }
+                        .pickerStyle(.segmented).labelsHidden().fixedSize()
+                        .help("Timeline or list")
                     }
-                    LazyVStack(alignment: .leading, spacing: 2) {
-                        ForEach(filmography) { c in FilmographyRow(credit: c, owned: owned(c) != nil) { cinema.open(item(c)) } }
+                    if asList {
+                        LazyVStack(alignment: .leading, spacing: 2) {
+                            ForEach(filmography) { c in FilmographyRow(credit: c, owned: owned(c) != nil) { cinema.open(item(c)) } }
+                        }
                     }
                 }
                 .padding(.horizontal, 64)
+                if !asList && !filmography.isEmpty {
+                    FilmographyTimeline(credits: filmography, owned: { owned($0) != nil }) { cinema.open(item($0)) }
+                }
             }
             .padding(.bottom, 90)
         }
@@ -383,3 +393,195 @@ struct CompositeScore: View {
         .onAppear { withAnimation(.spring(response: 1.0, dampingFraction: 0.8).delay(0.2)) { shown = true } }
     }
 }
+
+
+/// A person's career as a horizontal, zoomable timeline: one poster per title, placed at its release date,
+/// alternating above and below the axis; hover to read, click to open, pinch or ± to zoom.
+struct FilmographyTimeline: View {
+    let credits: [SeerrCredit]
+    let owned: (SeerrCredit) -> Bool
+    let open: (SeerrCredit) -> Void
+    @State private var yearWidth: CGFloat = 92
+    @State private var zoomStart: CGFloat?
+    @State private var hovered: String?
+    @State private var shown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    private let cardW: CGFloat = 64, cardH: CGFloat = 96, laneStep: CGFloat = 104
+
+    private struct Placed: Identifiable { let credit: SeerrCredit; let x: CGFloat; let above: Bool; let lane: Int; var id: String { credit.id } }
+
+    private var dated: [SeerrCredit] {
+        credits.filter { $0.year != nil }.sorted { ($0.date ?? "") < ($1.date ?? "") }
+    }
+    private var range: (Int, Int) {
+        let ys = dated.compactMap(\.year)
+        return ((ys.min() ?? 2000) - 1, (ys.max() ?? 2000) + 1)
+    }
+
+    private func x(_ c: SeerrCredit) -> CGFloat {
+        guard let d = c.date, d.count >= 7, let y = Int(d.prefix(4)) else { return CGFloat((c.year ?? range.0) - range.0) * yearWidth }
+        let m = Int(d.dropFirst(5).prefix(2)) ?? 6
+        return (CGFloat(y - range.0) + CGFloat(m - 1) / 12) * yearWidth
+    }
+
+    /// Greedy lanes: alternate sides, take the first free lane at this x; add lanes only when a busy year needs them.
+    private var layout: (items: [Placed], lanes: Int) {
+        for lanes in 1...8 {
+            var free: [[CGFloat]] = [Array(repeating: -.infinity, count: lanes), Array(repeating: -.infinity, count: lanes)]
+            var out: [Placed] = []
+            var side = 0
+            var fits = true
+            for c in dated {
+                let px = x(c)
+                var chosen: (Int, Int)?
+                for attempt in 0..<2 {
+                    let sd = (side + attempt) % 2
+                    if let l = free[sd].firstIndex(where: { $0 + cardW + 8 <= px }) { chosen = (sd, l); break }
+                }
+                guard let (sd, l) = chosen else { fits = false; break }
+                free[sd][l] = px
+                out.append(Placed(credit: c, x: px, above: sd == 0, lane: l))
+                side = 1 - side
+            }
+            if fits || lanes == 8 {
+                if fits { return (out, lanes) }
+            }
+        }
+        // Still too dense at this zoom: overlap gracefully on the last lane.
+        var out: [Placed] = []
+        var side = 0, i = 0
+        for c in dated { out.append(Placed(credit: c, x: x(c), above: side == 0, lane: i % 8)); side = 1 - side; i += 1 }
+        return (out, 8)
+    }
+
+    var body: some View {
+        let l = layout
+        let items = l.items
+        let width = CGFloat(range.1 - range.0 + 1) * yearWidth + 128
+        let half = CGFloat(l.lanes - 1) * laneStep + cardH / 2 + 60
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 8) {
+                Text("\(dated.count) titles · \(range.0 + 1)–\(range.1 - 1)").font(.system(size: 12)).foregroundStyle(Cinema.faint)
+                Spacer()
+                Button { withAnimation(Cinema.glide) { yearWidth = max(36, yearWidth / 1.4) } } label: { Image(systemName: "minus.magnifyingglass") }
+                    .buttonStyle(CinemaIconButton(size: 30)).help("Zoom out").accessibilityLabel("Zoom out")
+                Button { withAnimation(Cinema.glide) { yearWidth = min(260, yearWidth * 1.4) } } label: { Image(systemName: "plus.magnifyingglass") }
+                    .buttonStyle(CinemaIconButton(size: 30)).help("Zoom in").accessibilityLabel("Zoom in")
+            }
+            .padding(.horizontal, 64)
+            ScrollView(.horizontal) {
+                ZStack(alignment: .topLeading) {
+                    // Axis with year ticks; decades are labelled larger.
+                    Rectangle().fill(LinearGradient(colors: [.clear, Cinema.paper.opacity(0.35), Cinema.paper.opacity(0.35), .clear], startPoint: .leading, endPoint: .trailing))
+                        .frame(width: width, height: 2).offset(y: half)
+                    ForEach(range.0...range.1, id: \.self) { y in
+                        let decade = y % 10 == 0
+                        if decade || yearWidth >= 60 || y % 5 == 0 {
+                            VStack(spacing: 3) {
+                                Rectangle().fill(Cinema.paper.opacity(decade ? 0.6 : 0.25)).frame(width: 1, height: decade ? 14 : 8)
+                                Text(String(y)).font(.system(size: decade ? 13 : 10, weight: decade ? .bold : .medium).monospacedDigit())
+                                    .foregroundStyle(decade ? Cinema.paper : Cinema.faint)
+                            }
+                            .fixedSize()
+                            .position(x: CGFloat(y - range.0) * yearWidth + 64, y: half + 18)
+                        }
+                    }
+                    ForEach(Array(items.enumerated()), id: \.element.id) { i, p in
+                        let dy = (CGFloat(p.lane) * laneStep + cardH / 2 + 30) * (p.above ? -1 : 1)
+                        let isHover = hovered == p.id
+                        // Connector to the axis.
+                        Rectangle().fill((owned(p.credit) ? Cinema.ember : Cinema.paper).opacity(isHover ? 0.9 : 0.25))
+                            .frame(width: 1, height: abs(dy) - cardH / 2)
+                            .position(x: p.x + 64, y: half + dy / 2 + (p.above ? cardH / 4 : -cardH / 4))
+                        Circle().fill(owned(p.credit) ? Cinema.ember : Cinema.paper.opacity(0.6)).frame(width: isHover ? 10 : 6, height: isHover ? 10 : 6)
+                            .position(x: p.x + 64, y: half + 1)
+                        TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover, width: cardW, height: cardH)
+                            .position(x: p.x + 64, y: half + dy)
+                            .zIndex(isHover ? 100 : Double(i) * 0.001)
+                            .onHover { h in withAnimation(.spring(response: 0.3, dampingFraction: 0.75)) { hovered = h ? p.id : (hovered == p.id ? nil : hovered) } }
+                            .onTapGesture { open(p.credit) }
+                            .opacity(shown ? 1 : 0)
+                            .scaleEffect(shown ? 1 : 0.6)
+                            .animation(reduceMotion ? nil : Cinema.reveal.delay(Double(i % 30) * 0.02), value: shown)
+                            .accessibilityElement(children: .ignore)
+                            .accessibilityLabel("\(p.credit.title), \(p.credit.year.map(String.init) ?? ""), \(p.credit.role ?? "")\(owned(p.credit) ? ", in your library" : "")")
+                            .accessibilityAddTraits(.isButton)
+                            .accessibilityAction { open(p.credit) }
+                    }
+                }
+                .frame(width: width, height: half * 2 + 10, alignment: .topLeading)
+                .contentShape(.rect)
+                .gesture(MagnifyGesture()
+                    .onChanged { v in
+                        if zoomStart == nil { zoomStart = yearWidth }
+                        yearWidth = min(260, max(36, zoomStart! * v.magnification))
+                    }
+                    .onEnded { _ in zoomStart = nil })
+            }
+            .scrollIndicators(.hidden)
+            .defaultScrollAnchor(.trailing)          // start at their latest work
+        }
+        .onAppear { shown = true }
+    }
+}
+
+private struct TimelineCard: View {
+    let credit: SeerrCredit
+    let owned: Bool
+    let hovered: Bool
+    let width: CGFloat
+    let height: CGFloat
+    var body: some View {
+        ZStack(alignment: .top) {
+            RemoteImage([TMDB.image(credit.posterPath, "w185")], pixelWidth: 185) {
+                ZStack { Rectangle().fill(.white.opacity(0.07)); Text(credit.title).font(.system(size: 9, weight: .semibold)).foregroundStyle(Cinema.mist).padding(4) }
+            }
+            .frame(width: width, height: height)
+            .clipShape(.rect(cornerRadius: 6))
+            .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(owned ? Cinema.ember : .white.opacity(hovered ? 0.5 : 0.1), lineWidth: owned ? 2 : 1))
+            .shadow(color: .black.opacity(hovered ? 0.6 : 0.3), radius: hovered ? 16 : 5, y: hovered ? 8 : 3)
+            if hovered {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(credit.title).font(.system(size: 12, weight: .bold)).foregroundStyle(Cinema.paper).lineLimit(2)
+                    if let r = credit.role, !r.isEmpty { Text(r).font(.system(size: 11)).foregroundStyle(Cinema.mist).lineLimit(2) }
+                    HStack(spacing: 6) {
+                        if let y = credit.year { Text(String(y)) }
+                        if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill") }
+                        if owned { Label("Yours", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
+                    }
+                    .font(.system(size: 10, weight: .semibold)).foregroundStyle(Cinema.faint)
+                }
+                .padding(8)
+                .frame(width: 170, alignment: .leading)
+                .background(.black.opacity(0.85), in: .rect(cornerRadius: 8))
+                .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(.white.opacity(0.12)))
+                .offset(y: height + 6)
+                .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .top)))
+            }
+        }
+        .frame(width: width, height: height, alignment: .top)
+        .scaleEffect(hovered ? 1.3 : 1)
+    }
+}
+
+#if DEBUG
+/// PILOTHOUSE_DEMO_TIMELINE=1: the timeline with the library's movies (no request service needed).
+struct TimelinePreviewOverlay: View {
+    @Environment(AppModel.self) private var app
+    var body: some View {
+        let credits: [SeerrCredit] = app.allRadarr.flatMap(\.movies).compactMap { m in
+            guard let poster = m.images?.image("poster")?.remoteUrl ?? m.remotePoster, let r = poster.range(of: "/t/p/") else { return nil }
+            let path = "/" + poster[r.upperBound...].split(separator: "/", maxSplits: 1).last.map(String.init)!
+            let date = m.inCinemas.map { $0.formatted(.iso8601.year().month().day()) } ?? "\(m.year)-06-01"
+            return SeerrCredit.preview(id: m.tmdbId, title: m.title, date: date, poster: path, rating: m.ratings?.tmdb?.value ?? 0)
+        }
+        ZStack {
+            Cinema.ink
+            FilmographyTimeline(credits: credits, owned: { $0.tmdbID % 3 == 0 }) { _ in }.id(credits.count)
+        }
+        .ignoresSafeArea()
+        .task { await CinemaLoader.refresh(app) }
+    }
+}
+#endif

@@ -117,6 +117,7 @@ struct StorageInsightsView: View {
         .navigationTitle("Storage")
         .navigationSubtitle("\(all.count) titles on disk")
         .task {
+            await CinemaLoader.refresh(app)        // the libraries may not have been opened yet
             var d: [ArrDiskSpace] = []
             for s in app.allRadarr { d += (try? await s.client.diskSpace()) ?? [] }
             for s in app.allSonarr { d += (try? await s.client.diskSpace()) ?? [] }
