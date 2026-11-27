@@ -222,6 +222,34 @@ struct PlexMappingTests {
         #expect(s.decision == "transcode")
         #expect(s.bandwidthKbps == 2500)
         #expect(s.item.episodeCode == "S01E01")
+        #expect(s.videoDecision == "copy" && s.audioDecision == "transcode")
+        #expect(s.transcodeReasons == ["Audio"], "no codecs in this sample: the reason is just the track")
+        #expect(s.isLocal == true && s.device == "Pilothouse · macOS")
+        #expect(s.progress == 0.6)
+    }
+
+    @Test func sessionsDirectPlayAndRemux() throws {
+        let all = PlexMapping.sessions(try PlexFixture.json("sessions-direct"))
+        #expect(all.count == 2)
+        let d = all[0]
+        #expect(d.id == "direct-1" && d.decision == "directplay" && d.containerDecision == "directplay")
+        #expect(d.userThumb == "https://plex.tv/users/abc/avatar" && d.player == "Living Room")
+        #expect(d.device == "Plex for Apple TV · tvOS" && d.bandwidthKbps == 41000 && d.progress == 0.25)
+        #expect(d.transcodeReasons.isEmpty && !d.isPaused)
+        let r = all[1]
+        #expect(r.decision == "copy" && r.containerDecision == "transcode" && r.isLocal == false)
+        #expect(r.transcodeReasons == ["Container: MKV → MPEGTS"])
+        #expect(r.state == "buffering")
+    }
+
+    @Test func history() throws {
+        let h = PlexMapping.history(try PlexFixture.json("history"))
+        #expect(h.map(\.id) == ["1203", "1202", "1100"])
+        #expect(h[0].item.kind == .episode && h[0].item.grandparentTitle == "Sample Show" && h[0].item.grandparentID == "6")
+        #expect(h[0].viewedAt == Date(timeIntervalSince1970: 1764200000))
+        #expect(h[1].item.id == "3" && h[1].item.kind == .movie)
+        #expect(h[2].item.id == "history-1100" && h[2].item.title == "Deleted Movie", "deleted titles keep a synthetic id")
+        #expect(h[0].device == "5")
     }
 
     @Test func notifications() throws {

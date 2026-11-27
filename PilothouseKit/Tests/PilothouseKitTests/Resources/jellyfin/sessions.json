@@ -1,0 +1,32 @@
+[
+ {
+  "Id": "sess-direct",
+  "UserId": "u1",
+  "UserName": "alice",
+  "UserPrimaryImageTag": "tag1",
+  "Client": "Jellyfin Web",
+  "ApplicationVersion": "10.10.3",
+  "DeviceName": "Firefox",
+  "DeviceId": "dev1",
+  "RemoteEndPoint": "192.168.1.20",
+  "NowPlayingItem": { "Id": "m1", "Name": "Sample Movie", "Type": "Movie", "RunTimeTicks": 60000000000, "ProductionYear": 2019 },
+  "PlayState": { "PositionTicks": 15000000000, "IsPaused": true, "PlayMethod": "DirectPlay" }
+ },
+ {
+  "Id": "sess-transcode",
+  "UserId": "u2",
+  "UserName": "bob",
+  "Client": "Android TV",
+  "DeviceName": "Shield",
+  "RemoteEndPoint": "203.0.113.9:51000",
+  "NowPlayingItem": { "Id": "e1", "Name": "Pilot", "Type": "Episode", "SeriesName": "Sample Show", "SeriesId": "s1", "IndexNumber": 1, "ParentIndexNumber": 1, "RunTimeTicks": 12000000000 },
+  "PlayState": { "PositionTicks": 0, "IsPaused": false, "PlayMethod": "Transcode" },
+  "TranscodingInfo": { "IsVideoDirect": false, "IsAudioDirect": true, "Bitrate": 8000000, "VideoCodec": "h264", "AudioCodec": "aac", "Container": "ts",
+                       "TranscodeReasons": ["VideoCodecNotSupported", "ContainerBitrateExceedsLimit"] }
+ },
+ {
+  "Id": "sess-idle",
+  "UserName": "carol",
+  "Client": "Jellyfin Mobile"
+ }
+]

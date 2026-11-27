@@ -1,0 +1,10 @@
+{
+ "Items": [
+  { "Id": "e1", "Name": "Pilot", "Type": "Episode", "SeriesName": "Sample Show", "SeriesId": "s1", "IndexNumber": 1, "ParentIndexNumber": 1,
+    "RunTimeTicks": 12000000000, "UserData": { "Played": true, "PlayCount": 1, "LastPlayedDate": "2026-11-26T20:15:00.0000000Z" } },
+  { "Id": "m1", "Name": "Sample Movie", "Type": "Movie", "ProductionYear": 2019, "Genres": ["Drama"], "RunTimeTicks": 60000000000,
+    "ProviderIds": { "Tmdb": "550" }, "UserData": { "Played": true, "PlayCount": 2, "LastPlayedDate": "2026-11-20T21:00:00.0000000Z" } },
+  { "Id": "m2", "Name": "Never Dated", "Type": "Movie", "UserData": { "Played": true, "LastPlayedDate": "0001-01-01T00:00:00.0000000Z" } }
+ ],
+ "TotalRecordCount": 3
+}

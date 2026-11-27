@@ -53,10 +53,11 @@ enum LibraryLayout: String, CaseIterable, Identifiable {
 }
 
 enum DashboardCard: String, CaseIterable, Identifiable, Codable {
-    case transfer, health, queue, upcoming, requests, recentlyAdded, disk, indexers
+    case nowPlaying, transfer, health, queue, upcoming, requests, recentlyAdded, disk, indexers
     var id: String { rawValue }
     var title: String {
         switch self {
+        case .nowPlaying: String(localized: "Now Playing")
         case .transfer: String(localized: "Transfers")
         case .health: String(localized: "Health")
         case .queue: String(localized: "Download Queue")
@@ -69,6 +70,7 @@ enum DashboardCard: String, CaseIterable, Identifiable, Codable {
     }
     var symbol: String {
         switch self {
+        case .nowPlaying: "play.tv"
         case .transfer: "arrow.up.arrow.down"
         case .health: "heart.text.square"
         case .queue: "list.bullet.below.rectangle"

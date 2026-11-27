@@ -175,6 +175,39 @@ struct JellyfinMappingTests {
                                            Policy: JFUserPolicy(IsAdministrator: true)))
         #expect(u.thumb == "Users/abc/Images/Primary?tag=t" && u.isAdmin && u.requiresPIN)
     }
+
+    @Test func sessions() throws {
+        let all = try JFFixture.decode([JFSessionInfo].self, "sessions").compactMap(JellyfinMapper.session)
+        #expect(all.count == 2, "sessions without a NowPlayingItem are idle clients")
+        let direct = all[0]
+        #expect(direct.id == "sess-direct" && direct.user == "alice" && direct.player == "Firefox")
+        #expect(direct.userThumb == "Users/u1/Images/Primary?tag=tag1")
+        #expect(direct.device == "Jellyfin Web 10.10.3")
+        #expect(direct.isPaused && direct.decision == "directplay" && direct.videoDecision == "directplay")
+        #expect(direct.progress == 0.25 && direct.isLocal == true && direct.transcodeReasons.isEmpty)
+        let tc = all[1]
+        #expect(tc.decision == "transcode" && tc.isTranscoding && !tc.isPaused)
+        #expect(tc.videoDecision == "transcode" && tc.audioDecision == "copy" && tc.containerDecision == "transcode")
+        #expect(tc.transcodeReasons == ["Video codec not supported", "Container bitrate exceeds limit"])
+        #expect(tc.bandwidthKbps == 8000 && tc.isLocal == false)
+        #expect(tc.item.episodeCode == "S01E01" && tc.item.grandparentTitle == "Sample Show")
+    }
+
+    @Test func transcodeReasonsAsString() {
+        #expect(JellyfinMapper.transcodeReasons(.string("AudioCodecNotSupported, ContainerNotSupported"))
+                == ["Audio codec not supported", "Container not supported"])
+        #expect(JellyfinMapper.transcodeReasons(nil).isEmpty)
+    }
+
+    @Test func history() throws {
+        let r = try JFFixture.decode(JFQueryResult<JFItem>.self, "history")
+        let entries = JellyfinProvider.historyEntries((r.Items ?? []).map { JellyfinMapper.item($0) })
+        #expect(entries.count == 2, "items without a real play date are skipped")
+        #expect(entries[0].item.kind == .episode && entries[0].item.grandparentID == "s1")
+        #expect(entries[0].viewedAt == ISO8601DateFormatter().date(from: "2026-11-26T20:15:00Z"))
+        #expect(entries[1].item.ids.tmdb == 550 && entries[1].item.genres == ["Drama"] && entries[1].item.duration == 6000)
+        #expect(entries[0].viewedAt > entries[1].viewedAt)
+    }
 }
 
 @Suite("Jellyfin provider (offline)")
@@ -490,6 +523,24 @@ struct JellyfinLiveTests {
         } catch let e as JellyfinError {
             Issue.record("lossless remux refused: \(e)")
         }
+    }
+
+    @Test func historyAndStopSession() async throws {
+        let p = try await JFLive.provider(.jellyfin)
+        let movies = try #require(try await p.libraries().first { $0.type == .movies })
+        let item = try #require(try await p.items(in: movies.id, query: MSQuery()).items.first)
+        try await p.setWatched(item.id, watched: true)
+        let history = try await p.history(limit: 50)
+        let hit = try #require(history.first { $0.item.id == item.id }, "a played movie shows up in history")
+        #expect(hit.viewedAt.timeIntervalSinceNow > -600)
+        try await p.setWatched(item.id, watched: false)
+
+        // Stopping our own reported session: the server accepts the command (no remote-controllable player is attached).
+        try await p.reportProgress(item: item, state: .playing, position: 2, sessionID: "stop-test")
+        if let live = try await p.sessions().first(where: { $0.item.id == item.id }) {
+            try await p.stopSession(live, reason: "Test over")
+        }
+        try await p.reportProgress(item: item, state: .stopped, position: 3, sessionID: "stop-test")
     }
 
     @Test func watchStateAndProgress() async throws {

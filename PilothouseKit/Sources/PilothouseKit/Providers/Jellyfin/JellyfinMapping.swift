@@ -279,17 +279,59 @@ enum JellyfinMapper {
     static func session(_ s: JFSessionInfo) -> MSSession? {
         guard let now = s.NowPlayingItem else { return nil }
         let ps = s.PlayState
+        let ti = s.TranscodingInfo
         let decision: String
+        var video: String?, audio: String?, container: String?
         switch ps?.PlayMethod {
-        case "DirectPlay": decision = "directplay"
-        case "DirectStream": decision = "copy"
-        case "Transcode": decision = s.TranscodingInfo?.IsVideoDirect == true ? "copy" : "transcode"
-        default: decision = "directplay"
+        case "DirectPlay", nil:
+            decision = "directplay"; video = "directplay"; audio = "directplay"; container = "directplay"
+        default:
+            video = ti?.IsVideoDirect == false ? "transcode" : "copy"
+            audio = ti?.IsAudioDirect == false ? "transcode" : "copy"
+            container = "transcode"
+            // As before: re-encoding the video is what makes it a transcode (audio conversion stays a direct stream).
+            decision = video == "transcode" ? "transcode" : "copy"
         }
-        let player = [s.Client, s.DeviceName].compactMap { $0 }.joined(separator: " · ")
-        return MSSession(id: s.Id ?? UUID().uuidString, user: s.UserName ?? "", player: player, item: item(now),
+        var reasons = transcodeReasons(ti?.TranscodeReasons)
+        if reasons.isEmpty, decision != "directplay" {
+            if video == "transcode" { reasons.append("Video: → \(ti?.VideoCodec?.uppercased() ?? "?")") }
+            if audio == "transcode" { reasons.append("Audio: → \(ti?.AudioCodec?.uppercased() ?? "?")") }
+            if let c = ti?.Container, video != "transcode", audio != "transcode" { reasons.append("Container: → \(c.uppercased())") }
+        }
+        let device = [s.Client, s.ApplicationVersion].compactMap { $0 }.joined(separator: " ")
+        let host = s.RemoteEndPoint.map { $0.split(separator: ":").first.map(String.init) ?? $0 }
+        return MSSession(id: s.Id ?? UUID().uuidString, user: s.UserName ?? "",
+                         userThumb: s.UserId.flatMap { uid in s.UserPrimaryImageTag.map { "Users/\(uid)/Images/Primary?tag=\($0)" } },
+                         player: s.DeviceName ?? s.Client ?? "", device: device.isEmpty ? nil : device, item: item(now),
                          state: ps?.IsPaused == true ? "paused" : "playing", position: seconds(ps?.PositionTicks) ?? 0,
-                         decision: decision, bandwidthKbps: s.TranscodingInfo?.Bitrate.map { $0 / 1000 })
+                         decision: decision, bandwidthKbps: ti?.Bitrate.map { $0 / 1000 },
+                         videoDecision: video, audioDecision: audio, containerDecision: container, transcodeReasons: reasons,
+                         isLocal: host.map(isPrivateAddress))
+    }
+
+    /// "VideoCodecNotSupported" → "Video codec not supported".
+    static func transcodeReasons(_ v: JSONValue?) -> [String] {
+        let raw: [String]
+        if let a = v?.arrayValue { raw = a.compactMap(\.stringValue) }
+        else if let s = v?.stringValue { raw = s.split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) } }
+        else { raw = [] }
+        return raw.filter { !$0.isEmpty }.map { name in
+            var words: [String] = []
+            for ch in name {
+                if ch.isUppercase, !(words.last?.isEmpty ?? true) { words.append("") }
+                if words.isEmpty { words.append("") }
+                words[words.count - 1].append(ch)
+            }
+            let sentence = words.map { $0.lowercased() }.joined(separator: " ")
+            return sentence.prefix(1).uppercased() + sentence.dropFirst()
+        }
+    }
+
+    static func isPrivateAddress(_ host: String) -> Bool {
+        let h = host.trimmingCharacters(in: CharacterSet(charactersIn: "[]"))
+        if h == "127.0.0.1" || h == "::1" || h.hasPrefix("10.") || h.hasPrefix("192.168.") || h.hasPrefix("fe80") || h.hasPrefix("fd") { return true }
+        if h.hasPrefix("172."), let second = h.split(separator: ".").dropFirst().first.flatMap({ Int($0) }) { return (16...31).contains(second) }
+        return false
     }
 
     // MARK: WebSocket messages

@@ -559,6 +559,39 @@ public final class JellyfinProvider: MediaServerProvider, Sendable {
         try await get([JFSessionInfo].self, "/Sessions", [("ActiveWithinSeconds", "960")]).compactMap(JellyfinMapper.session)
     }
 
+    /// Shows `reason` on the player (`POST /Sessions/{id}/Message`; best effort, some clients ignore messages),
+    /// then stops it (`POST /Sessions/{id}/Playing/Stop`).
+    public func stopSession(_ session: MSSession, reason: String) async throws {
+        let text = reason.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !text.isEmpty {
+            _ = try? await send(.post, "/Sessions/\(session.id)/Message",
+                                body: .object(["Header": .string(config.name.isEmpty ? flavor.productName : config.name),
+                                               "Text": .string(text), "TimeoutMs": .number(10_000)]))
+        }
+        try await send(.post, "/Sessions/\(session.id)/Playing/Stop")
+    }
+
+    /// Played movies, episodes and songs, most recently played first. Jellyfin keeps one date per item
+    /// (the last play), so a title watched twice appears once.
+    public func history(limit: Int) async throws -> [MSHistoryEntry] {
+        var items = try await userItems([("SortBy", "DatePlayed"), ("SortOrder", "Descending"), ("Filters", "IsPlayed"),
+                                         ("Recursive", "true"), ("IncludeItemTypes", "Movie,Episode,Audio"), ("Limit", String(limit)),
+                                         ("Fields", Self.lightFields), ("EnableTotalRecordCount", "false")])
+        // Episodes rarely carry genres: borrow their show's.
+        let shows = Array(Set(items.filter { $0.kind == .episode && $0.genres.isEmpty }.compactMap(\.grandparentID)))
+        if !shows.isEmpty, let series = try? await userItems([("Ids", shows.joined(separator: ",")), ("Fields", "Genres,ProviderIds")]) {
+            let genres = Dictionary(series.map { ($0.id, $0.genres) }, uniquingKeysWith: { a, _ in a })
+            for i in items.indices where items[i].genres.isEmpty {
+                if let g = items[i].grandparentID.flatMap({ genres[$0] }) { items[i].genres = g }
+            }
+        }
+        return Self.historyEntries(items)
+    }
+
+    static func historyEntries(_ items: [MSItem]) -> [MSHistoryEntry] {
+        items.compactMap { i in i.lastViewedAt.map { MSHistoryEntry(id: "\(i.id)@\(Int($0.timeIntervalSince1970))", item: i, viewedAt: $0) } }
+    }
+
     public func refreshMetadata(_ id: String) async throws {
         try await send(.post, "/Items/\(id)/Refresh", [("Recursive", "true"), ("MetadataRefreshMode", "FullRefresh"),
                                                        ("ImageRefreshMode", "Default"), ("ReplaceAllMetadata", "false"),

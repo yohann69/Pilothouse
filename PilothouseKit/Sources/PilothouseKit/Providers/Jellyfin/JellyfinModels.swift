@@ -263,15 +263,21 @@ struct JFTranscodingInfo: Decodable, Sendable, Hashable {
     var Bitrate: Int?
     var VideoCodec: String?
     var AudioCodec: String?
+    var Container: String?
+    /// An array of reason names on current servers, a comma-separated string on some older ones.
+    var TranscodeReasons: JSONValue?
 }
 
 struct JFSessionInfo: Decodable, Sendable, Hashable {
     var Id: String?
     var UserId: String?
     var UserName: String?
+    var UserPrimaryImageTag: String?
     var Client: String?
+    var ApplicationVersion: String?
     var DeviceName: String?
     var DeviceId: String?
+    var RemoteEndPoint: String?
     var NowPlayingItem: JFItem?
     var PlayState: JFPlayState?
     var TranscodingInfo: JFTranscodingInfo?

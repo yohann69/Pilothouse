@@ -76,6 +76,7 @@
 		C6ECC69C54EF72160A0CB41D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 79596DDCD9056F1BEF8314EB /* Assets.xcassets */; };
 		D07ECBAA62D123A898D49979 /* AddMovieSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A63642BD45932ABA131674D /* AddMovieSheet.swift */; };
 		D160482EAB74E543A7884FBA /* AddSeriesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD0B815C64D418BB7328F443 /* AddSeriesSheet.swift */; };
+		D218683221A9EB5CC88B6077 /* CinemaHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6CA5C4F9E504307CD80DE54 /* CinemaHistory.swift */; };
 		D3A17AF9DCEE8E2E4310D324 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610124827EE64391CCAC94B0 /* Components.swift */; };
 		D4A9485D9477964B2AE5C9F8 /* PilothouseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82BC4479895C2ACAEDF79535 /* PilothouseApp.swift */; };
 		D53E1DEA12057B3BAD459302 /* TorrentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716C75F980BBAF3869854CAB /* TorrentsView.swift */; };
@@ -84,6 +85,7 @@
 		DE7ACD1BFF060B57210DE037 /* SeerrMediaDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00E151A3C5F790EF81AB878 /* SeerrMediaDetailView.swift */; };
 		E0373AD5A2E0E841BA957101 /* SeasonPassSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00F1D59F361B5D9E37BA881 /* SeasonPassSheet.swift */; };
 		E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */; };
+		EAA01D6007AE5DC1BE6EF9DA /* NowPlayingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10467E96EC52D97E4EE06D1E /* NowPlayingCard.swift */; };
 		F5F499F2D88396F22BDC5869 /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45814FFBA54AB84A9E2AD471 /* ActivityView.swift */; };
 		F6F731669D0D4C6FDA91EFDF /* MoreServicesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48138EC3EB093310BFF24A87 /* MoreServicesViews.swift */; };
 		F787807BA74692CC33A85F4A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D080F57524F56260F737DC23 /* SettingsView.swift */; };
@@ -124,6 +126,7 @@
 		091C5F1C20A13A76470F728B /* PilothouseKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PilothouseKit; path = PilothouseKit; sourceTree = SOURCE_ROOT; };
 		0E0FEE0EBC87239773A9880F /* SeriesDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesDetailView.swift; sourceTree = "<group>"; };
 		0F66CF49067409AD341D60BE /* PlexSignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlexSignIn.swift; sourceTree = "<group>"; };
+		10467E96EC52D97E4EE06D1E /* NowPlayingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingCard.swift; sourceTree = "<group>"; };
 		18E3BEC22DECE23D9B8446B5 /* IndexerSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndexerSearchView.swift; sourceTree = "<group>"; };
 		1EE4F846AF73956CABAC3525 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		212D8FE444B189DA69DB5F07 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -201,6 +204,7 @@
 		ECCE1596A4A6B504687EFA92 /* MediaServerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaServerStore.swift; sourceTree = "<group>"; };
 		EF3E1C77B99F0105E18E8B34 /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
 		F547B5241942CC5BE4CC380A /* CinemaStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaStyle.swift; sourceTree = "<group>"; };
+		F6CA5C4F9E504307CD80DE54 /* CinemaHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaHistory.swift; sourceTree = "<group>"; };
 		F8589DACDDB7E12F33BDFB9D /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
 		FA5B1607ECFB3A84B64D76E0 /* SeriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesListView.swift; sourceTree = "<group>"; };
 		FB2B90C162D07CC8A6F290DA /* CinemaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaData.swift; sourceTree = "<group>"; };
@@ -423,6 +427,7 @@
 			isa = PBXGroup;
 			children = (
 				5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */,
+				10467E96EC52D97E4EE06D1E /* NowPlayingCard.swift */,
 				FE5C9078F3004DE04B3051B9 /* StorageInsights.swift */,
 			);
 			path = Dashboard;
@@ -475,6 +480,7 @@
 			children = (
 				400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */,
 				FB2B90C162D07CC8A6F290DA /* CinemaData.swift */,
+				F6CA5C4F9E504307CD80DE54 /* CinemaHistory.swift */,
 				E4B4B7427BFCEC04F43D5C2E /* CinemaHome.swift */,
 				71751BF53A14BB20CA793E50 /* CinemaLife.swift */,
 				BDBE1B95E62234BFDBEE0846 /* CinemaMusic.swift */,
@@ -653,6 +659,7 @@
 				6222BC6B614C2E59E786F0BD /* CalendarView.swift in Sources */,
 				E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */,
 				7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */,
+				D218683221A9EB5CC88B6077 /* CinemaHistory.swift in Sources */,
 				C68B685FAB75510AFA8E8EA6 /* CinemaHome.swift in Sources */,
 				D7304314609BDE2A6C01F7AA /* CinemaLife.swift in Sources */,
 				A0D4A9BF4CC0B4F3BFFF223F /* CinemaMusic.swift in Sources */,
@@ -686,6 +693,7 @@
 				796AAA64064F252AAADD83EE /* MusicPlayer.swift in Sources */,
 				466CDE329BAEAEFC85289B28 /* MusicViews.swift in Sources */,
 				B7D75AB8F05840CBAE247D8F /* Notifications.swift in Sources */,
+				EAA01D6007AE5DC1BE6EF9DA /* NowPlayingCard.swift in Sources */,
 				0C0BAD8B992CD56E360CE217 /* OpeningNight.swift in Sources */,
 				D4A9485D9477964B2AE5C9F8 /* PilothouseApp.swift in Sources */,
 				BCA6D61551ED32ADEBFEAB85 /* PlayerController.swift in Sources */,

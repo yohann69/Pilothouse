@@ -94,7 +94,17 @@ struct CinemaMyList: View {
         let saved = cinema.myList.compactMap { id in all.first { $0.id == id } }
         ScrollView {
             VStack(alignment: .leading, spacing: 26) {
-                Text("My List").font(Cinema.display(52)).foregroundStyle(Cinema.paper)
+                HStack(alignment: .firstTextBaseline) {
+                    Text("My List").font(Cinema.display(52)).foregroundStyle(Cinema.paper)
+                    Spacer()
+                    if app.hasMediaServer {
+                        Button { Sound.play(.open); cinema.path.append(HistoryRoute()) } label: {
+                            Label("History", systemImage: "clock.arrow.circlepath").font(.system(size: 13, weight: .semibold))
+                        }
+                        .buttonStyle(CinemaSecondaryButton())
+                        .help("What you watched, by day, with your stats")
+                    }
+                }
                 if saved.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
                         Text("Nothing saved yet.").font(Cinema.headline(22)).foregroundStyle(Cinema.mist)

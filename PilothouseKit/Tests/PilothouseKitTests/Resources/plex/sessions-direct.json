@@ -1,0 +1,32 @@
+{
+ "MediaContainer": {
+  "size": 2,
+  "Metadata": [
+   {
+    "ratingKey": "3",
+    "type": "movie",
+    "title": "Sample Movie",
+    "year": 2019,
+    "duration": 6000000,
+    "viewOffset": 1500000,
+    "thumb": "/library/metadata/3/thumb/1",
+    "Media": [ { "id": "3", "container": "mkv", "videoCodec": "hevc", "audioCodec": "truehd", "bitrate": 40000, "Part": [ { "id": "3", "decision": "directplay" } ] } ],
+    "User": { "id": "1", "title": "Owner", "thumb": "https://plex.tv/users/abc/avatar" },
+    "Player": { "title": "Living Room", "product": "Plex for Apple TV", "platform": "tvOS", "state": "playing", "local": true },
+    "Session": { "id": "direct-1", "bandwidth": 41000, "location": "lan" }
+   },
+   {
+    "ratingKey": "4",
+    "type": "movie",
+    "title": "Remuxed Movie",
+    "duration": 1000000,
+    "viewOffset": 0,
+    "Media": [ { "id": "4", "container": "mpegts", "Part": [ { "id": "4", "decision": "transcode" } ] } ],
+    "User": { "id": "2", "title": "Friend" },
+    "Player": { "title": "Chrome", "product": "Plex Web", "state": "buffering", "local": false },
+    "Session": { "id": "remux-1", "bandwidth": 9000, "location": "wan" },
+    "TranscodeSession": { "videoDecision": "copy", "audioDecision": "copy", "protocol": "hls", "container": "mpegts", "sourceContainer": "mkv" }
+   }
+  ]
+ }
+}
