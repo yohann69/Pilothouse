@@ -11,15 +11,23 @@ struct SubtitlesView: View {
     @State private var history: [BazarrHistoryEntry] = []
     @State private var state: LoadState = .idle
     @State private var manual: BazarrItem?
+    @State private var uploading: BazarrItem?
+    @State private var reloadToken = 0
 
     private var client: BazarrClient? { app.instances(.bazarr).first.map(BazarrClient.init) }
 
     var body: some View {
         VStack(spacing: 0) {
             Picker("", selection: $tab) {
-                Text("Wanted Movies (\(movies.count))").tag(0); Text("Wanted Episodes (\(episodes.count))").tag(1); Text("History").tag(2)
+                Text("Wanted Movies (\(movies.count))").tag(0); Text("Wanted Episodes (\(episodes.count))").tag(1)
+                Text("Library").tag(3); Text("Providers").tag(4); Text("History").tag(2)
             }
             .pickerStyle(.segmented).labelsHidden().fixedSize().padding(Space.m)
+            if tab == 3, let client {
+                SubtitleLibraryList(client: client, manual: { manual = $0 }, upload: { uploading = $0 }).id(reloadToken)
+            } else if tab == 4, let client {
+                SubtitleProvidersView(client: client).id(reloadToken)
+            } else {
             StateSwitch(state: state, isEmpty: state != .loaded, retry: { Task { await load() } }) {
                 if tab == 2 {
                     List(history) { h in
@@ -37,39 +45,31 @@ struct SubtitlesView: View {
                 } else {
                     let list = tab == 0 ? movies : episodes
                     List(list) { item in
-                        HStack {
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(item.title).font(.body.weight(.medium))
-                                if let s = item.subtitle, !s.isEmpty { Text(s).font(.caption).foregroundStyle(.secondary) }
-                            }
-                            Spacer()
-                            ForEach(item.missing) { lang in
-                                Button(lang.label) { searchAuto(item, lang) }
-                                    .buttonStyle(.glass).controlSize(.small)
-                                    .help("Let Bazarr find the best \(lang.name) subtitle")
-                            }
-                            Button("Manual…") { manual = item }.controlSize(.small)
+                        if let client {
+                            BazarrItemRow(item: item, client: client, manual: { manual = $0 }, upload: { uploading = $0 }) { await load() }
                         }
                     }
                     .overlay { if list.isEmpty { ContentUnavailableView("Nothing Missing", systemImage: "captions.bubble", description: Text("Every wanted subtitle is there.")) } }
                 }
             }
+            }
         }
         .navigationTitle("Subtitles")
         .toolbar {
             ToolbarItemGroup {
-                Button { app.run("Searching every missing subtitle") { try await client?.searchAllWanted(tab == 1 ? .episode : .movie) } } label: {
-                    Label("Search All", systemImage: "magnifyingglass")
+                if tab <= 1 {
+                    Button { app.run("Searching every missing subtitle") { try await client?.searchAllWanted(tab == 1 ? .episode : .movie) } } label: {
+                        Label("Search All", systemImage: "magnifyingglass")
+                    }
                 }
-                Button { Task { await load() } } label: { Label("Refresh", systemImage: "arrow.clockwise") }
+                Button { Task { await load() }; reloadToken += 1 } label: { Label("Refresh", systemImage: "arrow.clockwise") }
             }
         }
         .task { await load() }
         .sheet(item: $manual) { item in if let client { ManualSubtitleSearch(item: item, client: client) } }
-    }
-
-    private func searchAuto(_ item: BazarrItem, _ lang: BazarrLanguage) {
-        app.run("Searching \(lang.name) for \(item.title)") { try await client?.searchMissing(item, language: lang); await load() }
+        .sheet(item: $uploading) { item in
+            if let client { SubtitleUploadSheet(item: item, client: client) { Task { await load() }; reloadToken += 1 } }
+        }
     }
 
     private func load() async {

@@ -95,6 +95,73 @@ public struct BazarrHistoryEntry: Sendable, Hashable, Identifiable {
     public var date: String?
 }
 
+public struct BazarrLanguageChoice: Sendable, Hashable, Identifiable {
+    public var code2: String
+    public var name: String
+    public var id: String { code2 }
+    public init(code2: String, name: String) { self.code2 = code2; self.name = name }
+}
+
+/// A series as Bazarr lists it, with how many of its episodes still miss a wanted subtitle.
+public struct BazarrSeries: Sendable, Hashable, Identifiable {
+    public var id: Int                      // sonarrSeriesId
+    public var title: String
+    public var year: String?
+    public var episodeFileCount: Int
+    public var episodeMissingCount: Int
+    public var profileID: Int?
+
+    init(_ j: JSONValue) {
+        id = j["sonarrSeriesId"]?.intValue ?? 0
+        title = j["title"]?.stringValue ?? ""
+        year = j["year"]?.stringValue ?? j["year"]?.intValue.map(String.init)
+        episodeFileCount = j["episodeFileCount"]?.intValue ?? 0
+        episodeMissingCount = j["episodeMissingCount"]?.intValue ?? 0
+        profileID = j["profileId"]?.intValue
+    }
+}
+
+/// A subtitle provider Bazarr has throttled (errors, rate limits, bad credentials) and when it retries.
+public struct BazarrProvider: Sendable, Hashable, Identifiable {
+    public var name: String
+    public var status: String
+    public var retry: String?
+    public var id: String { name }
+    public var isThrottled: Bool { !status.isEmpty && status.lowercased() != "good" }
+
+    init(_ j: JSONValue) {
+        name = j["name"]?.stringValue ?? ""
+        status = j["status"]?.stringValue ?? ""
+        retry = j["retry"]?.stringValue
+    }
+}
+
+/// A subtitle Bazarr won't download again for a movie or an episode.
+public struct BazarrBlacklistEntry: Sendable, Hashable, Identifiable {
+    public var kind: BazarrItem.Kind
+    public var title: String
+    public var subtitle: String?
+    public var provider: String
+    public var subsID: String
+    public var language: String?
+    public var date: String?
+    public var id: String { "\(kind.rawValue)|\(provider)|\(subsID)" }
+
+    init(_ j: JSONValue, kind: BazarrItem.Kind) {
+        self.kind = kind
+        if kind == .movie {
+            title = j["title"]?.stringValue ?? ""
+        } else {
+            title = j["seriesTitle"]?.stringValue ?? ""
+            subtitle = [j["episode_number"]?.stringValue, j["episodeTitle"]?.stringValue].compactMap { $0 }.joined(separator: " · ")
+        }
+        provider = j["provider"]?.stringValue ?? ""
+        subsID = j["subs_id"]?.stringValue ?? ""
+        language = j["language"]?["name"]?.stringValue
+        date = j["parsed_timestamp"]?.stringValue ?? j["timestamp"]?.stringValue
+    }
+}
+
 /// Bazarr: subtitles for movies and episodes — wanted lists, manual provider search and download,
 /// automatic search, timing sync, history and language profiles.
 public final class BazarrClient: Sendable {
@@ -158,7 +225,8 @@ public final class BazarrClient: Sendable {
     public func sync(_ item: BazarrItem, subtitle: BazarrLanguage) async throws {
         guard let path = subtitle.path else { return }
         try await send(.patch, "subtitles", query: [("action", "sync"), ("language", subtitle.code2), ("path", path),
-                                                    ("type", item.kind == .movie ? "movie" : "episode"), ("id", "\(item.arrID)")])
+                                                    ("type", item.kind == .movie ? "movie" : "episode"), ("id", "\(item.arrID)"),
+                                                    ("forced", Self.flag(subtitle.forced)), ("hi", Self.flag(subtitle.hearingImpaired))])
     }
 
     public func history(_ kind: BazarrItem.Kind, length: Int = 50) async throws -> [BazarrHistoryEntry] {
@@ -175,6 +243,79 @@ public final class BazarrClient: Sendable {
         (try await http.decode([JSONValue].self, .get, "/api/system/languages/profiles")).compactMap { p in
             p["profileId"]?.intValue.map { ($0, p["name"]?.stringValue ?? "") }
         }
+    }
+
+    // MARK: Library (per-title status)
+
+    public func series() async throws -> [BazarrSeries] {
+        (try await json("series", query: [("start", "0"), ("length", "-1")])["data"]?.arrayValue ?? []).map(BazarrSeries.init)
+    }
+
+    /// Languages Bazarr knows; `enabledOnly` keeps the ones turned on in its settings.
+    public func languages(enabledOnly: Bool = true) async throws -> [BazarrLanguageChoice] {
+        (try await http.decode([JSONValue].self, .get, "/api/system/languages")).compactMap { l in
+            guard let code = l["code2"]?.stringValue, !enabledOnly || l["enabled"]?.boolValue == true else { return nil }
+            return BazarrLanguageChoice(code2: code, name: l["name"]?.stringValue ?? code)
+        }
+    }
+
+    /// Where an item's subtitles live, plus the id fields Bazarr needs to find it.
+    static func itemParams(_ item: BazarrItem) -> (path: String, ids: [(String, String)]) {
+        item.kind == .movie
+            ? ("movies/subtitles", [("radarrid", "\(item.arrID)")])
+            : ("episodes/subtitles", [("seriesid", "\(item.seriesID ?? 0)"), ("episodeid", "\(item.arrID)")])
+    }
+
+    static func flag(_ b: Bool) -> String { b ? "True" : "False" }
+
+    /// The multipart request that uploads a subtitle file (`POST /api/{movies|episodes}/subtitles`).
+    static func uploadRequest(_ item: BazarrItem, language: String, forced: Bool, hearingImpaired: Bool,
+                              filename: String, data: Data) -> (path: String, body: RequestBody) {
+        let p = itemParams(item)
+        let fields = p.ids + [("language", language), ("forced", flag(forced)), ("hi", flag(hearingImpaired))]
+        let ext = filename.split(separator: ".").last.map { $0.lowercased() } ?? ""
+        let type = ext == "srt" ? "application/x-subrip" : ext == "vtt" ? "text/vtt" : "application/octet-stream"
+        return (p.path, DownloadClientSupport.multipart(fields: fields, fileField: "file", filename: filename, contentType: type, data: data))
+    }
+
+    /// Add a subtitle file of your own to a movie or an episode.
+    public func upload(_ item: BazarrItem, language: String, forced: Bool = false, hearingImpaired: Bool = false,
+                       filename: String, data: Data) async throws {
+        let r = Self.uploadRequest(item, language: language, forced: forced, hearingImpaired: hearingImpaired, filename: filename, data: data)
+        try await http.send(.post, "/api/" + r.path, body: r.body)
+    }
+
+    static func deleteQuery(_ item: BazarrItem, subtitle: BazarrLanguage) -> [(String, String)] {
+        itemParams(item).ids + [("language", subtitle.code2), ("forced", flag(subtitle.forced)),
+                                ("hi", flag(subtitle.hearingImpaired)), ("path", subtitle.path ?? "")]
+    }
+
+    /// Delete one subtitle file from disk.
+    public func delete(_ item: BazarrItem, subtitle: BazarrLanguage) async throws {
+        try await send(.delete, Self.itemParams(item).path, query: Self.deleteQuery(item, subtitle: subtitle))
+    }
+
+    // MARK: Providers and blacklist
+
+    /// Providers currently throttled, with the reason and the next retry.
+    public func providers() async throws -> [BazarrProvider] {
+        (try await json("providers")["data"]?.arrayValue ?? []).map(BazarrProvider.init)
+    }
+
+    /// Clear every provider's throttling so they're used again right away.
+    public func resetProviders() async throws {
+        try await send(.post, "providers", form: [("action", "reset")])
+    }
+
+    public func blacklist(_ kind: BazarrItem.Kind, length: Int = 200) async throws -> [BazarrBlacklistEntry] {
+        let j = try await json(kind == .movie ? "movies/blacklist" : "episodes/blacklist", query: [("start", "0"), ("length", "\(length)")])
+        return (j["data"]?.arrayValue ?? []).map { BazarrBlacklistEntry($0, kind: kind) }
+    }
+
+    /// Let Bazarr download this subtitle again.
+    public func removeFromBlacklist(_ entry: BazarrBlacklistEntry) async throws {
+        try await send(.delete, entry.kind == .movie ? "movies/blacklist" : "episodes/blacklist",
+                       query: [("provider", entry.provider), ("subs_id", entry.subsID)])
     }
 
     /// Search every wanted subtitle now (Bazarr's scheduled task, run on demand).
