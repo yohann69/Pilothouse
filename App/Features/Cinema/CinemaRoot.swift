@@ -63,7 +63,21 @@ struct CinemaRoot: View {
         .environment(cinema)
         .preferredColorScheme(.dark)
         .ignoresSafeArea()
-        .task { await CinemaLoader.refresh(app) }
+        .task {
+            await CinemaLoader.refresh(app)
+            #if DEBUG
+            // Screenshot automation: PILOTHOUSE_CINEMA=title|movies|shows|search|mylist opens that screen.
+            switch ProcessInfo.processInfo.environment["PILOTHOUSE_CINEMA"] {
+            case "title": if let i = CinemaCatalog.spotlight(app).first { cinema.open(i) }
+            case "show": if let i = CinemaCatalog.shows(app).first(where: \.available) { cinema.open(i) }
+            case "movies": cinema.tab = .movies
+            case "shows": cinema.tab = .shows
+            case "search": cinema.tab = .search
+            case "mylist": cinema.tab = .myList
+            default: break
+            }
+            #endif
+        }
         .overlay(alignment: .bottom) { ToastOverlay() }
     }
 
