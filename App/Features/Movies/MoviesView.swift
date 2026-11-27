@@ -197,6 +197,7 @@ struct MoviesView: View {
                 Label("Tasks", systemImage: "bolt")
             }
             Button { Task { await store.load(force: true) } } label: { Label("Refresh", systemImage: "arrow.clockwise") }
+            ManualImportToolbarButton(target: .radarr(store))
             Button { showAdd = true } label: { Label("Add Movie", systemImage: "plus") }
                 .keyboardShortcut("n", modifiers: .command)
         }

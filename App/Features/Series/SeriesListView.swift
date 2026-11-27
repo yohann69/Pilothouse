@@ -185,6 +185,7 @@ struct SeriesListView: View {
                 Button("RSS Sync") { app.run("RSS sync started") { try await store.client.command("RssSync") } }
             } label: { Label("Tasks", systemImage: "bolt") }
             Button { Task { await store.load(force: true) } } label: { Label("Refresh", systemImage: "arrow.clockwise") }
+            ManualImportToolbarButton(target: .sonarr(store))
             Button { showAdd = true } label: { Label("Add Series", systemImage: "plus") }
                 .keyboardShortcut("n", modifiers: .command)
         }

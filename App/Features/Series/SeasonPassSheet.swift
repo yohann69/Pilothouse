@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Sonarr season pass: per-season monitoring for many series, plus bulk presets for a selection.
 struct SeasonPassSheet: View {
