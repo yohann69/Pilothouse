@@ -35,6 +35,9 @@ struct RootView: View {
         .overlay {
             if app.showCommandPalette { CommandPalette().transition(.opacity) }
         }
+        #if DEBUG
+        .overlay { if let f = ProcessInfo.processInfo.environment["PILOTHOUSE_MPV_TEST"] { MPVTestView(path: f) } }
+        #endif
         .sheet(isPresented: $app.showAddTorrent) {
             if let store = app.torrents {
                 AddTorrentSheet(store: store, initialMagnet: app.pendingMagnet, initialFiles: app.pendingTorrentFiles)

@@ -8,6 +8,9 @@ options:
 packages:
   PilothouseKit:
     path: PilothouseKit
+  MPVKit:
+    url: https://github.com/mpvkit/MPVKit
+    exactVersion: 1.0.0
 targets:
   Pilothouse:
     type: application
@@ -20,6 +23,8 @@ targets:
         product: PilothouseKit
       - package: PilothouseKit
         product: PilothouseUI
+      - package: MPVKit
+        product: MPVKit
       - target: PilothouseWidgets
         embed: true
     settings:

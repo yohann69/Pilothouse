@@ -57,7 +57,9 @@ final class PlayerController {
     var upNextCountdown: Int?
     var stats: [String: String] = [:]
     var fillScreen = false
-    var volume: Float = 1 { didSet { player.volume = volume } }
+    var volume: Float = 1 { didSet { player.volume = volume; mpv?.setVolume(volume) } }
+    /// Set while the lossless engine (mpv) is playing instead of AVPlayer.
+    var mpv: MPVEngine?
 
     @ObservationIgnored private var timeObserver: Any?
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
@@ -113,9 +115,14 @@ final class PlayerController {
         guard let store, let item, let part else { throw APIError.decoding("No playable media") }
         isLoading = true
         let preference = PlaybackPreference(rawValue: UserDefaults.standard.string(forKey: Prefs.playbackPreference) ?? "") ?? .automatic
-        let planner = PlaybackPlanner(capabilities: Self.capabilities, losslessAvailable: false, preference: preference)
+        let planner = PlaybackPlanner(capabilities: Self.capabilities, losslessAvailable: true, preference: preference)
         let plan = planner.plan(part: part, audio: audio, subtitle: subtitle)
         self.plan = plan
+        if plan.path == .lossless {
+            try await loadLossless(at: time)
+            return
+        }
+        if mpv != nil { mpv?.stop(); mpv = nil }
 
         var opts = MSStreamOptions()
         opts.mediaID = media?.id
@@ -173,10 +180,15 @@ final class PlayerController {
     }
 
     private func tick(_ seconds: TimeInterval) {
-        guard seconds.isFinite else { return }
+        guard seconds.isFinite, mpv == nil else { return }
         position = seconds + clockOffset
         if let d = player.currentItem?.duration.seconds, d.isFinite, d > 0, clockOffset == 0 { duration = d }
-        visibleCues = subtitleTrack?.cues(at: position, offset: subtitleOffset) ?? []
+        afterTick()
+    }
+
+    /// Shared by both engines after the clock moves.
+    private func afterTick() {
+        visibleCues = mpv == nil ? (subtitleTrack?.cues(at: position, offset: subtitleOffset) ?? []) : []
         updateStats()
         // Watched at ~90 %.
         if !scrobbled, duration > 0, position / duration > 0.9 {
@@ -190,11 +202,13 @@ final class PlayerController {
     // MARK: Transport
 
     func togglePlay() {
+        if let mpv { mpv.setPaused(isPlaying); return }
         if isPlaying { player.pause() } else { player.rate = rate; player.play() }
     }
 
     func seek(to t: TimeInterval) {
         let target = max(0, min(duration > 0 ? duration - 1 : t, t))
+        if let mpv { position = target; mpv.seek(target); upNextDismissed = false; return }
         // HLS sessions started at an offset can only seek inside the generated stream.
         let local = target - clockOffset
         if local < 0, hlsSession != nil {
@@ -210,11 +224,13 @@ final class PlayerController {
 
     func setRate(_ r: Float) {
         rate = r
+        mpv?.setSpeed(r)
         player.currentItem?.audioTimePitchAlgorithm = .timeDomain
         if isPlaying { player.rate = r }
     }
 
     func frameStep(_ forward: Bool) {
+        if let mpv { mpv.frameStep(forward); return }
         player.pause()
         player.currentItem?.step(byCount: forward ? 1 : -1)
     }
@@ -226,6 +242,10 @@ final class PlayerController {
         audio = s
         persistStreams()
         rememberLanguages()
+        if let mpv {   // mpv switches tracks in place, no reload
+            mpv.selectTrack(type: "audio", containerIndex: s.index, ordinal: part?.audio.firstIndex(of: s))
+            return
+        }
         Task { try? await load(at: position) }
     }
 
@@ -233,6 +253,12 @@ final class PlayerController {
         subtitle = s
         persistStreams()
         rememberLanguages()
+        if let mpv {   // mpv renders every subtitle format itself (PGS, ASS styling…)
+            mpv.selectTrack(type: "sub", containerIndex: s?.index, ordinal: s.flatMap { part?.subtitles.firstIndex(of: $0) })
+            if s == nil { mpv.set("sid", "no") }
+            visibleCues = []
+            return
+        }
         if let s, s.isImageSubtitle {
             // Image subtitles need a burn-in (lossless engine arrives in M4).
             Task { try? await load(at: position) }
@@ -369,6 +395,7 @@ final class PlayerController {
                 await store.load(force: true)
             }
         }
+        mpv?.stop()
         player.pause()
         if let timeObserver { player.removeTimeObserver(timeObserver); self.timeObserver = nil }
         player.replaceCurrentItem(with: nil)
@@ -431,6 +458,62 @@ final class PlayerController {
     private func updateNowPlayingRate() {
         MPNowPlayingInfoCenter.default().nowPlayingInfo?[MPNowPlayingInfoPropertyPlaybackRate] = isPlaying ? Double(rate) : 0
         MPNowPlayingInfoCenter.default().playbackState = isPlaying ? .playing : .paused
+    }
+
+    /// Lossless path: the original file, untouched, played by mpv (tracks, subtitles and HDR handled locally).
+    private func loadLossless(at time: TimeInterval) async throws {
+        guard let store, let item else { return }
+        if let old = hlsSession { await store.provider.stopTranscode(sessionID: old); hlsSession = nil }
+        player.pause(); player.replaceCurrentItem(with: nil)
+        var opts = MSStreamOptions()
+        opts.mediaID = media?.id
+        opts.audioStreamID = audio?.id
+        opts.startAt = time
+        guard case .direct(let url) = try await store.provider.playbackURL(for: item, options: opts, capabilities: Self.everything) else {
+            throw APIError.decoding("The server didn't offer the original file")
+        }
+        let engine = mpv ?? MPVEngine()
+        engine.onTime = { [weak self] pos, dur in
+            guard let self else { return }
+            self.position = pos
+            if dur > 0 { self.duration = dur }
+            self.afterTick()
+        }
+        engine.onPause = { [weak self] paused in
+            guard let self else { return }
+            self.isPlaying = !paused
+            self.updateNowPlayingRate()
+            self.report(state: paused ? .paused : .playing)
+        }
+        engine.onBuffering = { [weak self] b in self?.isBuffering = b }
+        engine.onLoaded = { [weak self] in
+            guard let self, let engine = self.mpv else { return }
+            engine.selectTrack(type: "audio", containerIndex: self.audio?.index, ordinal: self.audio.flatMap { self.part?.audio.firstIndex(of: $0) })
+            if let s = self.subtitle {
+                engine.selectTrack(type: "sub", containerIndex: s.index, ordinal: self.part?.subtitles.firstIndex(of: s))
+            }
+            engine.setSpeed(self.rate)
+            engine.setVolume(self.volume)
+            self.isLoading = false
+        }
+        mpv = engine
+        subtitleTrack = nil; visibleCues = []
+        clockOffset = 0
+        // The surface creates the mpv core when it reaches a window; wait for it, then load.
+        for _ in 0..<40 where !engine.isRunning { try? await Task.sleep(for: .milliseconds(50)) }
+        engine.load(url, start: time, audioIndex: nil, subtitleIndex: nil)
+        startReporting()
+    }
+
+    /// Everything mpv can open: the server sends the original file whatever it contains.
+    static var everything: MSClientCapabilities {
+        var c = capabilities
+        c.containers = ["mkv", "matroska", "webm", "mp4", "mov", "m4v", "avi", "ts", "mpegts", "m2ts", "wmv", "asf", "flv", "ogg", "mpeg", "vob"]
+        c.videoCodecs = ["h264", "hevc", "av1", "vp9", "vp8", "mpeg2video", "mpeg4", "vc1", "wmv3", "msmpeg4v3"]
+        c.audioCodecs = ["aac", "ac3", "eac3", "truehd", "dts", "dca", "flac", "alac", "mp3", "mp2", "opus", "vorbis", "pcm", "wmav2", "mlp"]
+        c.subtitleFormats = ["srt", "subrip", "ass", "ssa", "pgs", "hdmv_pgs_subtitle", "dvd_subtitle", "vobsub", "webvtt", "mov_text", "dvb_subtitle"]
+        c.maxWidth = 7680; c.maxHeight = 4320
+        return c
     }
 
     /// What this Mac decodes natively (sent to servers so they don't transcode needlessly).

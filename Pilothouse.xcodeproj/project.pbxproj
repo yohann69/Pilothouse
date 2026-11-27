@@ -13,6 +13,7 @@
 		0B5001F94491E0B255021705 /* SeriesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0FEE0EBC87239773A9880F /* SeriesDetailView.swift */; };
 		0C0BAD8B992CD56E360CE217 /* OpeningNight.swift in Sources */ = {isa = PBXBuildFile; fileRef = E73ABA461ADC008029FF9BD1 /* OpeningNight.swift */; };
 		0D411F1B636B903271688263 /* CinemaRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF5E9DE6F4FC97F5388F999 /* CinemaRoot.swift */; };
+		0E2D25712E9E0B464379A56B /* MPVEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE3565262C24508B0F192F88 /* MPVEngine.swift */; };
 		0EF408DAB9703E717D7D6FF4 /* ConnectionsSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDEBD887ACAD4677EC947924 /* ConnectionsSettings.swift */; };
 		11115DDA7C43F73D3A15D700 /* ArrSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E45DE0FBBB7ECFCE8E080B /* ArrSettingsView.swift */; };
 		14F2E02ED54171C4C19EE5A3 /* QBPreferencesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6FB359DBFBAEB87ED57376 /* QBPreferencesSheet.swift */; };
@@ -47,6 +48,7 @@
 		7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB2B90C162D07CC8A6F290DA /* CinemaData.swift */; };
 		7BDD1A6A4136D37EF81E7975 /* CinemaPeople.swift in Sources */ = {isa = PBXBuildFile; fileRef = D68C34041E22B8DE8F2DAE24 /* CinemaPeople.swift */; };
 		7D477BED1842BEEE99481CAF /* CommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A73A5493B8E162DD07B7FD /* CommandPalette.swift */; };
+		7D836893D3F7BBE92E8A64EE /* MPVKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3DF8EC308FDF617680FA4026 /* MPVKit */; };
 		7F46221DEC872B7AC7D38E6B /* MaintenanceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E5E329255F33658E75CAA2 /* MaintenanceViews.swift */; };
 		84DCBFE2DFF949C42239F0D5 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF3E1C77B99F0105E18E8B34 /* Router.swift */; };
 		8A32401354F7E1DF1C0F40E7 /* ProwlarrViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B835FC746BD33C3892FB91CE /* ProwlarrViews.swift */; };
@@ -161,6 +163,7 @@
 		C3A73A5493B8E162DD07B7FD /* CommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPalette.swift; sourceTree = "<group>"; };
 		CC6EDBC3BFC4F77F20F5268F /* Stores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stores.swift; sourceTree = "<group>"; };
 		CDEBD887ACAD4677EC947924 /* ConnectionsSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionsSettings.swift; sourceTree = "<group>"; };
+		CE3565262C24508B0F192F88 /* MPVEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MPVEngine.swift; sourceTree = "<group>"; };
 		D080F57524F56260F737DC23 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		D40CF65739825B741FC999B0 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
 		D68C34041E22B8DE8F2DAE24 /* CinemaPeople.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaPeople.swift; sourceTree = "<group>"; };
@@ -185,6 +188,7 @@
 			files = (
 				AA5EE319AB946A788904ACFB /* PilothouseKit in Frameworks */,
 				1DF9E2C99A28CD07F769FF78 /* PilothouseUI in Frameworks */,
+				7D836893D3F7BBE92E8A64EE /* MPVKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -194,6 +198,7 @@
 		033079861E46C5EC8B85F900 /* Player */ = {
 			isa = PBXGroup;
 			children = (
+				CE3565262C24508B0F192F88 /* MPVEngine.swift */,
 				7FA587AD186FA64631927474 /* PlayerController.swift */,
 				D40CF65739825B741FC999B0 /* PlayerView.swift */,
 			);
@@ -515,6 +520,7 @@
 			packageProductDependencies = (
 				14885345B1764B3DA8ECBE7B /* PilothouseKit */,
 				BD637D90C0CCC36989A592DE /* PilothouseUI */,
+				3DF8EC308FDF617680FA4026 /* MPVKit */,
 			);
 			productName = Pilothouse;
 			productReference = E297B75B60E98725B28C267A /* Pilothouse.app */;
@@ -549,6 +555,7 @@
 			mainGroup = A10DE8D525C372C05A4487A6;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				A6E0EA70E636C7DF09962F25 /* XCRemoteSwiftPackageReference "MPVKit" */,
 				496319C0F82DBFA5040590A8 /* XCLocalSwiftPackageReference "PilothouseKit" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -614,6 +621,7 @@
 				9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */,
 				4957BAB732DF17C5B5CAE783 /* JellyfinSignIn.swift in Sources */,
 				62E08077C253088CECE38398 /* LibraryViews.swift in Sources */,
+				0E2D25712E9E0B464379A56B /* MPVEngine.swift in Sources */,
 				7F46221DEC872B7AC7D38E6B /* MaintenanceViews.swift in Sources */,
 				6C98C0228FFE8A665CA0CF78 /* MediaServerStore.swift in Sources */,
 				91DEDCB7E7A01727D9C2BE1D /* MediaViews.swift in Sources */,
@@ -926,10 +934,26 @@
 		};
 /* End XCLocalSwiftPackageReference section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		A6E0EA70E636C7DF09962F25 /* XCRemoteSwiftPackageReference "MPVKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mpvkit/MPVKit";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
 /* Begin XCSwiftPackageProductDependency section */
 		14885345B1764B3DA8ECBE7B /* PilothouseKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = PilothouseKit;
+		};
+		3DF8EC308FDF617680FA4026 /* MPVKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A6E0EA70E636C7DF09962F25 /* XCRemoteSwiftPackageReference "MPVKit" */;
+			productName = MPVKit;
 		};
 		BD637D90C0CCC36989A592DE /* PilothouseUI */ = {
 			isa = XCSwiftPackageProductDependency;

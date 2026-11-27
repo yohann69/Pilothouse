@@ -53,6 +53,12 @@ struct PlayerView: View {
         GeometryReader { geo in
             ZStack {
                 Color.black
+                if let engine = controller.mpv {
+                    MPVSurface(engine: engine)
+                        .ignoresSafeArea()
+                        .onTapGesture(count: 2) { toggleFullScreen() }
+                        .onTapGesture { controller.togglePlay(); flashIcon(controller.isPlaying ? "pause.fill" : "play.fill") }
+                } else {
                 PlayerLayerView(player: controller.player, fill: controller.fillScreen) { layer in
                     if pip == nil, AVPictureInPictureController.isPictureInPictureSupported() {
                         pip = AVPictureInPictureController(playerLayer: layer)
@@ -61,6 +67,7 @@ struct PlayerView: View {
                 .ignoresSafeArea()
                 .onTapGesture(count: 2) { toggleFullScreen() }
                 .onTapGesture { controller.togglePlay(); flashIcon(controller.isPlaying ? "pause.fill" : "play.fill") }
+                }
 
                 subtitles(in: geo.size)
 
