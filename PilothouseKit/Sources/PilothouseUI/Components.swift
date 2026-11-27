@@ -111,7 +111,7 @@ public struct GlassChip: View {
         Button(action: action) {
             HStack(spacing: Space.xxs) {
                 if let symbol { Image(systemName: symbol).imageScale(.small) }
-                Text(title).lineLimit(1)
+                Text(LocalizedStringKey(title)).lineLimit(1)
             }
             .font(.callout.weight(selected ? .semibold : .regular))
             .padding(.horizontal, Space.s)
@@ -195,8 +195,8 @@ public struct RowHeader<Trailing: View>: View {
 
     public var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: Space.xs) {
-            Text(title).font(TextStyle.title2)
-            if let subtitle { Text(subtitle).font(.subheadline).foregroundStyle(.secondary) }
+            Text(LocalizedStringKey(title)).font(TextStyle.title2)
+            if let subtitle { Text(LocalizedStringKey(subtitle)).font(.subheadline).foregroundStyle(.secondary) }
             Spacer(minLength: Space.xs)
             trailing()
         }

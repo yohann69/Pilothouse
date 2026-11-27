@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// Sonarr season pass: per-season monitoring for many series, plus bulk presets for a selection.
 struct SeasonPassSheet: View {
@@ -67,7 +68,7 @@ struct SeasonPassSheet: View {
             ))
             .toggleStyle(.checkbox)
             .labelsHidden()
-            RemoteImage(store.posterURLs(s, width: 92), pixelWidth: 60).frame(width: 28, height: 42).clipShape(.rect(cornerRadius: 4))
+            RemoteImage(store.posterURLs(s, width: 92), pixelWidth: 60) { GeneratedArtwork(title: s.title, symbol: "tv") }.frame(width: 28, height: 42).clipShape(.rect(cornerRadius: 4))
             VStack(alignment: .leading, spacing: 6) {
                 HStack(spacing: 6) {
                     Button {

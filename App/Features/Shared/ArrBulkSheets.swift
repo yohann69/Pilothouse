@@ -1,5 +1,6 @@
 import SwiftUI
 import PilothouseKit
+import PilothouseUI
 
 /// A set of library item ids targeted by a bulk action (sheet item).
 struct BulkIDs: Identifiable {
