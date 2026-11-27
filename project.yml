@@ -14,11 +14,14 @@ targets:
     platform: macOS
     sources:
       - path: App
+      - path: Shared
     dependencies:
       - package: PilothouseKit
         product: PilothouseKit
       - package: PilothouseKit
         product: PilothouseUI
+      - target: PilothouseWidgets
+        embed: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.yohann69.pilothouse
@@ -43,3 +46,25 @@ targets:
         Release:
           SWIFT_OPTIMIZATION_LEVEL: "-O"
           SWIFT_COMPILATION_MODE: wholemodule
+
+  PilothouseWidgets:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Widgets
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.yohann69.pilothouse.widgets
+        PRODUCT_NAME: PilothouseWidgets
+        SWIFT_VERSION: "6.0"
+        MARKETING_VERSION: "1.1"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_ENTITLEMENTS: Widgets/PilothouseWidgets.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Widgets/Info.plist
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks"

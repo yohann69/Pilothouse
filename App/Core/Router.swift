@@ -18,6 +18,8 @@ enum DeepLink: Equatable {
     case discover(tmdb: Int, isMovie: Bool)
     case torrent(hash: String)
     case search(String)
+    /// A title's page in Library mode (`pilothouse://title/<library item id>`).
+    case title(String)
 
     static let scheme = "pilothouse"
 
@@ -43,6 +45,9 @@ enum DeepLink: Equatable {
         case "torrent":
             guard let h = parts.first, h.count >= 32 else { return nil }
             self = .torrent(hash: h.lowercased())
+        case "title":
+            guard let id = parts.first else { return nil }
+            self = .title(id)
         case "search":
             let q = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "q" }?.value ?? ""
             self = .search(q)
@@ -58,6 +63,7 @@ enum DeepLink: Equatable {
         case .show(let id): "show/tvdb/\(id)"
         case .discover(let id, let movie): "discover/\(movie ? "movie" : "tv")/\(id)"
         case .torrent(let h): "torrent/\(h)"
+        case .title(let id): "title/\(id)"
         case .search(let q): "search?q=\(q.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? q)"
         }
         return URL(string: "\(Self.scheme)://\(path)")!
@@ -68,7 +74,13 @@ extension AppModel {
     /// Navigate to a deep link. Unknown items fall back to discovery or a toast.
     func open(_ link: DeepLink) {
         switch link {
+        case .title(let id):
+            if let item = (CinemaCatalog.movies(self) + CinemaCatalog.shows(self)).first(where: { $0.id == id }) {
+                if mode != .library { toggleMode() }
+                pendingCinemaItem = item
+            }
         case .section(let s):
+            if mode != s.mode { toggleMode() }
             selection = s
         case .movie(let tmdb):
             Task {

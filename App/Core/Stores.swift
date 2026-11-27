@@ -348,7 +348,7 @@ final class TorrentStore {
         guard let previous = knownIncomplete, UserDefaults.standard.bool(forKey: Prefs.notifyTorrentComplete) else { return }
         for hash in previous.subtracting(incomplete) {
             if let t = list.first(where: { $0.hash == hash }), t.isComplete {
-                AppModel.shared.notify(title: "Download complete", body: t.name)
+                NotificationHub.shared.downloadFinished(t.name)
             }
         }
     }

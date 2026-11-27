@@ -15,6 +15,8 @@ struct GeneralSettings: View {
     @AppStorage(Prefs.torrentInterval) private var torrentInterval = 1.5
     @AppStorage(Prefs.backgroundInterval) private var backgroundInterval = 10.0
     @AppStorage(Prefs.notifyTorrentComplete) private var notifyComplete = true
+    @AppStorage(NotificationHub.notifyRequestsKey) private var notifyRequests = true
+    @AppStorage(NotificationHub.notifyLeavingKey) private var notifyLeaving = true
     @AppStorage(Prefs.showMenuBar) private var showMenuBar = true
     @AppStorage(Prefs.menuBarShowsSpeed) private var menuBarSpeed = true
     @AppStorage(Prefs.calendarDays) private var calendarDays = 30
@@ -41,6 +43,8 @@ struct GeneralSettings: View {
             SwiftUI.Section("Notifications") {
                 Toggle("Notify when a torrent finishes downloading", isOn: $notifyComplete)
                     .onChange(of: notifyComplete) { if notifyComplete { app.requestNotificationPermission() } }
+                Toggle("Notify about new requests (approve or decline from the banner)", isOn: $notifyRequests)
+                Toggle("Notify before Maintainerr removes a title (keep it from the banner)", isOn: $notifyLeaving)
             }
             SwiftUI.Section("Menu Bar") {
                 Toggle("Show menu bar extra", isOn: $showMenuBar)

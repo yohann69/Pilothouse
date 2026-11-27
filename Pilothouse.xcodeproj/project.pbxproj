@@ -25,6 +25,8 @@
 		2CCDD29A03E826EE1B39A666 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0332A3376A54F2BB78DFF96 /* Prefs.swift */; };
 		2D3F4EF3DDDFCB709951062D /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40220782E4AD7E416DD3A6F3 /* DiscoverView.swift */; };
 		4957BAB732DF17C5B5CAE783 /* JellyfinSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A12057F291BECC603C2365E /* JellyfinSignIn.swift */; };
+		4A5AE9FDE32F670E3F634E67 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */; };
+		4A6B8E8B30FFC17E65815437 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */; };
 		4D31F40099345BFC02BC00FD /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7494FE3CBE9F53E70569B034 /* Sound.swift */; };
 		504BE8ED3AE97D8B6859B521 /* RequestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E2DB0E5C441E11C270AA93 /* RequestsView.swift */; };
 		57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B33E19317AB5F1E2929BB8B /* Formatting.swift */; };
@@ -37,6 +39,8 @@
 		6E5E3D2F9FCD4F39E81E21D9 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6EDBC3BFC4F77F20F5268F /* Stores.swift */; };
 		707887DEF3E18D60851ECDF3 /* PlexSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F66CF49067409AD341D60BE /* PlexSignIn.swift */; };
 		7474D28BBDBD8C4F9AC93041 /* TorrentInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C89B58A387F8496056F42B0 /* TorrentInspector.swift */; };
+		7741BA6D3FC3096811277D7E /* WidgetPublisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332B0A4E5570137400297A7D /* WidgetPublisher.swift */; };
+		779209D0563282F0E138ABE1 /* PilothouseWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 817A273A7B430AB334063CD5 /* PilothouseWidgets.swift */; };
 		77EB46C36C85C71EDF9397AC /* SystemIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */; };
 		78C78D97F4E70739F275A359 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 3C833DF747A50A5B9F9F2396 /* Localizable.xcstrings */; };
 		7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB2B90C162D07CC8A6F290DA /* CinemaData.swift */; };
@@ -51,6 +55,7 @@
 		AA5EE319AB946A788904ACFB /* PilothouseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 14885345B1764B3DA8ECBE7B /* PilothouseKit */; };
 		B111552C7144E5B264E16CAB /* TorrentExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F8D64025A553D7B4458255 /* TorrentExtras.swift */; };
 		B4C0FF73E19B4AF90923F721 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B58772EF685F2CA40F43AC /* MenuBarView.swift */; };
+		B7D75AB8F05840CBAE247D8F /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8589DACDDB7E12F33BDFB9D /* Notifications.swift */; };
 		BCA6D61551ED32ADEBFEAB85 /* PlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA587AD186FA64631927474 /* PlayerController.swift */; };
 		BD09E586EFB1E1C1E3FEB8B7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6473623EC27DE28D56EEB14 /* RootView.swift */; };
 		C165C52FA79A4245A8064222 /* ArrShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B0293360E97A6B136C74E9 /* ArrShared.swift */; };
@@ -68,8 +73,33 @@
 		F787807BA74692CC33A85F4A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D080F57524F56260F737DC23 /* SettingsView.swift */; };
 		F866CCE19D3D682F1E57727A /* ExploreWall.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE27A79B82F0F2FFC59182D0 /* ExploreWall.swift */; };
 		FB4ADF8A6E4F01A7E5C0DEFB /* DownloadsHub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB5BF713C727BBDA73F8FBF /* DownloadsHub.swift */; };
+		FB8B89735175F3386EB55B6A /* PilothouseWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 86955C67CA5A349F79946ECC /* PilothouseWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		FC145B699FAD465ABFFCF987 /* MovieDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9130ECBA4E1E9F14DE98AA09 /* MovieDetailView.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1570851B7C76A425EDEB34E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E956B9D378A9BAE61FA37846 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 389CF1A99D4430EAC5733CF1;
+			remoteInfo = PilothouseWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D065406B2FAB80A2F65447B8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FB8B89735175F3386EB55B6A /* PilothouseWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		03E2DB0E5C441E11C270AA93 /* RequestsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestsView.swift; sourceTree = "<group>"; };
@@ -82,6 +112,7 @@
 		212D8FE444B189DA69DB5F07 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		2BA37B8AE9BF5A6C59E1FFCF /* TorrentSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentSheets.swift; sourceTree = "<group>"; };
 		31E45DE0FBBB7ECFCE8E080B /* ArrSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrSettingsView.swift; sourceTree = "<group>"; };
+		332B0A4E5570137400297A7D /* WidgetPublisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetPublisher.swift; sourceTree = "<group>"; };
 		3A63642BD45932ABA131674D /* AddMovieSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMovieSheet.swift; sourceTree = "<group>"; };
 		3A71C72FD3350CFEE2F17143 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
 		3C833DF747A50A5B9F9F2396 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -89,6 +120,7 @@
 		40220782E4AD7E416DD3A6F3 /* DiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
 		45814FFBA54AB84A9E2AD471 /* ActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityView.swift; sourceTree = "<group>"; };
 		504120D94615C1BCBADA491D /* DebugSelfTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSelfTest.swift; sourceTree = "<group>"; };
+		51B9ECECDA5548B876DEAFE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		5936E9E87C73EC5ABE7FE19F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		59B0293360E97A6B136C74E9 /* ArrShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrShared.swift; sourceTree = "<group>"; };
 		5C89B58A387F8496056F42B0 /* TorrentInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentInspector.swift; sourceTree = "<group>"; };
@@ -96,13 +128,16 @@
 		610124827EE64391CCAC94B0 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		68DB896906294EB4363C8A40 /* SystemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemView.swift; sourceTree = "<group>"; };
 		716C75F980BBAF3869854CAB /* TorrentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentsView.swift; sourceTree = "<group>"; };
+		71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
 		7494FE3CBE9F53E70569B034 /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
 		79596DDCD9056F1BEF8314EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7B33E19317AB5F1E2929BB8B /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
 		7F18F9E40FA311D3054231E9 /* TrailerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerView.swift; sourceTree = "<group>"; };
 		7FA587AD186FA64631927474 /* PlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerController.swift; sourceTree = "<group>"; };
+		817A273A7B430AB334063CD5 /* PilothouseWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilothouseWidgets.swift; sourceTree = "<group>"; };
 		82BC4479895C2ACAEDF79535 /* PilothouseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilothouseApp.swift; sourceTree = "<group>"; };
 		84E5E329255F33658E75CAA2 /* MaintenanceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceViews.swift; sourceTree = "<group>"; };
+		86955C67CA5A349F79946ECC /* PilothouseWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PilothouseWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		89F8D64025A553D7B4458255 /* TorrentExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentExtras.swift; sourceTree = "<group>"; };
 		8FF5E9DE6F4FC97F5388F999 /* CinemaRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaRoot.swift; sourceTree = "<group>"; };
 		9130ECBA4E1E9F14DE98AA09 /* MovieDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailView.swift; sourceTree = "<group>"; };
@@ -128,11 +163,13 @@
 		DD0B815C64D418BB7328F443 /* AddSeriesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSeriesSheet.swift; sourceTree = "<group>"; };
 		E297B75B60E98725B28C267A /* Pilothouse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pilothouse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E4B4B7427BFCEC04F43D5C2E /* CinemaHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaHome.swift; sourceTree = "<group>"; };
+		E4B7F55965D97FD08FEA6B2F /* PilothouseWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PilothouseWidgets.entitlements; sourceTree = "<group>"; };
 		E739FCDCE2E87AB0965AB489 /* ProviderSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderSetup.swift; sourceTree = "<group>"; };
 		E73ABA461ADC008029FF9BD1 /* OpeningNight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpeningNight.swift; sourceTree = "<group>"; };
 		ECCE1596A4A6B504687EFA92 /* MediaServerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaServerStore.swift; sourceTree = "<group>"; };
 		EF3E1C77B99F0105E18E8B34 /* Router.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
 		F547B5241942CC5BE4CC380A /* CinemaStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaStyle.swift; sourceTree = "<group>"; };
+		F8589DACDDB7E12F33BDFB9D /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
 		FA5B1607ECFB3A84B64D76E0 /* SeriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesListView.swift; sourceTree = "<group>"; };
 		FB2B90C162D07CC8A6F290DA /* CinemaData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaData.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -194,6 +231,16 @@
 			path = Maintenance;
 			sourceTree = "<group>";
 		};
+		32B1A02BB22AADC821BB30C7 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				51B9ECECDA5548B876DEAFE2 /* Info.plist */,
+				E4B7F55965D97FD08FEA6B2F /* PilothouseWidgets.entitlements */,
+				817A273A7B430AB334063CD5 /* PilothouseWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
 		3858E38B5B2BD865787AABF3 /* Prowlarr */ = {
 			isa = PBXGroup;
 			children = (
@@ -232,8 +279,17 @@
 			isa = PBXGroup;
 			children = (
 				E297B75B60E98725B28C267A /* Pilothouse.app */,
+				86955C67CA5A349F79946ECC /* PilothouseWidgets.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		69F9517C89CAF569FB625541 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 		6CD9E9755F238E404D36671C /* Seerr */ = {
@@ -277,6 +333,8 @@
 			children = (
 				7E312355D96F3679B56F17DB /* App */,
 				5EC84A3CF0EB91919942C171 /* Packages */,
+				69F9517C89CAF569FB625541 /* Shared */,
+				32B1A02BB22AADC821BB30C7 /* Widgets */,
 				62ED6FC840739BDF9DE3590D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -385,11 +443,13 @@
 				1EE4F846AF73956CABAC3525 /* AppModel.swift */,
 				504120D94615C1BCBADA491D /* DebugSelfTest.swift */,
 				ECCE1596A4A6B504687EFA92 /* MediaServerStore.swift */,
+				F8589DACDDB7E12F33BDFB9D /* Notifications.swift */,
 				B0332A3376A54F2BB78DFF96 /* Prefs.swift */,
 				E739FCDCE2E87AB0965AB489 /* ProviderSetup.swift */,
 				EF3E1C77B99F0105E18E8B34 /* Router.swift */,
 				CC6EDBC3BFC4F77F20F5268F /* Stores.swift */,
 				9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */,
+				332B0A4E5570137400297A7D /* WidgetPublisher.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -406,6 +466,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		389CF1A99D4430EAC5733CF1 /* PilothouseWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB8A3912CA1DDE5A724D1598 /* Build configuration list for PBXNativeTarget "PilothouseWidgets" */;
+			buildPhases = (
+				2A8A0332DE5ABCE37FE58B9D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PilothouseWidgets;
+			packageProductDependencies = (
+			);
+			productName = PilothouseWidgets;
+			productReference = 86955C67CA5A349F79946ECC /* PilothouseWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		F5D26AD22E27E6F8E3487FA6 /* Pilothouse */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F3682B4D9304CAB7CEEAE819 /* Build configuration list for PBXNativeTarget "Pilothouse" */;
@@ -413,10 +490,12 @@
 				98F364CEF5E9F1213CFCD90D /* Sources */,
 				9984ABD30E8176DFDC7FFADA /* Resources */,
 				75A0A725B711E9B186C5A9DE /* Frameworks */,
+				D065406B2FAB80A2F65447B8 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F0A7C893CFD751278071F6AB /* PBXTargetDependency */,
 			);
 			name = Pilothouse;
 			packageProductDependencies = (
@@ -436,6 +515,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					389CF1A99D4430EAC5733CF1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
 					F5D26AD22E27E6F8E3487FA6 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Manual;
@@ -460,6 +543,7 @@
 			projectRoot = "";
 			targets = (
 				F5D26AD22E27E6F8E3487FA6 /* Pilothouse */,
+				389CF1A99D4430EAC5733CF1 /* PilothouseWidgets */,
 			);
 		};
 /* End PBXProject section */
@@ -477,6 +561,15 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		2A8A0332DE5ABCE37FE58B9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				779209D0563282F0E138ABE1 /* PilothouseWidgets.swift in Sources */,
+				4A5AE9FDE32F670E3F634E67 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		98F364CEF5E9F1213CFCD90D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -513,6 +606,7 @@
 				B4C0FF73E19B4AF90923F721 /* MenuBarView.swift in Sources */,
 				FC145B699FAD465ABFFCF987 /* MovieDetailView.swift in Sources */,
 				9D4EB9FAEE2E3E58043E3D67 /* MoviesView.swift in Sources */,
+				B7D75AB8F05840CBAE247D8F /* Notifications.swift in Sources */,
 				0C0BAD8B992CD56E360CE217 /* OpeningNight.swift in Sources */,
 				D4A9485D9477964B2AE5C9F8 /* PilothouseApp.swift in Sources */,
 				BCA6D61551ED32ADEBFEAB85 /* PlayerController.swift in Sources */,
@@ -539,12 +633,43 @@
 				2BCE43D8F514237FC16F16DF /* TorrentSheets.swift in Sources */,
 				D53E1DEA12057B3BAD459302 /* TorrentsView.swift in Sources */,
 				58C37FFAD2829E3A0B66FEBD /* TrailerView.swift in Sources */,
+				7741BA6D3FC3096811277D7E /* WidgetPublisher.swift in Sources */,
+				4A6B8E8B30FFC17E65815437 /* WidgetSnapshot.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		F0A7C893CFD751278071F6AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 389CF1A99D4430EAC5733CF1 /* PilothouseWidgets */;
+			targetProxy = 1570851B7C76A425EDEB34E1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		3D8A03468873D8827B0099AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/PilothouseWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.yohann69.pilothouse.widgets;
+				PRODUCT_NAME = PilothouseWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
 		42FEAF9A6AE402136190F2F8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -638,6 +763,27 @@
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
+		};
+		CF01C2012F27C9C74E44490F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/PilothouseWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.yohann69.pilothouse.widgets;
+				PRODUCT_NAME = PilothouseWidgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
 		};
 		D72AFCDD4786A65B04B9BC8D /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -733,6 +879,15 @@
 			buildConfigurations = (
 				BC72A7B7DCD4A60A0CFE7735 /* Debug */,
 				D72AFCDD4786A65B04B9BC8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB8A3912CA1DDE5A724D1598 /* Build configuration list for PBXNativeTarget "PilothouseWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D8A03468873D8827B0099AB /* Debug */,
+				CF01C2012F27C9C74E44490F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
