@@ -42,6 +42,32 @@ public struct ArrDiskSpace: Codable, Sendable, Hashable, Identifiable {
 public struct ArrQualityProfile: Codable, Sendable, Hashable, Identifiable {
     public var id: Int
     public var name: String
+    public var upgradeAllowed: Bool?
+    /// Quality id (or group id, ≥ 1000) at which upgrades stop.
+    public var cutoff: Int?
+    /// Ordered worst → best.
+    public var items: [ArrQualityProfileItem]?
+    public var cutoffFormatScore: Int?
+    public var minFormatScore: Int?
+
+    public init(id: Int, name: String, upgradeAllowed: Bool? = nil, cutoff: Int? = nil, items: [ArrQualityProfileItem]? = nil,
+                cutoffFormatScore: Int? = nil, minFormatScore: Int? = nil) {
+        self.id = id; self.name = name; self.upgradeAllowed = upgradeAllowed; self.cutoff = cutoff; self.items = items
+        self.cutoffFormatScore = cutoffFormatScore; self.minFormatScore = minFormatScore
+    }
+}
+
+/// One row of a quality profile: either a single quality or a named group of qualities.
+public struct ArrQualityProfileItem: Codable, Sendable, Hashable {
+    public var id: Int?
+    public var name: String?
+    public var quality: ArrQualityInfo?
+    public var items: [ArrQualityProfileItem]?
+    public var allowed: Bool?
+
+    public init(id: Int? = nil, name: String? = nil, quality: ArrQualityInfo? = nil, items: [ArrQualityProfileItem]? = nil, allowed: Bool? = nil) {
+        self.id = id; self.name = name; self.quality = quality; self.items = items; self.allowed = allowed
+    }
 }
 
 public struct ArrRootFolder: Codable, Sendable, Hashable, Identifiable {
@@ -69,6 +95,7 @@ public extension Array where Element == ArrImage {
 public struct ArrLanguage: Codable, Sendable, Hashable {
     public var id: Int?
     public var name: String?
+    public init(id: Int?, name: String?) { self.id = id; self.name = name }
 }
 
 public struct ArrQualityInfo: Codable, Sendable, Hashable {
@@ -76,6 +103,10 @@ public struct ArrQualityInfo: Codable, Sendable, Hashable {
     public var name: String?
     public var source: String?
     public var resolution: Int?
+    public var modifier: String?
+    public init(id: Int?, name: String?, source: String? = nil, resolution: Int? = nil, modifier: String? = nil) {
+        self.id = id; self.name = name; self.source = source; self.resolution = resolution; self.modifier = modifier
+    }
 }
 
 public struct ArrQuality: Codable, Sendable, Hashable {
@@ -85,7 +116,11 @@ public struct ArrQuality: Codable, Sendable, Hashable {
         public var version: Int?
         public var real: Int?
         public var isRepack: Bool?
+        public init(version: Int? = 1, real: Int? = 0, isRepack: Bool? = false) {
+            self.version = version; self.real = real; self.isRepack = isRepack
+        }
     }
+    public init(quality: ArrQualityInfo?, revision: Revision? = Revision()) { self.quality = quality; self.revision = revision }
     public var name: String { quality?.name ?? "Unknown" }
 }
 

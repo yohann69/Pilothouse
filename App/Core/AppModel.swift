@@ -9,7 +9,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case home, mediaLibrary, browseMovies, browseShows
     // Manage mode
     case dashboard, calendar, activity
-    case movies, series
+    case movies, series, upgrades
     case discover, requests, issues
     case torrents, downloads
     case maintenance, music, subtitles, storage, jackett, ombi, viewing
@@ -29,6 +29,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .activity: String(localized: "Activity")
         case .movies: String(localized: "Movies")
         case .series: String(localized: "Series")
+        case .upgrades: String(localized: "Upgrades")
         case .discover: String(localized: "Discover")
         case .requests: String(localized: "Requests")
         case .issues: String(localized: "Issues")
@@ -58,6 +59,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .activity: "arrow.down.circle.dotted"
         case .movies: "film"
         case .series: "tv"
+        case .upgrades: "arrow.up.right.circle"
         case .discover: "sparkles"
         case .requests: "tray.and.arrow.down"
         case .issues: "exclamationmark.bubble"
@@ -81,7 +83,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .home: String(localized: "Watch")
         case .mediaLibrary, .browseMovies, .browseShows: String(localized: "Library")
         case .dashboard, .calendar, .activity: String(localized: "Overview")
-        case .movies, .series: String(localized: "Collection")
+        case .movies, .series, .upgrades: String(localized: "Collection")
         case .discover, .requests, .issues: String(localized: "Seerr")
         case .torrents, .downloads: String(localized: "Downloads")
         case .maintenance, .subtitles, .storage: String(localized: "Library Care")
@@ -102,6 +104,8 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .browseShows: [.sonarr]
         case .movies: [.radarr]
         case .series: [.sonarr]
+        // Either service is enough (see isAvailable).
+        case .upgrades: []
         case .discover, .requests, .issues: [.seerr]
         case .torrents: [.qbittorrent]
         case .downloads: []
@@ -312,6 +316,7 @@ final class AppModel {
         case .downloads:
             let clients = DownloadClientFactory.kinds.flatMap { instances($0) }
             return clients.count > 1 || clients.contains { $0.kind != .qbittorrent }
+        case .upgrades: return isConfigured(.radarr) || isConfigured(.sonarr)
         case .browseMovies, .browseShows: return !hasMediaServer && section.requires.allSatisfy(isConfigured)
         default: return section.requires.allSatisfy(isConfigured)
         }

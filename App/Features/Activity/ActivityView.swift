@@ -74,6 +74,7 @@ struct ActivityView: View {
     @State private var historyPage = 1
     @State private var state: LoadState = .idle
     @State private var removing: TaggedQueueItem?
+    @State private var importing: TaggedQueueItem?
     @State private var wantedKind = ServiceKind.radarr
     @State private var wantedCutoff = false
 
@@ -107,6 +108,11 @@ struct ActivityView: View {
         .task(id: tab) { if tab == 1 && history.isEmpty { await loadHistory(reset: true) } }
         .focusedSceneValue(\.refreshAction) { Task { await load() } }
         .sheet(item: $removing) { q in RemoveQueueSheet(item: q) { Task { await loadQueue() } } }
+        .sheet(item: $importing) { q in
+            if let target = arrTarget(q) {
+                ManualImportSheet(target: target, downloadId: q.item.downloadId, subtitle: q.item.title) { Task { await loadQueue() } }
+            }
+        }
     }
 
     private func load() async {
@@ -149,8 +155,19 @@ struct ActivityView: View {
                 ContentUnavailableView("Queue Is Empty", systemImage: "checkmark.circle", description: Text("Nothing is downloading through Radarr or Sonarr."))
             } else {
                 List(queue) { q in
-                    QueueItemRow(item: q.item, showsMedia: true, kind: q.kind, instance: app.instances(q.kind).count > 1 ? q.instance : nil)
+                    HStack(spacing: 10) {
+                        QueueItemRow(item: q.item, showsMedia: true, kind: q.kind, instance: app.instances(q.kind).count > 1 ? q.instance : nil)
+                        if q.item.needsManualImport, q.item.downloadId != nil {
+                            Button { importing = q } label: { Label("Import…", systemImage: "square.and.arrow.down.on.square") }
+                                .buttonStyle(.glassProminent)
+                                .tint(.orange)
+                                .help("This download needs a manual import")
+                        }
+                    }
                         .contextMenu {
+                            if q.item.downloadId != nil {
+                                Button("Manual Import…", systemImage: "square.and.arrow.down.on.square") { importing = q }
+                            }
                             Button("Remove…", systemImage: "trash") { removing = q }
                             if q.item.status?.lowercased() == "delay" {
                                 Button("Grab Now", systemImage: "arrow.down.circle") {
@@ -162,6 +179,14 @@ struct ActivityView: View {
                 }
             }
         }
+    }
+
+    /// The store that owns a queue item (matched by client instance).
+    private func arrTarget(_ q: TaggedQueueItem) -> ArrTarget? {
+        if q.kind == .radarr {
+            return (app.allRadarr.first { $0.client === q.client } ?? app.radarr).map(ArrTarget.radarr)
+        }
+        return (app.allSonarr.first { $0.client === q.client } ?? app.sonarr).map(ArrTarget.sonarr)
     }
 
     private func client(_ kind: ServiceKind) -> ArrClient? {

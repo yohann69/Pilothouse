@@ -184,6 +184,7 @@ struct RootView: View {
             if let s = app.radarr { MoviesView(store: s) } else { NotConfiguredView(service: .radarr) }
         case .series:
             if let s = app.sonarr { SeriesListView(store: s) } else { NotConfiguredView(service: .sonarr) }
+        case .upgrades: UpgradesView()
         case .discover:
             if let s = app.seerr { DiscoverView(store: s) } else { NotConfiguredView(service: .seerr) }
         case .requests:
