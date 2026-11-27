@@ -10,6 +10,8 @@ struct CinemaTitleView: View {
     @State private var details = CinemaDetails()
     @State private var offset: CGFloat = 0
     @State private var appeared = false
+    @State private var heroSettled = false
+    @State private var cover: (dominant: Color, vibrant: Color)?
     @State private var episodes: [SonarrEpisode] = []
     @State private var season: Int?
     @State private var requesting = false
@@ -30,7 +32,10 @@ struct CinemaTitleView: View {
                             if !details.ratings.isEmpty {
                                 VStack(alignment: .leading, spacing: 14) {
                                     Text("Ratings").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
-                                    ScrollView(.horizontal) { RatingsStrip(scores: details.ratings) }.scrollIndicators(.hidden)
+                                    HStack(spacing: 28) {
+                                        if let c = details.composite { CompositeScore(score: c.score, sources: c.sources, large: true) }
+                                        ScrollView(.horizontal) { RatingsStrip(scores: details.ratings) }.scrollIndicators(.hidden)
+                                    }
                                 }
                                 .padding(.horizontal, 64)
                             }
@@ -66,6 +71,16 @@ struct CinemaTitleView: View {
                 }
             }
             .scrollIndicators(.hidden)
+            .background {
+                // The page takes its colours from the cover art.
+                if let cover {
+                    LinearGradient(stops: [.init(color: cover.vibrant.opacity(0.30), location: 0.35),
+                                           .init(color: cover.dominant.opacity(0.22), location: 0.7),
+                                           .init(color: .clear, location: 1)], startPoint: .top, endPoint: .bottom)
+                        .ignoresSafeArea()
+                        .transition(.opacity)
+                }
+            }
             .onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.y } action: { _, y in
                 offset = y
                 cinema.scrolled = y > 40
@@ -73,12 +88,31 @@ struct CinemaTitleView: View {
         }
         .ignoresSafeArea()
         .task {
-            withAnimation(Cinema.reveal.delay(0.15)) { appeared = true }
+            if cinema.arrivedByFlight == item.id {
+                // The artwork flew in already: start in place, only the text eases in.
+                cinema.arrivedByFlight = nil
+                var t = Transaction(); t.disablesAnimations = true
+                withTransaction(t) { heroSettled = true }
+                withAnimation(Cinema.reveal.delay(0.1)) { appeared = true }
+            } else {
+                withAnimation(Cinema.reveal.delay(0.15)) { appeared = true; heroSettled = true }
+            }
             await details.load(item, app: app)
             try? await Task.sleep(for: .seconds(3))
             if autoplay, withTrailer.trailerKey != nil, cinema.theater == nil { trailerOn = true }
         }
         .task { await loadEpisodes() }
+        .task {
+            // Cover palette (poster first; the backdrop only when there is no poster).
+            guard let url = (item.posters + item.backdrops).compactMap({ $0 }).first else { return }
+            _ = await ImagePipeline.shared.image(for: url, pixelWidth: 500)
+            if let p = ImagePipeline.shared.palette(for: url) {
+                withAnimation(.easeInOut(duration: 0.8)) {
+                    cover = (p.dominant, p.vibrant)
+                    cinema.ambient = p.vibrant
+                }
+            }
+        }
         // The full trailer replaces the ambient one.
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false; trailerPlaying = false } }
     }
@@ -88,13 +122,13 @@ struct CinemaTitleView: View {
     private func hero(height: CGFloat) -> some View {
         ZStack(alignment: .bottomLeading) {
             ZStack {
-                RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 1920, onPalette: { cinema.ambient = $0.vibrant }) { Cinema.ink }
+                RemoteImage(item.backdrops.isEmpty ? item.posters : item.backdrops, pixelWidth: 1920) { Cinema.ink }
                     .kenBurns(!trailerPlaying)
             }
                 .frame(height: height + max(0, -offset))
                 .offset(y: offset > 0 ? offset * 0.45 : offset)       // parallax down, stretch on overscroll
                 .blur(radius: min(18, max(0, offset) / 30))
-                .scaleEffect(appeared ? 1 : 1.08)
+                .scaleEffect(heroSettled ? 1 : 1.08)
                 .clipped()
                 .overlay(BackdropFade())
                 .frame(height: height, alignment: .top)
@@ -123,10 +157,8 @@ struct CinemaTitleView: View {
                         .transition(.opacity)
                 }
                 HStack(spacing: 14) {
-                    if let top = details.ratings.first(where: { $0.source == .rottenCritics }) ?? details.ratings.first {
-                        Label("\(top.display) \(top.source == .rottenCritics ? "Rotten Tomatoes" : top.source.rawValue)", systemImage: "star.fill")
-                            .labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
-                            .transition(.opacity)
+                    if let c = details.composite {
+                        CompositeScore(score: c.score, sources: c.sources).transition(.opacity)
                     } else if let r = item.ratingText {
                         Label(r, systemImage: "star.fill").labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
                     }

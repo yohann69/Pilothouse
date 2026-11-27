@@ -519,7 +519,30 @@ struct CinemaPoster: View {
         Button { cinema.open(item, from: frame) } label: {
             VStack(alignment: .leading, spacing: 10) {
                 ZStack {
-                    RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
+                    ZStack {
+                        // While the subject steps out, the poster behind it shows the content-aware fill
+                        // in its place — so the character is never there twice.
+                        if hover && lifted {
+                            PlateImage(item.posters, pixelWidth: 500)
+                                .frame(width: width, height: width * 1.5)
+                                .blur(radius: 2)
+                        }
+                        RemoteImage(item.posters, pixelWidth: 500) { PosterFallback(item: item) }
+                            .frame(width: width, height: width * 1.5)
+                            .mask {
+                                ZStack {
+                                    Rectangle()
+                                    if hover && lifted {
+                                        SubjectImage(item.posters, pixelWidth: 500)
+                                            .frame(width: width, height: width * 1.5)
+                                            .scaleEffect(1.03)
+                                            .blur(radius: 2)
+                                            .blendMode(.destinationOut)
+                                    }
+                                }
+                                .compositingGroup()
+                            }
+                    }
                         .frame(width: width, height: width * 1.5)
                         .clipShape(.rect(cornerRadius: 10))
                         .overlay {
@@ -537,13 +560,13 @@ struct CinemaPoster: View {
                         }
                         .overlay(WatchBadge(item: item, width: width))
                         .overlay(RoundedRectangle(cornerRadius: 10).strokeBorder(.white.opacity(hover ? 0.35 : 0.06), lineWidth: 1))
-                        .brightness(hover && lifted ? -0.18 : 0)
+                        .brightness(hover && lifted ? -0.1 : 0)
                     // The subject steps out of the frame: unclipped, larger, raised, in front of the border.
                     if hover && !reduceMotion {
                         SubjectImage(item.posters, pixelWidth: 500) { found in withAnimation(.spring(response: 0.45, dampingFraction: 0.7)) { lifted = found } }
                             .frame(width: width, height: width * 1.5)
-                            .scaleEffect(lifted ? 1.16 : 1, anchor: .bottom)
-                            .offset(x: tilt.x * -10, y: lifted ? -width * 0.07 : 0)
+                            .scaleEffect(lifted ? 1.09 : 1, anchor: .bottom)
+                            .offset(x: tilt.x * -6, y: lifted ? -width * 0.035 : 0)
                             .shadow(color: .black.opacity(0.65), radius: 18, y: 14)
                             .allowsHitTesting(false)
                             .transition(.opacity)

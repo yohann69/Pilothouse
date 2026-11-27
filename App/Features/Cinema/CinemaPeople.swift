@@ -352,3 +352,34 @@ private struct FilmographyRow: View {
         .onHover { h in withAnimation(.easeOut(duration: 0.12)) { hover = h } }
     }
 }
+
+
+/// The compiled score: a big ring and a verdict.
+struct CompositeScore: View {
+    let score: Int
+    let sources: Int
+    var large = false
+    @State private var shown = false
+    private var color: Color {
+        score >= 75 ? Color(red: 0.3, green: 0.85, blue: 0.45) : score >= 55 ? Color(red: 1, green: 0.75, blue: 0.2) : Color(red: 1, green: 0.42, blue: 0.35)
+    }
+    var body: some View {
+        HStack(spacing: large ? 14 : 8) {
+            ZStack {
+                Circle().stroke(.white.opacity(0.12), lineWidth: large ? 6 : 3.5)
+                Circle().trim(from: 0, to: shown ? Double(score) / 100 : 0)
+                    .stroke(color, style: StrokeStyle(lineWidth: large ? 6 : 3.5, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                Text("\(score)").font(.system(size: large ? 26 : 13, weight: .heavy).monospacedDigit()).foregroundStyle(Cinema.paper)
+                    .contentTransition(.numericText(value: Double(score)))
+            }
+            .frame(width: large ? 72 : 34, height: large ? 72 : 34)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(CinemaDetails.verdict(score)).font(.system(size: large ? 20 : 13, weight: .bold)).foregroundStyle(Cinema.paper)
+                Text("Score from \(sources) source\(sources == 1 ? "" : "s")").font(.system(size: large ? 12 : 10, weight: .medium)).foregroundStyle(Cinema.faint)
+            }
+        }
+        .help("Compiled from every rating Pilothouse found for this title, normalized to 100")
+        .onAppear { withAnimation(.spring(response: 1.0, dampingFraction: 0.8).delay(0.2)) { shown = true } }
+    }
+}

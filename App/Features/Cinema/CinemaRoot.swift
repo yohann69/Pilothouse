@@ -25,6 +25,8 @@ final class CinemaState {
     /// A card's artwork flying into the title page.
     struct Flight: Equatable { let item: CinemaItem; let from: CGRect; var fromBackdrop = false }
     var flight: Flight?
+    /// Set while a page is being entered from a flight, so it appears already in place (no second intro).
+    var arrivedByFlight: String?
 
     func open(_ item: CinemaItem) { Sound.play(.open); path.append(item) }
 
@@ -87,7 +89,9 @@ struct CinemaRoot: View {
             topBar
             if let f = cinema.flight {
                 FlightOverlay(flight: f) {
-                    cinema.path.append(f.item)
+                    cinema.arrivedByFlight = f.item.id
+                    var t = Transaction(); t.disablesAnimations = true
+                    withTransaction(t) { cinema.path.append(f.item) }   // no slide under the flying artwork
                 } done: {
                     cinema.flight = nil
                 }
@@ -244,12 +248,13 @@ struct FlightOverlay: View {
                     .opacity(flight.fromBackdrop ? 1 : min(1, progress * 2.2))
             }
             .frame(width: r.width, height: r.height)
+            .overlay(BackdropFade().opacity(progress))             // lands looking exactly like the page's hero
             .clipShape(.rect(cornerRadius: 12 * (1 - progress)))
             .shadow(color: .black.opacity(0.6 * (1 - progress)), radius: 30, y: 20)
             .position(x: r.midX, y: r.midY)
             .opacity(fade ? 0 : 1)
             // Dim the page behind while the artwork travels.
-            .background(Cinema.ink.opacity(0.55 * progress * (fade ? 0 : 1)).ignoresSafeArea())
+            .background(Cinema.ink.opacity(0.55 * progress * (fade ? 0 : 1)).ignoresSafeArea().allowsHitTesting(false))
         }
         .allowsHitTesting(!fade)
         .task {
@@ -257,9 +262,9 @@ struct FlightOverlay: View {
             withAnimation(.spring(response: 0.55, dampingFraction: 0.86)) { progress = 1 }
             try? await Task.sleep(for: .milliseconds(380))
             arrive()
-            try? await Task.sleep(for: .milliseconds(260))
-            withAnimation(.easeOut(duration: 0.35)) { fade = true }
-            try? await Task.sleep(for: .milliseconds(360))
+            try? await Task.sleep(for: .milliseconds(320))
+            withAnimation(.easeInOut(duration: 0.45)) { fade = true }
+            try? await Task.sleep(for: .milliseconds(460))
             done()
         }
     }

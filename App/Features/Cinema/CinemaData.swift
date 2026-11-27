@@ -182,6 +182,21 @@ final class CinemaDetails {
         withAnimation(Cinema.reveal) { ratings = Self.ordered(scores) }
     }
 
+    /// One score out of 100 compiled from every source we found (weighted: critics, IMDb and Letterboxd count a bit more).
+    var composite: (score: Int, sources: Int)? {
+        let weights: [RatingScore.Source: Double] = [.rottenCritics: 1.1, .metacritic: 1.0, .imdb: 1.2, .letterboxd: 1.2, .tmdb: 0.8,
+                                                     .allocinePress: 0.9, .allocineAudience: 0.6, .rottenAudience: 0.6, .trakt: 0.6]
+        let used = ratings.filter { $0.value > 0 }
+        guard !used.isEmpty else { return nil }
+        let total = used.reduce(0.0) { $0 + (weights[$1.source] ?? 0.7) }
+        let sum = used.reduce(0.0) { $0 + $1.fraction * (weights[$1.source] ?? 0.7) }
+        return (Int((sum / total * 100).rounded()), used.count)
+    }
+
+    static func verdict(_ score: Int) -> String {
+        switch score { case 85...: "Masterpiece"; case 75..<85: "Excellent"; case 65..<75: "Very good"; case 55..<65: "Good"; case 45..<55: "Mixed"; default: "Weak" }
+    }
+
     static func ordered(_ s: [RatingScore]) -> [RatingScore] {
         let order = RatingScore.Source.allCases
         return s.sorted { (order.firstIndex(of: $0.source) ?? 99) < (order.firstIndex(of: $1.source) ?? 99) }
