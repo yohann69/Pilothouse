@@ -11,7 +11,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case dashboard, calendar, activity
     case movies, series
     case discover, requests, issues
-    case torrents
+    case torrents, downloads
     case search, indexers
     case system
 
@@ -32,6 +32,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .requests: "Requests"
         case .issues: "Issues"
         case .torrents: "Torrents"
+        case .downloads: "All Downloads"
         case .search: "Search"
         case .indexers: "Indexers"
         case .system: "System"
@@ -53,6 +54,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .requests: "tray.and.arrow.down"
         case .issues: "exclamationmark.bubble"
         case .torrents: "arrow.up.arrow.down.circle"
+        case .downloads: "tray.and.arrow.down.fill"
         case .search: "magnifyingglass"
         case .indexers: "list.bullet.rectangle"
         case .system: "server.rack"
@@ -66,7 +68,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .dashboard, .calendar, .activity: "Overview"
         case .movies, .series: "Collection"
         case .discover, .requests, .issues: "Seerr"
-        case .torrents: "Downloads"
+        case .torrents, .downloads: "Downloads"
         case .search, .indexers: "Prowlarr"
         case .system: "Server"
         }
@@ -82,6 +84,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .series: [.sonarr]
         case .discover, .requests, .issues: [.seerr]
         case .torrents: [.qbittorrent]
+        case .downloads: []
         case .search, .indexers: [.prowlarr]
         }
     }
@@ -274,6 +277,10 @@ final class AppModel {
     func isAvailable(_ section: Section) -> Bool {
         switch section {
         case .mediaLibrary: return hasMediaServer
+        // Shown once more than one client (or any non-qBittorrent client) is connected.
+        case .downloads:
+            let clients = DownloadClientFactory.kinds.flatMap { instances($0) }
+            return clients.count > 1 || clients.contains { $0.kind != .qbittorrent }
         case .browseMovies, .browseShows: return !hasMediaServer && section.requires.allSatisfy(isConfigured)
         default: return section.requires.allSatisfy(isConfigured)
         }
