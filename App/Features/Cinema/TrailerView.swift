@@ -29,11 +29,11 @@ struct TrailerView: NSViewRepresentable {
 
     func updateNSView(_ web: WKWebView, context: Context) {
         context.coordinator.onState = onState
-        web.evaluateJavaScript(muted ? "window.ph && ph.mute()" : "window.ph && ph.unMute()")
+        web.evaluateJavaScript(muted ? "window.ph && ph.mute && ph.mute()" : "window.ph && ph.unMute && ph.unMute()")
     }
 
     static func dismantleNSView(_ web: WKWebView, coordinator: Coordinator) {
-        web.evaluateJavaScript("window.ph && ph.stopVideo()")
+        web.evaluateJavaScript("window.ph && ph.stopVideo && ph.stopVideo()")
         web.configuration.userContentController.removeScriptMessageHandler(forName: "yt")
     }
 

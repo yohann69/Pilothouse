@@ -170,7 +170,8 @@ struct Spotlight: View {
         }
         .frame(height: height)
         .onHover { hovering = $0 }
-        .task(id: index) { await run() }
+        // Restart when the title or its data changes (the first render can come from a cache without trailers).
+        .task(id: "\(index)|\(item.id)|\(item.trailerKey ?? "")") { await run() }
         .onChange(of: cinema.theater == nil) { _, closed in if !closed { trailerOn = false } }
         .onDisappear { trailerOn = false }
     }
@@ -187,7 +188,13 @@ struct Spotlight: View {
             guard cinema.theater == nil, cinema.path.isEmpty else { continue }
             elapsed += tick
             // The trailer starts regardless of the pointer; only the auto-advance pauses while you hover.
-            if elapsed > 2.5, autoplay, item.trailerKey != nil, !trailerOn { trailerOn = true }
+            if elapsed > 2.5, autoplay, item.trailerKey != nil, !trailerOn {
+                trailerOn = true
+                #if DEBUG
+                UserDefaults.standard.set("spotlight trailerOn \(item.title)", forKey: "debug.spotlight")
+                #endif
+            }
+
             if !hovering || trailerPlaying { dwell += tick }
             if dwell >= dwellLength { advance(); return }
         }

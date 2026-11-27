@@ -119,6 +119,7 @@ struct CinemaSearch: View {
     @Environment(CinemaState.self) private var cinema
     @State private var query = ""
     @State private var others: [CinemaItem] = []
+    @State private var searching = false
     @FocusState private var focused: Bool
 
     private var mine: [CinemaItem] {
@@ -145,7 +146,10 @@ struct CinemaSearch: View {
                 if !others.isEmpty {
                     section("More to Discover", others)
                 }
-                if !query.isEmpty && mine.isEmpty && others.isEmpty {
+                if searching && others.isEmpty {
+                    HStack(spacing: 10) { ProgressView().controlSize(.small); Text("Looking everywhere…") }
+                        .font(.system(size: 15)).foregroundStyle(Cinema.mist)
+                } else if !query.isEmpty && mine.isEmpty && others.isEmpty {
                     Text("Nothing found for “\(query)”.").font(Cinema.headline(20)).foregroundStyle(Cinema.mist)
                 }
             }
@@ -155,10 +159,13 @@ struct CinemaSearch: View {
         .onAppear { focused = true }
         .task(id: query) {
             let q = query.trimmingCharacters(in: .whitespaces)
-            guard q.count >= 2, let seerr = app.seerr else { others = []; return }
+            guard q.count >= 2, let seerr = app.seerr else { others = []; searching = false; return }
+            searching = true
             try? await Task.sleep(for: .milliseconds(350))
             guard !Task.isCancelled else { return }
             let results = (try? await seerr.client.search(q).results) ?? []
+            guard !Task.isCancelled else { return }
+            searching = false
             let mineIDs = Set(mine.compactMap(\.tmdbID))
             withAnimation(Cinema.glide) {
                 others = results.filter { ($0.mediaType == "movie" || $0.mediaType == "tv") && !mineIDs.contains($0.id) && $0.posterPath != nil }

@@ -48,8 +48,14 @@ struct CinemaRoot: View {
                 }
                 .id(cinema.tab)
                 .transition(.opacity.combined(with: .scale(scale: 0.985)))
-                .navigationDestination(for: CinemaItem.self) { CinemaTitleView(item: $0) }
-                .toolbar(.hidden, for: .windowToolbar)
+                .navigationDestination(for: CinemaItem.self) {
+                    CinemaTitleView(item: $0)
+                        .navigationBarBackButtonHidden(true)
+                        .toolbar(removing: .title)
+                        .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
+                }
+                .toolbar(removing: .title)
+                .toolbarBackgroundVisibility(.hidden, for: .windowToolbar)
             }
             .scrollContentBackground(.hidden)
             .background(.clear)
@@ -127,10 +133,11 @@ struct CinemaRoot: View {
         .overlay(alignment: .leading) {
             if !cinema.path.isEmpty {
                 Button { withAnimation(Cinema.glide) { cinema.path.removeLast() } } label: { Image(systemName: "chevron.left") }
-                    .buttonStyle(CinemaIconButton(size: 34))
+                    .buttonStyle(CinemaIconButton(size: 36))
                     .keyboardShortcut("[", modifiers: .command)
-                    .padding(.leading, 82)
-                    .offset(y: 54)
+                    .help("Back")
+                    .padding(.leading, 64)
+                    .offset(y: 58)
                     .transition(.move(edge: .leading).combined(with: .opacity))
             }
         }
