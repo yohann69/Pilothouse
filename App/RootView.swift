@@ -166,6 +166,9 @@ struct RootView: View {
         case .music: MusicView()
         case .subtitles: SubtitlesView()
         case .storage: StorageInsightsView()
+        case .jackett: JackettView()
+        case .ombi: OmbiRequestsView()
+        case .viewing: ViewingInsightsView()
         case .torrents:
             if let s = app.torrents { TorrentsView(store: s) } else { NotConfiguredView(service: .qbittorrent) }
         case .search:

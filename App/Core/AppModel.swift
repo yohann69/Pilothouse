@@ -12,7 +12,7 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
     case movies, series
     case discover, requests, issues
     case torrents, downloads
-    case maintenance, music, subtitles, storage
+    case maintenance, music, subtitles, storage, jackett, ombi, viewing
     case search, indexers
     case system
 
@@ -38,6 +38,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .music: "Music"
         case .subtitles: "Subtitles"
         case .storage: "Storage"
+        case .jackett: "Jackett"
+        case .ombi: "Ombi Requests"
+        case .viewing: "Viewing"
         case .search: "Search"
         case .indexers: "Indexers"
         case .system: "System"
@@ -64,6 +67,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .music: "music.note.list"
         case .subtitles: "captions.bubble"
         case .storage: "internaldrive"
+        case .jackett: "magnifyingglass.circle"
+        case .ombi: "tray.full"
+        case .viewing: "chart.bar.xaxis"
         case .search: "magnifyingglass"
         case .indexers: "list.bullet.rectangle"
         case .system: "server.rack"
@@ -79,6 +85,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .discover, .requests, .issues: "Seerr"
         case .torrents, .downloads: "Downloads"
         case .maintenance, .subtitles, .storage: "Library Care"
+        case .jackett: "Prowlarr"
+        case .ombi: "Seerr"
+        case .viewing: "Overview"
         case .music: "Collection"
         case .search, .indexers: "Prowlarr"
         case .system: "Server"
@@ -100,6 +109,9 @@ enum Section: String, CaseIterable, Identifiable, Codable, Hashable {
         case .music: [.lidarr]
         case .subtitles: [.bazarr]
         case .storage: []
+        case .jackett: [.jackett]
+        case .ombi: [.ombi]
+        case .viewing: [.tautulli]
         case .search, .indexers: [.prowlarr]
         }
     }
