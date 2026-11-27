@@ -61,6 +61,7 @@
 		8A32401354F7E1DF1C0F40E7 /* ProwlarrViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B835FC746BD33C3892FB91CE /* ProwlarrViews.swift */; };
 		9008DC01D7FD33250494E3AA /* IndexerSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E3BEC22DECE23D9B8446B5 /* IndexerSearchView.swift */; };
 		91DEDCB7E7A01727D9C2BE1D /* MediaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A27A2438C39461D2A79EF285 /* MediaViews.swift */; };
+		9AE1C032D88124AA1BE84B86 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 80EE383177819DA93CD4686C /* Localizable.xcstrings */; };
 		9B858984B2DFC48A5990799D /* SubtitlesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAB173AA176D3DA7F69A8CF0 /* SubtitlesView.swift */; };
 		9D4EB9FAEE2E3E58043E3D67 /* MoviesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069366F7F9145BB898B59415 /* MoviesView.swift */; };
 		A0D4A9BF4CC0B4F3BFFF223F /* CinemaMusic.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDBE1B95E62234BFDBEE0846 /* CinemaMusic.swift */; };
@@ -161,6 +162,7 @@
 		7D2D143945E4269CB0CEF5DE /* RequestManagement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestManagement.swift; sourceTree = "<group>"; };
 		7F18F9E40FA311D3054231E9 /* TrailerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerView.swift; sourceTree = "<group>"; };
 		7FA587AD186FA64631927474 /* PlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerController.swift; sourceTree = "<group>"; };
+		80EE383177819DA93CD4686C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		817A273A7B430AB334063CD5 /* PilothouseWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilothouseWidgets.swift; sourceTree = "<group>"; };
 		82BC4479895C2ACAEDF79535 /* PilothouseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilothouseApp.swift; sourceTree = "<group>"; };
 		84E5E329255F33658E75CAA2 /* MaintenanceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceViews.swift; sourceTree = "<group>"; };
@@ -274,6 +276,7 @@
 			isa = PBXGroup;
 			children = (
 				51B9ECECDA5548B876DEAFE2 /* Info.plist */,
+				80EE383177819DA93CD4686C /* Localizable.xcstrings */,
 				E4B7F55965D97FD08FEA6B2F /* PilothouseWidgets.entitlements */,
 				817A273A7B430AB334063CD5 /* PilothouseWidgets.swift */,
 			);
@@ -543,6 +546,7 @@
 			buildConfigurationList = CB8A3912CA1DDE5A724D1598 /* Build configuration list for PBXNativeTarget "PilothouseWidgets" */;
 			buildPhases = (
 				2A8A0332DE5ABCE37FE58B9D /* Sources */,
+				6856025613F2A01A8930B5D5 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -624,6 +628,14 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		6856025613F2A01A8930B5D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AE1C032D88124AA1BE84B86 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9984ABD30E8176DFDC7FFADA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -754,11 +766,13 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Widgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yohann69.pilothouse.widgets;
 				PRODUCT_NAME = PilothouseWidgets;
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
@@ -869,11 +883,13 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Widgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yohann69.pilothouse.widgets;
 				PRODUCT_NAME = PilothouseWidgets;
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 			};
 			name = Release;

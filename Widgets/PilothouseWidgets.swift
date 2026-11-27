@@ -56,7 +56,7 @@ private struct Empty: View {
     var body: some View {
         VStack(spacing: 6) {
             Image(systemName: "film.stack").font(.title2).foregroundStyle(ember)
-            Text(text).font(.caption).foregroundStyle(paper.opacity(0.7)).multilineTextAlignment(.center)
+            Text(LocalizedStringKey(text)).font(.caption).foregroundStyle(paper.opacity(0.7)).multilineTextAlignment(.center)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
@@ -172,7 +172,7 @@ private struct TitlesView: View {
             .padding(-16)   // full-bleed artwork inside the widget's margins
         } else {
             VStack(alignment: .leading, spacing: 8) {
-                Text(heading.uppercased()).font(.system(size: 10, weight: .heavy)).tracking(1.5).foregroundStyle(accent)
+                Text(LocalizedStringKey(heading)).textCase(.uppercase).font(.system(size: 10, weight: .heavy)).tracking(1.5).foregroundStyle(accent)
                 ForEach(titles.prefix(family == .systemLarge ? 5 : 2)) { t in
                     Link(destination: URL(string: "pilothouse://title/\(t.id)")!) {
                         HStack(spacing: 10) {

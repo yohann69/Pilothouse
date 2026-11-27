@@ -96,6 +96,16 @@
         }
       }
     },
+    "%@ found no video files that aren't already in the library.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ n’a trouvé aucun fichier vidéo absent de la bibliothèque."
+          }
+        }
+      }
+    },
     "%@ free": {
       "localizations": {
         "fr": {
@@ -170,6 +180,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ utilisés sur %@"
+          }
+        }
+      }
+    },
+    "%@ will stop watching %@. The message is shown on their screen when the player supports it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ will stop watching %2$@. The message is shown on their screen when the player supports it."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cessera de regarder %@. Le message s’affiche sur son écran si le lecteur le permet."
           }
         }
       }
@@ -407,6 +433,16 @@
         }
       }
     },
+    "%lld below cutoff": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sous le seuil"
+          }
+        }
+      }
+    },
     "%lld blocked release(s). Removing one lets it be grabbed again.": {
       "localizations": {
         "fr": {
@@ -503,6 +539,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld épisodes"
+          }
+        }
+      }
+    },
+    "%lld episodes in 12 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld épisodes en 12 semaines"
           }
         }
       }
@@ -621,6 +667,22 @@
         }
       }
     },
+    "%lld need a %@ and quality": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld need a %2$@ and quality"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nécessitent un(e) %@ et une qualité"
+          }
+        }
+      }
+    },
     "%lld of %lld": {
       "localizations": {
         "en": {
@@ -653,6 +715,22 @@
         }
       }
     },
+    "%lld of %lld files selected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld files selected"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fichiers sélectionnés sur %lld"
+          }
+        }
+      }
+    },
     "%lld of %lld pieces downloaded": {
       "localizations": {
         "en": {
@@ -681,6 +759,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld versions sur %lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld selected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld selected"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sélectionnés sur %lld"
           }
         }
       }
@@ -896,6 +990,26 @@
         }
       }
     },
+    "+%lld tiers": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld niveaux"
+          }
+        }
+      }
+    },
+    "+1 tier": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+1 niveau"
+          }
+        }
+      }
+    },
     "0": {},
     "0 = unlimited": {
       "localizations": {
@@ -944,6 +1058,7 @@
       }
     },
     "30 s": {},
+    "4K": {},
     "5 s": {},
     "7 days": {
       "localizations": {
@@ -1672,6 +1787,16 @@
         }
       }
     },
+    "All files already match the naming format.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les fichiers respectent déjà le format de nommage."
+          }
+        }
+      }
+    },
     "All plugins": {
       "localizations": {
         "fr": {
@@ -1692,12 +1817,32 @@
         }
       }
     },
+    "All tags will be removed.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toutes les étiquettes seront supprimées."
+          }
+        }
+      }
+    },
     "All time": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Depuis le début"
+          }
+        }
+      }
+    },
+    "Allow Bazarr to download this subtitle again": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser Bazarr à télécharger à nouveau ce sous-titre"
           }
         }
       }
@@ -1718,6 +1863,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Index alphabétique"
+          }
+        }
+      }
+    },
+    "Already has a file": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Possède déjà un fichier"
           }
         }
       }
@@ -1898,6 +2053,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Appliquer les limites de partage"
+          }
+        }
+      }
+    },
+    "Apply to Selected": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appliquer à la sélection"
           }
         }
       }
@@ -2224,6 +2389,16 @@
         }
       }
     },
+    "Bazarr has no titles yet.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bazarr n’a encore aucun titre."
+          }
+        }
+      }
+    },
     "Because You Played": {
       "extractionState": "manual",
       "localizations": {
@@ -2266,6 +2441,16 @@
         }
       }
     },
+    "Blacklist (%lld)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste noire (%lld)"
+          }
+        }
+      }
+    },
     "Blocklist": {
       "localizations": {
         "fr": {
@@ -2286,12 +2471,32 @@
         }
       }
     },
+    "Board": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tableau"
+          }
+        }
+      }
+    },
     "Browse unofficial plugins": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Parcourir les plugins non officiels"
+          }
+        }
+      }
+    },
+    "Buffering": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise en mémoire tampon"
           }
         }
       }
@@ -2387,6 +2592,22 @@
         }
       }
     },
+    "Changes apply to %lld %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Changes apply to %1$lld %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les modifications s’appliquent à %lld %@"
+          }
+        }
+      }
+    },
     "Changing the port, URL base or authentication can disconnect Pilothouse; update the connection in Settings afterwards.": {
       "localizations": {
         "fr": {
@@ -2413,6 +2634,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choisir des fichiers .torrent…"
+          }
+        }
+      }
+    },
+    "Choose a Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir un dossier"
           }
         }
       }
@@ -2513,6 +2744,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Effacer toute la liste de blocage ?"
+          }
+        }
+      }
+    },
+    "Click a season to toggle its monitoring. Changes are saved immediately.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur une saison pour activer ou désactiver sa surveillance. Les modifications sont enregistrées immédiatement."
           }
         }
       }
@@ -3105,6 +3346,26 @@
         }
       }
     },
+    "Delete %lld Movies…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer %lld films…"
+          }
+        }
+      }
+    },
+    "Delete %lld Series…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer %lld séries…"
+          }
+        }
+      }
+    },
     "Delete %lld download(s)?": {
       "localizations": {
         "fr": {
@@ -3121,6 +3382,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer %lld indexeur(s) ?"
+          }
+        }
+      }
+    },
+    "Delete %lld items?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer %lld éléments ?"
+          }
+        }
+      }
+    },
+    "Delete %lld request(s)?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer %lld demande(s) ?"
           }
         }
       }
@@ -3185,6 +3466,16 @@
         }
       }
     },
+    "Delete Subtitle…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le sous-titre…"
+          }
+        }
+      }
+    },
     "Delete files by default when removing torrents/media": {
       "localizations": {
         "fr": {
@@ -3201,6 +3492,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer les fichiers du disque"
+          }
+        }
+      }
+    },
+    "Delete the %@ subtitle of %@?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Delete the %1$@ subtitle of %2$@?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le sous-titre %@ de %@ ?"
           }
         }
       }
@@ -3331,6 +3638,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Détecter"
+          }
+        }
+      }
+    },
+    "Digital release": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortie numérique"
           }
         }
       }
@@ -3617,12 +3935,32 @@
         }
       }
     },
+    "Drag a pending request here to decline it": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites glisser une demande en attente ici pour la refuser"
+          }
+        }
+      }
+    },
     "Drop .torrent files or magnet links": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Déposez des fichiers .torrent ou des liens magnet"
+          }
+        }
+      }
+    },
+    "Drop to Decline": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déposer pour refuser"
           }
         }
       }
@@ -3684,6 +4022,92 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modifier %@"
+          }
+        }
+      }
+    },
+    "Edit %lld %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Edit %1$lld %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier %lld %@"
+          }
+        }
+      }
+    },
+    "Edit %lld Movies…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier %lld films…"
+          }
+        }
+      }
+    },
+    "Edit %lld Selected": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier les %lld éléments sélectionnés"
+          }
+        }
+      }
+    },
+    "Edit %lld Series…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier %lld séries…"
+          }
+        }
+      }
+    },
+    "Edit %lld selected movies": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier les %lld films sélectionnés"
+          }
+        }
+      }
+    },
+    "Edit %lld selected series": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier les %lld séries sélectionnées"
+          }
+        }
+      }
+    },
+    "Edit Request #%lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la demande nº %lld"
+          }
+        }
+      }
+    },
+    "Edit Request…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la demande…"
           }
         }
       }
@@ -3808,6 +4232,16 @@
         }
       }
     },
+    "Enter a path on the %@ server, then Scan to list the files it can import.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez un chemin sur le serveur %@, puis cliquez sur Analyser pour lister les fichiers qu’il peut importer."
+          }
+        }
+      }
+    },
     "Enter this code under Quick Connect on a signed-in device.": {
       "localizations": {
         "fr": {
@@ -3904,12 +4338,52 @@
         }
       }
     },
+    "Every provider is available.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les fournisseurs sont disponibles."
+          }
+        }
+      }
+    },
+    "Every visible title is sent to its indexers. Large batches can hit indexer API limits.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque titre visible est envoyé à ses indexeurs. Les lots importants peuvent atteindre les limites d’API des indexeurs."
+          }
+        }
+      }
+    },
     "Every wanted subtitle is there.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Tous les sous-titres recherchés sont là."
+          }
+        }
+      }
+    },
+    "Everyone": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout le monde"
+          }
+        }
+      }
+    },
+    "Everything Meets Its Cutoff": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout atteint son seuil"
           }
         }
       }
@@ -3940,6 +4414,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exclusions (%lld)"
+          }
+        }
+      }
+    },
+    "Existing tags will be replaced with the selection.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les étiquettes existantes seront remplacées par la sélection."
           }
         }
       }
@@ -4217,12 +4701,32 @@
         }
       }
     },
+    "Filter titles": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrer les titres"
+          }
+        }
+      }
+    },
     "Filter torrents": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Filtrer les torrents"
+          }
+        }
+      }
+    },
+    "Filter upgrades": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrer les améliorations"
           }
         }
       }
@@ -4317,6 +4821,16 @@
         }
       }
     },
+    "Folder path as seen by %@, e.g. /downloads/complete/Movie.2024.1080p": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chemin du dossier tel que vu par %@, p. ex. /downloads/complete/Movie.2024.1080p"
+          }
+        }
+      }
+    },
     "Force Reannounce": {
       "localizations": {
         "fr": {
@@ -4384,6 +4898,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Forcés"
+          }
+        }
+      }
+    },
+    "Forced (foreign parts only)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forcés (passages étrangers uniquement)"
           }
         }
       }
@@ -4670,6 +5194,16 @@
         }
       }
     },
+    "Hearing impaired (SDH)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malentendants (SDH)"
+          }
+        }
+      }
+    },
     "Hide": {
       "localizations": {
         "fr": {
@@ -4830,6 +5364,26 @@
         }
       }
     },
+    "Import %lld Files": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer %lld fichiers"
+          }
+        }
+      }
+    },
+    "Import 1 File": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer 1 fichier"
+          }
+        }
+      }
+    },
     "Import Custom Format": {
       "localizations": {
         "fr": {
@@ -4860,12 +5414,32 @@
         }
       }
     },
+    "Import files from a folder on the %@ server": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer des fichiers depuis un dossier du serveur %@"
+          }
+        }
+      }
+    },
     "Import servers from an nzb360 (Android) backup folder": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Importer les serveurs depuis un dossier de sauvegarde nzb360 (Android)"
+          }
+        }
+      }
+    },
+    "Import…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer…"
           }
         }
       }
@@ -4899,6 +5473,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dans votre bibliothèque"
+          }
+        }
+      }
+    },
+    "In cinemas": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au cinéma"
           }
         }
       }
@@ -5064,6 +5649,16 @@
         }
       }
     },
+    "Interactive Search…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche interactive…"
+          }
+        }
+      }
+    },
     "Interactive search": {
       "localizations": {
         "fr": {
@@ -5211,6 +5806,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kio/s"
+          }
+        }
+      }
+    },
+    "LAST 12 WEEKS": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 DERNIÈRES SEMAINES"
           }
         }
       }
@@ -5452,6 +6057,16 @@
         }
       }
     },
+    "List": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste"
+          }
+        }
+      }
+    },
     "Listen": {
       "localizations": {
         "fr": {
@@ -5539,6 +6154,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Recherche des paroles…"
+          }
+        }
+      }
+    },
+    "Looking for streams…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche des flux…"
           }
         }
       }
@@ -5734,7 +6359,38 @@
         }
       }
     },
+    "Manual Import": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import manuel"
+          }
+        }
+      }
+    },
+    "Manual Import…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import manuel…"
+          }
+        }
+      }
+    },
+    "Manual Search…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche manuelle…"
+          }
+        }
+      }
+    },
     "Manual…": {
+      "extractionState": "stale",
       "localizations": {
         "fr": {
           "stringUnit": {
@@ -5864,6 +6520,16 @@
         }
       }
     },
+    "Message (optional)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message (facultatif)"
+          }
+        }
+      }
+    },
     "Metadata": {
       "localizations": {
         "fr": {
@@ -5940,6 +6606,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Épisodes manquants"
+          }
+        }
+      }
+    },
+    "Missing only": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manquants uniquement"
           }
         }
       }
@@ -6149,6 +6825,26 @@
         }
       }
     },
+    "Move existing files to the new root folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacer les fichiers existants vers le nouveau dossier racine"
+          }
+        }
+      }
+    },
+    "Move removes the files from the download folder; Copy (or hardlink) keeps torrents seeding.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacer retire les fichiers du dossier de téléchargement ; Copier (ou lien physique) permet aux torrents de continuer à partager."
+          }
+        }
+      }
+    },
     "Move to Bottom": {
       "localizations": {
         "fr": {
@@ -6229,6 +6925,16 @@
         }
       }
     },
+    "Movies & Series": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Films et séries"
+          }
+        }
+      }
+    },
     "Movies / Series": {
       "extractionState": "manual",
       "localizations": {
@@ -6246,6 +6952,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Disposition des films"
+          }
+        }
+      }
+    },
+    "Movies and episodes you finish on your media servers show up here.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les films et épisodes que vous terminez sur vos serveurs multimédias apparaissent ici."
           }
         }
       }
@@ -6491,6 +7207,16 @@
         }
       }
     },
+    "No": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non"
+          }
+        }
+      }
+    },
     "No %@": {
       "localizations": {
         "fr": {
@@ -6551,6 +7277,16 @@
         }
       }
     },
+    "No Change": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun changement"
+          }
+        }
+      }
+    },
     "No Download Clients": {
       "localizations": {
         "fr": {
@@ -6597,6 +7333,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aucun historique"
+          }
+        }
+      }
+    },
+    "No Importable Files": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier importable"
           }
         }
       }
@@ -6741,6 +7487,16 @@
         }
       }
     },
+    "No blacklisted subtitles.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun sous-titre en liste noire."
+          }
+        }
+      }
+    },
     "No changes": {
       "localizations": {
         "fr": {
@@ -6821,6 +7577,16 @@
         }
       }
     },
+    "No monitored title has files below its quality profile's cutoff.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun titre surveillé n’a de fichiers sous le seuil de son profil de qualité."
+          }
+        }
+      }
+    },
     "No plays yet": {
       "localizations": {
         "fr": {
@@ -6857,6 +7623,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aucune demande en attente d'approbation"
+          }
+        }
+      }
+    },
+    "No title misses a wanted subtitle.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun titre ne manque d’un sous-titre souhaité."
           }
         }
       }
@@ -6947,6 +7723,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Absent de votre bibliothèque"
+          }
+        }
+      }
+    },
+    "Not responding": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne répond pas"
           }
         }
       }
@@ -7087,6 +7874,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rien de prévu cette semaine."
+          }
+        }
+      }
+    },
+    "Nothing to Rename": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien à renommer"
+          }
+        }
+      }
+    },
+    "Nothing watched": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun visionnage"
+          }
+        }
+      }
+    },
+    "Nothing watched yet.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun visionnage pour l’instant."
           }
         }
       }
@@ -7714,6 +8531,17 @@
         }
       }
     },
+    "Physical release": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortie physique"
+          }
+        }
+      }
+    },
     "Pick a library in the sidebar.": {
       "localizations": {
         "fr": {
@@ -7925,12 +8753,32 @@
         }
       }
     },
+    "Playback stopped": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecture arrêtée"
+          }
+        }
+      }
+    },
     "Player": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Lecteur"
+          }
+        }
+      }
+    },
+    "Playing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecture en cours"
           }
         }
       }
@@ -8182,6 +9030,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Protocole"
+          }
+        }
+      }
+    },
+    "Providers": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournisseurs"
           }
         }
       }
@@ -8630,6 +9488,26 @@
         }
       }
     },
+    "Release group": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groupe de release"
+          }
+        }
+      }
+    },
+    "Remembering what you watched…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Récupération de votre historique…"
+          }
+        }
+      }
+    },
     "Remove": {
       "localizations": {
         "fr": {
@@ -8786,6 +9664,16 @@
         }
       }
     },
+    "Rename Files…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renommer les fichiers…"
+          }
+        }
+      }
+    },
     "Rename Tag": {
       "localizations": {
         "fr": {
@@ -8936,6 +9824,16 @@
         }
       }
     },
+    "Requested By": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandé par"
+          }
+        }
+      }
+    },
     "Requests": {
       "localizations": {
         "fr": {
@@ -8982,6 +9880,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réinitialiser la disposition"
+          }
+        }
+      }
+    },
+    "Reset Throttling": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser les limitations"
           }
         }
       }
@@ -9136,6 +10044,16 @@
         }
       }
     },
+    "Retry %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer %@"
+          }
+        }
+      }
+    },
     "Revert": {
       "localizations": {
         "fr": {
@@ -9236,6 +10154,16 @@
         }
       }
     },
+    "Run an automatic search for every visible title": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer une recherche automatique pour chaque titre visible"
+          }
+        }
+      }
+    },
     "Runtime": {
       "localizations": {
         "fr": {
@@ -9323,6 +10251,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enregistrement"
+          }
+        }
+      }
+    },
+    "Scan": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analyser"
           }
         }
       }
@@ -9429,6 +10367,36 @@
         }
       }
     },
+    "Search %lld Movies": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher %lld films"
+          }
+        }
+      }
+    },
+    "Search %lld Series": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher %lld séries"
+          }
+        }
+      }
+    },
+    "Search %lld Titles": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher %lld titres"
+          }
+        }
+      }
+    },
     "Search Again": {
       "localizations": {
         "fr": {
@@ -9455,6 +10423,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rechercher tous les manquants"
+          }
+        }
+      }
+    },
+    "Search All Visible": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher tous les titres visibles"
           }
         }
       }
@@ -9559,6 +10537,16 @@
         }
       }
     },
+    "Search for %lld upgrades?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher %lld améliorations ?"
+          }
+        }
+      }
+    },
     "Search for a movie (title, tmdb:123, imdb:tt…)": {
       "localizations": {
         "fr": {
@@ -9575,6 +10563,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rechercher une série (titre, tvdb:123)"
+          }
+        }
+      }
+    },
+    "Search library": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher dans la bibliothèque"
           }
         }
       }
@@ -9699,12 +10697,42 @@
         }
       }
     },
+    "Season Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier de saison"
+          }
+        }
+      }
+    },
     "Season Folders": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Dossiers de saison"
+          }
+        }
+      }
+    },
+    "Season Pass": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season Pass"
+          }
+        }
+      }
+    },
+    "Season Pass…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season Pass…"
           }
         }
       }
@@ -9819,6 +10847,16 @@
         }
       }
     },
+    "Select": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner"
+          }
+        }
+      }
+    },
     "Select All": {
       "localizations": {
         "fr": {
@@ -9829,12 +10867,32 @@
         }
       }
     },
+    "Select None": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne rien sélectionner"
+          }
+        }
+      }
+    },
     "Select a torrent to see its details.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Sélectionnez un torrent pour afficher ses détails."
+          }
+        }
+      }
+    },
+    "Select all": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout sélectionner"
           }
         }
       }
@@ -9915,6 +10973,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Type de série"
+          }
+        }
+      }
+    },
+    "Series monitored": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série surveillée"
+          }
+        }
+      }
+    },
+    "Series unmonitored": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Série non surveillée"
           }
         }
       }
@@ -10111,6 +11189,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Afficher dans la barre des menus"
+          }
+        }
+      }
+    },
+    "Show requests as a list or as a board": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les demandes sous forme de liste ou de tableau"
           }
         }
       }
@@ -10617,12 +11705,32 @@
         }
       }
     },
+    "Stop Playback": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter la lecture"
+          }
+        }
+      }
+    },
     "Stop and clear the queue": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Arrêter et vider la file d'attente"
+          }
+        }
+      }
+    },
+    "Stop this stream…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter ce flux…"
           }
         }
       }
@@ -10817,6 +11925,16 @@
         }
       }
     },
+    "Sync Timing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchroniser le minutage"
+          }
+        }
+      }
+    },
     "Sync profiles control which searches apps may run through Prowlarr.": {
       "localizations": {
         "fr": {
@@ -10947,6 +12065,16 @@
         }
       }
     },
+    "The file is removed from disk.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fichier est supprimé du disque."
+          }
+        }
+      }
+    },
     "The file or folder must exist on the machine running qBittorrent.": {
       "localizations": {
         "fr": {
@@ -11009,6 +12137,16 @@
         }
       }
     },
+    "This download needs a manual import": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce téléchargement nécessite un import manuel"
+          }
+        }
+      }
+    },
     "This release was rejected": {
       "localizations": {
         "fr": {
@@ -11025,6 +12163,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ce réglage nécessite l'interface web du service."
+          }
+        }
+      }
+    },
+    "This viewer": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce spectateur"
+          }
+        }
+      }
+    },
+    "Throttled Providers": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournisseurs limités"
           }
         }
       }
@@ -11382,6 +12540,16 @@
         }
       }
     },
+    "Unknown user": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisateur inconnu"
+          }
+        }
+      }
+    },
     "Unlimited": {
       "localizations": {
         "fr": {
@@ -11555,6 +12723,26 @@
         }
       }
     },
+    "Upload Subtitle": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer un sous-titre"
+          }
+        }
+      }
+    },
+    "Upload Subtitle…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer un sous-titre…"
+          }
+        }
+      }
+    },
     "Uploaded": {
       "localizations": {
         "fr": {
@@ -11715,6 +12903,16 @@
         }
       }
     },
+    "Viewing activity over the last 12 weeks": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activité de visionnage sur les 12 dernières semaines"
+          }
+        }
+      }
+    },
     "Wanted": {
       "localizations": {
         "fr": {
@@ -11836,6 +13034,16 @@
         }
       }
     },
+    "What you watched, by day, with your stats": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce que vous avez regardé, jour par jour, avec vos statistiques"
+          }
+        }
+      }
+    },
     "When adding a torrent": {
       "localizations": {
         "fr": {
@@ -11866,6 +13074,16 @@
         }
       }
     },
+    "YOUR GENRES": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VOS GENRES"
+          }
+        }
+      }
+    },
     "Year": {
       "localizations": {
         "fr": {
@@ -11882,6 +13100,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jaune"
+          }
+        }
+      }
+    },
+    "Yes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui"
+          }
+        }
+      }
+    },
+    "Yesterday": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier"
           }
         }
       }
@@ -11966,6 +13204,26 @@
         }
       }
     },
+    "copy": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "copie"
+          }
+        }
+      }
+    },
+    "direct": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "direct"
+          }
+        }
+      }
+    },
     "e.g. 1x2;8-15;20-": {},
     "e.g. 2160p | 4K": {},
     "e.g. CAM | TS": {
@@ -11998,6 +13256,16 @@
         }
       }
     },
+    "hours this month": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "heures ce mois-ci"
+          }
+        }
+      }
+    },
     "http://192.168.1.10:%lld": {},
     "last %@": {
       "localizations": {
@@ -12005,6 +13273,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "dernier : %@"
+          }
+        }
+      }
+    },
+    "most-watched show": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "série la plus regardée"
           }
         }
       }
@@ -12067,6 +13345,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "à"
+          }
+        }
+      }
+    },
+    "transcode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "transcodage"
           }
         }
       }
