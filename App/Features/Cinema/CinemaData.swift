@@ -170,6 +170,8 @@ final class CinemaDetails {
     var cast: [SeerrCast] = []
     var trailerKey: String?
     var similar: [CinemaItem] = []
+    /// The film series this title belongs to, in release order.
+    var collection: (name: String, items: [CinemaItem])?
     var genres: [String] = []
     var facts: SeerrFacts?
     var ratings: [RatingScore] = []
@@ -185,9 +187,19 @@ final class CinemaDetails {
         cast = Array((details?.credits?.cast ?? []).prefix(16))
         trailerKey = item.trailerKey ?? details?.relatedVideos?.first(where: { $0.type == "Trailer" && $0.site == "YouTube" })?.key
         genres = details?.genres?.map(\.name) ?? []
-        let mapped = (recs?.results ?? []).map { CinemaCatalog.item(for: $0, in: app) }
+        var related = recs?.results ?? []
+        // Some titles have no recommendations: fall back to TMDB's "similar".
+        if related.isEmpty { related = (try? await seerr.client.similarTitles(tmdbId: tmdb, isMovie: isMovie).results) ?? [] }
+        let mapped = related.map { CinemaCatalog.item(for: $0, in: app) }
         // Titles you already have first: they're one click from playing.
         similar = mapped.filter(\.available) + mapped.filter { !$0.available }
+        if isMovie, let c = try? await seerr.client.collection(ofMovie: tmdb) {
+            collection = (c.name, c.parts.map { p in
+                var p = p
+                if p.mediaType == nil { p.mediaType = "movie" }
+                return CinemaCatalog.item(for: p, in: app)
+            })
+        }
         loaded = true
         await loadFacts(item, seerr: seerr.client)
     }

@@ -52,6 +52,38 @@ struct CinemaTitleView: View {
         return min(details.similar.count, rows * columns)
     }
 
+    /// The rest of the film series, in order, this one marked.
+    private func collectionSection(_ c: (name: String, items: [CinemaItem])) -> some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack(alignment: .firstTextBaseline, spacing: 12) {
+                Text(c.name).font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
+                Text("\(c.items.count) films · \(c.items.filter(\.available).count) in your library").font(.system(size: 13)).foregroundStyle(Cinema.faint)
+            }
+            .padding(.horizontal, 64)
+            ScrollView(.horizontal) {
+                HStack(alignment: .top, spacing: 20) {
+                    ForEach(Array(c.items.enumerated()), id: \.element.id) { n, part in
+                        let here = part.tmdbID == item.tmdbID
+                        VStack(alignment: .leading, spacing: 8) {
+                            CinemaPoster(item: part, width: 140)
+                                .overlay(alignment: .topLeading) {
+                                    Text("\(n + 1)").font(.system(size: 13, weight: .heavy, design: .rounded)).foregroundStyle(here ? Cinema.ink : Cinema.paper)
+                                        .frame(width: 26, height: 26).background(here ? Cinema.ember : .black.opacity(0.6), in: .circle)
+                                        .padding(8).allowsHitTesting(false)
+                                }
+                                .opacity(here ? 1 : 0.92)
+                            if here {
+                                Label("You're here", systemImage: "location.fill").font(.system(size: 11, weight: .semibold)).foregroundStyle(Cinema.ember)
+                            }
+                        }
+                    }
+                }
+                .padding(.horizontal, 64).padding(.vertical, 8)
+            }
+            .scrollIndicators(.hidden)
+        }
+    }
+
     private var storySection: some View {
         VStack(alignment: .leading, spacing: 16) {
             Text("Its Story").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
@@ -83,6 +115,7 @@ struct CinemaTitleView: View {
                             // otherwise here, so neither column ends in a big empty gap.
                             if (!wide || !storyOnRight), life.events.count >= 2 { storySection.padding(.horizontal, 64).measured { storyHeight = $0 } }
                             if !details.cast.isEmpty { castSection.scrollReveal() }
+                            if let c = details.collection { collectionSection(c).scrollReveal() }
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
                                     Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
