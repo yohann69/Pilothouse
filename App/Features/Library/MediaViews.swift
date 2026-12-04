@@ -306,12 +306,15 @@ struct MediaTitleView: View {
 
     var body: some View {
         Group {
-            if let item { page(item) }
-            else if let error { ErrorView(message: error) { Task { await load() } } }
-            else { LoadingView() }
+            Group {
+                if let item { page(item) }
+                else if let error { ErrorView(message: error) { Task { await load() } } }
+                else { LoadingView() }
+            }
+            .task(id: route.itemID) { await load() }
+            .focusedSceneValue(\.refreshAction) { Task { await load() } }
         }
-        .task(id: route.itemID) { await load() }
-        .focusedSceneValue(\.refreshAction) { Task { await load() } }
+        .pageEntrance()   // rises into place when pushed
     }
 
     private func load() async {

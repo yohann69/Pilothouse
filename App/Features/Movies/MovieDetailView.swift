@@ -20,14 +20,17 @@ struct MovieDetailView: View {
 
     var body: some View {
         Group {
-            if let m = movie {
-                content(m)
-            } else {
-                LoadingView()
+            Group {
+                if let m = movie {
+                    content(m)
+                } else {
+                    LoadingView()
+                }
             }
+            .task { await load() }
+            .focusedSceneValue(\.refreshAction) { Task { await load() } }
         }
-        .task { await load() }
-        .focusedSceneValue(\.refreshAction) { Task { await load() } }
+        .pageEntrance()   // rises into place when pushed
     }
 
     private func load() async {
@@ -141,10 +144,10 @@ struct MovieDetailView: View {
             }
             HStack(spacing: 8) {
                 Pill(text: m.statusLabel, color: m.statusColor)
-                if let r = m.ratings?.imdb?.value, r > 0 { RatingBadge(source: "IMDb", value: String(format: "%.1f", r), color: .yellow) }
-                if let r = m.ratings?.tmdb?.value, r > 0 { RatingBadge(source: "TMDB", value: "\(Int(r * 10))%", color: .teal) }
-                if let r = m.ratings?.rottenTomatoes?.value, r > 0 { RatingBadge(source: "RT", value: "\(Int(r))%", color: .red) }
-                if let r = m.ratings?.metacritic?.value, r > 0 { RatingBadge(source: "MC", value: "\(Int(r))", color: .green) }
+                if let r = m.ratings?.imdb?.value, r > 0 { RatingBadge(source: "IMDb", value: String(format: "%.1f", r), color: .yellow, icon: .imdb) }
+                if let r = m.ratings?.tmdb?.value, r > 0 { RatingBadge(source: "TMDB", value: "\(Int(r * 10))%", color: .teal, icon: .tmdb) }
+                if let r = m.ratings?.rottenTomatoes?.value, r > 0 { RatingBadge(source: "Rotten Tomatoes", value: "\(Int(r))%", color: .red, icon: .rottenCritics, fraction: r / 100) }
+                if let r = m.ratings?.metacritic?.value, r > 0 { RatingBadge(source: "Metacritic", value: "\(Int(r))", color: .green, icon: .metacritic) }
             }
         }
     }

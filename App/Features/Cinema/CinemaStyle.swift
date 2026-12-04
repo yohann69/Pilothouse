@@ -129,3 +129,52 @@ struct PressableStyle: ButtonStyle {
         }
     }
 }
+
+/// A page sliding sideways while fading, with a touch of depth (used for tab changes).
+struct SlideFade: ViewModifier {
+    var dx: CGFloat = 0
+    var scale: CGFloat = 1
+    func body(content: Content) -> some View {
+        content
+            .offset(x: dx)
+            .scaleEffect(scale)
+            .opacity(dx == 0 ? 1 : 0)
+            .blur(radius: dx == 0 ? 0 : 6)
+    }
+}
+
+/// Pages pushed on a stack rise into place instead of appearing at once.
+struct PageEntrance: ViewModifier {
+    @State private var shown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    func body(content: Content) -> some View {
+        content
+            .opacity(shown ? 1 : 0)
+            .offset(y: shown || reduceMotion ? 0 : 22)
+            .scaleEffect(shown || reduceMotion ? 1 : 0.985, anchor: .top)
+            .onAppear { withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(response: 0.5, dampingFraction: 0.86)) { shown = true } }
+    }
+}
+
+extension View {
+    func pageEntrance() -> some View { modifier(PageEntrance()) }
+}
+
+/// Sections ease into view as they scroll in from the bottom of the window (and ease out at the top).
+struct ScrollReveal: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    func body(content: Content) -> some View {
+        if reduceMotion { content } else {
+            content.scrollTransition(.interactive(timingCurve: .easeOut), axis: .vertical) { view, phase in
+                view
+                    .opacity(phase.isIdentity ? 1 : 0.35)
+                    .offset(y: phase.value > 0 ? phase.value * 36 : 0)
+                    .scaleEffect(phase.isIdentity ? 1 : 0.985, anchor: .top)
+            }
+        }
+    }
+}
+
+extension View {
+    func scrollReveal() -> some View { modifier(ScrollReveal()) }
+}

@@ -60,8 +60,12 @@ struct CinemaBrowse: View {
                             .opacity(shown ? 1 : 0)
                             .offset(y: shown ? 0 : 26)
                             .animation(Cinema.reveal.delay(min(Double(i), 18) * 0.025), value: shown)
+                            .transition(.scale(scale: 0.85).combined(with: .opacity))
                     }
                 }
+                // Filtering and sorting move the posters to their new places instead of redrawing the wall.
+                .animation(.spring(response: 0.55, dampingFraction: 0.85), value: genre)
+                .animation(.spring(response: 0.55, dampingFraction: 0.85), value: sort)
             }
             .padding(.horizontal, 64)
             .padding(.top, 96)
@@ -70,7 +74,7 @@ struct CinemaBrowse: View {
         .scrollIndicators(.hidden)
         .onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y > 40 } action: { _, v in cinema.scrolled = v }
         .onAppear { shown = true }
-        .onChange(of: genre) { shown = false; withAnimation { shown = true } }
+
     }
 
     private func genreChip(_ g: String?, _ label: String) -> some View {

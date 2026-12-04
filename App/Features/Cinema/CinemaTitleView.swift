@@ -21,6 +21,36 @@ struct CinemaTitleView: View {
     @State private var trailerPlaying = false
     @AppStorage("cinema.autoplayTrailers") private var autoplay = true
     @AppStorage("cinema.trailerSound") private var sound = false
+    // Two balanced columns on wide windows: measured heights decide where the story goes.
+    @State private var leftHeight: CGFloat = 0
+    @State private var panelHeight: CGFloat = 0
+    @State private var storyHeight: CGFloat = 0
+    @State private var storyOnRight = true
+    @State private var similarHeight: CGFloat = 0
+    @State private var seasonForward = true
+    @Namespace private var seasonNS
+
+    /// Keeps the two columns even: the story goes right only if the main column is at least as tall as
+    /// the info panel plus the story; otherwise it joins the main column.
+    private func balance() {
+        guard leftHeight > 0, panelHeight > 0 else { return }
+        let story = life.events.count >= 2 ? storyHeight + 40 : 0
+        let mainWithoutStory = leftHeight - (storyOnRight ? 0 : storyHeight + 52)
+        let shouldBeRight = mainWithoutStory >= panelHeight + story - 80
+        if shouldBeRight != storyOnRight { withAnimation(Cinema.glide) { storyOnRight = shouldBeRight } }
+    }
+
+    /// "More Like This" grows by whole rows to fill the space the side column takes.
+    private func similarCount(wide: Bool, width: CGFloat) -> Int {
+        guard wide else { return 18 }
+        let columns = max(1, Int((width - 300 - 48 - 128 + 22) / (172)))
+        // Sized from the rest of the column (not from its own height), so it can't feed back on itself.
+        let rest = leftHeight - similarHeight
+        let side = panelHeight + (storyOnRight ? storyHeight + 40 : 0)
+        let neededRows = Int(((side - rest) / 290).rounded(.up))
+        let rows = min(5, max((18 + columns - 1) / columns, neededRows))
+        return min(details.similar.count, rows * columns)
+    }
 
     private var storySection: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -49,27 +79,31 @@ struct CinemaTitleView: View {
                                 .padding(.horizontal, 64)
                             }
                             if item.kind == .show, !episodes.isEmpty { episodesSection }
-                            // In a narrow window the story stays in the main column; wide, it sits under the info panel.
-                            if !wide, life.events.count >= 2 { storySection.padding(.horizontal, 64) }
-                            if !details.cast.isEmpty { castSection }
+                            // The story sits under the info panel when the main column is long enough to match it,
+                            // otherwise here, so neither column ends in a big empty gap.
+                            if (!wide || !storyOnRight), life.events.count >= 2 { storySection.padding(.horizontal, 64).measured { storyHeight = $0 } }
+                            if !details.cast.isEmpty { castSection.scrollReveal() }
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
                                     Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
                                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 150, maximum: 190), spacing: 22, alignment: .top)], spacing: 30) {
-                                        ForEach(details.similar.prefix(18)) { CinemaPoster(item: $0, width: 150) }
+                                        ForEach(details.similar.prefix(similarCount(wide: wide, width: geo.size.width))) { CinemaPoster(item: $0, width: 150) }
                                     }
                                     .padding(.horizontal, 64)
                                 }
+                                .measured { similarHeight = $0 }
+                                .scrollReveal()
                             }
                             if !wide {
                                 InfoPanel(item: item, facts: details.facts, details: details).padding(.horizontal, 64)
                             }
                         }
                         .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
+                        .measured { leftHeight = $0; balance() }
                         if wide {
                             VStack(alignment: .leading, spacing: 40) {
-                                InfoPanel(item: item, facts: details.facts, details: details)
-                                if life.events.count >= 2 { storySection.padding(.horizontal, 8) }
+                                InfoPanel(item: item, facts: details.facts, details: details).measured { panelHeight = $0; balance() }
+                                if storyOnRight, life.events.count >= 2 { storySection.padding(.horizontal, 8).measured { storyHeight = $0 } }
                             }
                             .frame(width: 300)
                             .fixedSize(horizontal: false, vertical: true)   // natural heights: the poster keeps its 2:3 size
@@ -262,9 +296,21 @@ struct CinemaTitleView: View {
             HStack(spacing: 22) {
                 Text("Episodes").font(Cinema.headline(24)).foregroundStyle(Cinema.paper)
                 ForEach(seasons, id: \.self) { s in
-                    Button { withAnimation(Cinema.glide) { season = s } } label: {
+                    Button {
+                        guard s != season else { return }
+                        Sound.play(.tick)
+                        seasonForward = s > (season ?? 0)
+                        withAnimation(.spring(response: 0.45, dampingFraction: 0.86)) { season = s }
+                    } label: {
                         Text("Season \(s)").font(.system(size: 14, weight: season == s ? .bold : .medium))
                             .foregroundStyle(season == s ? Cinema.paper : Cinema.faint)
+                            .padding(.vertical, 5)
+                            .overlay(alignment: .bottom) {
+                                if season == s {
+                                    Capsule().fill(Cinema.ember).frame(height: 2).offset(y: 3)
+                                        .matchedGeometryEffect(id: "season", in: seasonNS)
+                                }
+                            }
                     }
                     .buttonStyle(.plain)
                 }
@@ -281,7 +327,9 @@ struct CinemaTitleView: View {
             }
             .scrollIndicators(.hidden)
             .id(season)
-            .transition(.opacity)
+            .transition(.asymmetric(
+                insertion: .modifier(active: SlideFade(dx: seasonForward ? 90 : -90), identity: SlideFade()),
+                removal: .modifier(active: SlideFade(dx: seasonForward ? -90 : 90), identity: SlideFade())))
         }
     }
 

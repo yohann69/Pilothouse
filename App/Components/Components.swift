@@ -283,13 +283,20 @@ struct RatingBadge: View {
     var source: String
     var value: String
     var color: Color
+    /// When set, the source's drawn mark replaces its name.
+    var icon: RatingScore.Source? = nil
+    var fraction: Double = 1
     var body: some View {
-        HStack(spacing: 4) {
-            Text(source).font(.caption2.weight(.heavy)).foregroundStyle(color)
+        HStack(spacing: 5) {
+            if let icon { RatingSourceIcon(source: icon, fraction: fraction, size: 15) }
+            else { Text(source).font(.caption2.weight(.heavy)).foregroundStyle(color) }
             Text(value).font(.caption.weight(.semibold)).monospacedDigit()
         }
         .padding(.horizontal, 8).padding(.vertical, 4)
         .glassEffect(.regular, in: .capsule)
+        .help(source)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(source) \(value)")
     }
 }
 
@@ -349,5 +356,12 @@ struct BackdropHeader<Content: View>: View {
             }
             .padding(24)
         }
+    }
+}
+
+extension View {
+    /// Reports the view's height whenever it changes.
+    func measured(_ height: @escaping (CGFloat) -> Void) -> some View {
+        onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height($0) }
     }
 }

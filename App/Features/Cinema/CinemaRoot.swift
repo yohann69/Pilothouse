@@ -12,6 +12,13 @@ final class CinemaState {
         }
     }
     var tab: Tab = .home
+    /// In-place search (top bar field + results over the page).
+    var searchOpen = false
+    var searchQuery = ""
+    var searchMove = 0        // keyboard ↑↓ ticks, read by the results panel
+    var searchSubmit = 0      // Return presses
+    /// Direction of the last tab change (pages slide the way you moved along the tab bar).
+    var tabForward = true
     var path = NavigationPath()
     var theater: (key: String, title: String)?
     var ambient: Color = Cinema.ember.opacity(0.6)
@@ -71,9 +78,12 @@ struct CinemaRoot: View {
                     }
                 }
                 .id(cinema.tab)
-                .transition(.opacity.combined(with: .scale(scale: 0.985)))
+                .transition(.asymmetric(
+                    insertion: .modifier(active: SlideFade(dx: cinema.tabForward ? 70 : -70), identity: SlideFade()),
+                    removal: .modifier(active: SlideFade(dx: cinema.tabForward ? -70 : 70, scale: 0.97), identity: SlideFade())))
                 .navigationDestination(for: PersonRef.self) {
                     CinemaPersonView(ref: $0)
+                        .pageEntrance()
                         .navigationBarBackButtonHidden(true)
                         .background { PageBackdrop() }
                         .toolbar(removing: .title)
@@ -81,6 +91,7 @@ struct CinemaRoot: View {
                 }
                 .navigationDestination(for: MusicRef.self) {
                     MusicPage(ref: $0)
+                        .pageEntrance()
                         .navigationBarBackButtonHidden(true)
                         .background { PageBackdrop() }
                         .toolbar(removing: .title)
@@ -105,7 +116,10 @@ struct CinemaRoot: View {
             }
             .scrollContentBackground(.hidden)
             .background(.clear)
-            topBar
+            if cinema.searchOpen {
+                CinemaSearchPanel().zIndex(8)
+            }
+            topBar.zIndex(9)
             if let f = cinema.flight {
                 FlightOverlay(flight: f) {
                     cinema.arrivedByFlight = f.item.id
@@ -128,7 +142,7 @@ struct CinemaRoot: View {
             }
             if let t = cinema.theater {
                 TheaterOverlay(key: t.key, title: t.title) { cinema.theater = nil }
-                    .transition(.opacity)
+                    .transition(.scale(scale: 0.9).combined(with: .opacity))
                     .zIndex(10)
             }
         }
@@ -140,6 +154,7 @@ struct CinemaRoot: View {
             cinema.open(item)
         }
         .background(MouseBackButton { cinema.back() })
+        .swipeBack(enabled: !cinema.path.isEmpty && cinema.flight == nil && !MusicPlayer.shared.expanded) { cinema.back() }
         .environment(cinema)
         .preferredColorScheme(.dark)
         .ignoresSafeArea()
@@ -159,13 +174,17 @@ struct CinemaRoot: View {
             await cinema.index.load(app)
             #if DEBUG
             // Screenshot automation: PILOTHOUSE_CINEMA=title|movies|shows|search|mylist opens that screen.
+            if let v = ProcessInfo.processInfo.environment["PILOTHOUSE_CINEMA"], v.hasPrefix("title:") {
+                let q = String(v.dropFirst(6))
+                if let i = (CinemaCatalog.movies(app) + CinemaCatalog.shows(app)).first(where: { $0.title.localizedCaseInsensitiveContains(q) }) { cinema.open(i) }
+            }
             switch ProcessInfo.processInfo.environment["PILOTHOUSE_CINEMA"] {
             case "title": if let i = CinemaCatalog.spotlight(app).first { cinema.open(i) }
             case "show": if let i = CinemaCatalog.shows(app).first(where: \.available) { cinema.open(i) }
             case "movies": cinema.tab = .movies
             case "explore": cinema.tab = .explore
             case "shows": cinema.tab = .shows
-            case "search": cinema.tab = .search
+            case "search": cinema.searchOpen = true
             case "mylist": cinema.tab = .myList
             case "history": cinema.tab = .myList; cinema.path.append(HistoryRoute())
             case "music": cinema.tab = .music
@@ -201,10 +220,24 @@ struct CinemaRoot: View {
                 }
             }
             Spacer()
-            Button { go(.search) } label: { Image(systemName: "magnifyingglass") }
-                .buttonStyle(CinemaIconButton(size: 34))
+            if cinema.searchOpen {
+                CinemaSearchField(namespace: tabNS)
+                    .transition(.asymmetric(insertion: .opacity, removal: .opacity))
+            } else {
+                Button { openSearch() } label: {
+                    Image(systemName: "magnifyingglass").font(.system(size: 13, weight: .semibold)).foregroundStyle(Cinema.paper)
+                        .matchedGeometryEffect(id: "search.icon", in: tabNS)
+                        .frame(width: 34, height: 34)
+                        .background {
+                            Capsule().fill(.black.opacity(0.4)).overlay(Capsule().strokeBorder(.white.opacity(0.22)))
+                                .matchedGeometryEffect(id: "search.pill", in: tabNS)
+                        }
+                }
+                .buttonStyle(.plain)
                 .keyboardShortcut("f", modifiers: .command)
-                .help("Search")
+                .help("Search (⌘F)")
+                .accessibilityLabel("Search")
+            }
             Button { withAnimation(Motion.bold) { app.toggleMode() } } label: {
                 Label("Manage", systemImage: "slider.horizontal.3").font(.system(size: 13, weight: .semibold))
             }
@@ -237,9 +270,17 @@ struct CinemaRoot: View {
         .animation(Cinema.glide, value: cinema.path.isEmpty)
     }
 
-    private func go(_ t: CinemaState.Tab) {
+    private func openSearch() {
         Sound.play(.tick)
-        withAnimation(Cinema.glide) {
+        withAnimation(.spring(response: 0.38, dampingFraction: 0.82)) { cinema.searchOpen = true }
+    }
+
+    private func go(_ t: CinemaState.Tab) {
+        if t == .search { openSearch(); return }
+        Sound.play(.tick)
+        let order = CinemaState.Tab.allCases
+        cinema.tabForward = (order.firstIndex(of: t) ?? 0) >= (order.firstIndex(of: cinema.tab) ?? 0)
+        withAnimation(.spring(response: 0.5, dampingFraction: 0.88)) {
             cinema.path = NavigationPath()
             cinema.tab = t
         }

@@ -15,12 +15,15 @@ struct SeerrMediaDetailView: View {
 
     var body: some View {
         Group {
-            if let d = details { content(d) }
-            else if let error { ErrorView(message: error) { Task { await load() } } }
-            else { LoadingView() }
+            Group {
+                if let d = details { content(d) }
+                else if let error { ErrorView(message: error) { Task { await load() } } }
+                else { LoadingView() }
+            }
+            .task(id: tmdbId) { await load() }
+            .focusedSceneValue(\.refreshAction) { Task { await load() } }
         }
-        .task(id: tmdbId) { await load() }
-        .focusedSceneValue(\.refreshAction) { Task { await load() } }
+        .pageEntrance()   // rises into place when pushed
     }
 
     private func load() async {

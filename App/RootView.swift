@@ -119,6 +119,9 @@ struct RootView: View {
                     let section = app.selection ?? .dashboard
                     detail(for: section)
                         .id("\(section.rawValue)-\(section.requires.first.flatMap { app.activeID($0)?.uuidString } ?? "")")
+                        // Sections cross-fade with a small lift instead of swapping at once.
+                        .transition(.asymmetric(insertion: .opacity.combined(with: .offset(y: 12)).combined(with: .scale(scale: 0.99, anchor: .top)),
+                                                removal: .opacity))
                         .toolbar {
                             if let kind = section.requires.first, app.instances(kind).count > 1 {
                                 ToolbarItem(placement: .navigation) { InstancePicker(kind: kind) }
@@ -126,7 +129,13 @@ struct RootView: View {
                         }
                 }
             }
+            .animation(.spring(response: 0.42, dampingFraction: 0.9), value: app.selection)
+            .animation(.spring(response: 0.42, dampingFraction: 0.9), value: app.selectedLibrary)
             .overlay(alignment: .bottom) { ToastOverlay() }
+            .swipeBack(enabled: !(app.paths[app.selection ?? .dashboard]?.isEmpty ?? true)) {
+                let section = app.selection ?? .dashboard
+                withAnimation(Motion.smooth) { app.paths[section]?.removeLast() }
+            }
         }
         // Media server libraries feed the Listen section and the music player.
         .task(id: app.allMediaServers.map(\.config.id)) {

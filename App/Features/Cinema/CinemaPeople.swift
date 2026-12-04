@@ -41,12 +41,14 @@ struct RatingGauge: View {
                     Circle().trim(from: 0, to: shown ? score.fraction : 0)
                         .stroke(color, style: StrokeStyle(lineWidth: 3.5, lineCap: .round))
                         .rotationEffect(.degrees(-90))
-                    Text(short).font(.system(size: 10, weight: .heavy)).foregroundStyle(Cinema.paper)
+                    RatingSourceIcon(source: score.source, fraction: score.fraction, size: 18)
+                        .scaleEffect(hover ? 1.12 : 1)
                 }
-                .frame(width: 38, height: 38)
+                .frame(width: 42, height: 42)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(score.display).font(.system(size: 15, weight: .bold).monospacedDigit()).foregroundStyle(Cinema.paper)
                     Text(score.label ?? score.source.rawValue).font(.system(size: 10, weight: .medium)).foregroundStyle(Cinema.faint).lineLimit(1)
+                        .accessibilityLabel(score.source.rawValue)
                 }
             }
             .padding(.vertical, 4).padding(.horizontal, 6)
@@ -419,9 +421,12 @@ struct FilmographyTimeline: View {
     @State private var scrollX: CGFloat = 0
     @State private var viewport: CGFloat = 1000
     @State private var pointerX: CGFloat?
+    @State private var overCard = false
+    @State private var closeTask: Task<Void, Never>?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private let cardW: CGFloat = 64, cardH: CGFloat = 96, laneStep: CGFloat = 104, margin: CGFloat = 64
+    private let detailW: CGFloat = 300, detailH: CGFloat = 340
 
     private struct Placed: Identifiable { let credit: SeerrCredit; let x: CGFloat; let above: Bool; let lane: Int; var id: String { credit.id } }
 
@@ -539,9 +544,9 @@ struct FilmographyTimeline: View {
                             .position(x: p.x + margin, y: half + 1)
                         // Everything that belongs to the card (hover, tap, reveal) goes BEFORE `.position`, which
                         // otherwise stretches the card's frame over the whole timeline (the last card won every hover).
-                        TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover, expanded: detail == p.id,
+                        TimelineCard(credit: p.credit, owned: owned(p.credit), hovered: isHover && detail != p.id, expanded: false,
                                      above: p.above, width: cardW, height: cardH, open: { open(p.credit) }, onHover: { h in hover(p.id, h) })
-                            .opacity(shown ? (hovered == nil || isHover ? 1 : 0.55) : 0)
+                            .opacity(shown ? (detail == p.id ? 0 : hovered == nil || isHover ? 1 : 0.55) : 0)
                             .scaleEffect(shown ? 1 : 0.6)
                             .animation(reduceMotion ? nil : Cinema.reveal.delay(shown ? 0 : Double(i % 30) * 0.02), value: shown)
                             .accessibilityElement(children: .ignore)
@@ -569,7 +574,23 @@ struct FilmographyTimeline: View {
             .onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.x } action: { _, v in scrollX = v }
             .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { viewport = $0 }
             .background(CommandScrollZoom { dy in zoom(to: yearWidth * (1 + dy / 120), anchor: pointerX, animated: false) })
+            // The detail card lives above the scroll view (never clipped by it) and is kept inside the visible area.
+            .overlay(alignment: .topLeading) {
+                if let id = detail, let p = items.first(where: { $0.id == id }) {
+                    let dy = (CGFloat(p.lane) * laneStep + cardH / 2 + 30) * (p.above ? -1 : 1)
+                    let poster = CGRect(x: p.x + margin - scrollX - cardW / 2, y: half + dy - cardH / 2, width: cardW, height: cardH)
+                    TimelineDetailCard(credit: p.credit, owned: owned(p.credit), from: poster,
+                                       to: placement(for: poster, above: p.above, timelineHeight: half * 2 + 10),
+                                       open: { open(p.credit) }) { inside in
+                        overCard = inside
+                        if inside { closeTask?.cancel() } else { scheduleClose(id) }
+                    }
+                    .id(id)
+                    .transition(.opacity)
+                }
+            }
         }
+        .zIndex(detail == nil ? 0 : 10)   // the card may overlap the sections above and below
         .onAppear {
             // Open at a zoom where busy years don't stack into a tower: at most three lanes each side.
             var w = yearWidth
@@ -590,11 +611,44 @@ struct FilmographyTimeline: View {
         }
     }
 
+    /// Where the card opens: away from the axis, next to the poster, flipped when there is no room, and
+    /// always inside the visible part of the timeline.
+    private func placement(for poster: CGRect, above: Bool, timelineHeight: CGFloat) -> CGRect {
+        let slack: CGFloat = 70   // may spill a little over the sections around the timeline
+        var x = poster.midX - detailW / 2
+        x = min(max(8, x), viewport - detailW - 8)
+        var y = above ? poster.maxY - detailH : poster.minY
+        if above && y < -slack { y = poster.minY }                                   // no room above: open downwards
+        if !above && y + detailH > timelineHeight + slack { y = poster.maxY - detailH } // no room below: open upwards
+        y = min(max(-slack, y), timelineHeight + slack - detailH)
+        return CGRect(x: x, y: y, width: detailW, height: detailH)
+    }
+
+    /// Closing waits a moment, so the pointer can travel from the poster onto its card.
+    private func scheduleClose(_ id: String) {
+        closeTask?.cancel()
+        closeTask = Task {
+            try? await Task.sleep(for: .milliseconds(260))
+            guard !Task.isCancelled, !overCard, hovered != id || detail == id else { return }
+            withAnimation(.spring(response: 0.3, dampingFraction: 0.85)) {
+                if detail == id { detail = nil }
+                if hovered == id { hovered = nil }
+            }
+        }
+    }
+
     /// Hover lifts the poster at once; staying on it for a moment opens the detailed card.
     private func hover(_ id: String, _ inside: Bool) {
         detailTask?.cancel()
-        withAnimation(.spring(response: 0.3, dampingFraction: 0.72)) {
-            if inside { hovered = id } else if hovered == id { hovered = nil; detail = nil }
+        if inside {
+            closeTask?.cancel()
+            if let d = detail, d != id, !overCard { withAnimation(.easeOut(duration: 0.15)) { detail = nil } }
+            withAnimation(.spring(response: 0.3, dampingFraction: 0.72)) { hovered = id }
+        } else if detail == id {
+            scheduleClose(id)          // the card is open: give the pointer time to reach it
+            return
+        } else if hovered == id {
+            withAnimation(.spring(response: 0.3, dampingFraction: 0.72)) { hovered = nil }
         }
         guard inside else { return }
         detailTask = Task {
@@ -603,6 +657,69 @@ struct FilmographyTimeline: View {
             Sound.play(.tick)
             withAnimation(.spring(response: 0.42, dampingFraction: 0.8)) { detail = id }
         }
+    }
+}
+
+/// The long-hover card: it grows out of the poster's frame into a card with the backdrop and the story,
+/// and stays open while the pointer is over it.
+private struct TimelineDetailCard: View {
+    let credit: SeerrCredit
+    let owned: Bool
+    let from: CGRect
+    let to: CGRect
+    var open: () -> Void
+    var onHover: (Bool) -> Void
+    @State private var grown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        let r = grown ? to : from
+        ZStack(alignment: .top) {
+            Cinema.ink
+            RemoteImage([TMDB.image(credit.posterPath, "w342")], pixelWidth: 342) { Color.white.opacity(0.06) }
+                .frame(width: r.width, height: grown ? 170 : r.height).clipped()
+                .opacity(grown ? 0 : 1)
+            RemoteImage([TMDB.image(credit.backdropPath, "w780"), TMDB.image(credit.posterPath, "w342")], pixelWidth: 780) { Color.clear }
+                .frame(width: r.width, height: grown ? 170 : r.height).clipped()
+                .overlay(LinearGradient(colors: [.clear, Cinema.ink], startPoint: .center, endPoint: .bottom))
+                .opacity(grown ? 1 : 0)
+            VStack(alignment: .leading, spacing: 7) {
+                Text(credit.title).font(Cinema.headline(19)).foregroundStyle(Cinema.paper).lineLimit(2)
+                HStack(spacing: 8) {
+                    Text([credit.year.map(String.init), credit.isMovie ? String(localized: "Movie") : String(localized: "Series")].compactMap { $0 }.joined(separator: " · "))
+                        .foregroundStyle(Cinema.mist)
+                    if let v = credit.voteAverage, v > 0 { Label(String(format: "%.1f", v), systemImage: "star.fill").foregroundStyle(Cinema.ember) }
+                    if owned { Label("Yours", systemImage: "checkmark.circle.fill").foregroundStyle(Cinema.ember) }
+                }
+                .font(.system(size: 11, weight: .semibold))
+                if let role = credit.role, !role.isEmpty {
+                    Text((credit.department == "Acting" || credit.department == nil ? String(localized: "as ") : "") + role)
+                        .font(.system(size: 12, weight: .medium)).foregroundStyle(Cinema.paper.opacity(0.9)).lineLimit(1)
+                }
+                if let o = credit.overview, !o.isEmpty {
+                    Text(o).font(.system(size: 12)).foregroundStyle(Cinema.mist).lineLimit(5)
+                }
+                Spacer(minLength: 0)
+                Label("Open", systemImage: "arrow.up.right").font(.system(size: 11, weight: .semibold)).foregroundStyle(Cinema.faint)
+            }
+            .padding(.horizontal, 14).padding(.bottom, 12).padding(.top, 140)
+            .frame(width: to.width, height: to.height, alignment: .topLeading)
+            .opacity(grown ? 1 : 0)
+        }
+        .frame(width: r.width, height: r.height, alignment: .top)
+        .clipShape(.rect(cornerRadius: grown ? 14 : 6))
+        .overlay(RoundedRectangle(cornerRadius: grown ? 14 : 6).strokeBorder(owned ? Cinema.ember : .white.opacity(0.14), lineWidth: owned ? 2 : 1))
+        .shadow(color: .black.opacity(0.55), radius: 30, y: 16)
+        .contentShape(.rect)
+        .onHover(perform: onHover)
+        .onTapGesture(perform: open)
+        // Placed by layout (not `.offset`), so the hover/click area is exactly where the card is drawn.
+        .padding(.leading, r.minX)
+        .padding(.top, r.minY)
+        .onAppear { withAnimation(reduceMotion ? nil : .spring(response: 0.42, dampingFraction: 0.82)) { grown = true } }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction { open() }
     }
 }
 

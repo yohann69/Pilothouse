@@ -29,10 +29,13 @@ struct SeriesDetailView: View {
 
     var body: some View {
         Group {
-            if let s = series { content(s) } else { LoadingView() }
+            Group {
+                if let s = series { content(s) } else { LoadingView() }
+            }
+            .task { await load(initial: true) }
+            .focusedSceneValue(\.refreshAction) { Task { await load(initial: false) } }
         }
-        .task { await load(initial: true) }
-        .focusedSceneValue(\.refreshAction) { Task { await load(initial: false) } }
+        .pageEntrance()   // rises into place when pushed
     }
 
     private func load(initial: Bool) async {

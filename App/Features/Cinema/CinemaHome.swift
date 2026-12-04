@@ -510,6 +510,7 @@ struct Shelf<Content: View>: View {
             }
             .padding(.vertical, -40)
         }
+        .scrollReveal()
         .onHover { hovering = $0 }
     }
 
