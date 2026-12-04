@@ -1,0 +1,887 @@
+{
+  "head" : {
+    "vars" : [ "status", "award", "awardEn", "awardFr", "groupEn", "groupFr", "time", "ceremonyEn", "person", "personLabel", "personTmdb" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105304"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best International Feature Film"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur film international"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102427"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-09T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur film"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30632400"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dorian Award for Film of the Year"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Dorian Award du film de l'année"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q849124"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "77th Golden Globe Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Golden Globe Award for Best Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Golden Globe du meilleur scénario"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Golden Globes"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Golden Globes"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q828289"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "25th Critics' Choice Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Broadcast Film Critics Association Award for Best Foreign Language Film"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Critics' Choice Movie Award du meilleur film étranger"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Critics' Choice Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Critics' Choice Movie Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q518675"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "26th Screen Actors Guild Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Actor Award for Outstanding Performance by a Cast in a Motion Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Screen Actors Guild Award de la meilleure distribution"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4649838"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AACTA International Award for Best Film"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "AACTA Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Australian Academy of Cinema and Television Arts Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q586356"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "77th Golden Globe Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Golden Globe Award for Best Director"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Golden Globe du meilleur réalisateur"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102427"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur film"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83945397"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "2187912"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kwak Sin-ae"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q387380"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "77th Golden Globe Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Golden Globe Award for Best Non-English Language Film"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Golden Globe du meilleur film en langue étrangère"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41375"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "73rd British Academy Film Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BAFTA Award for Best Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Award du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102427"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur film"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103360"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Director"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur réalisateur"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q922263"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "25th Critics' Choice Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Critics' Choice Movie Award for Best Director"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Critics' Choice Movie Award du meilleur réalisateur"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Critics' Choice Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Critics' Choice Movie Awards"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q787131"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "73rd British Academy Film Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BAFTA Award for Best Direction"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Award du meilleur réalisateur"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2925687"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "73rd British Academy Film Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BAFTA Award for Best Film Not in the English Language"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Award du meilleur film en langue étrangère"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q277751"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Production Design"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar de la meilleure direction artistique"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179808"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Palme d'Or"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Palme d'or"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cannes Film Festival Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "prix décerné au Festival de Cannes"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139184"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "73rd British Academy Film Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "BAFTA Award for Best Film"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Award du meilleur film"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "British Academy Film Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q281939"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Film Editing"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur montage"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1524205"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gilde Film Price"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "prix de la Gilde Film"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81911860"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "2320121"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Han Jin-won"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125506406"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "International Submission to the Academy Awards"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "soumission internationale aux Oscars"
+      }
+    } ]
+  }
+}

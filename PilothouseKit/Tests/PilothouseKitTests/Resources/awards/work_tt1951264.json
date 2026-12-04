@@ -1,0 +1,37 @@
+{
+  "head" : {
+    "vars" : [ "status", "award", "awardEn", "awardFr", "groupEn", "groupFr", "time", "ceremonyEn", "person", "personLabel", "personTmdb" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6404857"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kids' Choice Award for Favorite Movie"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nickelodeon Kids' Choice Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Kids' Choice Awards"
+      }
+    } ]
+  }
+}
