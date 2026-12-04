@@ -387,8 +387,13 @@ public final class SeerrClient: Sendable {
         isMovie ? try await movie(tmdbId: tmdbId) : try await tv(tmdbId: tmdbId)
     }
 
-    public func recommendations(tmdbId: Int, isMovie: Bool) async throws -> SeerrDiscoverPage {
-        try await get(SeerrDiscoverPage.self, "\(isMovie ? "movie" : "tv")/\(tmdbId)/recommendations", [("page", "1")])
+    public func recommendations(tmdbId: Int, isMovie: Bool, page: Int = 1) async throws -> SeerrDiscoverPage {
+        try await get(SeerrDiscoverPage.self, "\(isMovie ? "movie" : "tv")/\(tmdbId)/recommendations", [("page", "\(page)")])
+    }
+
+    /// Titles TMDB considers similar (genres, keywords), a wider net than `recommendations`.
+    public func similar(tmdbId: Int, isMovie: Bool, page: Int = 1) async throws -> SeerrDiscoverPage {
+        try await get(SeerrDiscoverPage.self, "\(isMovie ? "movie" : "tv")/\(tmdbId)/similar", [("page", "\(page)")])
     }
 
     // MARK: Requests
