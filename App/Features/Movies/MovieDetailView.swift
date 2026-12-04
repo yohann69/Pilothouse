@@ -61,6 +61,7 @@ struct MovieDetailView: View {
                         }
                     }
                     info(m)
+                    AwardsCard(imdb: m.imdbId, tmdb: m.tmdbId, isMovie: true)
                     if !files.isEmpty {
                         GlassCard(title: "Files", symbol: "doc", tint: .teal) {
                             ForEach(files) { f in

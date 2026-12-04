@@ -52,6 +52,7 @@ struct CinemaTitleView: View {
                             // In a narrow window the story stays in the main column; wide, it sits under the info panel.
                             if !wide, life.events.count >= 2 { storySection.padding(.horizontal, 64) }
                             if !details.cast.isEmpty { castSection }
+                            CinemaAwardsSection(item: item)
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
                                     Text("More Like This").font(Cinema.headline(24)).foregroundStyle(Cinema.paper).padding(.horizontal, 64)
@@ -184,6 +185,7 @@ struct CinemaTitleView: View {
                     } else if let r = item.ratingText {
                         Label(r, systemImage: "star.fill").labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
                     }
+                    CinemaAwardsBadge(item: item)
                     Text(item.metaLine).foregroundStyle(Cinema.mist)
                     if let have = item.episodesHave, item.kind == .show, have > 0 {
                         Text("\(have) episode\(have == 1 ? "" : "s") to watch").foregroundStyle(Cinema.mist)
