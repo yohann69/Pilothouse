@@ -115,6 +115,7 @@ struct CinemaTitleView: View {
                             // otherwise here, so neither column ends in a big empty gap.
                             if (!wide || !storyOnRight), life.events.count >= 2 { storySection.padding(.horizontal, 64).measured { storyHeight = $0 } }
                             if !details.cast.isEmpty { castSection.scrollReveal() }
+                            CinemaAwardsSection(item: item).scrollReveal()
                             if let c = details.collection { collectionSection(c).scrollReveal() }
                             if !details.similar.isEmpty {
                                 VStack(alignment: .leading, spacing: 18) {
@@ -251,6 +252,7 @@ struct CinemaTitleView: View {
                     } else if let r = item.ratingText {
                         Label(r, systemImage: "star.fill").labelStyle(.titleAndIcon).foregroundStyle(Cinema.ember)
                     }
+                    CinemaAwardsBadge(item: item)
                     Text(item.metaLine).foregroundStyle(Cinema.mist)
                     if let have = item.episodesHave, item.kind == .show, have > 0 {
                         Text("\(have) episode\(have == 1 ? "" : "s") to watch").foregroundStyle(Cinema.mist)

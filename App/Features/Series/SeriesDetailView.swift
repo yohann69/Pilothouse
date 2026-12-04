@@ -69,6 +69,7 @@ struct SeriesDetailView: View {
                         }
                     }
                     info(s)
+                    AwardsCard(imdb: s.imdbId, tmdb: s.tmdbId, isMovie: false)
                     ForEach((s.seasons ?? []).sorted { $0.seasonNumber > $1.seasonNumber }) { season in
                         seasonCard(s, season)
                     }

@@ -1,0 +1,458 @@
+{
+  "head" : {
+    "vars" : [ "status", "award", "awardEn", "awardFr", "groupEn", "groupFr", "time", "ceremonyEn", "person", "personLabel", "personTmdb" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-10T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81911860"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "2320121"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Han Jin-won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-10T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16184868"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24867395"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "1694435"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Park Myung-hoon"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-12-12T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Director's Cut Awards"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Director's Cut Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179808"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Palme d'Or"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Palme d'or"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cannes Film Festival Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "prix décerné au Festival de Cannes"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4986375"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24867395"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "1694435"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Park Myung-hoon"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2019-10-04T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Buil Film Awards"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Buil Film Awards"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q518675"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q489681"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "115290"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lee Sun-kyun"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Actor Award for Outstanding Performance by a Cast in a Motion Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Screen Actors Guild Award de la meilleure distribution"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q102427"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-10T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Picture"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur film"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103360"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-02-10T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Director"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur réalisateur"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q495980"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "21684"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bong Joon-ho"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-13T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    }, {
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41417"
+      },
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81911860"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "2320121"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Han Jin-won"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2020-01-13T00:00:00Z"
+      },
+      "ceremonyEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "92nd Academy Awards"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Award for Best Writing, Original Screenplay"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscar du meilleur scénario original"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Academy Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "Oscars du cinéma"
+      }
+    } ]
+  }
+}

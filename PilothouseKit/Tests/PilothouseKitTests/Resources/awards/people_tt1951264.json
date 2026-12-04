@@ -1,0 +1,151 @@
+{
+  "head" : {
+    "vars" : [ "status", "award", "awardEn", "awardFr", "groupEn", "groupFr", "time", "ceremonyEn", "person", "personLabel", "personTmdb" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103784"
+      },
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1062026"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "55636"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donald Sutherland"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MTV Movie Award for Best Villain"
+      },
+      "awardFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "MTV Movie Award du meilleur méchant"
+      },
+      "groupEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MTV Movie & TV Awards"
+      },
+      "groupFr" : {
+        "xml:lang" : "fr",
+        "type" : "literal",
+        "value" : "MTV Movie & TV Awards"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103784"
+      },
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17011060"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "nominated"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "55636"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donald Sutherland"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Teen Choice Award for Best Villain"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189490"
+      },
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4220898"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "72129"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jennifer Lawrence"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MTV Movie Award for Best Female Performance"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q103784"
+      },
+      "award" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17011060"
+      },
+      "status" : {
+        "type" : "literal",
+        "value" : "won"
+      },
+      "personTmdb" : {
+        "type" : "literal",
+        "value" : "55636"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Donald Sutherland"
+      },
+      "time" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "2014-01-01T00:00:00Z"
+      },
+      "awardEn" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Teen Choice Award for Best Villain"
+      }
+    } ]
+  }
+}

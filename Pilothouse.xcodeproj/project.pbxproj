@@ -34,6 +34,7 @@
 		4A6B8E8B30FFC17E65815437 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E5A7D5C6C5A691830023DF /* WidgetSnapshot.swift */; };
 		4D31F40099345BFC02BC00FD /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7494FE3CBE9F53E70569B034 /* Sound.swift */; };
 		504BE8ED3AE97D8B6859B521 /* RequestsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E2DB0E5C441E11C270AA93 /* RequestsView.swift */; };
+		5075922DE9EA14530284FBC1 /* CinemaAwards.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3196CD1F7C92969508BB435 /* CinemaAwards.swift */; };
 		54638CEC9E5A458000F86741 /* StorageInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5C9078F3004DE04B3051B9 /* StorageInsights.swift */; };
 		57A1D495A60DBFE273366F84 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B33E19317AB5F1E2929BB8B /* Formatting.swift */; };
 		58C37FFAD2829E3A0B66FEBD /* TrailerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F18F9E40FA311D3054231E9 /* TrailerView.swift */; };
@@ -184,6 +185,7 @@
 		9B497C9E85695EB92F9A5018 /* SystemIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemIntegration.swift; sourceTree = "<group>"; };
 		9EAB0A9BF55D8CBA8CE067B4 /* ArrBulkSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrBulkSheets.swift; sourceTree = "<group>"; };
 		A27A2438C39461D2A79EF285 /* MediaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViews.swift; sourceTree = "<group>"; };
+		A3196CD1F7C92969508BB435 /* CinemaAwards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaAwards.swift; sourceTree = "<group>"; };
 		A6473623EC27DE28D56EEB14 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		AA8D86BA27795E443D158082 /* ExploreFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreFeed.swift; sourceTree = "<group>"; };
 		AAB173AA176D3DA7F69A8CF0 /* SubtitlesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubtitlesView.swift; sourceTree = "<group>"; };
@@ -492,6 +494,7 @@
 		D27EB91D81406CBC5899FBD1 /* Cinema */ = {
 			isa = PBXGroup;
 			children = (
+				A3196CD1F7C92969508BB435 /* CinemaAwards.swift */,
 				400DBE78D0E45DED806AB22B /* CinemaBrowse.swift */,
 				FB2B90C162D07CC8A6F290DA /* CinemaData.swift */,
 				F6CA5C4F9E504307CD80DE54 /* CinemaHistory.swift */,
@@ -684,6 +687,7 @@
 				11115DDA7C43F73D3A15D700 /* ArrSettingsView.swift in Sources */,
 				C165C52FA79A4245A8064222 /* ArrShared.swift in Sources */,
 				6222BC6B614C2E59E786F0BD /* CalendarView.swift in Sources */,
+				5075922DE9EA14530284FBC1 /* CinemaAwards.swift in Sources */,
 				E7C26031B4EBDCAB95D45035 /* CinemaBrowse.swift in Sources */,
 				7B45C5E63D14665A62644BC5 /* CinemaData.swift in Sources */,
 				D218683221A9EB5CC88B6077 /* CinemaHistory.swift in Sources */,
