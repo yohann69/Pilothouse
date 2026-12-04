@@ -149,10 +149,35 @@ enum CinemaCatalog {
         let isMovie = discover.isMovie || discover.mediaType == nil && discover.title != nil
         let owned = (isMovie ? movies(app) : shows(app)).first { $0.tmdbID == discover.id }
         if let owned { return owned }
-        return CinemaItem(id: "d\(isMovie ? "m" : "t")\(discover.id)", kind: isMovie ? .movie : .show, title: discover.displayTitle,
+        return unowned(discover, isMovie: isMovie)
+    }
+
+    private static func unowned(_ discover: SeerrMediaResult, isMovie: Bool) -> CinemaItem {
+        CinemaItem(id: "d\(isMovie ? "m" : "t")\(discover.id)", kind: isMovie ? .movie : .show, title: discover.displayTitle,
                           year: discover.year.flatMap(Int.init), overview: discover.overview, rating: discover.voteAverage,
                           posters: [TMDB.image(discover.posterPath, "w500")], backdrops: [TMDB.image(discover.backdropPath, "w1280")],
                           tmdbID: discover.id, available: false, source: .discover)
+    }
+
+    /// `item(for:in:)` for a whole page of results, looking the library up once instead of once per result.
+    static func items(for results: [SeerrMediaResult], in app: AppModel) -> [CinemaItem] {
+        var owned: [String: CinemaItem] = [:]
+        for i in movies(app) { if let t = i.tmdbID { owned["m\(t)"] = i } }
+        for i in shows(app) { if let t = i.tmdbID { owned["t\(t)"] = i } }
+        return results.compactMap { r -> CinemaItem? in
+            guard r.posterPath != nil, r.mediaType == "movie" || r.mediaType == "tv" || r.mediaType == nil else { return nil }
+            let isMovie = r.isMovie || r.mediaType == nil && r.title != nil
+            if let hit = owned["\(isMovie ? "m" : "t")\(r.id)"] { return hit }
+            return unowned(r, isMovie: isMovie)
+        }
+    }
+
+    /// Keys that identify a title across sources (TMDB id when known, then a normalised title), for deduplication.
+    static func identityKeys(_ i: CinemaItem) -> [String] {
+        let kind = i.kind == .movie ? "m" : "t"
+        let title = "\(kind)|\(i.title.lowercased().filter { $0.isLetter || $0.isNumber })|\(i.year ?? 0)"
+        if let t = i.tmdbID { return ["\(kind)\(t)", title] }
+        return [i.id, title]
     }
 }
 
