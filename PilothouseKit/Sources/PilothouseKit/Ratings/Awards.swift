@@ -156,8 +156,8 @@ public actor TitleAwardsService {
     private let maxAge: TimeInterval = 7 * 86_400
     private let session: URLSession = {
         let cfg = URLSessionConfiguration.ephemeral
-        cfg.timeoutIntervalForRequest = 10
-        cfg.timeoutIntervalForResource = 12
+        cfg.timeoutIntervalForRequest = 30
+        cfg.timeoutIntervalForResource = 35
         cfg.httpAdditionalHeaders = ["User-Agent": "Pilothouse (https://github.com/yohann69/Pilothouse)",
                                      "Accept": "application/sparql-results+json"]
         return URLSession(configuration: cfg)
@@ -285,11 +285,12 @@ public actor TitleAwardsService {
         """
         \(select)
           \(match)
-          ?st pq:P1686 ?work .
+          # Start from the work's own people (a short list), then their statements for this work.
+          ?work wdt:P161|wdt:P57|wdt:P58|wdt:P86|wdt:P344 ?person .
           { ?person p:P166 ?st . ?st ps:P166 ?award . BIND("won" AS ?status) }
           UNION
           { ?person p:P1411 ?st . ?st ps:P1411 ?award . BIND("nominated" AS ?status) }
-          FILTER EXISTS { ?work wdt:P161|wdt:P57|wdt:P58|wdt:P86|wdt:P344 ?person . }
+          ?st pq:P1686 ?work .
           OPTIONAL { ?person wdt:P4985 ?personTmdb }
           OPTIONAL { ?person rdfs:label ?personLabel . FILTER(LANG(?personLabel) = "en") }
         \(labels)

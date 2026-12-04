@@ -39,9 +39,16 @@ private struct AwardsLoader: ViewModifier {
     let isMovie: Bool
     @Binding var awards: TitleAwards?
     func body(content: Content) -> some View {
-        content.task(id: "\(imdb ?? "")|\(tmdb ?? 0)|\(isMovie)") {
-            let a = await TitleAwardsService.shared.awards(imdb: imdb, tmdb: tmdb, isMovie: isMovie)
-            withAnimation(Cinema.reveal) { awards = a }
+        // The task hangs off a view that always exists: the content is empty until the awards arrive,
+        // and an empty view never runs its tasks.
+        ZStack(alignment: .topLeading) {
+            Color.clear.frame(width: 1, height: 1)
+                .task(id: "\(imdb ?? "")|\(tmdb ?? 0)|\(isMovie)") {
+                    let a = await TitleAwardsService.shared.awards(imdb: imdb, tmdb: tmdb, isMovie: isMovie)
+                    withAnimation(Cinema.reveal) { awards = a }
+                }
+                .accessibilityHidden(true)
+            content
         }
     }
 }

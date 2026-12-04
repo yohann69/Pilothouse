@@ -2,6 +2,7 @@
   "sourceLanguage": "en",
   "strings": {
     "": {},
+    " +%lld": {},
     " · word by word": {
       "extractionState": "manual",
       "localizations": {
@@ -26,6 +27,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@  (%@ libres)"
+          }
+        }
+      }
+    },
+    "%@ %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ %2$@"
           }
         }
       }
@@ -196,6 +207,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ cessera de regarder %@. Le message s’affiche sur son écran si le lecteur le permet."
+          }
+        }
+      }
+    },
+    "%@ winner": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lauréat %@"
           }
         }
       }
@@ -397,6 +418,26 @@
         }
       }
     },
+    "%lld Oscar nominations": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nominations aux Oscars"
+          }
+        }
+      }
+    },
+    "%lld Oscars": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Oscars"
+          }
+        }
+      }
+    },
     "%lld Torrents Selected": {
       "localizations": {
         "fr": {
@@ -589,6 +630,16 @@
         }
       }
     },
+    "%lld films · %lld in your library": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld films · %lld dans votre bibliothèque"
+          }
+        }
+      }
+    },
     "%lld grabs · %lld ms": {
       "localizations": {
         "en": {
@@ -657,6 +708,16 @@
         }
       }
     },
+    "%lld more": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de plus"
+          }
+        }
+      }
+    },
     "%lld ms": {
       "localizations": {
         "fr": {
@@ -679,6 +740,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld nécessitent un(e) %@ et une qualité"
+          }
+        }
+      }
+    },
+    "%lld nominations": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nominations"
           }
         }
       }
@@ -956,6 +1027,16 @@
         }
       }
     },
+    "%lld wins": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld récompenses"
+          }
+        }
+      }
+    },
     "%lld%%": {},
     "%lld. %@": {
       "localizations": {
@@ -1010,6 +1091,7 @@
         }
       }
     },
+    ", ": {},
     "0": {},
     "0 = unlimited": {
       "localizations": {
@@ -1032,7 +1114,27 @@
         }
       }
     },
+    "1 nomination": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 nomination"
+          }
+        }
+      }
+    },
     "1 s": {},
+    "1 win": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 récompense"
+          }
+        }
+      }
+    },
     "1 year": {
       "localizations": {
         "fr": {
@@ -2295,6 +2397,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réponse moy."
+          }
+        }
+      }
+    },
+    "Award winner": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primé"
+          }
+        }
+      }
+    },
+    "Awards": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Récompenses"
           }
         }
       }
@@ -5334,6 +5456,16 @@
         }
       }
     },
+    "IMDb": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IMDb"
+          }
+        }
+      }
+    },
     "Ignore matches for %lld day(s) after a match": {
       "localizations": {
         "fr": {
@@ -6977,6 +7109,16 @@
         }
       }
     },
+    "Movies, shows, people…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Films, séries, personnes…"
+          }
+        }
+      }
+    },
     "Music": {
       "localizations": {
         "fr": {
@@ -7718,6 +7860,7 @@
       }
     },
     "Not in your library": {
+      "extractionState": "stale",
       "localizations": {
         "fr": {
           "stringUnit": {
@@ -8319,6 +8462,26 @@
         }
       }
     },
+    "Oscar nominee": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nommé aux Oscars"
+          }
+        }
+      }
+    },
+    "Oscar winner": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oscarisé"
+          }
+        }
+      }
+    },
     "Other": {
       "localizations": {
         "fr": {
@@ -8345,6 +8508,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "LISTE DE LECTURE"
+          }
+        }
+      }
+    },
+    "Pan back to what you've seen, or come back later.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revenez vers ce que vous avez déjà vu, ou repassez plus tard."
+          }
+        }
+      }
+    },
+    "Pan back, or switch to Everything to discover more.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revenez en arrière, ou passez à « Tout » pour découvrir davantage."
           }
         }
       }
@@ -10397,6 +10580,16 @@
         }
       }
     },
+    "Search (⌘F)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher (⌘F)"
+          }
+        }
+      }
+    },
     "Search Again": {
       "localizations": {
         "fr": {
@@ -11955,6 +12148,16 @@
         }
       }
     },
+    "TMDB": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TMDB"
+          }
+        }
+      }
+    },
     "Tags": {
       "localizations": {
         "fr": {
@@ -12051,6 +12254,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tester chaque adresse annoncée par le serveur et conserver celle qui répond"
+          }
+        }
+      }
+    },
+    "That's all for now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est tout pour le moment"
+          }
+        }
+      }
+    },
+    "That's your whole library": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est toute votre bibliothèque"
           }
         }
       }
@@ -12505,6 +12728,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez un titre pour rechercher dans TheTVDB."
+          }
+        }
+      }
+    },
+    "Type a title, a person or a genre. ↑↓ to move, Return to open, Esc to close.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tapez un titre, une personne ou un genre. ↑↓ pour vous déplacer, Retour pour ouvrir, Échap pour fermer."
           }
         }
       }
@@ -13074,6 +13307,36 @@
         }
       }
     },
+    "Won %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ remporté"
+          }
+        }
+      }
+    },
+    "Won %lld Oscars": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Oscars remportés"
+          }
+        }
+      }
+    },
+    "Won 1 Oscar": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Oscar remporté"
+          }
+        }
+      }
+    },
     "YOUR GENRES": {
       "localizations": {
         "fr": {
@@ -13130,6 +13393,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vous pouvez annuler pendant quelques secondes."
+          }
+        }
+      }
+    },
+    "You're here": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous êtes ici"
           }
         }
       }
@@ -13200,6 +13473,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "admin"
+          }
+        }
+      }
+    },
+    "and %lld more": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "et %lld de plus"
+          }
+        }
+      }
+    },
+    "as ": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dans le rôle de "
           }
         }
       }
@@ -13277,6 +13570,7 @@
         }
       }
     },
+    "m": {},
     "most-watched show": {
       "localizations": {
         "fr": {
